@@ -1,0 +1,92 @@
+[
+  {
+    "time": "00:03:05",
+    "filename": "01_shader_glas_metall_ueberblick.jpg",
+    "caption": "Überblick über den Glas- und Metall-Shader-Baum vor der Displacement-Korrektur"
+  },
+  {
+    "time": "00:09:35",
+    "filename": "02_displacement_clamp_brightness_contrast.jpg",
+    "caption": "Displacement-Zweig mit Mix (Clamp) und Brightness/Contrast"
+  },
+  {
+    "time": "00:15:30",
+    "filename": "03_rgb_curves_feintuning_0505.jpg",
+    "caption": "RGB Curves numerisch auf 0.5 und 0.505 für dezente Oberflächen-Unebenheiten"
+  },
+  {
+    "time": "00:19:55",
+    "filename": "04_principled_volume_kugel_test.jpg",
+    "caption": "Principled Volume Shader im Material Output (Volume) der Kugel"
+  },
+  {
+    "time": "00:22:30",
+    "filename": "05_volume_ohne_surface_nebel.jpg",
+    "caption": "Reines Kugel-Volumen ohne Surface-Shader mit Density und Emission"
+  },
+  {
+    "time": "00:30:45",
+    "filename": "06_point_light_im_inneren.jpg",
+    "caption": "Türkisfarbenes Point Light im Zentrum der Glaskugel mit kleiner Power und Radius"
+  },
+  {
+    "time": "00:34:58",
+    "filename": "07_volume_sphaere_szene.jpg",
+    "caption": "Große UV Sphere als Volume-Hülle um die Szene ohne Surface-Shader"
+  },
+  {
+    "time": "00:37:00",
+    "filename": "08_volume_lichtstrahlen_schatten.jpg",
+    "caption": "Volumetrische Lichtstrahlen und Schattenwurf im Szenen-Nebel"
+  },
+  {
+    "time": "00:40:50",
+    "filename": "09_volume_noise_brightness_contrast.jpg",
+    "caption": "Noise Texture und Brightness/Contrast am Density-Eingang für ungleichmäßige Nebelwolken"
+  },
+  {
+    "time": "00:45:00",
+    "filename": "10_testwuerfel_bevel_autosmooth.jpg",
+    "caption": "4-cm-Testwürfel mit Bevel-Modifier und Auto Smooth"
+  },
+  {
+    "time": "00:46:40",
+    "filename": "11_uv_editing_wuerfel_uv_map.jpg",
+    "caption": "UV-Editing-Workspace mit aufgefalteter Standard-UV-Map des Würfels"
+  },
+  {
+    "time": "00:50:20",
+    "filename": "12_image_new_save_as.jpg",
+    "caption": "Neue 1024x1024-Bildtextur erstellen und als PNG speichern"
+  },
+  {
+    "time": "00:51:30",
+    "filename": "13_texture_paint_erster_strich.jpg",
+    "caption": "Texture Paint mit ausgewähltem Bild-Slot und erstem Pinselstrich"
+  },
+  {
+    "time": "00:53:30",
+    "filename": "14_shading_image_texture_uv.jpg",
+    "caption": "Texture Coordinate (UV) und Image Texture mit Base Color im Shader Editor verbunden"
+  },
+  {
+    "time": "00:56:20",
+    "filename": "15_texture_paint_3d_airbrush.jpg",
+    "caption": "Direktes Malen von Abnutzung auf Kanten im 3D-Viewport mit Airbrush"
+  },
+  {
+    "time": "00:57:40",
+    "filename": "16_image_texture_roughness_metall.jpg",
+    "caption": "Image Texture als Roughness-Input auf einem metallischen Shader"
+  },
+  {
+    "time": "00:59:35",
+    "filename": "17_image_texture_ior_glas.jpg",
+    "caption": "Image Texture am IOR-Eingang für variable Lichtbrechung im Glas"
+  },
+  {
+    "time": "01:06:50",
+    "filename": "18_node_arrange_kompletter_baum.jpg",
+    "caption": "Mit Node Arrange sortierter kompletter Glas-Metall-Shader-Baum"
+  }
+]

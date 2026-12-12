@@ -1,0 +1,3770 @@
+[
+  {
+    "start": 1031.79,
+    "end": 1037.45,
+    "start_hms": "00:17:12",
+    "text": "So, ich hoffe, dass das Mikro geht. Es sieht so aus."
+  },
+  {
+    "start": 1040.13,
+    "end": 1046.93,
+    "start_hms": "00:17:20",
+    "text": "Genau, dann hallo zu einmal mehr AKG."
+  },
+  {
+    "start": 1048.75,
+    "end": 1051.87,
+    "start_hms": "00:17:29",
+    "text": "Leider hat mein Rechner heute wieder mal nicht so ganz gemacht, was ich wollte."
+  },
+  {
+    "start": 1052.77,
+    "end": 1058.27,
+    "start_hms": "00:17:33",
+    "text": "Und hat dieses komische Programm für diese Keys überhaupt nicht mehr geladen."
+  },
+  {
+    "start": 1059.47,
+    "end": 1060.39,
+    "start_hms": "00:17:39",
+    "text": "Warum, weiß ich nicht."
+  },
+  {
+    "start": 1061.79,
+    "end": 1063.03,
+    "start_hms": "00:17:42",
+    "text": "Jetzt ist es da."
+  },
+  {
+    "start": 1063.91,
+    "end": 1066.51,
+    "start_hms": "00:17:44",
+    "text": "Und jetzt kann ich es auch wieder hier reinbringen."
+  },
+  {
+    "start": 1067.51,
+    "end": 1070.67,
+    "start_hms": "00:17:48",
+    "text": "Und dann können wir da nämlich weitermachen."
+  },
+  {
+    "start": 1072.35,
+    "end": 1073.61,
+    "start_hms": "00:17:52",
+    "text": "Darf ich kurz was fragen?"
+  },
+  {
+    "start": 1074.07,
+    "end": 1074.71,
+    "start_hms": "00:17:54",
+    "text": "Ja, natürlich."
+  },
+  {
+    "start": 1075.49,
+    "end": 1077.13,
+    "start_hms": "00:17:55",
+    "text": "Ich war letzte Woche nicht da."
+  },
+  {
+    "start": 1077.29,
+    "end": 1079.93,
+    "start_hms": "00:17:57",
+    "text": "Ich habe mitbekommen, dass man irgendwie mitarbeiten sollte."
+  },
+  {
+    "start": 1080.07,
+    "end": 1082.09,
+    "start_hms": "00:18:00",
+    "text": "Oder wollte ich mal fragen, wie man das nachholen kann?"
+  },
+  {
+    "start": 1083.31,
+    "end": 1087.27,
+    "start_hms": "00:18:03",
+    "text": "Am besten Kommilitonen fragen."
+  },
+  {
+    "start": 1088.15,
+    "end": 1089.67,
+    "start_hms": "00:18:08",
+    "text": "Das ist meistens am sinnvollsten."
+  },
+  {
+    "start": 1089.67,
+    "end": 1106.51,
+    "start_hms": "00:18:10",
+    "text": "Ich meine, ich kann es auch sagen, beziehungsweise kurz zeigen, aber gerade jetzt so diese Material Dinge, die sind halt dann schon ein bisschen komplexer, als dass man das jetzt hier einfach so noch mal kurz wiederholen könnte."
+  },
+  {
+    "start": 1106.51,
+    "end": 1106.63,
+    "start_hms": "00:18:27",
+    "text": "Okay."
+  },
+  {
+    "start": 1106.63,
+    "end": 1112.23,
+    "start_hms": "00:18:27",
+    "text": "Aber gibt es da keine PDF etc., wo man als Anleitung nutzen kann, um das nachzubauen?"
+  },
+  {
+    "start": 1112.23,
+    "end": 1118.63,
+    "start_hms": "00:18:32",
+    "text": "Ja, im Grunde gibt es, kann man ja die Blenderhilfe verwenden dafür."
+  },
+  {
+    "start": 1119.09,
+    "end": 1122.17,
+    "start_hms": "00:18:39",
+    "text": "Also das, was ich mache, das sind ja Standardsachen."
+  },
+  {
+    "start": 1123.05,
+    "end": 1125.07,
+    "start_hms": "00:18:43",
+    "text": "Das ist ja alles nichts Besonderes."
+  },
+  {
+    "start": 1125.17,
+    "end": 1127.35,
+    "start_hms": "00:18:45",
+    "text": "Das ist alles Grundfunktion von Blender."
+  },
+  {
+    "start": 1127.61,
+    "end": 1131.85,
+    "start_hms": "00:18:48",
+    "text": "Und das könnte man theoretisch auch mit dem Manual machen."
+  },
+  {
+    "start": 1131.85,
+    "end": 1135.83,
+    "start_hms": "00:18:52",
+    "text": "Und ich sage dann einfach, was die Anforderungen sind."
+  },
+  {
+    "start": 1135.91,
+    "end": 1136.99,
+    "start_hms": "00:18:56",
+    "text": "Das würde schon auch gehen."
+  },
+  {
+    "start": 1137.53,
+    "end": 1138.21,
+    "start_hms": "00:18:58",
+    "text": "Alles klar."
+  },
+  {
+    "start": 1143.96,
+    "end": 1149.84,
+    "start_hms": "00:19:04",
+    "text": "So, jetzt ist aber dieses Keyfenster doch wieder weg."
+  },
+  {
+    "start": 1149.84,
+    "end": 1172.15,
+    "start_hms": "00:19:10",
+    "text": "Okay, das war der Stand vom letzten Mal, was wir jetzt hier sehen."
+  },
+  {
+    "start": 1173.91,
+    "end": 1183.69,
+    "start_hms": "00:19:34",
+    "text": "Und ich habe mir das dann im Anschluss nochmal kurz angeschaut, weil das ja irgendwie nicht so richtig gemacht hat, was ich da wollte."
+  },
+  {
+    "start": 1183.69,
+    "end": 1185.77,
+    "start_hms": "00:19:44",
+    "text": "Hier mit diesem Displacement."
+  },
+  {
+    "start": 1187.39,
+    "end": 1189.55,
+    "start_hms": "00:19:47",
+    "text": "Und ich hatte doch den falschen Node."
+  },
+  {
+    "start": 1189.91,
+    "end": 1197.63,
+    "start_hms": "00:19:50",
+    "text": "Also der richtige Node ist nicht der Vektor-Displacement-Node, sondern der normale Displacement-Node."
+  },
+  {
+    "start": 1198.81,
+    "end": 1206.75,
+    "start_hms": "00:19:59",
+    "text": "Ich zeige mal ganz kurz, wie ich das dann angelegt habe, dass das dann alle mitmachen können."
+  },
+  {
+    "start": 1206.75,
+    "end": 1231.77,
+    "start_hms": "00:20:07",
+    "text": "Genau, also ich habe als Ausgang hier diese RGB-Curve-Node genommen und bin dann von dem in, achso, ne, der Invert-Color hat man glaube ich schon für, für, ähm, was ist das?"
+  },
+  {
+    "start": 1233.41,
+    "end": 1234.17,
+    "start_hms": "00:20:33",
+    "text": "Ne, ich glaube nicht."
+  },
+  {
+    "start": 1234.67,
+    "end": 1236.13,
+    "start_hms": "00:20:35",
+    "text": "Das war, glaube ich, zum Testen."
+  },
+  {
+    "start": 1236.13,
+    "end": 1259.89,
+    "start_hms": "00:20:36",
+    "text": "Genau, also ich bin dann von da in den Invert-Color, von dem Invert-Color in das Displacement, in die Height und habe die Skalierung auf 0,0003 gesetzt und bin dann davon in den Material-Output zu Displacement."
+  },
+  {
+    "start": 1259.89,
+    "end": 1272.03,
+    "start_hms": "00:21:00",
+    "text": "Und so funktioniert es, dass dann halt dieses Displacement in alle Richtungen gleich wirkt und nicht nur in die eine."
+  },
+  {
+    "start": 1272.03,
+    "end": 1280.38,
+    "start_hms": "00:21:12",
+    "text": "Ich weiß jetzt nicht, ob sich hier bei Blenderung was verändert hat, aber irgendwie ist das alles so eng heute."
+  },
+  {
+    "start": 1296.05,
+    "end": 1298.33,
+    "start_hms": "00:21:36",
+    "text": "Genau, so ist es vielleicht schon ein bisschen besser."
+  },
+  {
+    "start": 1298.33,
+    "end": 1312.38,
+    "start_hms": "00:21:38",
+    "text": "Und so habe ich dann jetzt hier eben das hinbekommen, dass der Mix-Shader, ähm, den wir hier haben, genauso funktioniert."
+  },
+  {
+    "start": 1313.38,
+    "end": 1325.16,
+    "start_hms": "00:21:53",
+    "text": "Also da bin ich mir nicht sicher, ich glaube, dass so weit war man ja schon, dass, dass diese, diese Formen entstanden sind, aber irgendwie war dieses Displacement dann, ähm, so zur Seite geneigt."
+  },
+  {
+    "start": 1325.16,
+    "end": 1327.8,
+    "start_hms": "00:22:05",
+    "text": "Und das war eben, weil es diese falsche Note war."
+  },
+  {
+    "start": 1329.1,
+    "end": 1332.54,
+    "start_hms": "00:22:09",
+    "text": "Ich mache den, die Fuse hier mal weg, weil wir den gerade nicht brauchen."
+  },
+  {
+    "start": 1334.4,
+    "end": 1344.06,
+    "start_hms": "00:22:14",
+    "text": "Und hier unten, ähm, brauchen wir, brauchen wir das noch?"
+  },
+  {
+    "start": 1344.06,
+    "end": 1348.63,
+    "start_hms": "00:22:24",
+    "text": "Ach, ich bin mir gerade nicht sicher."
+  },
+  {
+    "start": 1350.25,
+    "end": 1356.39,
+    "start_hms": "00:22:30",
+    "text": "Also es ist nicht verbunden mit irgendwas, also ist es vielleicht noch von mir, vom Test davon."
+  },
+  {
+    "start": 1358.29,
+    "end": 1359.39,
+    "start_hms": "00:22:38",
+    "text": "Ja, wahrscheinlich ist es das."
+  },
+  {
+    "start": 1359.59,
+    "end": 1360.97,
+    "start_hms": "00:22:40",
+    "text": "Ich mache das hier unten mal weg alles."
+  },
+  {
+    "start": 1362.73,
+    "end": 1363.21,
+    "start_hms": "00:22:43",
+    "text": "Ähm."
+  },
+  {
+    "start": 1364.95,
+    "end": 1366.45,
+    "start_hms": "00:22:45",
+    "text": "So, bleibt gleich."
+  },
+  {
+    "start": 1367.25,
+    "end": 1371.01,
+    "start_hms": "00:22:47",
+    "text": "Das heißt, was haben wir jetzt hier für, für einen Aufbau aktuell?"
+  },
+  {
+    "start": 1371.01,
+    "end": 1381.17,
+    "start_hms": "00:22:51",
+    "text": "Wir haben einmal diesen Class BSTF und noch einen Class BSTF mit unterschiedlichen Farben."
+  },
+  {
+    "start": 1381.81,
+    "end": 1389.25,
+    "start_hms": "00:23:02",
+    "text": "Die werden in Abhängigkeit von diesem Renel, ähm, mit dem Mix-Shader verbunden."
+  },
+  {
+    "start": 1389.63,
+    "end": 1392.85,
+    "start_hms": "00:23:10",
+    "text": "Deswegen ist es hier eben so ein lila und randhin ein bisschen blau."
+  },
+  {
+    "start": 1392.85,
+    "end": 1397.37,
+    "start_hms": "00:23:13",
+    "text": "Das Ganze geht in diesen Mix-Shader hier rein."
+  },
+  {
+    "start": 1397.65,
+    "end": 1399.87,
+    "start_hms": "00:23:18",
+    "text": "Und von da aus geht es dann in den Output."
+  },
+  {
+    "start": 1400.73,
+    "end": 1416.71,
+    "start_hms": "00:23:21",
+    "text": "Der andere Zweig ist hier diese Gabor-Texture, die eben, ähm, mit der Phase über Brightest Contrast und die Kurven dann so abgewandelt wird,"
+  },
+  {
+    "start": 1416.71,
+    "end": 1428.19,
+    "start_hms": "00:23:37",
+    "text": "Und dass, ähm, hier halt so ein harter Kontrast entsteht, den wir dann hier als Faktor für diesen Mix-Shader nehmen können."
+  },
+  {
+    "start": 1428.39,
+    "end": 1434.59,
+    "start_hms": "00:23:48",
+    "text": "Also, dass dann eben alles, was schwarz ist, eben das eine Material bekommt und alles, was weiß, ist das andere."
+  },
+  {
+    "start": 1434.59,
+    "end": 1445.35,
+    "start_hms": "00:23:55",
+    "text": "Und hier habe ich dann eben noch, ähm, einen zusätzlichen Mix-Shader für dieses Metall."
+  },
+  {
+    "start": 1446.79,
+    "end": 1451.59,
+    "start_hms": "00:24:07",
+    "text": "Und ich weiß nicht, was ich da dann noch..."
+  },
+  {
+    "start": 1452.81,
+    "end": 1454.17,
+    "start_hms": "00:24:13",
+    "text": "Achso, okay, ich weiß es wieder."
+  },
+  {
+    "start": 1454.57,
+    "end": 1465.06,
+    "start_hms": "00:24:15",
+    "text": "Das war, das war so das Thema, dass das ja hier mit dieser Roughness, ähm, eigentlich ein sehr, sehr mattes Metall ist."
+  },
+  {
+    "start": 1465.06,
+    "end": 1471.44,
+    "start_hms": "00:24:25",
+    "text": "Erstmal, aber das dann eben trotzdem noch so eine Glanzschicht oben drauf hat."
+  },
+  {
+    "start": 1471.52,
+    "end": 1474.38,
+    "start_hms": "00:24:32",
+    "text": "Und das ist dann eben hier dieses Multi-Scatter-BSDF."
+  },
+  {
+    "start": 1476.38,
+    "end": 1490.06,
+    "start_hms": "00:24:36",
+    "text": "Und diesen Faktor hier, das hatte ich jetzt beim letzten Mal nicht, aber das wäre jetzt zum Beispiel eigentlich auch so ein Kandidat, wo es ganz gut wirkt manchmal, wenn man das, ähm, von so einem Fresnel dann bekommt."
+  },
+  {
+    "start": 1490.06,
+    "end": 1509.48,
+    "start_hms": "00:24:50",
+    "text": "Und, ähm, aber andersrum, deswegen brauchen wir jetzt hier noch ein Invert, Invert-Color, nö, ähm, was ist denn das für ein Wert?"
+  },
+  {
+    "start": 1515.23,
+    "end": 1515.97,
+    "start_hms": "00:25:15",
+    "text": "Keine Ahnung."
+  },
+  {
+    "start": 1516.37,
+    "end": 1520.65,
+    "start_hms": "00:25:16",
+    "text": "Ähm, was können wir denn nach..."
+  },
+  {
+    "start": 1520.65,
+    "end": 1523.55,
+    "start_hms": "00:25:21",
+    "text": "So, den da rein."
+  },
+  {
+    "start": 1525.25,
+    "end": 1533.66,
+    "start_hms": "00:25:25",
+    "text": "Und hier, oder negate, oder wie heißt das denn wohl?"
+  },
+  {
+    "start": 1541.79,
+    "end": 1544.89,
+    "start_hms": "00:25:42",
+    "text": "Nö, ähm, gut, dann machen wir einfach ein Multiply."
+  },
+  {
+    "start": 1547.23,
+    "end": 1548.25,
+    "start_hms": "00:25:47",
+    "text": "Minus eins."
+  },
+  {
+    "start": 1549.03,
+    "end": 1550.15,
+    "start_hms": "00:25:49",
+    "text": "Vielleicht hilft es schon."
+  },
+  {
+    "start": 1554.66,
+    "end": 1555.48,
+    "start_hms": "00:25:55",
+    "text": "Ne, leider nicht."
+  },
+  {
+    "start": 1558.84,
+    "end": 1560.54,
+    "start_hms": "00:25:59",
+    "text": "Ähm, egal eigentlich."
+  },
+  {
+    "start": 1560.54,
+    "end": 1577.16,
+    "start_hms": "00:26:01",
+    "text": "Also, was jetzt hier eben passiert ist, dass die, ähm, diese Glossy-BSDF nur hier am Rand wirkt und eigentlich hätte ich es gerne andersrum gehabt, aber ich weiß es gerade nicht, wie man den Fresnel invertiert."
+  },
+  {
+    "start": 1578.9,
+    "end": 1580.82,
+    "start_hms": "00:26:19",
+    "text": "Deswegen mache ich das jetzt hier wieder mal weg."
+  },
+  {
+    "start": 1581.96,
+    "end": 1589.54,
+    "start_hms": "00:26:22",
+    "text": "Dann haben wir wieder den gleichen Zustand wie gerade eben, wo eben das Material auf allen..."
+  },
+  {
+    "start": 1590.54,
+    "end": 1592.8,
+    "start_hms": "00:26:31",
+    "text": "Seiten gleich glänzt."
+  },
+  {
+    "start": 1594.52,
+    "end": 1610.2,
+    "start_hms": "00:26:35",
+    "text": "Was ich jetzt noch machen will, ähm, wir haben das jetzt hier ja schon ganz cool, dass das da eben mit einem Objekt so aussieht, als wäre das irgendwie aus mehreren gebaut."
+  },
+  {
+    "start": 1611.14,
+    "end": 1616.04,
+    "start_hms": "00:26:51",
+    "text": "Aber wenn man mal halt mal genauer hinschaut, dann sieht man hier noch so, so Kanten."
+  },
+  {
+    "start": 1618.5,
+    "end": 1620.84,
+    "start_hms": "00:26:58",
+    "text": "Und wenn man weiter weg ist, ist das kein Problem."
+  },
+  {
+    "start": 1620.84,
+    "end": 1628.78,
+    "start_hms": "00:27:01",
+    "text": "Ich habe hier, wie man hier sieht, den, ähm, Subdivision Surface Modifier auch schon auf 8 gestellt."
+  },
+  {
+    "start": 1630.16,
+    "end": 1633.2,
+    "start_hms": "00:27:10",
+    "text": "Einfach, ähm, weil 6 nicht gereicht hat."
+  },
+  {
+    "start": 1634.88,
+    "end": 1637.68,
+    "start_hms": "00:27:15",
+    "text": "Und auch von hier sieht man es trotzdem noch ein bisschen."
+  },
+  {
+    "start": 1638.64,
+    "end": 1640.36,
+    "start_hms": "00:27:19",
+    "text": "Das heißt, dann müssen wir mal schauen, wo man das liegt."
+  },
+  {
+    "start": 1640.36,
+    "end": 1652.98,
+    "start_hms": "00:27:20",
+    "text": "Der Hauptverdächtige ist eigentlich, ähm, entweder der Brightness and Contrast oder der RGB-Curve oder beides zusammen."
+  },
+  {
+    "start": 1654.44,
+    "end": 1656.36,
+    "start_hms": "00:27:34",
+    "text": "Ähm, weil..."
+  },
+  {
+    "start": 1656.36,
+    "end": 1658.08,
+    "start_hms": "00:27:36",
+    "text": "Was ist das hier noch?"
+  },
+  {
+    "start": 1659.71,
+    "end": 1667.81,
+    "start_hms": "00:27:40",
+    "text": "Weil die hier jetzt natürlich diesen, diesen harten Kontrast an der Kante erzeugen und dadurch, dass vielleicht zu viel ist."
+  },
+  {
+    "start": 1669.9,
+    "end": 1677.6,
+    "start_hms": "00:27:50",
+    "text": "Mit M, wie gesagt, kann man so einen Node muten, also deaktivieren, ohne ihn zu löschen."
+  },
+  {
+    "start": 1677.6,
+    "end": 1687.03,
+    "start_hms": "00:27:58",
+    "text": "Und bei den RGB-Curves ist es auf jeden Fall so, dass da was passiert."
+  },
+  {
+    "start": 1687.25,
+    "end": 1689.99,
+    "start_hms": "00:28:07",
+    "text": "Aber man sieht es auch hier, trotzdem geht es nicht weg."
+  },
+  {
+    "start": 1689.99,
+    "end": 1697.24,
+    "start_hms": "00:28:10",
+    "text": "Aber wir können jetzt noch mal schauen, was wir mit diesen Kurven machen können."
+  },
+  {
+    "start": 1697.36,
+    "end": 1700.82,
+    "start_hms": "00:28:17",
+    "text": "Ob man da die vielleicht noch ein bisschen weicher bekommen."
+  },
+  {
+    "start": 1701.2,
+    "end": 1712.8,
+    "start_hms": "00:28:21",
+    "text": "Weil das, was ich jetzt hier beim letzten Mal gemacht habe, mit fast ganz oben links im Eck, das war schon, ähm, schon sehr, ja, kontrastreich."
+  },
+  {
+    "start": 1713.32,
+    "end": 1722.52,
+    "start_hms": "00:28:33",
+    "text": "Und wenn ich das jetzt hier ein bisschen zurücknehme, sieht man, dass das auch schon wieder ein bisschen, bisschen weicher wird."
+  },
+  {
+    "start": 1722.52,
+    "end": 1729.22,
+    "start_hms": "00:28:43",
+    "text": "Und zusätzlich dazu könnte ich dann auch hier das nicht als Ecke machen, sondern abrunden."
+  },
+  {
+    "start": 1738.32,
+    "end": 1739.94,
+    "start_hms": "00:28:58",
+    "text": "Da ändert sich auch die Form so ein bisschen."
+  },
+  {
+    "start": 1743.33,
+    "end": 1750.08,
+    "start_hms": "00:29:03",
+    "text": "Und das wäre jetzt schon mal deutlich besser."
+  },
+  {
+    "start": 1755.18,
+    "end": 1758.36,
+    "start_hms": "00:29:15",
+    "text": "Würde ich jetzt einfach mal bei, bei dem Wert lassen."
+  },
+  {
+    "start": 1759.54,
+    "end": 1767.28,
+    "start_hms": "00:29:20",
+    "text": "Hier mit diesem Faktor, da wird einfach nur die Stärke von dem Ganzen noch, ähm, eingestellt."
+  },
+  {
+    "start": 1767.28,
+    "end": 1770.64,
+    "start_hms": "00:29:27",
+    "text": "Aber so ist es auf jeden Fall schon mal besser."
+  },
+  {
+    "start": 1770.8,
+    "end": 1772.74,
+    "start_hms": "00:29:31",
+    "text": "Es ist nicht ganz weg, aber es ist besser."
+  },
+  {
+    "start": 1776.38,
+    "end": 1777.3,
+    "start_hms": "00:29:36",
+    "text": "Hier sieht man es auch noch."
+  },
+  {
+    "start": 1778.48,
+    "end": 1789.42,
+    "start_hms": "00:29:38",
+    "text": "Das hängt jetzt einfach damit zusammen, dass das, was hier generiert wurde, eben in irgendeiner Form über den Kontrast und so weiter dann halt ein bisschen ausgefranst ist."
+  },
+  {
+    "start": 1789.42,
+    "end": 1800.16,
+    "start_hms": "00:29:49",
+    "text": "Man kann auch schauen, ob man hier bei der, also bei diesem Noise-Node, das noch ein bisschen verbessern kann."
+  },
+  {
+    "start": 1800.16,
+    "end": 1808.4,
+    "start_hms": "00:30:00",
+    "text": "Ähm, zum Beispiel, keine Ahnung, was passiert, wenn ich die Anisotropie ausmache."
+  },
+  {
+    "start": 1808.4,
+    "end": 1820.78,
+    "start_hms": "00:30:08",
+    "text": "Das geht nur auf die Form, Frequency, auch nur auf die Form, Skalierung wird wahrscheinlich, ja, auch nichts bringen."
+  },
+  {
+    "start": 1822.12,
+    "end": 1832.14,
+    "start_hms": "00:30:22",
+    "text": "Teilweise ist es so, dass man hier halt, ähm, dann noch bei den, ähm, neuesten Nodes, manche Dinge anpassen kann, die das dann ein bisschen verhindern."
+  },
+  {
+    "start": 1832.14,
+    "end": 1836.0,
+    "start_hms": "00:30:32",
+    "text": "Ähm, bei dem aber leider nicht."
+  },
+  {
+    "start": 1836.9,
+    "end": 1846.48,
+    "start_hms": "00:30:37",
+    "text": "Und was jetzt hier bei dem Kontrastthema eben sichtbar wird, dadurch, dass es jetzt keine so harte Abgrenzung mehr hat, sieht man jetzt hier halt, dass es irgendwie so ein bisschen verschwindet."
+  },
+  {
+    "start": 1846.48,
+    "end": 1847.92,
+    "start_hms": "00:30:46",
+    "text": "Also, dass es so ein bisschen verschwindet."
+  },
+  {
+    "start": 1848.88,
+    "end": 1851.46,
+    "start_hms": "00:30:49",
+    "text": "Und das ist jetzt nicht unbedingt das, was ich wollte."
+  },
+  {
+    "start": 1851.6,
+    "end": 1853.3,
+    "start_hms": "00:30:52",
+    "text": "Deswegen mache ich es jetzt doch wieder ein bisschen höher."
+  },
+  {
+    "start": 1855.47,
+    "end": 1856.01,
+    "start_hms": "00:30:55",
+    "text": "Vielleicht so."
+  },
+  {
+    "start": 1859.72,
+    "end": 1859.88,
+    "start_hms": "00:31:00",
+    "text": "Ja."
+  },
+  {
+    "start": 1861.26,
+    "end": 1863.14,
+    "start_hms": "00:31:01",
+    "text": "Das ist ja im Grunde eigentlich auch egal."
+  },
+  {
+    "start": 1864.06,
+    "end": 1864.46,
+    "start_hms": "00:31:04",
+    "text": "Ähm."
+  },
+  {
+    "start": 1866.12,
+    "end": 1876.54,
+    "start_hms": "00:31:06",
+    "text": "Und was ich aber noch machen kann, beziehungsweise was ich jetzt hier gerade sehe, was ich noch sagen wollte."
+  },
+  {
+    "start": 1876.54,
+    "end": 1888.36,
+    "start_hms": "00:31:17",
+    "text": "Weil, wenn ich diesen Kontrast nicht so arg mache, bekomme ich hier eben in dem Glas auch noch ein bisschen was von der Form ab, von diesem Rand."
+  },
+  {
+    "start": 1888.52,
+    "end": 1897.94,
+    "start_hms": "00:31:29",
+    "text": "Und dadurch habe ich hier jetzt auch so, äh, Verzerrungen, sodass das eben eigentlich so aussieht, als wäre das so ein bisschen eingelassen."
+  },
+  {
+    "start": 1898.42,
+    "end": 1900.34,
+    "start_hms": "00:31:38",
+    "text": "Das auch einen ganz coolen Effekt haben kann."
+  },
+  {
+    "start": 1900.34,
+    "end": 1911.98,
+    "start_hms": "00:31:40",
+    "text": "Ähm, was ich jetzt aber noch machen kann, und dafür war, glaube ich, dieses, äh, dieses eine Material, was da noch rumlag."
+  },
+  {
+    "start": 1912.38,
+    "end": 1913.32,
+    "start_hms": "00:31:52",
+    "text": "Also, diese eine Shader."
+  },
+  {
+    "start": 1914.7,
+    "end": 1921.0,
+    "start_hms": "00:31:55",
+    "text": "Ich mache mir jetzt einfach nochmal so ein, ähm, das ist eigentlich ganz egal."
+  },
+  {
+    "start": 1922.5,
+    "end": 1923.64,
+    "start_hms": "00:32:02",
+    "text": "Diffuse ist okay."
+  },
+  {
+    "start": 1926.26,
+    "end": 1930.64,
+    "start_hms": "00:32:06",
+    "text": "Den verbinde ich jetzt mal so lang hier mit, äh, dem Material Output."
+  },
+  {
+    "start": 1930.64,
+    "end": 1939.56,
+    "start_hms": "00:32:11",
+    "text": "Und hier ist jetzt so, ähm, man sieht die Form immer noch, aber die Farben und so weiter nicht mehr."
+  },
+  {
+    "start": 1939.62,
+    "end": 1943.48,
+    "start_hms": "00:32:20",
+    "text": "Das liegt daran, dass das Displacement ja noch miteinander, also damit verbunden ist."
+  },
+  {
+    "start": 1944.48,
+    "end": 1950.58,
+    "start_hms": "00:32:24",
+    "text": "Ähm, und was ich jetzt hier mit diesem Diffuse BSDF verbinde, ist einmal die Value."
+  },
+  {
+    "start": 1951.78,
+    "end": 1954.12,
+    "start_hms": "00:32:32",
+    "text": "In Color, dass ich die auch mal sehen kann."
+  },
+  {
+    "start": 1955.14,
+    "end": 1958.82,
+    "start_hms": "00:32:35",
+    "text": "Da ist es gar nicht schlecht, dass das Displacement sichtbar ist."
+  },
+  {
+    "start": 1958.82,
+    "end": 1963.64,
+    "start_hms": "00:32:39",
+    "text": "Weil, es wird ja vom gleichen Node generiert."
+  },
+  {
+    "start": 1963.76,
+    "end": 1971.56,
+    "start_hms": "00:32:44",
+    "text": "Das heißt, die Werte, die da aus den drei Ausgängen rauskommen, haben schon miteinander irgendwas zu tun."
+  },
+  {
+    "start": 1971.78,
+    "end": 1974.44,
+    "start_hms": "00:32:52",
+    "text": "Und vielleicht kann man die ja für irgendwas Sinnvolles nutzen."
+  },
+  {
+    "start": 1976.6,
+    "end": 1977.96,
+    "start_hms": "00:32:57",
+    "text": "Intensity schaue ich mir auch mal an."
+  },
+  {
+    "start": 1983.38,
+    "end": 1988.15,
+    "start_hms": "00:33:03",
+    "text": "Das sieht irgendwie weniger hilfreich aus."
+  },
+  {
+    "start": 1988.15,
+    "end": 1995.91,
+    "start_hms": "00:33:08",
+    "text": "Und nochmal als Erinnerung, wie die Face aussieht, ohne dass sie irgendwie bearbeitet ist."
+  },
+  {
+    "start": 1998.36,
+    "end": 1999.92,
+    "start_hms": "00:33:18",
+    "text": "Da sieht man auch, woher diese Zacken kommen."
+  },
+  {
+    "start": 2000.6,
+    "end": 2008.72,
+    "start_hms": "00:33:21",
+    "text": "Also, das ist eben diese, diese Grundform oder diese Grundtextur schon."
+  },
+  {
+    "start": 2009.8,
+    "end": 2014.28,
+    "start_hms": "00:33:30",
+    "text": "Ähm, und wie gesagt, eigentlich, bei manchen kann man da was dann gegen tun."
+  },
+  {
+    "start": 2014.28,
+    "end": 2018.5,
+    "start_hms": "00:33:34",
+    "text": "Indem man dann halt hier die, die Werte entsprechend anpasst."
+  },
+  {
+    "start": 2021.64,
+    "end": 2023.14,
+    "start_hms": "00:33:42",
+    "text": "Aber bei dem ist es irgendwie,"
+  },
+  {
+    "start": 2026.1,
+    "end": 2027.6,
+    "start_hms": "00:33:46",
+    "text": "Ach ne, das war jetzt falsch."
+  },
+  {
+    "start": 2028.06,
+    "end": 2029.76,
+    "start_hms": "00:33:48",
+    "text": "Das ist ja noch das Displacement drin."
+  },
+  {
+    "start": 2030.72,
+    "end": 2033.0,
+    "start_hms": "00:33:51",
+    "text": "Das kommt ja vom Displacement, nicht von der Textur."
+  },
+  {
+    "start": 2033.26,
+    "end": 2033.5,
+    "start_hms": "00:33:53",
+    "text": "Genau."
+  },
+  {
+    "start": 2034.14,
+    "end": 2035.48,
+    "start_hms": "00:33:54",
+    "text": "Das ist einfach nur, weil hier halt jetzt,"
+  },
+  {
+    "start": 2037.54,
+    "end": 2040.24,
+    "start_hms": "00:33:58",
+    "text": "ähm, diese scharfen Kontraste auf der einen Seite sind."
+  },
+  {
+    "start": 2040.34,
+    "end": 2042.78,
+    "start_hms": "00:34:00",
+    "text": "Und wir die dann jetzt halt hier noch kontrastreicher gemacht haben."
+  },
+  {
+    "start": 2042.78,
+    "end": 2048.14,
+    "start_hms": "00:34:03",
+    "text": "Aber, wie gesagt, die anderen beiden Werte gibt es ja auch noch."
+  },
+  {
+    "start": 2048.32,
+    "end": 2053.92,
+    "start_hms": "00:34:08",
+    "text": "Und ich nehme jetzt nochmal diesen Value-Wert und mach den da jetzt einfach nochmal drauf."
+  },
+  {
+    "start": 2055.2,
+    "end": 2058.98,
+    "start_hms": "00:34:15",
+    "text": "Und aktiviere nochmal mein Displacement."
+  },
+  {
+    "start": 2058.98,
+    "end": 2068.14,
+    "start_hms": "00:34:19",
+    "text": "Und wenn ich jetzt einfach nur so einen Brightness und Contrast, ähm, da mit reinmache."
+  },
+  {
+    "start": 2069.44,
+    "end": 2071.54,
+    "start_hms": "00:34:29",
+    "text": "Vor diesem Diffuse-BSDF."
+  },
+  {
+    "start": 2072.94,
+    "end": 2075.28,
+    "start_hms": "00:34:33",
+    "text": "Und den Contrast ein bisschen hochdrehe."
+  },
+  {
+    "start": 2077.39,
+    "end": 2081.96,
+    "start_hms": "00:34:37",
+    "text": "Die Brightness vielleicht nicht so viel runter."
+  },
+  {
+    "start": 2089.67,
+    "end": 2091.09,
+    "start_hms": "00:34:50",
+    "text": "Vielleicht so ein bisschen so."
+  },
+  {
+    "start": 2093.38,
+    "end": 2093.78,
+    "start_hms": "00:34:53",
+    "text": "Ähm."
+  },
+  {
+    "start": 2094.98,
+    "end": 2096.86,
+    "start_hms": "00:34:55",
+    "text": "Oder vielleicht auch so."
+  },
+  {
+    "start": 2096.86,
+    "end": 2098.68,
+    "start_hms": "00:34:57",
+    "text": "Nee."
+  },
+  {
+    "start": 2100.88,
+    "end": 2101.74,
+    "start_hms": "00:35:01",
+    "text": "So vielleicht."
+  },
+  {
+    "start": 2101.94,
+    "end": 2104.2,
+    "start_hms": "00:35:02",
+    "text": "Und was passiert, wenn man das noch ein bisschen höher macht?"
+  },
+  {
+    "start": 2106.11,
+    "end": 2107.41,
+    "start_hms": "00:35:06",
+    "text": "Okay, nicht schlimm ist."
+  },
+  {
+    "start": 2114.07,
+    "end": 2117.19,
+    "start_hms": "00:35:14",
+    "text": "Wir haben jetzt hier diese Bereiche eben ein bisschen dominanter."
+  },
+  {
+    "start": 2117.95,
+    "end": 2120.13,
+    "start_hms": "00:35:18",
+    "text": "Was würde passieren, wenn wir das hier hochstellen?"
+  },
+  {
+    "start": 2122.43,
+    "end": 2123.29,
+    "start_hms": "00:35:22",
+    "text": "Auch interessant."
+  },
+  {
+    "start": 2124.07,
+    "end": 2134.08,
+    "start_hms": "00:35:24",
+    "text": "Ja, sowas in die Richtung."
+  },
+  {
+    "start": 2136.3,
+    "end": 2139.02,
+    "start_hms": "00:35:36",
+    "text": "Das heißt, wir haben jetzt hier an manchen Stellen so schwarze Punkte."
+  },
+  {
+    "start": 2139.9,
+    "end": 2145.44,
+    "start_hms": "00:35:40",
+    "text": "Und sonst so ein bisschen, äh, was von, von so Schatten."
+  },
+  {
+    "start": 2145.44,
+    "end": 2159.67,
+    "start_hms": "00:35:45",
+    "text": "Und was ich jetzt hier als nächstes machen will, ist, zum einen mache ich ein Invert-Color-Node da dazwischen."
+  },
+  {
+    "start": 2164.85,
+    "end": 2168.13,
+    "start_hms": "00:36:05",
+    "text": "Der aber leider nicht das gemacht hat, was ich wollte."
+  },
+  {
+    "start": 2168.13,
+    "end": 2203.9,
+    "start_hms": "00:36:08",
+    "text": "Und was ich jetzt hier als nächstes machen will, ist, mit Mixed Color, zum einen, diese Farbe hier, die ich jetzt gerade mit diesem Brightness und Contrast angelegt habe, mit, ähm, welches war die hieß es?"
+  },
+  {
+    "start": 2203.9,
+    "end": 2207.28,
+    "start_hms": "00:36:44",
+    "text": "Das war, glaube ich, das da hier."
+  },
+  {
+    "start": 2220.64,
+    "end": 2221.4,
+    "start_hms": "00:37:01",
+    "text": "So, genau."
+  },
+  {
+    "start": 2222.1,
+    "end": 2234.56,
+    "start_hms": "00:37:02",
+    "text": "Ähm, ich habe jetzt, ähm, A mit dem Output von den RGB-Kurven verbunden und auch den Faktoren."
+  },
+  {
+    "start": 2234.56,
+    "end": 2245.12,
+    "start_hms": "00:37:15",
+    "text": "Der Faktor bestimmt jetzt hier an der Stelle, welcher Teil eben, ähm, also welcher Teil von A oder B dann halt jeweils wirkt an der Stelle."
+  },
+  {
+    "start": 2246.36,
+    "end": 2250.44,
+    "start_hms": "00:37:26",
+    "text": "Ähm, ich musste jetzt doch nochmal umtauschen."
+  },
+  {
+    "start": 2250.44,
+    "end": 2263.01,
+    "start_hms": "00:37:30",
+    "text": "Genau, weil was ich jetzt gemacht habe, ist, ich habe jetzt hier das, was auf dem Glas liegt, habe ich jetzt komplett rausgenommen aus dieser Textur."
+  },
+  {
+    "start": 2263.01,
+    "end": 2268.19,
+    "start_hms": "00:37:43",
+    "text": "So, nur das, was auf dem Metallflächen liegt, hat jetzt diese schwarzen Flecken."
+  },
+  {
+    "start": 2272.74,
+    "end": 2289.56,
+    "start_hms": "00:37:53",
+    "text": "Und dadurch kann ich, wenn ich jetzt hier noch eins weitergehe, ähm, nochmal versuchen, diesen Invert Color auszuprobieren."
+  },
+  {
+    "start": 2289.56,
+    "end": 2293.18,
+    "start_hms": "00:38:10",
+    "text": "Weil ich nicht weiß, was der jetzt macht."
+  },
+  {
+    "start": 2298.66,
+    "end": 2301.9,
+    "start_hms": "00:38:19",
+    "text": "Keine Ahnung, ob das jetzt so schlecht zu sehen ist."
+  },
+  {
+    "start": 2302.8,
+    "end": 2304.84,
+    "start_hms": "00:38:23",
+    "text": "Ähm, schauen wir mal kurz an."
+  },
+  {
+    "start": 2323.87,
+    "end": 2324.71,
+    "start_hms": "00:38:44",
+    "text": "Sieht man echt schlecht."
+  },
+  {
+    "start": 2324.71,
+    "end": 2337.43,
+    "start_hms": "00:38:45",
+    "text": "Ich bin mir jetzt nicht sicher, ob, ob da jetzt hier diese Erhöhung einfach nur nicht so richtig, oder was heißt Erhöhung, die schwarzen Punkte, die jetzt eigentlich weiß sein sollten, nur nicht so richtig, ähm, sichtbar sind."
+  },
+  {
+    "start": 2337.61,
+    "end": 2338.95,
+    "start_hms": "00:38:58",
+    "text": "Aber ist, ist jetzt mal egal."
+  },
+  {
+    "start": 2339.19,
+    "end": 2341.79,
+    "start_hms": "00:38:59",
+    "text": "Wir machen jetzt mal so weiter, wie wir es jetzt hier haben."
+  },
+  {
+    "start": 2343.13,
+    "end": 2349.21,
+    "start_hms": "00:39:03",
+    "text": "Und, was wir jetzt damit machen können, ist, wir gehen jetzt hier mal in das Displays mit rein."
+  },
+  {
+    "start": 2349.21,
+    "end": 2354.92,
+    "start_hms": "00:39:09",
+    "text": "Statt eben diesem hier, in die Height."
+  },
+  {
+    "start": 2357.26,
+    "end": 2362.52,
+    "start_hms": "00:39:17",
+    "text": "Und das ist jetzt in dem Fall eben noch invertiert."
+  },
+  {
+    "start": 2362.98,
+    "end": 2368.72,
+    "start_hms": "00:39:23",
+    "text": "Und wir sehen hier noch diese Farben."
+  },
+  {
+    "start": 2369.02,
+    "end": 2369.84,
+    "start_hms": "00:39:29",
+    "text": "Das mache ich mal weg."
+  },
+  {
+    "start": 2371.12,
+    "end": 2372.28,
+    "start_hms": "00:39:31",
+    "text": "Dass es weiß bleibt."
+  },
+  {
+    "start": 2377.58,
+    "end": 2388.98,
+    "start_hms": "00:39:38",
+    "text": "Weil, das sieht man jetzt gerade noch nicht so gut, aber hier in dem Bereich, das sind ja, siehst du, zwei schwarzen Punkte drauf gewesen, ist es jetzt eben so, dass die, ähm, dass die hier so ein bisschen gerundet sind."
+  },
+  {
+    "start": 2390.6,
+    "end": 2400.92,
+    "start_hms": "00:39:51",
+    "text": "Und, wenn ich jetzt nochmal das hier reinmache, also hier, das ist jetzt nicht mehr flach da, sondern eben gerundet."
+  },
+  {
+    "start": 2402.18,
+    "end": 2413.64,
+    "start_hms": "00:40:02",
+    "text": "Und, jetzt ist nur die Überlegung, weil, wie gesagt, wenn ich hier wieder den normalen Shader, also diesen Mix-Shader von vorhin mit reinnehme,"
+  },
+  {
+    "start": 2413.64,
+    "end": 2418.35,
+    "start_hms": "00:40:14",
+    "text": "dann ist es jetzt eben genau falsch rum."
+  },
+  {
+    "start": 2419.45,
+    "end": 2427.07,
+    "start_hms": "00:40:19",
+    "text": "Die Glasflächen sind außen, oder weiter außen als die Metallflächen."
+  },
+  {
+    "start": 2428.45,
+    "end": 2433.37,
+    "start_hms": "00:40:28",
+    "text": "Was interessant aussieht, aber jetzt nicht das, was ich unbedingt wollte."
+  },
+  {
+    "start": 2433.37,
+    "end": 2438.83,
+    "start_hms": "00:40:33",
+    "text": "Und dafür war dieses Invert-Color eigentlich gedacht."
+  },
+  {
+    "start": 2443.08,
+    "end": 2451.16,
+    "start_hms": "00:40:43",
+    "text": "Und hier jetzt im, ähm, Displacement, es sieht so aus, als würde es funktionieren."
+  },
+  {
+    "start": 2452.28,
+    "end": 2456.18,
+    "start_hms": "00:40:52",
+    "text": "Man sieht, dass diese Metallflächen jetzt irgendwie mehr abgerundet sind."
+  },
+  {
+    "start": 2456.3,
+    "end": 2464.52,
+    "start_hms": "00:40:56",
+    "text": "Die sind nicht mehr so, dass sie einfach hier komplett rausgehen, sondern wir haben jetzt hier so ein bisschen eine abgerundete Form."
+  },
+  {
+    "start": 2464.52,
+    "end": 2473.18,
+    "start_hms": "00:41:05",
+    "text": "Und, wenn ich jetzt hier auch diesen, also hier die, die, das sieht man ganz gut."
+  },
+  {
+    "start": 2477.41,
+    "end": 2481.25,
+    "start_hms": "00:41:17",
+    "text": "Hier dieser Bereich, der ist jetzt oben flach, das kommt daher, dass die jetzt eben schwarz sind."
+  },
+  {
+    "start": 2482.09,
+    "end": 2485.75,
+    "start_hms": "00:41:22",
+    "text": "Schwarz ist dann eben Maximum und weiß in dem Fall Minimum."
+  },
+  {
+    "start": 2486.43,
+    "end": 2489.27,
+    "start_hms": "00:41:26",
+    "text": "Wenn wir es hier dann invertieren, das ist eigentlich andersrum, aber es ist egal."
+  },
+  {
+    "start": 2489.27,
+    "end": 2497.37,
+    "start_hms": "00:41:29",
+    "text": "Ja, und das bedeutet, dass wir uns um diese Farben nochmal ein bisschen kümmern sollten."
+  },
+  {
+    "start": 2498.77,
+    "end": 2506.54,
+    "start_hms": "00:41:39",
+    "text": "Dazu nehme ich einfach nochmal dieses hier und gehe dann mal damit nochmal hier rein."
+  },
+  {
+    "start": 2512.97,
+    "end": 2520.69,
+    "start_hms": "00:41:53",
+    "text": "Ich sehe jetzt hier irgendwie trotzdem nicht diese, diese Flächen irgendwie, ich weiß nicht, woran das liegt."
+  },
+  {
+    "start": 2520.69,
+    "end": 2527.05,
+    "start_hms": "00:42:01",
+    "text": "Aber hier sieht man sehr, also, was haben wir hier? Komplett schwarz, komplett schwarz."
+  },
+  {
+    "start": 2528.69,
+    "end": 2532.79,
+    "start_hms": "00:42:09",
+    "text": "Bedeutet, unsere Brightness und Contrast hier an der Stelle ist nicht so optimal."
+  },
+  {
+    "start": 2533.25,
+    "end": 2544.97,
+    "start_hms": "00:42:13",
+    "text": "Den nehme ich mal raus und nehme mir stattdessen nochmal solche Curves, die da rein."
+  },
+  {
+    "start": 2544.97,
+    "end": 2557.06,
+    "start_hms": "00:42:25",
+    "text": "Und da reicht auf jeden Fall hier C, das ist die kombinierte Kanalauswahl, weil wir ja eh nur schwarz-weiß wollen."
+  },
+  {
+    "start": 2558.02,
+    "end": 2562.06,
+    "start_hms": "00:42:38",
+    "text": "Und was ich damit machen kann, ist, ich kann genauso da mit Kontrast machen,"
+  },
+  {
+    "start": 2562.72,
+    "end": 2568.44,
+    "start_hms": "00:42:43",
+    "text": "indem ich hier diese Kurve eben mehr in Richtung S bewege,"
+  },
+  {
+    "start": 2568.44,
+    "end": 2576.36,
+    "start_hms": "00:42:48",
+    "text": "was zusätzlich den Vorteil hat, dass ich da eigentlich noch viel mehr Möglichkeiten habe,"
+  },
+  {
+    "start": 2576.68,
+    "end": 2580.04,
+    "start_hms": "00:42:57",
+    "text": "die so anzupassen, wie ich sie gerne hätte."
+  },
+  {
+    "start": 2580.22,
+    "end": 2584.22,
+    "start_hms": "00:43:00",
+    "text": "Also diese ganze Grauabstufung, die jetzt hier auf einmal sind, die gab es ja vorher gar nicht."
+  },
+  {
+    "start": 2585.58,
+    "end": 2595.33,
+    "start_hms": "00:43:06",
+    "text": "Was ich auch machen kann, wenn ich hier mal die einfach so gesehen umdrehe,"
+  },
+  {
+    "start": 2595.33,
+    "end": 2608.01,
+    "start_hms": "00:43:15",
+    "text": "dann kann ich die hier direkt invertieren und brauche diesen Invert-Color-Dings nicht,"
+  },
+  {
+    "start": 2608.13,
+    "end": 2611.05,
+    "start_hms": "00:43:28",
+    "text": "wo ich nicht weiß, was der überhaupt macht, weil ich es nicht sehe."
+  },
+  {
+    "start": 2612.27,
+    "end": 2629.76,
+    "start_hms": "00:43:32",
+    "text": "Und so kann ich jetzt mit oben dunkler machen und mit unten heller, oder wie ist es jetzt?"
+  },
+  {
+    "start": 2630.92,
+    "end": 2632.26,
+    "start_hms": "00:43:51",
+    "text": "Ist das jetzt richtig?"
+  },
+  {
+    "start": 2632.26,
+    "end": 2648.07,
+    "start_hms": "00:43:52",
+    "text": "Ja, genau, also ich mache jetzt die linke Seite, wenn ich die runter mache, wird es dunkler"
+  },
+  {
+    "start": 2648.07,
+    "end": 2656.67,
+    "start_hms": "00:44:08",
+    "text": "und die rechte Seite ist nach wie vor die helle Seite, die aber dunkler wird, je höher das Ding wird."
+  },
+  {
+    "start": 2658.17,
+    "end": 2660.69,
+    "start_hms": "00:44:18",
+    "text": "Genau, und wenn ich das jetzt hier ziemlich weit nach unten mache,"
+  },
+  {
+    "start": 2660.69,
+    "end": 2670.95,
+    "start_hms": "00:44:21",
+    "text": "dann bekomme ich hier eben so helle Bereiche und auf der anderen Seite eben so dunkle Bereiche."
+  },
+  {
+    "start": 2672.35,
+    "end": 2675.49,
+    "start_hms": "00:44:32",
+    "text": "Was ich dann noch machen kann, ist, wenn ich das nicht ganz ins Eck mache,"
+  },
+  {
+    "start": 2677.19,
+    "end": 2685.49,
+    "start_hms": "00:44:37",
+    "text": "dann kann ich noch ein bisschen mit der Helligkeit oder Dunkelheit Dinge machen, also anpassen."
+  },
+  {
+    "start": 2685.49,
+    "end": 2690.95,
+    "start_hms": "00:44:45",
+    "text": "Aber ich würde jetzt einfach mal das so in der Richtung lassen."
+  },
+  {
+    "start": 2704.22,
+    "end": 2705.92,
+    "start_hms": "00:45:04",
+    "text": "Ja, jetzt ist es noch ein bisschen kontrastreicher."
+  },
+  {
+    "start": 2707.0,
+    "end": 2708.22,
+    "start_hms": "00:45:07",
+    "text": "Genau, so lasse ich es jetzt mal."
+  },
+  {
+    "start": 2709.14,
+    "end": 2713.48,
+    "start_hms": "00:45:09",
+    "text": "Und nehme mir hier diesen Invert-Color-Note erstmal weg."
+  },
+  {
+    "start": 2720.67,
+    "end": 2721.99,
+    "start_hms": "00:45:21",
+    "text": "Warum ist das jetzt so?"
+  },
+  {
+    "start": 2734.51,
+    "end": 2737.59,
+    "start_hms": "00:45:35",
+    "text": "Okay, achso, ist das jetzt, weil das jetzt falsch rum ist."
+  },
+  {
+    "start": 2737.59,
+    "end": 2750.48,
+    "start_hms": "00:45:38",
+    "text": "Ich möchte mal kurz schauen, das Zultat mal hier drauf mappen."
+  },
+  {
+    "start": 2755.7,
+    "end": 2766.35,
+    "start_hms": "00:45:56",
+    "text": "Okay, es ist nur die Frage, ist das jetzt die Ding, also ist es das Richtige oder das Falsche?"
+  },
+  {
+    "start": 2766.75,
+    "end": 2771.26,
+    "start_hms": "00:46:07",
+    "text": "So rum ist es eigentlich richtig."
+  },
+  {
+    "start": 2772.74,
+    "end": 2780.76,
+    "start_hms": "00:46:13",
+    "text": "Das Display ist trotzdem falsch rum, aber das ist mir jetzt gerade erstmal egal."
+  },
+  {
+    "start": 2780.88,
+    "end": 2783.5,
+    "start_hms": "00:46:21",
+    "text": "Dann nehme ich mir eben doch nochmal so einen Invert-Color."
+  },
+  {
+    "start": 2783.5,
+    "end": 2793.79,
+    "start_hms": "00:46:24",
+    "text": "Ich mache den da dazwischen und habe dann, wenn ich meinen eigentlichen Shader da wieder hinmache,"
+  },
+  {
+    "start": 2802.19,
+    "end": 2808.01,
+    "start_hms": "00:46:42",
+    "text": "hier jetzt in dem Metall auch eine andere Oberfläche, aber die ist jetzt hier wiederum anders, als ich eigentlich will."
+  },
+  {
+    "start": 2808.01,
+    "end": 2821.97,
+    "start_hms": "00:46:48",
+    "text": "Woran es liegt, vielleicht muss ich einfach noch einen Invert-Color hier dazwischen machen."
+  },
+  {
+    "start": 2823.05,
+    "end": 2829.57,
+    "start_hms": "00:47:03",
+    "text": "Also, was so ein bisschen der Nachteil ist bei diesen ganzen vielen verschiedenen Nodes ist,"
+  },
+  {
+    "start": 2829.57,
+    "end": 2837.09,
+    "start_hms": "00:47:10",
+    "text": "dass es dann irgendwann mal ein bisschen undurchsichtig und, ja, unübersichtlich wird."
+  },
+  {
+    "start": 2837.45,
+    "end": 2840.35,
+    "start_hms": "00:47:17",
+    "text": "Was jetzt genau, wofür und warum und so."
+  },
+  {
+    "start": 2840.35,
+    "end": 2848.23,
+    "start_hms": "00:47:20",
+    "text": "Und da passiert dann eben das teilweise auch so, dass man dann nicht mehr so richtig weiß, was jetzt hier,"
+  },
+  {
+    "start": 2849.23,
+    "end": 2854.61,
+    "start_hms": "00:47:29",
+    "text": "in welche Richtung invertiert werden muss oder sollte oder nicht."
+  },
+  {
+    "start": 2854.61,
+    "end": 2859.86,
+    "start_hms": "00:47:35",
+    "text": "So ist es jetzt die richtige Richtung."
+  },
+  {
+    "start": 2862.24,
+    "end": 2863.76,
+    "start_hms": "00:47:42",
+    "text": "Also, was heißt die richtige Richtung?"
+  },
+  {
+    "start": 2864.52,
+    "end": 2866.56,
+    "start_hms": "00:47:45",
+    "text": "Die ursprünglich von mir angedachte Richtung."
+  },
+  {
+    "start": 2866.78,
+    "end": 2869.14,
+    "start_hms": "00:47:47",
+    "text": "Aber ich muss ganz ehrlich sagen, ich finde es andersrum fast cooler."
+  },
+  {
+    "start": 2873.77,
+    "end": 2877.15,
+    "start_hms": "00:47:54",
+    "text": "Da ist bloß wieder das Problem, weil genau das, was ich hier eigentlich mit dem machen will,"
+  },
+  {
+    "start": 2877.75,
+    "end": 2881.69,
+    "start_hms": "00:47:58",
+    "text": "dass hier diese Ränder weniger so kaputt aussehen."
+  },
+  {
+    "start": 2881.69,
+    "end": 2889.84,
+    "start_hms": "00:48:02",
+    "text": "Was hier so ist, weil eben das da nicht so hoch wird."
+  },
+  {
+    "start": 2893.32,
+    "end": 2896.24,
+    "start_hms": "00:48:13",
+    "text": "Aber das sieht irgendwie nicht so interessant aus."
+  },
+  {
+    "start": 2900.1,
+    "end": 2902.14,
+    "start_hms": "00:48:20",
+    "text": "Ich mache den mal weg und lasse es mal so."
+  },
+  {
+    "start": 2903.8,
+    "end": 2910.26,
+    "start_hms": "00:48:24",
+    "text": "Und wir haben ja auch noch andere Möglichkeiten, da vielleicht was zu machen."
+  },
+  {
+    "start": 2910.26,
+    "end": 2921.68,
+    "start_hms": "00:48:30",
+    "text": "Und so ist es eben, dass man dann teilweise, während man solche Sachen macht, dann halt irgendwie den Plan ändert,"
+  },
+  {
+    "start": 2921.94,
+    "end": 2925.84,
+    "start_hms": "00:48:42",
+    "text": "weil irgendwie das sich ein bisschen anders entwickelt, als man eigentlich dachte."
+  },
+  {
+    "start": 2926.8,
+    "end": 2929.18,
+    "start_hms": "00:48:47",
+    "text": "Wenn wir uns nochmal diesen Displacement-Node anschauen,"
+  },
+  {
+    "start": 2929.44,
+    "end": 2930.98,
+    "start_hms": "00:48:49",
+    "text": "den haben wir uns jetzt noch gar nicht angeschaut."
+  },
+  {
+    "start": 2932.22,
+    "end": 2935.76,
+    "start_hms": "00:48:52",
+    "text": "Standardmäßig ist der, glaube ich, auf, ich weiß nicht, auf was eingestellt."
+  },
+  {
+    "start": 2935.76,
+    "end": 2942.76,
+    "start_hms": "00:48:56",
+    "text": "In dem Fall macht es nicht viel aus, weil es, glaube ich, der gleiche Space ist, bei dem, was wir haben."
+  },
+  {
+    "start": 2943.56,
+    "end": 2944.68,
+    "start_hms": "00:49:04",
+    "text": "Die Skalierung ist höher."
+  },
+  {
+    "start": 2945.16,
+    "end": 2950.04,
+    "start_hms": "00:49:05",
+    "text": "Wenn die eben auf 1 oder irgendwas steht, dann ist hier halt kaputt."
+  },
+  {
+    "start": 2952.93,
+    "end": 2954.71,
+    "start_hms": "00:49:13",
+    "text": "Das Ding ist schon wieder pausiert."
+  },
+  {
+    "start": 2955.25,
+    "end": 2955.51,
+    "start_hms": "00:49:15",
+    "text": "Super."
+  },
+  {
+    "start": 2957.91,
+    "end": 2958.39,
+    "start_hms": "00:49:18",
+    "text": "Warum?"
+  },
+  {
+    "start": 2964.12,
+    "end": 2968.88,
+    "start_hms": "00:49:24",
+    "text": "Genau, also hier, das stelle ich wieder auf 0,903, sonst bringt das nichts."
+  },
+  {
+    "start": 2968.88,
+    "end": 2978.49,
+    "start_hms": "00:49:29",
+    "text": "Und ich kann jetzt hier schon auch mit der Skalierung noch ein bisschen runtergehen."
+  },
+  {
+    "start": 2979.15,
+    "end": 2981.19,
+    "start_hms": "00:49:39",
+    "text": "Dann ist es auch nicht so schlimm mit diesen Kanten."
+  },
+  {
+    "start": 2983.76,
+    "end": 2989.24,
+    "start_hms": "00:49:44",
+    "text": "Aber dann ist eben auch die Form insgesamt weniger, weil eben die Skalierung,"
+  },
+  {
+    "start": 2990.38,
+    "end": 2994.34,
+    "start_hms": "00:49:50",
+    "text": "durch die Skalierung unterschiedliche Höhen halt noch deutlicher gemacht werden."
+  },
+  {
+    "start": 2994.34,
+    "end": 3002.44,
+    "start_hms": "00:49:54",
+    "text": "Mit Level, da kann ich definieren, wo das sozusagen anfängt,"
+  },
+  {
+    "start": 3003.44,
+    "end": 3007.76,
+    "start_hms": "00:50:03",
+    "text": "diese Displacement-Extrusion."
+  },
+  {
+    "start": 3009.24,
+    "end": 3011.28,
+    "start_hms": "00:50:09",
+    "text": "0,5 ist eben so der Mittelwert."
+  },
+  {
+    "start": 3012.18,
+    "end": 3016.32,
+    "start_hms": "00:50:12",
+    "text": "Aber manchmal, wenn man das eben, dass zum Beispiel die,"
+  },
+  {
+    "start": 3017.26,
+    "end": 3020.36,
+    "start_hms": "00:50:17",
+    "text": "also der Radius von so einer Kugel beibehalten wird,"
+  },
+  {
+    "start": 3020.36,
+    "end": 3025.52,
+    "start_hms": "00:50:20",
+    "text": "und dann kann man hier das Mid-Level eben so weit verändern,"
+  },
+  {
+    "start": 3025.78,
+    "end": 3029.42,
+    "start_hms": "00:50:26",
+    "text": "dass auch mit Displacement dieser Radius gleich bleibt."
+  },
+  {
+    "start": 3035.34,
+    "end": 3044.5,
+    "start_hms": "00:50:35",
+    "text": "So, ich gehe jetzt hier nochmal von diesem Invert-Color in diesen Diffuse-BSDF."
+  },
+  {
+    "start": 3046.26,
+    "end": 3051.88,
+    "start_hms": "00:50:46",
+    "text": "Das ist ja unser, das hier ist jetzt unsere Displacement-Map."
+  },
+  {
+    "start": 3051.88,
+    "end": 3060.28,
+    "start_hms": "00:50:52",
+    "text": "Und wenn ich das Displacement kurz deaktiviere,"
+  },
+  {
+    "start": 3062.69,
+    "end": 3067.85,
+    "start_hms": "00:51:03",
+    "text": "sehen wir, dass wir hier so sehr, sehr harte Kanten haben."
+  },
+  {
+    "start": 3067.97,
+    "end": 3071.73,
+    "start_hms": "00:51:08",
+    "text": "Und das ist, wie gesagt, eben so ein bisschen das Problem dabei."
+  },
+  {
+    "start": 3073.31,
+    "end": 3076.23,
+    "start_hms": "00:51:13",
+    "text": "Was ein bisschen schade ist, es gibt keinen Blur-Node."
+  },
+  {
+    "start": 3076.41,
+    "end": 3077.85,
+    "start_hms": "00:51:16",
+    "text": "Also es gibt jetzt keine Möglichkeit,"
+  },
+  {
+    "start": 3078.37,
+    "end": 3080.77,
+    "start_hms": "00:51:18",
+    "text": "hier einfach eine Note hinzumachen,"
+  },
+  {
+    "start": 3081.03,
+    "end": 3084.09,
+    "start_hms": "00:51:21",
+    "text": "der hier jetzt das Ganze ein bisschen weich zeichnet."
+  },
+  {
+    "start": 3084.09,
+    "end": 3088.26,
+    "start_hms": "00:51:24",
+    "text": "Sonst wäre das einfach."
+  },
+  {
+    "start": 3091.75,
+    "end": 3093.03,
+    "start_hms": "00:51:32",
+    "text": "Ich gehe nochmal kurz hier hin."
+  },
+  {
+    "start": 3096.89,
+    "end": 3101.45,
+    "start_hms": "00:51:37",
+    "text": "Und in dem Fall ist es jetzt eben leider wirklich so,"
+  },
+  {
+    "start": 3101.55,
+    "end": 3105.51,
+    "start_hms": "00:51:42",
+    "text": "dass es halt einfach auch an dieser Phase an sich liegt,"
+  },
+  {
+    "start": 3106.09,
+    "end": 3111.78,
+    "start_hms": "00:51:46",
+    "text": "weil die eben schon von vornherein so einen harten Kontrast hat."
+  },
+  {
+    "start": 3111.92,
+    "end": 3115.1,
+    "start_hms": "00:51:52",
+    "text": "Und ich dachte eigentlich, dass man was dagegen tun kann."
+  },
+  {
+    "start": 3115.1,
+    "end": 3117.48,
+    "start_hms": "00:51:55",
+    "text": "Es gibt auch Möglichkeiten,"
+  },
+  {
+    "start": 3117.48,
+    "end": 3122.68,
+    "start_hms": "00:51:57",
+    "text": "in Blender sowas wie ein Blur zu simulieren hier bei diesen Materialien."
+  },
+  {
+    "start": 3123.72,
+    "end": 3132.01,
+    "start_hms": "00:52:04",
+    "text": "Aber das ist, ja, das ist eigentlich sinnlos, das irgendwie zu zeigen,"
+  },
+  {
+    "start": 3132.51,
+    "end": 3135.41,
+    "start_hms": "00:52:13",
+    "text": "weil es irgendwie ein bisschen komisch ist."
+  },
+  {
+    "start": 3135.57,
+    "end": 3137.49,
+    "start_hms": "00:52:16",
+    "text": "Da muss man dann eben sein,"
+  },
+  {
+    "start": 3138.37,
+    "end": 3143.55,
+    "start_hms": "00:52:18",
+    "text": "also dieses Material dann 16 Mal in eigentlich den gleichen Note,"
+  },
+  {
+    "start": 3143.55,
+    "end": 3145.19,
+    "start_hms": "00:52:24",
+    "text": "aber da haben wir ein bisschen anders eingestellt,"
+  },
+  {
+    "start": 3145.27,
+    "end": 3148.15,
+    "start_hms": "00:52:25",
+    "text": "das reinmachen und hinterher wieder miteinander verbinden."
+  },
+  {
+    "start": 3150.63,
+    "end": 3154.21,
+    "start_hms": "00:52:31",
+    "text": "Und bei jedem von diesen 16 Zwischenschritten"
+  },
+  {
+    "start": 3154.21,
+    "end": 3156.15,
+    "start_hms": "00:52:34",
+    "text": "wird es dann so ein bisschen verschoben"
+  },
+  {
+    "start": 3156.15,
+    "end": 3158.49,
+    "start_hms": "00:52:36",
+    "text": "und dadurch wird es dann unscharf."
+  },
+  {
+    "start": 3158.71,
+    "end": 3159.89,
+    "start_hms": "00:52:39",
+    "text": "Also kann man schon machen,"
+  },
+  {
+    "start": 3159.99,
+    "end": 3161.31,
+    "start_hms": "00:52:40",
+    "text": "ist aber jetzt nicht besonders gut."
+  },
+  {
+    "start": 3161.73,
+    "end": 3163.35,
+    "start_hms": "00:52:42",
+    "text": "Deswegen lassen wir das jetzt mal hier."
+  },
+  {
+    "start": 3164.53,
+    "end": 3165.93,
+    "start_hms": "00:52:45",
+    "text": "Und schauen wir einfach mal,"
+  },
+  {
+    "start": 3166.03,
+    "end": 3168.79,
+    "start_hms": "00:52:46",
+    "text": "ob man mit den anderen auch noch was Besseres hinbekommen."
+  },
+  {
+    "start": 3169.75,
+    "end": 3171.83,
+    "start_hms": "00:52:50",
+    "text": "Das hier ist jetzt diese Intensity-Ausgang."
+  },
+  {
+    "start": 3171.83,
+    "end": 3172.77,
+    "start_hms": "00:52:52",
+    "text": "Das gibt nur Flecken."
+  },
+  {
+    "start": 3176.47,
+    "end": 3184.9,
+    "start_hms": "00:52:56",
+    "text": "Selbst wenn wir das hier deaktivieren."
+  },
+  {
+    "start": 3186.66,
+    "end": 3188.72,
+    "start_hms": "00:53:07",
+    "text": "Also hier, das sind einfach nur so Flecken."
+  },
+  {
+    "start": 3189.72,
+    "end": 3198.28,
+    "start_hms": "00:53:10",
+    "text": "Dieser Value war das mit diesen Streifen, kann man sagen."
+  },
+  {
+    "start": 3198.98,
+    "end": 3200.28,
+    "start_hms": "00:53:19",
+    "text": "Das ist vielleicht interessanter."
+  },
+  {
+    "start": 3202.43,
+    "end": 3205.67,
+    "start_hms": "00:53:22",
+    "text": "Deswegen würde ich jetzt mal mit dem weitermachen wollen."
+  },
+  {
+    "start": 3207.69,
+    "end": 3209.37,
+    "start_hms": "00:53:28",
+    "text": "Ja, ich mache nachher noch einen Screenshot davon."
+  },
+  {
+    "start": 3220.97,
+    "end": 3227.18,
+    "start_hms": "00:53:41",
+    "text": "Lieber um, keine Ahnung."
+  },
+  {
+    "start": 3228.14,
+    "end": 3229.34,
+    "start_hms": "00:53:48",
+    "text": "Vielleicht sowas in die Richtung."
+  },
+  {
+    "start": 3241.7,
+    "end": 3242.52,
+    "start_hms": "00:54:02",
+    "text": "Ja, keine Ahnung."
+  },
+  {
+    "start": 3242.64,
+    "end": 3244.12,
+    "start_hms": "00:54:03",
+    "text": "Also es würde jetzt auf jeden Fall nicht so sein,"
+  },
+  {
+    "start": 3244.18,
+    "end": 3245.76,
+    "start_hms": "00:54:04",
+    "text": "wie das andere, was wir gerade eben hatten."
+  },
+  {
+    "start": 3246.94,
+    "end": 3249.34,
+    "start_hms": "00:54:07",
+    "text": "Aber vielleicht funktioniert es trotzdem."
+  },
+  {
+    "start": 3249.34,
+    "end": 3252.06,
+    "start_hms": "00:54:09",
+    "text": "Das Placement wieder an."
+  },
+  {
+    "start": 3252.06,
+    "end": 3260.92,
+    "start_hms": "00:54:12",
+    "text": "Das ist jetzt viel kleinteiliger und hat schon auch so,"
+  },
+  {
+    "start": 3260.92,
+    "end": 3268.16,
+    "start_hms": "00:54:21",
+    "text": "wie heißt das Wort, eben so verpixelte Kanten, kann man sagen, vielleicht."
+  },
+  {
+    "start": 3268.16,
+    "end": 3280.45,
+    "start_hms": "00:54:28",
+    "text": "Da können wir aber jetzt in dem Fall wahrscheinlich was mit diesen beiden Brightness, Contrast und RGB Curves was machen,"
+  },
+  {
+    "start": 3280.57,
+    "end": 3287.73,
+    "start_hms": "00:54:41",
+    "text": "weil da jetzt im Gegensatz zu vorher wahrscheinlich hier diese Node dran schuld ist."
+  },
+  {
+    "start": 3287.73,
+    "end": 3306.7,
+    "start_hms": "00:54:48",
+    "text": "Okay, beziehungsweise hier ist der Contrast auch echt hoch."
+  },
+  {
+    "start": 3312.9,
+    "end": 3321.99,
+    "start_hms": "00:55:13",
+    "text": "Ich bleibe da bei dem und mache mal diesen Punkt, nein, das war der ganze Node."
+  },
+  {
+    "start": 3322.67,
+    "end": 3323.63,
+    "start_hms": "00:55:23",
+    "text": "Diesen Punkt weg."
+  },
+  {
+    "start": 3324.15,
+    "end": 3325.35,
+    "start_hms": "00:55:24",
+    "text": "Das ist der Standard."
+  },
+  {
+    "start": 3325.35,
+    "end": 3342.34,
+    "start_hms": "00:55:25",
+    "text": "Und hier, dann kriegt das so Löcher."
+  },
+  {
+    "start": 3342.68,
+    "end": 3343.12,
+    "start_hms": "00:55:43",
+    "text": "Ach cool."
+  },
+  {
+    "start": 3354.4,
+    "end": 3357.52,
+    "start_hms": "00:55:54",
+    "text": "Ja, also das ist auch so das, was ich gerade vorhin schon gesagt habe."
+  },
+  {
+    "start": 3357.64,
+    "end": 3366.45,
+    "start_hms": "00:55:58",
+    "text": "Also wenn man jetzt nicht ein komplett definiertes Ziel oder eine Vorgabe hat,"
+  },
+  {
+    "start": 3366.45,
+    "end": 3374.01,
+    "start_hms": "00:56:06",
+    "text": "dann kann man da, während man irgendwas macht, echt noch coole Sachen entdecken."
+  },
+  {
+    "start": 3375.57,
+    "end": 3376.81,
+    "start_hms": "00:56:16",
+    "text": "Ich lasse es jetzt mal so."
+  },
+  {
+    "start": 3376.81,
+    "end": 3383.08,
+    "start_hms": "00:56:17",
+    "text": "Und mache kurz hier diesen Shader wieder dahin."
+  },
+  {
+    "start": 3392.31,
+    "end": 3392.95,
+    "start_hms": "00:56:32",
+    "text": "Hat was."
+  },
+  {
+    "start": 3393.93,
+    "end": 3399.29,
+    "start_hms": "00:56:34",
+    "text": "Hier ist immer noch ein bisschen was von diesen Geriffelten da."
+  },
+  {
+    "start": 3401.13,
+    "end": 3407.03,
+    "start_hms": "00:56:41",
+    "text": "Aber die Formen sind jetzt auf jeden Fall deutlich weicher als vorher."
+  },
+  {
+    "start": 3410.84,
+    "end": 3412.94,
+    "start_hms": "00:56:51",
+    "text": "Gestellt ein Zentimeter."
+  },
+  {
+    "start": 3419.14,
+    "end": 3421.18,
+    "start_hms": "00:56:59",
+    "text": "Also das ist einiges besser jetzt."
+  },
+  {
+    "start": 3421.18,
+    "end": 3433.06,
+    "start_hms": "00:57:01",
+    "text": "Und was jetzt halt bei dieser Noise-Texture nicht so ganz optimal ist, ist halt so ein Bereich wie hier,"
+  },
+  {
+    "start": 3433.82,
+    "end": 3437.54,
+    "start_hms": "00:57:14",
+    "text": "wo das so unscharf ist, weil es dann halt hier so einen Fleck gibt."
+  },
+  {
+    "start": 3437.54,
+    "end": 3446.92,
+    "start_hms": "00:57:18",
+    "text": "Und auch die Wände hier jetzt eher klassisch sind als metallisch."
+  },
+  {
+    "start": 3449.9,
+    "end": 3458.85,
+    "start_hms": "00:57:30",
+    "text": "Also auch da gibt es noch Punkte, die man verbessern kann."
+  },
+  {
+    "start": 3458.85,
+    "end": 3466.81,
+    "start_hms": "00:57:39",
+    "text": "Aber ich lasse es jetzt einfach mal so, wie es ist, dass wir jetzt mal hier so eine Form haben."
+  },
+  {
+    "start": 3466.81,
+    "end": 3484.65,
+    "start_hms": "00:57:47",
+    "text": "Was man sich dann hier jetzt vielleicht noch überlegen kann, weil eben jetzt hier recht, dass alles recht kleinteilig ist, ob man dann doch hier vorne an der Skalierung noch was macht."
+  },
+  {
+    "start": 3484.65,
+    "end": 3500.57,
+    "start_hms": "00:58:05",
+    "text": "Na, dann sieht es ein bisschen hässlicher aus."
+  },
+  {
+    "start": 3502.09,
+    "end": 3502.69,
+    "start_hms": "00:58:22",
+    "text": "Vielleicht so."
+  },
+  {
+    "start": 3502.95,
+    "end": 3504.55,
+    "start_hms": "00:58:23",
+    "text": "3,5 klingt gut."
+  },
+  {
+    "start": 3504.85,
+    "end": 3507.51,
+    "start_hms": "00:58:25",
+    "text": "Noch mal zur Sicherheit schauen, was die Frequenz macht."
+  },
+  {
+    "start": 3513.92,
+    "end": 3514.7,
+    "start_hms": "00:58:34",
+    "text": "3,8."
+  },
+  {
+    "start": 3517.68,
+    "end": 3521.3,
+    "start_hms": "00:58:38",
+    "text": "Nein, das war das, was es ein bisschen geradliniger macht."
+  },
+  {
+    "start": 3522.26,
+    "end": 3524.04,
+    "start_hms": "00:58:42",
+    "text": "Ja, also egal."
+  },
+  {
+    "start": 3524.56,
+    "end": 3528.9,
+    "start_hms": "00:58:45",
+    "text": "Auch die Werte jetzt hier für die Übung sind im Prinzip erstmal egal."
+  },
+  {
+    "start": 3529.04,
+    "end": 3534.62,
+    "start_hms": "00:58:49",
+    "text": "Das soll halt irgendwas in die Richtung dabei rauskommen."
+  },
+  {
+    "start": 3534.62,
+    "end": 3545.68,
+    "start_hms": "00:58:55",
+    "text": "Und damit haben wir jetzt hier erstmal, finde ich, ein ganz, ganz interessantes Material."
+  },
+  {
+    "start": 3548.28,
+    "end": 3551.16,
+    "start_hms": "00:59:08",
+    "text": "Ohne, dass wir jetzt hier groß was haben, modeln müssen."
+  },
+  {
+    "start": 3552.04,
+    "end": 3556.94,
+    "start_hms": "00:59:12",
+    "text": "Aber wir sind jetzt trotz allem nicht am Ende von dem Ganzen."
+  },
+  {
+    "start": 3557.5,
+    "end": 3566.62,
+    "start_hms": "00:59:18",
+    "text": "Wir haben ja noch so ein paar Möglichkeiten, dieses Material noch ein bisschen künstlich komplexer zu machen."
+  },
+  {
+    "start": 3568.68,
+    "end": 3573.22,
+    "start_hms": "00:59:29",
+    "text": "Um da alles mögliche mit reinzunehmen, dass man mal gesehen hat, wie das funktioniert."
+  },
+  {
+    "start": 3574.28,
+    "end": 3577.22,
+    "start_hms": "00:59:34",
+    "text": "Ich lösche jetzt mal so lange hier kurz die Sachen, die ich noch mal brauche."
+  },
+  {
+    "start": 3578.04,
+    "end": 3579.54,
+    "start_hms": "00:59:38",
+    "text": "Und mache einmal Speichern."
+  },
+  {
+    "start": 3579.54,
+    "end": 3585.58,
+    "start_hms": "00:59:40",
+    "text": "Weil wir haben ja noch andere Möglichkeiten."
+  },
+  {
+    "start": 3586.3,
+    "end": 3587.34,
+    "start_hms": "00:59:46",
+    "text": "Weil, was haben wir jetzt gemacht?"
+  },
+  {
+    "start": 3587.5,
+    "end": 3595.62,
+    "start_hms": "00:59:48",
+    "text": "Durch dieses Display sind wir jetzt die Form von diesem Metall und von diesem Glas gemacht."
+  },
+  {
+    "start": 3595.62,
+    "end": 3608.53,
+    "start_hms": "00:59:56",
+    "text": "Und jetzt zum Beispiel, wenn man jetzt das Metall nehmen würde, könnte das ja zum Beispiel auch noch ein bisschen mehr Struktur haben."
+  },
+  {
+    "start": 3610.01,
+    "end": 3614.39,
+    "start_hms": "01:00:10",
+    "text": "Und da gibt es dann solche Dinge wie die normalen Map."
+  },
+  {
+    "start": 3614.39,
+    "end": 3617.93,
+    "start_hms": "01:00:14",
+    "text": "Normalen hatten wir beim Modeln."
+  },
+  {
+    "start": 3617.93,
+    "end": 3625.13,
+    "start_hms": "01:00:18",
+    "text": "Das ist eben die Orthogonale zur Face-Fläche."
+  },
+  {
+    "start": 3625.13,
+    "end": 3645.82,
+    "start_hms": "01:00:25",
+    "text": "Und dadurch, dass diese Richtung bekannt ist, kann über eine Map auch so Strukturen erzeugt werden,"
+  },
+  {
+    "start": 3647.08,
+    "end": 3653.72,
+    "start_hms": "01:00:47",
+    "text": "die dann eben zum Beispiel über das Displacement auch Geometrie erzeugen können."
+  },
+  {
+    "start": 3653.72,
+    "end": 3658.98,
+    "start_hms": "01:00:54",
+    "text": "Hier gibt es so einen Eingang beim Displacement."
+  },
+  {
+    "start": 3659.42,
+    "end": 3668.46,
+    "start_hms": "01:00:59",
+    "text": "Es gibt aber auch bei den BSDF-Shadern so einen normalen Eingang."
+  },
+  {
+    "start": 3668.46,
+    "end": 3673.26,
+    "start_hms": "01:01:08",
+    "text": "Und ich würde jetzt mal über diesen Weg gehen wollen."
+  },
+  {
+    "start": 3675.1,
+    "end": 3679.46,
+    "start_hms": "01:01:15",
+    "text": "Dazu mache ich mir mal noch einen zusätzlichen Neuss."
+  },
+  {
+    "start": 3683.93,
+    "end": 3684.85,
+    "start_hms": "01:01:24",
+    "text": "Das ist Note."
+  },
+  {
+    "start": 3687.64,
+    "end": 3690.24,
+    "start_hms": "01:01:28",
+    "text": "Ich weiß gar nicht mehr, was hat man dann schon alles ausprobiert."
+  },
+  {
+    "start": 3695.85,
+    "end": 3700.41,
+    "start_hms": "01:01:36",
+    "text": "Hätte ich jetzt eigentlich diesen Diffuse behalten sollen."
+  },
+  {
+    "start": 3705.41,
+    "end": 3707.49,
+    "start_hms": "01:01:45",
+    "text": "Diffuse BSDF."
+  },
+  {
+    "start": 3707.49,
+    "end": 3717.05,
+    "start_hms": "01:01:47",
+    "text": "Weil hier im Gegensatz zu den Geometry-Nodes gibt es ja leider keine Fior-Node."
+  },
+  {
+    "start": 3717.53,
+    "end": 3718.21,
+    "start_hms": "01:01:58",
+    "text": "Warum auch immer."
+  },
+  {
+    "start": 3720.36,
+    "end": 3721.82,
+    "start_hms": "01:02:00",
+    "text": "Wir können mal mit dem hierher gehen."
+  },
+  {
+    "start": 3723.82,
+    "end": 3726.3,
+    "start_hms": "01:02:04",
+    "text": "Einfach mal kurz schauen, wie der so aussieht."
+  },
+  {
+    "start": 3727.56,
+    "end": 3728.28,
+    "start_hms": "01:02:08",
+    "text": "Ach, das ist der."
+  },
+  {
+    "start": 3728.56,
+    "end": 3728.96,
+    "start_hms": "01:02:09",
+    "text": "Stimmt."
+  },
+  {
+    "start": 3748.12,
+    "end": 3749.36,
+    "start_hms": "01:02:28",
+    "text": "Ja, den können wir verwenden."
+  },
+  {
+    "start": 3752.94,
+    "end": 3754.74,
+    "start_hms": "01:02:33",
+    "text": "Sinuson ist vielleicht ganz interessant."
+  },
+  {
+    "start": 3754.74,
+    "end": 3759.94,
+    "start_hms": "01:02:35",
+    "text": "Das hat dann wieder den gleichen Charakter, wie das, was wir da vorhin hatten."
+  },
+  {
+    "start": 3762.3,
+    "end": 3770.62,
+    "start_hms": "01:02:42",
+    "text": "In der normalen Map vielleicht nicht optimal."
+  },
+  {
+    "start": 3774.4,
+    "end": 3775.48,
+    "start_hms": "01:02:54",
+    "text": "Ich nehme mal hier Triangle."
+  },
+  {
+    "start": 3776.38,
+    "end": 3781.08,
+    "start_hms": "01:02:56",
+    "text": "Und dann, was ich aber auf jeden Fall machen will, ist hier einmal diese Distortion."
+  },
+  {
+    "start": 3782.84,
+    "end": 3785.22,
+    "start_hms": "01:03:03",
+    "text": "Dass das Ganze so ein bisschen verzerrt."
+  },
+  {
+    "start": 3785.22,
+    "end": 3792.38,
+    "start_hms": "01:03:05",
+    "text": "Skalierung, vielleicht irgendwas in die Richtung."
+  },
+  {
+    "start": 3798.64,
+    "end": 3802.65,
+    "start_hms": "01:03:19",
+    "text": "Detail lasse ich auf 2."
+  },
+  {
+    "start": 3804.01,
+    "end": 3805.23,
+    "start_hms": "01:03:24",
+    "text": "Der Rest lasse ich auch auf 2."
+  },
+  {
+    "start": 3805.45,
+    "end": 3806.39,
+    "start_hms": "01:03:25",
+    "text": "Äh, auf dem, was es ist."
+  },
+  {
+    "start": 3807.47,
+    "end": 3807.67,
+    "start_hms": "01:03:27",
+    "text": "Genau."
+  },
+  {
+    "start": 3807.93,
+    "end": 3808.11,
+    "start_hms": "01:03:28",
+    "text": "So."
+  },
+  {
+    "start": 3808.29,
+    "end": 3809.21,
+    "start_hms": "01:03:28",
+    "text": "Dann habe ich jetzt das."
+  },
+  {
+    "start": 3810.67,
+    "end": 3813.11,
+    "start_hms": "01:03:31",
+    "text": "Also es liegt jetzt einfach mal nur hier auf diesem Objekt drauf."
+  },
+  {
+    "start": 3813.17,
+    "end": 3813.61,
+    "start_hms": "01:03:33",
+    "text": "Ganz normal."
+  },
+  {
+    "start": 3813.61,
+    "end": 3818.63,
+    "start_hms": "01:03:34",
+    "text": "Und das ist ein Farbausgang."
+  },
+  {
+    "start": 3819.23,
+    "end": 3820.73,
+    "start_hms": "01:03:39",
+    "text": "Der Normal hat einen Vektoreingang."
+  },
+  {
+    "start": 3822.37,
+    "end": 3830.07,
+    "start_hms": "01:03:42",
+    "text": "Das heißt, ich muss auf irgendeine Weise diese Farbe, die ich hier habe, in irgendeinem Vektoroutput umwandeln."
+  },
+  {
+    "start": 3830.07,
+    "end": 3837.84,
+    "start_hms": "01:03:50",
+    "text": "Und da gibt es auch wieder zwei Nodes."
+  },
+  {
+    "start": 3840.16,
+    "end": 3845.32,
+    "start_hms": "01:04:00",
+    "text": "Einmal den Normal und einmal den Displacement Normal Map Note."
+  },
+  {
+    "start": 3845.78,
+    "end": 3853.44,
+    "start_hms": "01:04:06",
+    "text": "Wo ich auch hier, also das hier ist der falsche."
+  },
+  {
+    "start": 3854.38,
+    "end": 3855.06,
+    "start_hms": "01:04:14",
+    "text": "Auf jeden Fall."
+  },
+  {
+    "start": 3855.9,
+    "end": 3857.94,
+    "start_hms": "01:04:16",
+    "text": "Bei dem weiß ich es nämlich, wenn ich ihn sehe."
+  },
+  {
+    "start": 3857.94,
+    "end": 3862.94,
+    "start_hms": "01:04:18",
+    "text": "Das ist von dem Ding selbst."
+  },
+  {
+    "start": 3863.06,
+    "end": 3864.4,
+    "start_hms": "01:04:23",
+    "text": "Ich muss mal kurz hier schauen."
+  },
+  {
+    "start": 3869.05,
+    "end": 3870.49,
+    "start_hms": "01:04:29",
+    "text": "Dieses hier."
+  },
+  {
+    "start": 3871.11,
+    "end": 3872.93,
+    "start_hms": "01:04:31",
+    "text": "Hier gibt es den normalen Normal Note."
+  },
+  {
+    "start": 3876.74,
+    "end": 3879.68,
+    "start_hms": "01:04:37",
+    "text": "Der ist aber auch falsch."
+  },
+  {
+    "start": 3884.55,
+    "end": 3886.15,
+    "start_hms": "01:04:45",
+    "text": "Ich probiere jetzt trotzdem mal den Normal Map."
+  },
+  {
+    "start": 3887.73,
+    "end": 3890.01,
+    "start_hms": "01:04:48",
+    "text": "Gehen wir hier mit in die Farbe rein."
+  },
+  {
+    "start": 3890.93,
+    "end": 3892.77,
+    "start_hms": "01:04:51",
+    "text": "Und hier auch in die Farbe wieder rein."
+  },
+  {
+    "start": 3894.57,
+    "end": 3897.47,
+    "start_hms": "01:04:55",
+    "text": "Dann passiert irgendwas mit komischen Farben."
+  },
+  {
+    "start": 3898.37,
+    "end": 3908.1,
+    "start_hms": "01:04:58",
+    "text": "Okay, wir nehmen hier die Farbe weg und machen es hier mal auf die Normal drauf."
+  },
+  {
+    "start": 3909.88,
+    "end": 3912.72,
+    "start_hms": "01:05:10",
+    "text": "Dann, obwohl jetzt hier keine Farbe ist, wird es hier schwarz."
+  },
+  {
+    "start": 3916.55,
+    "end": 3918.45,
+    "start_hms": "01:05:17",
+    "text": "Tension Space will ich sowieso nicht."
+  },
+  {
+    "start": 3918.55,
+    "end": 3920.09,
+    "start_hms": "01:05:19",
+    "text": "Ich mache Object Space."
+  },
+  {
+    "start": 3922.15,
+    "end": 3929.71,
+    "start_hms": "01:05:22",
+    "text": "Dann hier, das ist nur die Richtung sozusagen."
+  },
+  {
+    "start": 3930.71,
+    "end": 3932.67,
+    "start_hms": "01:05:31",
+    "text": "OpenGL macht das anders als DirectX."
+  },
+  {
+    "start": 3932.95,
+    "end": 3934.83,
+    "start_hms": "01:05:33",
+    "text": "Und hier ist dann noch die Stärke."
+  },
+  {
+    "start": 3937.12,
+    "end": 3939.68,
+    "start_hms": "01:05:37",
+    "text": "Die stelle ich mal auf 0,25."
+  },
+  {
+    "start": 3942.75,
+    "end": 3947.35,
+    "start_hms": "01:05:43",
+    "text": "Und hier macht es jetzt noch nicht so viel Sinn."
+  },
+  {
+    "start": 3947.61,
+    "end": 3949.75,
+    "start_hms": "01:05:48",
+    "text": "Und es sieht irgendwie nicht so interessant aus."
+  },
+  {
+    "start": 3951.03,
+    "end": 3955.13,
+    "start_hms": "01:05:51",
+    "text": "Deswegen nehme ich jetzt hier mal diesen Output und mache ihn hier mal in unser Displacement mit rein."
+  },
+  {
+    "start": 3957.77,
+    "end": 3960.89,
+    "start_hms": "01:05:58",
+    "text": "Wo dann nicht viel passiert."
+  },
+  {
+    "start": 3960.89,
+    "end": 3961.89,
+    "start_hms": "01:06:01",
+    "text": "Nur hier so ein bisschen."
+  },
+  {
+    "start": 3961.89,
+    "end": 3986.33,
+    "start_hms": "01:06:02",
+    "text": "Wenn wir es in unsere Metall Textur oder unseren Metall Shader rein machen, an der Stelle passiert gerade nichts, weil wir das unterbrochen haben, sehe ich, dass jetzt hier irgendwas passiert damit."
+  },
+  {
+    "start": 3986.33,
+    "end": 4015.95,
+    "start_hms": "01:06:26",
+    "text": "Und was ich dann jetzt hier auch mal machen kann, zum Beispiel hier jetzt doch mal nochmal auf die Saison umstellen, was jetzt an der Stelle gar nicht so viel ausmacht."
+  },
+  {
+    "start": 4015.95,
+    "end": 4032.01,
+    "start_hms": "01:06:56",
+    "text": "In dem Fall macht es jetzt hier irgendwie, hat es jetzt hier nicht so einen großen Einfluss."
+  },
+  {
+    "start": 4032.13,
+    "end": 4040.79,
+    "start_hms": "01:07:12",
+    "text": "Da wäre es sinnvoller, wenn man statt dieser Normal Map den Factor nehmen würde zum Beispiel und den Roughness reinmachen."
+  },
+  {
+    "start": 4040.79,
+    "end": 4049.59,
+    "start_hms": "01:07:21",
+    "text": "Dann hätte man hier eben Stellen, die glänzen und welche, die nicht glänzen, in Abhängigkeit von dieser Texture."
+  },
+  {
+    "start": 4051.01,
+    "end": 4062.33,
+    "start_hms": "01:07:31",
+    "text": "Deswegen schauen wir jetzt mal doch noch nach einem anderen Noise, was da vielleicht doch ein bisschen besser funktioniert."
+  },
+  {
+    "start": 4062.33,
+    "end": 4082.99,
+    "start_hms": "01:07:42",
+    "text": "Wenn wir mal kurz, wie das aussieht, würde das wohl gehen."
+  },
+  {
+    "start": 4085.04,
+    "end": 4085.62,
+    "start_hms": "01:08:05",
+    "text": "Vielleicht."
+  },
+  {
+    "start": 4086.16,
+    "end": 4098.18,
+    "start_hms": "01:08:06",
+    "text": "Gleichförmig."
+  },
+  {
+    "start": 4098.62,
+    "end": 4109.6,
+    "start_hms": "01:08:19",
+    "text": "Nur irgendwie die Möglichkeit, er hätte es anzuschauen, bevor man es anklicken muss."
+  },
+  {
+    "start": 4113.06,
+    "end": 4116.42,
+    "start_hms": "01:08:33",
+    "text": "Gradient, ist das Lichter?"
+  },
+  {
+    "start": 4116.94,
+    "end": 4131.78,
+    "start_hms": "01:08:37",
+    "text": "Ach, das geht nicht."
+  },
+  {
+    "start": 4132.22,
+    "end": 4145.84,
+    "start_hms": "01:08:52",
+    "text": "Ich habe Value rausgenommen, nicht die Farbe."
+  },
+  {
+    "start": 4151.84,
+    "end": 4153.28,
+    "start_hms": "01:09:12",
+    "text": "Und habe kein Input Seed."
+  },
+  {
+    "start": 4153.8,
+    "end": 4160.95,
+    "start_hms": "01:09:14",
+    "text": "Was könnte ich jetzt als Input Vektor nehmen?"
+  },
+  {
+    "start": 4162.49,
+    "end": 4164.85,
+    "start_hms": "01:09:22",
+    "text": "Und mir zufällig irgendwo ein..."
+  },
+  {
+    "start": 4165.63,
+    "end": 4165.83,
+    "start_hms": "01:09:26",
+    "text": "Nö."
+  },
+  {
+    "start": 4170.09,
+    "end": 4172.78,
+    "start_hms": "01:09:30",
+    "text": "Das ist der Coordinate."
+  },
+  {
+    "start": 4173.78,
+    "end": 4176.66,
+    "start_hms": "01:09:34",
+    "text": "Wenn ich jetzt hier einfach mal testweise..."
+  },
+  {
+    "start": 4179.35,
+    "end": 4182.07,
+    "start_hms": "01:09:39",
+    "text": "Sieht auch super gut, macht gar nichts aus."
+  },
+  {
+    "start": 4189.92,
+    "end": 4190.24,
+    "start_hms": "01:09:50",
+    "text": "Schade."
+  },
+  {
+    "start": 4193.28,
+    "end": 4198.32,
+    "start_hms": "01:09:53",
+    "text": "Das fällt mir ein, was gut und Neues sein könnte."
+  },
+  {
+    "start": 4198.32,
+    "end": 4206.49,
+    "start_hms": "01:09:58",
+    "text": "Das hat man auch schon mal..."
+  },
+  {
+    "start": 4206.49,
+    "end": 4207.65,
+    "start_hms": "01:10:06",
+    "text": "Noise."
+  },
+  {
+    "start": 4211.72,
+    "end": 4212.08,
+    "start_hms": "01:10:12",
+    "text": "Noise."
+  },
+  {
+    "start": 4216.12,
+    "end": 4218.28,
+    "start_hms": "01:10:16",
+    "text": "Ich glaube, das war auch nicht das, was man erwartet."
+  },
+  {
+    "start": 4223.58,
+    "end": 4226.4,
+    "start_hms": "01:10:24",
+    "text": "Okay, aber mehr als das andere Zeug."
+  },
+  {
+    "start": 4226.76,
+    "end": 4228.2,
+    "start_hms": "01:10:27",
+    "text": "Also, ich nehme jetzt einfach mal den."
+  },
+  {
+    "start": 4229.0,
+    "end": 4232.92,
+    "start_hms": "01:10:29",
+    "text": "Gehe hier hoch mit der Skalierung, dass es kleiner wird."
+  },
+  {
+    "start": 4232.92,
+    "end": 4235.06,
+    "start_hms": "01:10:33",
+    "text": "Und warum das so rum ist, weiß ich nicht."
+  },
+  {
+    "start": 4237.86,
+    "end": 4239.6,
+    "start_hms": "01:10:38",
+    "text": "Normalize kann man sogar ausschalten."
+  },
+  {
+    "start": 4239.76,
+    "end": 4241.32,
+    "start_hms": "01:10:40",
+    "text": "3D lasse ich auf jeden Fall drin."
+  },
+  {
+    "start": 4241.32,
+    "end": 4249.52,
+    "start_hms": "01:10:41",
+    "text": "Und ich glaube, Faktor gibt das Ganze dann in schwarz-weiß."
+  },
+  {
+    "start": 4251.3,
+    "end": 4255.4,
+    "start_hms": "01:10:51",
+    "text": "Und hier die verschiedenen kann man sich auch mal anschauen."
+  },
+  {
+    "start": 4257.1,
+    "end": 4259.84,
+    "start_hms": "01:10:57",
+    "text": "Das ist jetzt hier nur so leicht erst mal."
+  },
+  {
+    "start": 4259.84,
+    "end": 4264.04,
+    "start_hms": "01:11:00",
+    "text": "Das hat so Linien."
+  },
+  {
+    "start": 4264.16,
+    "end": 4264.96,
+    "start_hms": "01:11:04",
+    "text": "Das ist ganz cool."
+  },
+  {
+    "start": 4267.48,
+    "end": 4268.64,
+    "start_hms": "01:11:07",
+    "text": "Das ist beides zusammen."
+  },
+  {
+    "start": 4270.64,
+    "end": 4271.96,
+    "start_hms": "01:11:11",
+    "text": "Und das ist so irgendwas."
+  },
+  {
+    "start": 4273.1,
+    "end": 4275.28,
+    "start_hms": "01:11:13",
+    "text": "Ich nehme mal das normale Multifractal."
+  },
+  {
+    "start": 4275.76,
+    "end": 4275.92,
+    "start_hms": "01:11:16",
+    "text": "So."
+  },
+  {
+    "start": 4276.9,
+    "end": 4278.32,
+    "start_hms": "01:11:17",
+    "text": "Skalierung habe ich gemacht."
+  },
+  {
+    "start": 4278.4,
+    "end": 4280.4,
+    "start_hms": "01:11:18",
+    "text": "Das ist ein bisschen kleiner geworden."
+  },
+  {
+    "start": 4280.4,
+    "end": 4288.17,
+    "start_hms": "01:11:20",
+    "text": "Roughness will ich höher."
+  },
+  {
+    "start": 4288.61,
+    "end": 4289.45,
+    "start_hms": "01:11:29",
+    "text": "So mache ich auf 1."
+  },
+  {
+    "start": 4290.19,
+    "end": 4294.84,
+    "start_hms": "01:11:30",
+    "text": "Detail will ich auch mehr."
+  },
+  {
+    "start": 4295.6,
+    "end": 4296.82,
+    "start_hms": "01:11:36",
+    "text": "Mache ich 10 ungefähr."
+  },
+  {
+    "start": 4299.46,
+    "end": 4301.66,
+    "start_hms": "01:11:39",
+    "text": "Laconarity, was weiß ich, was das überhaupt ist."
+  },
+  {
+    "start": 4302.18,
+    "end": 4312.7,
+    "start_hms": "01:11:42",
+    "text": "Irgendwas wie ein Kontrast oder so."
+  },
+  {
+    "start": 4313.32,
+    "end": 4314.38,
+    "start_hms": "01:11:53",
+    "text": "Die Distortion."
+  },
+  {
+    "start": 4314.88,
+    "end": 4315.76,
+    "start_hms": "01:11:55",
+    "text": "Nein, die lasse ich per 0."
+  },
+  {
+    "start": 4320.73,
+    "end": 4320.85,
+    "start_hms": "01:12:01",
+    "text": "So."
+  },
+  {
+    "start": 4322.57,
+    "end": 4327.69,
+    "start_hms": "01:12:03",
+    "text": "Damit habe ich jetzt hier so eine hübsche, gesprenkelte Oberfläche."
+  },
+  {
+    "start": 4327.69,
+    "end": 4336.47,
+    "start_hms": "01:12:08",
+    "text": "Und ich nehme jetzt hier mal wieder meinen normalen Shader mit rein."
+  },
+  {
+    "start": 4337.39,
+    "end": 4339.41,
+    "start_hms": "01:12:17",
+    "text": "Der jetzt gerade wieder normal aussieht."
+  },
+  {
+    "start": 4343.78,
+    "end": 4359.14,
+    "start_hms": "01:12:24",
+    "text": "Kann jetzt, kann jetzt in dem Fall das hier mal da rein machen."
+  },
+  {
+    "start": 4361.14,
+    "end": 4363.38,
+    "start_hms": "01:12:41",
+    "text": "Und das hier mal hier rein machen."
+  },
+  {
+    "start": 4367.94,
+    "end": 4368.2,
+    "start_hms": "01:12:48",
+    "text": "So."
+  },
+  {
+    "start": 4368.2,
+    "end": 4371.0,
+    "start_hms": "01:12:48",
+    "text": "Und jetzt habe ich"
+  },
+  {
+    "start": 4371.0,
+    "end": 4374.86,
+    "start_hms": "01:12:51",
+    "text": "erst mal den Effekt, den ich eigentlich haben will."
+  },
+  {
+    "start": 4375.24,
+    "end": 4377.8,
+    "start_hms": "01:12:55",
+    "text": "Der jetzt aber hier noch im Displacement drin steckt."
+  },
+  {
+    "start": 4377.96,
+    "end": 4380.02,
+    "start_hms": "01:12:58",
+    "text": "Was jetzt bedeutet,"
+  },
+  {
+    "start": 4381.02,
+    "end": 4384.96,
+    "start_hms": "01:13:01",
+    "text": "dass, also je nachdem, wie jetzt diese Displacement Note überhaupt funktioniert,"
+  },
+  {
+    "start": 4385.48,
+    "end": 4388.34,
+    "start_hms": "01:13:05",
+    "text": "dass es dann jetzt hier auch auf die Geometrie Einfluss hat."
+  },
+  {
+    "start": 4388.46,
+    "end": 4391.2,
+    "start_hms": "01:13:08",
+    "text": "Das ist nicht das, wofür man den Normal Map normalerweise verwendet."
+  },
+  {
+    "start": 4391.2,
+    "end": 4404.65,
+    "start_hms": "01:13:11",
+    "text": "Deswegen gehe ich jetzt mal mit der hier nochmal zurück zu diesem Metall Shader und stecke das da in die Normal Map rein."
+  },
+  {
+    "start": 4405.79,
+    "end": 4410.69,
+    "start_hms": "01:13:26",
+    "text": "Und da hat es jetzt mehr den Einfluss, den ich da erst haben wollte."
+  },
+  {
+    "start": 4410.69,
+    "end": 4415.71,
+    "start_hms": "01:13:31",
+    "text": "Die Normal Map an sich, das ist eigentlich, wie gesagt,"
+  },
+  {
+    "start": 4418.01,
+    "end": 4419.85,
+    "start_hms": "01:13:38",
+    "text": "es ist halt eine Bilddatei."
+  },
+  {
+    "start": 4420.89,
+    "end": 4424.79,
+    "start_hms": "01:13:41",
+    "text": "Und die hat drei verschiedene Farbmöglichkeiten."
+  },
+  {
+    "start": 4424.79,
+    "end": 4434.39,
+    "start_hms": "01:13:45",
+    "text": "Und je nachdem, wie die Farben angeordnet sind, weiß der Renderer,"
+  },
+  {
+    "start": 4435.67,
+    "end": 4439.63,
+    "start_hms": "01:13:56",
+    "text": "in welche Richtung das Pixel an der Stelle zeigt sozusagen,"
+  },
+  {
+    "start": 4439.87,
+    "end": 4442.31,
+    "start_hms": "01:14:00",
+    "text": "weil ja die normalen Richtungen bekannt ist."
+  },
+  {
+    "start": 4442.31,
+    "end": 4445.15,
+    "start_hms": "01:14:02",
+    "text": "Und dadurch kann dann beim Rendering"
+  },
+  {
+    "start": 4445.15,
+    "end": 4454.13,
+    "start_hms": "01:14:05",
+    "text": "so der Eindruck von so, ja, von so Details erzeugt werden,"
+  },
+  {
+    "start": 4454.55,
+    "end": 4456.51,
+    "start_hms": "01:14:15",
+    "text": "obwohl da keine Geometrie dahinter ist."
+  },
+  {
+    "start": 4456.59,
+    "end": 4462.03,
+    "start_hms": "01:14:17",
+    "text": "Und das ist halt dadurch, dass es dreidimensional theoretisch ist,"
+  },
+  {
+    "start": 4462.97,
+    "end": 4466.89,
+    "start_hms": "01:14:23",
+    "text": "eben genauer und realistischer, als wenn man das jetzt einfach mit einer Bandmap macht."
+  },
+  {
+    "start": 4466.89,
+    "end": 4477.03,
+    "start_hms": "01:14:27",
+    "text": "Und hier ist es jetzt nicht so, dass das großartig die Oberfläche erst mal beeinflusst."
+  },
+  {
+    "start": 4477.97,
+    "end": 4484.31,
+    "start_hms": "01:14:38",
+    "text": "Würde das vielleicht tun, wenn ich hier diesem Glanzding auch noch das gebe."
+  },
+  {
+    "start": 4487.1,
+    "end": 4489.64,
+    "start_hms": "01:14:47",
+    "text": "Bei dem Glanzding ist es sinnvoller eigentlich,"
+  },
+  {
+    "start": 4490.56,
+    "end": 4492.78,
+    "start_hms": "01:14:51",
+    "text": "das Ganze hier bei der Roughness reinzumachen."
+  },
+  {
+    "start": 4503.72,
+    "end": 4504.8,
+    "start_hms": "01:15:04",
+    "text": "Nur, dass es zu viel ist."
+  },
+  {
+    "start": 4504.8,
+    "end": 4516.0,
+    "start_hms": "01:15:05",
+    "text": "Aber rein von der Sache her, wenn ich jetzt dieses Glossy-Ding,"
+  },
+  {
+    "start": 4518.11,
+    "end": 4524.17,
+    "start_hms": "01:15:18",
+    "text": "wenn ich diesen Wert hier in der Tieren könnte,"
+  },
+  {
+    "start": 4525.77,
+    "end": 4551.04,
+    "start_hms": "01:15:26",
+    "text": "vielleicht geht es hier, sieht fast so aus, oder?"
+  },
+  {
+    "start": 4551.52,
+    "end": 4556.59,
+    "start_hms": "01:15:52",
+    "text": "Keine Ahnung, dass es hier ein bisschen grünlich wird."
+  },
+  {
+    "start": 4556.59,
+    "end": 4570.1,
+    "start_hms": "01:15:57",
+    "text": "Und ich mache einmal kurz nochmal so einen Math-Note"
+  },
+  {
+    "start": 4570.1,
+    "end": 4576.1,
+    "start_hms": "01:16:10",
+    "text": "und mache hier aber Multipline nicht, sondern Add."
+  },
+  {
+    "start": 4581.08,
+    "end": 4584.12,
+    "start_hms": "01:16:21",
+    "text": "Ja, das hat auf jeden Fall, also es funktioniert auf jeden Fall."
+  },
+  {
+    "start": 4587.19,
+    "end": 4588.77,
+    "start_hms": "01:16:27",
+    "text": "Genau, jetzt ist es weniger."
+  },
+  {
+    "start": 4589.43,
+    "end": 4593.17,
+    "start_hms": "01:16:29",
+    "text": "Das heißt, mit Minus 1 funktioniert es schon."
+  },
+  {
+    "start": 4593.17,
+    "end": 4597.99,
+    "start_hms": "01:16:33",
+    "text": "Und wenn ich jetzt hier mit Add noch was hinzufüge,"
+  },
+  {
+    "start": 4598.19,
+    "end": 4603.17,
+    "start_hms": "01:16:38",
+    "text": "dann kriege ich jetzt hier halt an der von dieser Noise-Texture bestimmten Stelle"
+  },
+  {
+    "start": 4603.17,
+    "end": 4610.6,
+    "start_hms": "01:16:43",
+    "text": "diese matte Oberfläche."
+  },
+  {
+    "start": 4612.18,
+    "end": 4615.68,
+    "start_hms": "01:16:52",
+    "text": "Und dadurch wird es da dann halt so ein bisschen grün an der Stelle."
+  },
+  {
+    "start": 4615.68,
+    "end": 4621.86,
+    "start_hms": "01:16:56",
+    "text": "Und das können wir dann hier eben über diesen Math-Note steuern."
+  },
+  {
+    "start": 4625.95,
+    "end": 4626.65,
+    "start_hms": "01:17:06",
+    "text": "Ja, vielleicht so."
+  },
+  {
+    "start": 4627.31,
+    "end": 4630.97,
+    "start_hms": "01:17:07",
+    "text": "Dadurch wirkt es so ein bisschen, wie soll ich sagen,"
+  },
+  {
+    "start": 4633.17,
+    "end": 4637.13,
+    "start_hms": "01:17:13",
+    "text": "gebraucht, alt, antik, was weiß ich."
+  },
+  {
+    "start": 4638.37,
+    "end": 4640.73,
+    "start_hms": "01:17:18",
+    "text": "Hat das ja hin und wieder, dass so ein Metall so ein bisschen anläuft."
+  },
+  {
+    "start": 4641.89,
+    "end": 4643.23,
+    "start_hms": "01:17:22",
+    "text": "Das wäre dann das."
+  },
+  {
+    "start": 4643.33,
+    "end": 4645.21,
+    "start_hms": "01:17:23",
+    "text": "Und das grüne, gut, das ist jetzt kein Kupfer."
+  },
+  {
+    "start": 4646.33,
+    "end": 4649.37,
+    "start_hms": "01:17:26",
+    "text": "Bei Kupfer könnte man dann irgendwie in Richtung Grünspan denken."
+  },
+  {
+    "start": 4649.37,
+    "end": 4652.49,
+    "start_hms": "01:17:29",
+    "text": "Ähm, genau."
+  },
+  {
+    "start": 4653.19,
+    "end": 4653.35,
+    "start_hms": "01:17:33",
+    "text": "So."
+  },
+  {
+    "start": 4654.55,
+    "end": 4656.65,
+    "start_hms": "01:17:35",
+    "text": "Ist jetzt hier ein bisschen arg bei der Normal-Map,"
+  },
+  {
+    "start": 4656.75,
+    "end": 4660.97,
+    "start_hms": "01:17:37",
+    "text": "dann kann ich hier auch runde gehen von der, ähm, Stärke."
+  },
+  {
+    "start": 4661.89,
+    "end": 4664.73,
+    "start_hms": "01:17:42",
+    "text": "Dass es eben mehr so ein Schimmer von diesem Zeug ist."
+  },
+  {
+    "start": 4665.85,
+    "end": 4667.33,
+    "start_hms": "01:17:46",
+    "text": "Und wenn ich dann will,"
+  },
+  {
+    "start": 4668.91,
+    "end": 4671.29,
+    "start_hms": "01:17:49",
+    "text": "wie gesagt, natürlich kann ich das auch noch"
+  },
+  {
+    "start": 4671.29,
+    "end": 4676.85,
+    "start_hms": "01:17:51",
+    "text": "hier mit in, äh, das Displacement reinmachen."
+  },
+  {
+    "start": 4680.38,
+    "end": 4682.02,
+    "start_hms": "01:18:00",
+    "text": "Nur da muss ich ein bisschen aufpassen."
+  },
+  {
+    "start": 4682.38,
+    "end": 4684.28,
+    "start_hms": "01:18:02",
+    "text": "Weil"
+  },
+  {
+    "start": 4684.28,
+    "end": 4688.12,
+    "start_hms": "01:18:04",
+    "text": "das jetzt hier auf dieses Glas auch wirkt."
+  },
+  {
+    "start": 4688.28,
+    "end": 4690.2,
+    "start_hms": "01:18:08",
+    "text": "Und das will ich jetzt nicht unbedingt haben,"
+  },
+  {
+    "start": 4690.44,
+    "end": 4692.64,
+    "start_hms": "01:18:10",
+    "text": "sondern ich will das halt für dieses Metall haben."
+  },
+  {
+    "start": 4693.42,
+    "end": 4696.12,
+    "start_hms": "01:18:13",
+    "text": "Das heißt, ich kann jetzt diese Map nicht einfach so verwenden."
+  },
+  {
+    "start": 4698.79,
+    "end": 4700.27,
+    "start_hms": "01:18:19",
+    "text": "Aber, was ich machen kann,"
+  },
+  {
+    "start": 4700.27,
+    "end": 4704.01,
+    "start_hms": "01:18:20",
+    "text": "weil ich ja hier sowieso diese Noise-Texture habe."
+  },
+  {
+    "start": 4706.01,
+    "end": 4712.21,
+    "start_hms": "01:18:26",
+    "text": "Und wenn ich mir jetzt noch mal kurz das Ergebnis hiervon anschaue,"
+  },
+  {
+    "start": 4717.17,
+    "end": 4718.25,
+    "start_hms": "01:18:37",
+    "text": "habe ich ja dieses hier."
+  },
+  {
+    "start": 4718.25,
+    "end": 4724.03,
+    "start_hms": "01:18:38",
+    "text": "dann kann ich hinter diesem Mix-Shader"
+  },
+  {
+    "start": 4724.03,
+    "end": 4725.81,
+    "start_hms": "01:18:44",
+    "text": "noch einen zweiten Mix-Shader machen."
+  },
+  {
+    "start": 4726.81,
+    "end": 4728.15,
+    "start_hms": "01:18:47",
+    "text": "Äh, Mix-Color."
+  },
+  {
+    "start": 4729.15,
+    "end": 4730.25,
+    "start_hms": "01:18:49",
+    "text": "Note, nicht Shader."
+  },
+  {
+    "start": 4730.25,
+    "end": 4735.55,
+    "start_hms": "01:18:50",
+    "text": "So, das kriegt dieses hier."
+  },
+  {
+    "start": 4735.99,
+    "end": 4746.02,
+    "start_hms": "01:18:56",
+    "text": "Ähm, und wir nehmen den Output von diesem Faktor mit da rein."
+  },
+  {
+    "start": 4746.02,
+    "end": 4749.62,
+    "start_hms": "01:19:06",
+    "text": "Das sieht man schon, was passiert."
+  },
+  {
+    "start": 4749.62,
+    "end": 4754.75,
+    "start_hms": "01:19:10",
+    "text": "Weil jetzt der Faktor halt komplett auf 1 ist."
+  },
+  {
+    "start": 4754.75,
+    "end": 4756.35,
+    "start_hms": "01:19:15",
+    "text": "Also auf B."
+  },
+  {
+    "start": 4756.35,
+    "end": 4758.17,
+    "start_hms": "01:19:16",
+    "text": "Das will ich aber nicht."
+  },
+  {
+    "start": 4759.97,
+    "end": 4762.63,
+    "start_hms": "01:19:20",
+    "text": "Deswegen gebe ich mir den Faktor auch noch hier für den Faktor."
+  },
+  {
+    "start": 4764.17,
+    "end": 4765.79,
+    "start_hms": "01:19:24",
+    "text": "Dann wird es hier ein bisschen besser."
+  },
+  {
+    "start": 4765.79,
+    "end": 4769.97,
+    "start_hms": "01:19:26",
+    "text": "Ist aber immer noch sehr, sehr arg."
+  },
+  {
+    "start": 4771.77,
+    "end": 4775.39,
+    "start_hms": "01:19:32",
+    "text": "Deswegen gehe ich hier jetzt von einem reinen Mix,"
+  },
+  {
+    "start": 4775.47,
+    "end": 4777.41,
+    "start_hms": "01:19:35",
+    "text": "was das halt einfach zusammen mixt, wächst."
+  },
+  {
+    "start": 4778.03,
+    "end": 4780.91,
+    "start_hms": "01:19:38",
+    "text": "Und gehe mehr in Richtung wie,"
+  },
+  {
+    "start": 4783.17,
+    "end": 4788.69,
+    "start_hms": "01:19:43",
+    "text": "oh Gott, das Multiply ist ganz cool."
+  },
+  {
+    "start": 4790.33,
+    "end": 4794.51,
+    "start_hms": "01:19:50",
+    "text": "Oder, das ist zu arg."
+  },
+  {
+    "start": 4797.39,
+    "end": 4798.33,
+    "start_hms": "01:19:57",
+    "text": "Das ist ja noch Ärger."
+  },
+  {
+    "start": 4799.21,
+    "end": 4801.89,
+    "start_hms": "01:19:59",
+    "text": "Overlay ist auch oft gut."
+  },
+  {
+    "start": 4804.3,
+    "end": 4806.34,
+    "start_hms": "01:20:04",
+    "text": "Ja, ne, ich mache lieber mal nur Multiply."
+  },
+  {
+    "start": 4807.76,
+    "end": 4808.48,
+    "start_hms": "01:20:08",
+    "text": "Das ist kein Screen."
+  },
+  {
+    "start": 4810.28,
+    "end": 4811.86,
+    "start_hms": "01:20:10",
+    "text": "Screen geht in die andere Richtung."
+  },
+  {
+    "start": 4812.92,
+    "end": 4814.92,
+    "start_hms": "01:20:13",
+    "text": "Multiply, dann werden das zu Löcher."
+  },
+  {
+    "start": 4816.9,
+    "end": 4819.26,
+    "start_hms": "01:20:17",
+    "text": "Das Problem, was ich aber jetzt hier trotzdem habe,"
+  },
+  {
+    "start": 4819.74,
+    "end": 4822.48,
+    "start_hms": "01:20:20",
+    "text": "und das muss ich hier vorher noch machen,"
+  },
+  {
+    "start": 4823.16,
+    "end": 4826.6,
+    "start_hms": "01:20:23",
+    "text": "ist, dass ich in den Bereichen, wo das Glas jetzt hier eben"
+  },
+  {
+    "start": 4826.6,
+    "end": 4827.72,
+    "start_hms": "01:20:27",
+    "text": "die gleichen Effekte habe."
+  },
+  {
+    "start": 4827.72,
+    "end": 4830.8,
+    "start_hms": "01:20:28",
+    "text": "Und das will ich jetzt nicht unbedingt haben."
+  },
+  {
+    "start": 4830.8,
+    "end": 4833.56,
+    "start_hms": "01:20:31",
+    "text": "Deswegen muss ich auch hier"
+  },
+  {
+    "start": 4833.56,
+    "end": 4835.58,
+    "start_hms": "01:20:34",
+    "text": "einmal"
+  },
+  {
+    "start": 4835.58,
+    "end": 4839.7,
+    "start_hms": "01:20:36",
+    "text": "mir"
+  },
+  {
+    "start": 4839.7,
+    "end": 4845.3,
+    "start_hms": "01:20:40",
+    "text": "genau"
+  },
+  {
+    "start": 4845.3,
+    "end": 4850.6,
+    "start_hms": "01:20:45",
+    "text": "einen Mixcolor nehmen."
+  },
+  {
+    "start": 4850.6,
+    "end": 4859.08,
+    "start_hms": "01:20:51",
+    "text": "noch einen, den ich dann mal hier runter mache."
+  },
+  {
+    "start": 4860.52,
+    "end": 4862.44,
+    "start_hms": "01:21:01",
+    "text": "Dessen Faktor bekomme ich von hier oben."
+  },
+  {
+    "start": 4862.44,
+    "end": 4867.4,
+    "start_hms": "01:21:02",
+    "text": "Das ist ja das, was hier die Trennung Glas und Metall macht."
+  },
+  {
+    "start": 4867.4,
+    "end": 4883.6,
+    "start_hms": "01:21:07",
+    "text": "Das kann ich hier nehmen als Faktor und dann nehme ich als A oder B den Output von den RGB-Curves."
+  },
+  {
+    "start": 4884.0,
+    "end": 4892.12,
+    "start_hms": "01:21:24",
+    "text": "Das kann ich auch mal hier in den Schädel rein, dass man da sieht, was da gerade passiert."
+  },
+  {
+    "start": 4892.12,
+    "end": 4910.77,
+    "start_hms": "01:21:32",
+    "text": "Ähm, genau, und dann brauche ich eben noch den Output von diesem Noise-Ding und das ist natürlich nicht das, was ich wollte."
+  },
+  {
+    "start": 4910.77,
+    "end": 4914.61,
+    "start_hms": "01:21:51",
+    "text": "Und ich verstehe spontan gar nicht, warum."
+  },
+  {
+    "start": 4914.61,
+    "end": 4942.62,
+    "start_hms": "01:21:55",
+    "text": "Also, was haben wir hier? Hier ist dieses Noise, ähm, und B ist doch eigentlich nur das Falsch, ach so, ja, das war das Displacement, das war das Problem."
+  },
+  {
+    "start": 4942.62,
+    "end": 4974.39,
+    "start_hms": "01:22:23",
+    "text": "Ähm, das ist ja noch aktiv gewesen, genau, also so, und jetzt nehme ich mir von hier nochmal diesen Faktor, Faktor in A, und dann ist es jetzt so, wie ich es wollte, das heißt, hier habe ich jetzt nur eben diese, ähm, diese, ähm, diese Noise-Textur auf dem schwarzen Bereich und nicht auf, auf dem anderen auch, und"
+  },
+  {
+    "start": 4974.41,
+    "end": 5012.4,
+    "start_hms": "01:22:54",
+    "text": "dann kann ich jetzt, ähm, dann kann ich jetzt hier, ähm, wo muss ich jetzt hin, bin ich wieder ein bisschen verwirrt, genau, jetzt muss ich dieses hier, glaube ich, hier reinmachen, genau so."
+  },
+  {
+    "start": 5012.4,
+    "end": 5040.4,
+    "start_hms": "01:23:32",
+    "text": "Und jetzt, ähm, passiert eben das, ich habe hier über diesen Mix, Color-Mix-Node, ähm, diese, ähm, diese, ähm, diese Noise-Textur, ähm, hier drüber gemacht, ähm, die RGB-Kurven machen das gleiche wie vorhin, geht hier in dieses Mix-Ding rein, ähm, und von diesem Mix-Ding sind es, ähm, dieses, ähm, nächste Mix-Ding, Multiply,"
+  },
+  {
+    "start": 5040.4,
+    "end": 5053.33,
+    "start_hms": "01:24:00",
+    "text": "Da sieht es dann so aus, ähm, ähm, wobei das, das ist, was wir jetzt gar nicht mehr brauchen, weil wir das ja durch das hier drüben ersetzt haben,"
+  },
+  {
+    "start": 5053.33,
+    "end": 5070.56,
+    "start_hms": "01:24:13",
+    "text": "und da wollten wir Multiply, so, und, wenn wir jetzt das Display-Stand wieder aktivieren, ähm, diesen Shader hier mal wegmachen,"
+  },
+  {
+    "start": 5071.82,
+    "end": 5075.34,
+    "start_hms": "01:24:32",
+    "text": "ne, falsch, nicht den Shader wegmachen, den Color-Input von dem Shader,"
+  },
+  {
+    "start": 5075.34,
+    "end": 5086.66,
+    "start_hms": "01:24:35",
+    "text": "Dann sieht man jetzt hier eben diese vielen kleinen, äh, äh, ja, was weiß ich, Dellen, Hüppelchen, keine Ahnung,"
+  },
+  {
+    "start": 5087.34,
+    "end": 5098.24,
+    "start_hms": "01:24:47",
+    "text": "die jetzt aktuell noch ziemlich, ziemlich hoch sind und ziemlich arg sind, was sicherlich auch mit diesen RGB-Curves zu tun hat."
+  },
+  {
+    "start": 5098.24,
+    "end": 5112.1,
+    "start_hms": "01:24:58",
+    "text": "Deswegen ist hier die Überlegung, ähm, das umzudrehen, das heißt, ich nehme das Ganze so,"
+  },
+  {
+    "start": 5113.84,
+    "end": 5125.92,
+    "start_hms": "01:25:14",
+    "text": "und, ähm, von hier oben in diese RGB-Curves und von denen in diesen, ähm, B-Slot."
+  },
+  {
+    "start": 5125.92,
+    "end": 5138.71,
+    "start_hms": "01:25:26",
+    "text": "Slot, von der Stärke ist es immer noch zu arg, aber es sieht irgendwie, ach, jetzt habe ich, jetzt habe ich Slot umgedreht,"
+  },
+  {
+    "start": 5140.55,
+    "end": 5153.12,
+    "start_hms": "01:25:41",
+    "text": "aber es ist, ne, ich will es nicht umdrehen, ähm, genau, hier diese Kurven, die braucht man für dieses,"
+  },
+  {
+    "start": 5153.6,
+    "end": 5160.0,
+    "start_hms": "01:25:54",
+    "text": "aber ich kann hier ja, ähm, noch so ein Brightness and Contrast hinzufügen,"
+  },
+  {
+    "start": 5160.0,
+    "end": 5178.08,
+    "start_hms": "01:26:00",
+    "text": "vor dieses Multiply und wenn ich den auf, ähm, minus, Komma, drei, Komma, fünf, dann wird es eben ein bisschen,"
+  },
+  {
+    "start": 5178.08,
+    "end": 5187.42,
+    "start_hms": "01:26:18",
+    "text": "ein bisschen, äh, weniger stark. Komma, sieben, ja, so ungefähr. Einfach, dass das so ein bisschen Struktur bekommt."
+  },
+  {
+    "start": 5187.42,
+    "end": 5199.64,
+    "start_hms": "01:26:27",
+    "text": "Und dann gehen wir wieder zurück, hier den Shader mit reinzunehmen, man können dann noch mal schauen."
+  },
+  {
+    "start": 5200.86,
+    "end": 5207.48,
+    "start_hms": "01:26:41",
+    "text": "Und es ist immer noch viel zu arg, deswegen, ähm,"
+  },
+  {
+    "start": 5207.48,
+    "end": 5230.8,
+    "start_hms": "01:26:47",
+    "text": "gehe ich hier jetzt mal lieber auf minus drei. Das war zu viel. Hier, ah, so ist es auch ganz interessant."
+  },
+  {
+    "start": 5232.36,
+    "end": 5245.66,
+    "start_hms": "01:27:12",
+    "text": "Ähm, ja, macht jetzt gerade irgendwie nicht mehr das, was ich will, ähm, aber ich würde sagen,"
+  },
+  {
+    "start": 5245.74,
+    "end": 5251.82,
+    "start_hms": "01:27:26",
+    "text": "dann machen wir nach der Pause weiter. Um, ja, kurz nachhalb, würde ich sagen."
+  },
+  {
+    "start": 5251.82,
+    "end": 5281.8,
+    "start_hms": "01:27:32",
+    "text": "Und dann machen wir nach der Pause."
+  }
+]

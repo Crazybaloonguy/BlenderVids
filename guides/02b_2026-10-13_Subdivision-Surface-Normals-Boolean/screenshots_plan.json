@@ -1,0 +1,97 @@
+[
+  {
+    "time": "00:00:15",
+    "filename": "01_subdivision_ohne_crease.jpg",
+    "caption": "Subdivision Surface Modifier ohne Crease: gesamte Strebe wird rundgezogen"
+  },
+  {
+    "time": "00:03:15",
+    "filename": "02_mean_crease_1_rundung.jpg",
+    "caption": "Mean Crease = 1 auf Kanten/Flächen gesetzt, um harte Außenkanten zu erhalten"
+  },
+  {
+    "time": "00:06:25",
+    "filename": "03_mean_crease_test_zwischenwert.jpg",
+    "caption": "Crease-Zwischenwerte testen und Fehlersuche bei invertierten Zylinder-Normals"
+  },
+  {
+    "time": "00:10:50",
+    "filename": "04_normals_recalculate_subd_ok.jpg",
+    "caption": "Nach Recalculate Outside: Subdivision Surface glättet das Loch sauber"
+  },
+  {
+    "time": "00:13:25",
+    "filename": "05_backface_culling_sichtbar.jpg",
+    "caption": "Backface Culling im Viewport Shading aktiviert: falsch herum liegende Faces werden transparent"
+  },
+  {
+    "time": "00:20:15",
+    "filename": "06_smooth_by_angle_und_naht.jpg",
+    "caption": "Smooth by Angle-Modifier und Prüfung der Spiegelnaht im Detail"
+  },
+  {
+    "time": "00:25:10",
+    "filename": "07_ngon_quad_tris_erklaerung.jpg",
+    "caption": "Topologie-Überblick: 8-Punkt-NGon vs. Quads und Tris"
+  },
+  {
+    "time": "00:54:20",
+    "filename": "08_zweites_loch_knife_schnitte.jpg",
+    "caption": "Nach der Pause: Knife-Schnitte (K, A, C) zur Vorbereitung des zweiten Lochs"
+  },
+  {
+    "time": "00:58:55",
+    "filename": "09_align_view_active_transform_normal.jpg",
+    "caption": "Align View to Active (Shift + Numpad 7) und Transform Orientation (Normal/View/Global)"
+  },
+  {
+    "time": "01:09:40",
+    "filename": "10_zwei_quadrate_fuer_bevel_loch.jpg",
+    "caption": "Zwei 0,35-cm-Quadrate als Basis für das Loch per Bevel-Modifier"
+  },
+  {
+    "time": "01:14:40",
+    "filename": "11_bevel_loch_und_subd_ergebnis.jpg",
+    "caption": "Loch per Bevel Weight + Mean Crease + Subdivision Surface"
+  },
+  {
+    "time": "01:18:35",
+    "filename": "12_clamp_overlap_problem.jpg",
+    "caption": "Clamp Overlap im Bevel-Modifier begrenzt den Radius auf 0,35 cm statt 0,5 cm"
+  },
+  {
+    "time": "01:19:55",
+    "filename": "13_bevel_weight_07_und_07_durchmesser.jpg",
+    "caption": "Bevel Weight auf 0,7 (0,35 / 0,5) für exakt abgestimmte Radien"
+  },
+  {
+    "time": "01:23:55",
+    "filename": "14_limited_dissolve_x_l.jpg",
+    "caption": "Aufräumen überflüssiger Kanten zu NGons mit X -> Limited Dissolve"
+  },
+  {
+    "time": "01:28:05",
+    "filename": "15_boolean_modifier_zylinder.jpg",
+    "caption": "Methode 3: Boolean-Modifier (Difference) mit eigenem Zylinder-Objekt (Depth 0,2 cm)"
+  },
+  {
+    "time": "01:35:45",
+    "filename": "16_boolean_solver_und_reihenfolge.jpg",
+    "caption": "Boolean vor Mirror im Stack und Solver-Optionen (Exact, Self Intersection, Hole Tolerant)"
+  },
+  {
+    "time": "01:38:30",
+    "filename": "17_boolean_64_segmente_vergleich.jpg",
+    "caption": "Vergleich aller 3 Loch-Methoden (64-Segment-Boolean vs. Bevel/SubD vs. manuell)"
+  },
+  {
+    "time": "01:46:55",
+    "filename": "18_skalieren_mit_s_shift_z_snap.jpg",
+    "caption": "Lochgröße anpassen mit S + Shift+Z, 3D-Cursor-Pivot und Active-Vertex-Snapping"
+  },
+  {
+    "time": "01:53:40",
+    "filename": "19_bevel_kanten_realismus_cube.jpg",
+    "caption": "Kanten-Bevel am 2-cm-Würfel (Amount 0,1 cm, 12 Segmente) für realistisches Rendering"
+  }
+]

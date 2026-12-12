@@ -1,0 +1,17 @@
+{
+  "source_path": "D:\\BlenderVids\\2026-10-06 17-35-28.mp4",
+  "duration_seconds": 5143.9,
+  "duration_hms": "01:25:44",
+  "resolution": "1280x720",
+  "audio_streams": [
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 159 kb/s (default)"
+  ],
+  "model": "large-v3-turbo",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "language": "de",
+  "detected_language": "de",
+  "language_probability": 1,
+  "segment_count": 6041,
+  "transcription_elapsed_seconds": 250.42
+}

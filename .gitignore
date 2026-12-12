@@ -1,0 +1,10 @@
+# Lokale Python-Umgebung & Cache
+.venv/
+__pycache__/
+*.pyc
+
+# Große Rohdaten (Videos, extrahierte Audio-WAVs & lose Root-Screenshots)
+*.mp4
+**/audio.wav
+/Bild*.png
+/Pasted image*.png

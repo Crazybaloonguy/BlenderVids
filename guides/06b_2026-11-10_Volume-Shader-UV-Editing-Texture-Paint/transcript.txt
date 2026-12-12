@@ -1,0 +1,720 @@
+[00:00:00] hängt, nur auf der einen Seite habe und nicht über alles drüber.
+[00:00:05] Ich dachte, jetzt war es eigentlich richtig rum, aber okay. Ich mache das noch mal hoch,
+[00:00:12] schaue mir dieses Resultat noch mal an. So, also das ist richtig. Das ist der RGB.
+[00:00:50] Von da aus kommt noch diese RGB mit dazu, was irgendwie gar nicht so viel bringt.
+[00:01:02] Wahrscheinlich ist diese Mix hier irgendwie auch gar nicht nötig. Wir probieren das mal hier mit reinzunehmen.
+[00:01:11] Wenn ich dieses hier weg mache, ist es so, dass ich... Am besten noch mal kurz überlegen, weil hier jetzt das alles ein bisschen wirr ist.
+[00:02:02] Dieser hier, das ist der, den ich brauche für diese Rillendingers da. Das passt.
+[00:02:12] Der geht hier mit rein und hier mit rein, was irgendwie nicht viel Sinn macht, weil das hier eigentlich genau das gleiche ist.
+[00:02:20] Und dass das hier noch mal zusätzlich durch die Kurven geht.
+[00:02:24] Was ich dann habe, ist eben diesen Faktor. Zumal hier ja auch die Kurven der Faktor sind. Das macht irgendwie alles gar keinen Sinn.
+[00:02:41] Ich mache den hier mal weg. Und lasse mal diesen hier. Der bekommt auf B das Neues, auf A diese Kurven.
+[00:02:53] Und auch da ist die Frage, warum hängt es zweimal hinter Kurven.
+[00:03:01] Jetzt haben wir dieses. Das da oben ist der Glasstrang. Und hier unten ist der Metall. Und hier ist das, wo sich das über die Mixschede verbindet.
+[00:03:19] Hier zwei verschiedene. Einmal der Metallic BSDF und einmal der Clossy BSDF Mixschede, um eben dieses matte Metall, was so einen Klarlack Touch hat, zu bekommen.
+[00:03:33] Und für die, für das Displacement haben wir hier eben diese Noise Texture, was auf dem Metall funktioniert.
+[00:03:41] Wie wir sehen, wenn wir das so machen, da man es jetzt gerade nicht so gut sieht, aber hier sieht man es so ein bisschen.
+[00:03:51] Genau. Und was jetzt noch fehlt, ist eben das Displacement. Das Displacement ist gerade nicht aktiv, aber bekommt aktuell diese Textur.
+[00:04:09] Nach diesen RGB Curves. Das geht jetzt hier in den Mix, der als Faktor auch diese Trennung von Metall und Glas hat.
+[00:04:25] Und dann diese Kurven hier bekommt auf der einen Seite, die wir hier gerade auf der Oberfläche sehen, und auf der anderen Seite das Noise.
+[00:04:34] Dann kommt dabei dieses hier raus. Und das ist jetzt, wenn wir das Displacement anschalten, eben nicht richtig, weil wenn wir den Shader wieder wechseln,
+[00:04:57] sehen wir, dass das Glas jetzt hier diese Noise Texture bekommen hat. Und wenn ich den Invert Color weg mache, dann passieren noch komischere Sachen.
+[00:05:14] Deswegen gehe ich jetzt nochmal so weit zurück und gehe mit den RGB Curves hier direkt in diesen Invert Color, den ich dann auch gar nicht brauche dafür.
+[00:05:31] Richtig. Genau. Aber was jetzt auch nicht mehr das macht, was ich vorhin hatte, weil jetzt hier wieder diese Plateaus entstehen, aber das ist jetzt gerade mal egal.
+[00:05:43] Die Kurven, aber die waren doch eigentlich richtig. Ja, das ist wieder ein bisschen runder. Keine Ahnung.
+[00:06:49] Zurück zu dem Shader. Genau. So ist es wieder besser. Man sieht noch hier den Einfluss von dieser Normal Texture.
+[00:07:04] Und das Problem, was wir jetzt gerade noch haben, ist, dass diese Noise Texture, so wie es jetzt gerade liegt, eben auf dem falschen liegt.
+[00:07:28] Also auf dem Class. Das heißt, das können wir so hier jetzt sowieso nicht verwenden, wenn ich das auf B lege und auf A lege.
+[00:07:49] Sorry. Dann habe ich das hier wieder weggemacht. Genau. Also jetzt habe ich so.
+[00:08:07] Was passiert so. Weil eigentlich, ich brauche ja diese RGB Curves, also den Output davon, für das Displacement. Und das dann auch.
+[00:08:25] Frage ist nur, was das dann auch, wenn ich das jetzt hier als Höhe verwende. Ungefähr.
+[00:08:44] Das einzige ist, dass hier jetzt eben diese Noise Text, wo hierfür viel zu stark ist.
+[00:08:57] Eine Sache, die man da schon mal machen kann, ist eben hier auch dieses Result zu klempen, also zu beschränken.
+[00:09:05] Weil dann eben das auf 0 und also auf einem Bereich von 0 bis 1 beschränkt wird.
+[00:09:13] Dadurch, dass es ja eine Farbmap ist, haben wir aber trotzdem immer noch die Möglichkeit hier über Brightness and Contrast zu schauen, was man machen kann.
+[00:09:29] Und dann natürlich ist auch hier das Thema. Dadurch, dass es hier rein gemixt wird, wie man es hier sieht, verändert sich dann die Form hiervon schon wieder so ein bisschen.
+[00:09:49] Aber das lasse ich jetzt mal ganz kurz. Also mit 0,6 und minus 0,5 sind zumindest diese Spitzen weg.
+[00:09:58] Und mit dem Shader habe ich dann wieder so Stellen, wie ich vorhin schon hatte.
+[00:10:06] Vielleicht probiere es mal jetzt nochmal mit diesen Kurven an der Stelle.
+[00:10:24] Also so ist es ohne irgendwas. Und irgendwie komme ich nicht hin, dass es mal nicht so stark ist.
+[00:10:52] So sieht es aus. Also es muss im Grunde ganz wenig Kontrast haben, dass diese Ausbuchtungen nicht so hoch sind.
+[00:11:14] Und man sieht, hier ist es dann nicht so einfach, einen Bereich zu finden, wo der Kontrast nicht so hoch ist.
+[00:11:25] Mal schauen, ob das jetzt hilft oder reicht. Das Placement als erstes mal kurz anschalten.
+[00:11:58] Das sieht immer noch zu stark aus. Schade. Man kann diese Werte hier ja auch numerisch eingeben.
+[00:12:28] Das heißt hier x und y von diesem Koordinatensystem. Der hier drüben liegt bei 0,5 in y Richtung und auf 1 in x.
+[00:12:39] Der hier liegt auf 0,3. Wenn ich den jetzt mal auf 0,5 stelle, den hier lösche und den hier lösche, dann habe ich prinzipiell jetzt erstmal eine einfarbige Farbe.
+[00:13:01] Das würde ich sagen. Genau. Und wenn man jetzt vergleicht, was hier für diese Kurven zurückkommt, mit dem, was dann jetzt mit dem Mix zurückkommt,
+[00:13:13] sieht man, dass es ein bisschen kontrastreicher wird. Und das ist jetzt hier so ein bisschen ein Problem, weil ich das ja eigentlich nicht will.
+[00:13:26] Deswegen gehe ich hier nochmal in die Kurven rein und mache den Kontrast ein bisschen weniger hoch.
+[00:13:33] Ich weiß in welche Richtung ich das machen muss. So eine inventierte Kurve ist echt ein bisschen komisch.
+[00:13:49] Ich lasse mal die Kurve nochmal kurz in Ruhe und schaue die lieber nochmal kurz an.
+[00:14:16] Also diese, weil die doch schon auch sehr kontrastreich ist, wenn die da reinkommt.
+[00:14:22] Aber ist jetzt mal egal. Die lassen wir jetzt mal so wie sie ist und gehen dann eben mit diesem Mix Shader hier raus.
+[00:14:38] Wie gesagt, erstmal jetzt hier einfarbig. Das heißt, aktuell hat jetzt dieses Neues keinen wirklichen Einfluss hier drauf,
+[00:14:53] außer dass es halt ein bisschen kontrastreicher wird und deswegen hier die Kanten wieder ein bisschen deutlicher.
+[00:14:59] Und wenn ich jetzt eben mal hier vielleicht die rechte Seite auf 0,6 stelle, sieht man schon,
+[00:15:10] Aha, kommt gleich wieder was. Machen wir jetzt auf 0,51.
+[00:15:18] Haben wir ja endlich mal so einen weniger starken Effekt. Aber das ist mir immer noch zu arg.
+[00:15:26] 0,505. Genau, so ist besser. Ich mache jetzt hier auch nochmal den Brightness und Contrast, den ich noch davor habe, an.
+[00:15:43] Da sieht man, dass es dann noch ein bisschen, noch ein bisschen weniger sogar wird.
+[00:15:50] Was an sich gar nicht so schlecht ist, weil dann kann ich hier vielleicht doch noch ein bisschen höher gehen.
+[00:15:56] Will ich nicht. Gut, dann hier ein bisschen mehr.
+[00:16:08] Ja, vielleicht so. Das ist halt einfach so eine nicht ganz 100% perfekte Oberfläche bekommt.
+[00:16:16] Und ja, so würde ich sagen reicht das.
+[00:16:21] Also man kann sich mit so Shadern stundenlang beschäftigen, um da dann noch das mit erreichen zu können, was man gerne hätte.
+[00:16:32] Manchmal ist es sinnvoll, manchmal weniger. Weil man sieht, sobald ich mit der Kamera so weit weg bin, sieht man das sowieso nicht mehr.
+[00:16:45] Aber darum geht es jetzt gerade nicht.
+[00:16:49] So, also was haben wir jetzt hier? Wir haben jetzt hier so einen lustigen Baum, Node-Dingsbums, wo ich dann mir überlege, wie ich das am sinnvollsten Screenshotte.
+[00:17:03] Und da entsteht eben hier dieses Material, was über Displacement
+[00:17:11] dann eben hier diese Form auch verändert.
+[00:17:17] Da passiert gar nichts, weil es nicht mehr angeschlossen ist.
+[00:17:25] Aber warum hatten wir den?
+[00:17:27] Ähm, genau.
+[00:17:37] Der kann weg.
+[00:17:39] Und der Diffuse kann auch weg.
+[00:17:41] Sonst sieht es ja auch schon vielleicht gar noch so schlimm aus.
+[00:17:49] Und die einzige, also wirklich die einzige Geschichte, die wir jetzt hier noch nicht drin haben und auch noch nicht bei den anderen Materialien uns angeschaut haben,
+[00:18:03] ist der Bereich hier mit diesen Volumes.
+[00:18:07] Und alles, was wir bis jetzt hier mit den Materialien gemacht haben, ist erstmal Surface, also Oberfläche.
+[00:18:15] Auch hier dieses Subsurface Scattering, was wir ja hier gemacht haben, ist, auch wenn das vom Volumen abhängt, erstmal eine Oberflächeneigenschaft.
+[00:18:29] Und wenn ich jetzt aber ein Material habe, was auch ein Volumen hat und auch ein Material für dieses Volumen definieren will oder soll,
+[00:18:49] dann muss ich das eben hier in diesen Material Output reinbringen.
+[00:18:54] Und ich kann nicht die normalen Shader nehmen, sondern das ist jetzt was, was schief gehen kann.
+[00:19:01] Weil ich jetzt nicht hundertprozentig weiß, wie das Material darauf reagiert.
+[00:19:06] Wenn es nicht funktioniert, machen wir das Volumen einfach schnell woanders.
+[00:19:10] Ähm, ja, das sind so Sachen, die dann halt so interessant werden bei so Materialien.
+[00:19:19] Weil jetzt hier das so hellpink leuchtet von irgendeinem Licht, was da irgendwo ist.
+[00:19:26] Genau, es gibt eben bei Shader hier unten vier Volume Shader.
+[00:19:34] Der, der so richtig nützlich ist, ist hauptsächlich der Principled Volume.
+[00:19:43] Das sieht so aus.
+[00:19:45] Das ist jetzt hier erstmal ähnlich wie die anderen.
+[00:19:50] Hat einen Volume Output, den können wir hier reinmachen.
+[00:19:53] Und man sieht, dass man jetzt gar nicht irgendwie großartig was sieht.
+[00:20:01] Das ist das mit dem, was ich, oder das ist das, was ich meinte mit, das kann auch schief gehen.
+[00:20:10] Weil ich da nicht sicher bin, ob das genau das dann tut, was ich eigentlich davon gerne hätte.
+[00:20:19] Aber das können wir jetzt gleich mal ausprobieren.
+[00:20:23] Und zwar habe ich hier verschiedene Möglichkeiten, diesem Volume Shader irgendwelche Optionen zu geben.
+[00:20:44] Das sind nicht viele.
+[00:20:46] Es geht hier hauptsächlich um eine Farbe, um eine Dichte und Emission.
+[00:20:57] Oder das Gegenteil davon.
+[00:21:00] Wenn ich die Emission hochdrehe, dann passiert jetzt genau das, was ich gehofft hatte, das passiert.
+[00:21:08] Wobei ich noch nicht weiß, ob das hier jetzt gut aussieht, aber das kann man ausprobieren.
+[00:21:13] Das Volumen, also die Kugel, im Gesamten fängt an zu leuchten.
+[00:21:23] Also das ist jetzt hier nicht die Oberfläche.
+[00:21:26] Hier können wir uns das anschauen.
+[00:21:28] Wir könnten zum Beispiel hier mal den Surface Shader entfernen und dann sehen wir hier einfach so ein Nebel.
+[00:21:40] Und das ist jetzt eben diese Kugel.
+[00:21:44] Und diese Nebel ist auch an jeder Stelle, wo diese Kugel ist.
+[00:21:49] Also nicht nur die Oberfläche der Kugel, sondern die komplette Kugel.
+[00:21:52] Und die Density ist eben die Dichte davon.
+[00:21:57] Je höher ich das stelle, umso weniger kann man da durchschauen.
+[00:22:04] Und dann gibt es irgendwann auch so eine Selbstverschattung oder Beschattung.
+[00:22:11] Emission, wie gesagt, ist einfach nur, wie hell das wirkt.
+[00:22:15] Das heißt, wenn ich die Emission mal auf 0 mache und die Density, dann wird es sehr schnell sehr dunkel, weil es eben nicht leuchtet und deswegen dann eben noch mehr sich selbst beschattet.
+[00:22:27] Und die Black Body Intensity, weiß ich gar nicht so richtig, was genau das macht.
+[00:22:43] Müsste ich nachlesen.
+[00:22:49] Und Temperature sagt halt einfach nur, wie diese Volume, diesen Temperature Wert bei dem Licht beeinflusst.
+[00:23:05] Achso, ja und Farbe macht natürlich eine Farbe.
+[00:23:09] Wenn ich das jetzt also für mich nutzen will, dann kann ich mir vielleicht nicht so eine Farbe nehmen, sondern irgendwas hellblaues, grünliches, zyran, irgend sowas.
+[00:23:32] Die Density lasse ich mal sehr hoch erstmal und die Emission mache ich auf einen hohen Wert und nehme mir die Farbe von hier.
+[00:23:46] Von der normalen Farbe. Achso, Anisotropie habe ich vergessen.
+[00:23:52] Das macht einfach nur hier, wie dieses Volume auf Licht reagiert.
+[00:24:00] Ob das auf Licht reagiert und von welcher Richtung.
+[00:24:06] Genau, so lasse ich jetzt mal und nehme jetzt mal noch meinen normalen Shader wieder dazu.
+[00:24:14] Für die Oberfläche.
+[00:24:17] Hier ist es jetzt eben so.
+[00:24:26] Und es ist das, wieso es jetzt hier für dieses Objekt wahrscheinlich doch nicht so hundertprozentig funktioniert.
+[00:24:34] Ich mache hier mal die Density nochmal runter.
+[00:24:36] Die Anisotropie macht hier was? Nö.
+[00:24:54] Ja, also hier ist jetzt bei dem so ein bisschen das Problem, dass es so viel von dem Glas überdeckt.
+[00:25:15] Das wäre jetzt hier wahrscheinlich sinnvoller, da in die Mitte noch irgendwie eine Lichtquelle reinzumachen, in der Farbe, dass das von innen so raus pulsiert oder leuchtet.
+[00:25:24] Deswegen ist es leider so, wie ich dachte, dass es hierfür zwar jetzt sichtbar funktioniert, aber nicht das macht was ich will.
+[00:25:35] Deswegen nehme ich jetzt hier mal dieses Volume wieder weg.
+[00:25:38] Dann haben wir wieder unseren bisherigen Zustand.
+[00:25:42] Und mache jetzt aber trotzdem das mit dem Licht ganz kurz.
+[00:25:52] Light.
+[00:25:53] Nämlich ein Punktlicht.
+[00:25:55] Und das ist jetzt hier drüben.
+[00:25:59] Aber ich kann dem eben ja auch hier die identischen Koordinaten geben, wie diese Würfel hat.
+[00:26:14] Würfel.
+[00:26:15] Gut, es war mal ein Würfel, aber jetzt ist es eigentlich eine Kugel.
+[00:26:18] Wo ist mein Licht?
+[00:26:22] Ah, ich hatte von...
+[00:26:37] Ah, das war das Licht für Ding.
+[00:26:39] Ähm...
+[00:26:41] Für...
+[00:26:43] Das Subdivision Surface Objekt.
+[00:26:47] Oder bleiben wo es war.
+[00:26:54] Okay, also ich bin jetzt wieder da.
+[00:26:58] Und habe...
+[00:27:00] ein zusätzliches Licht.
+[00:27:04] Und dieses kann ich theoretisch eigentlich auch einfach hier in dieses Objekt rein machen.
+[00:27:13] Als Parent.
+[00:27:15] Also wenn ich Point.001 hier über Cube halte und Shift halte, dann wird das jetzt hier rein gemacht.
+[00:27:33] Und...
+[00:27:35] Ähm...
+[00:27:36] Wenn ich jetzt sehen würde, wo dieses Ding hier seinen...
+[00:27:44] Ähm...
+[00:27:45] Mittelpunkt hat.
+[00:27:47] Oder Ursprungspunkt.
+[00:27:49] Weil dieses Licht jetzt hier halt...
+[00:27:58] Trotzdem...
+[00:28:00] Diese komischen Koordinaten hat.
+[00:28:02] Okay.
+[00:28:05] Machen wir mal anders.
+[00:28:06] Ähm...
+[00:28:07] Licht wieder raus.
+[00:28:08] Und wir machen es einfach von Hand kurz.
+[00:28:11] Das heißt, der hat jetzt hier 2,8 irgendwas.
+[00:28:15] Und das Licht bekommt das gleiche.
+[00:28:19] Der hat...
+[00:28:22] Diesen...
+[00:28:24] Y-Wert...
+[00:28:26] Set eben diesen hier.
+[00:28:33] Sieht gleich, dass sich die...
+[00:28:39] Die...
+[00:28:40] Wirkung da auf jeden Fall verändert hat.
+[00:28:43] Und...
+[00:28:45] Das sieht jetzt erstmal so aus.
+[00:28:51] Also...
+[00:28:52] Ja...
+[00:28:53] Ganz interessant, aber jetzt nicht unbedingt besonders...
+[00:28:57] Äh...
+[00:28:58] Besonders hübsch.
+[00:28:59] Und...
+[00:29:02] Deswegen...
+[00:29:04] Wollen wir jetzt hier die Einstellung von dem Licht noch ein bisschen anpassen.
+[00:29:08] Das können wir entweder hier machen.
+[00:29:11] Oder eben auch hier in unserem...
+[00:29:14] Ähm...
+[00:29:16] Wie heißt es?
+[00:29:17] Node Editor.
+[00:29:21] Im Grunde ist es jetzt erstmal egal, wo genau wir das machen.
+[00:29:31] Ähm...
+[00:29:33] Wir können es...
+[00:29:34] Jetzt einfach mal am Lichtobjekt machen.
+[00:29:36] Das...
+[00:29:37] Wird man es beim nächsten Mal sowieso noch ein bisschen intensiver anschauen.
+[00:29:40] Ich mache hier dieses...
+[00:29:45] Nümer weg.
+[00:29:47] Ähm...
+[00:29:48] Ähm...
+[00:29:49] Genau.
+[00:29:50] Also...
+[00:29:51] Dieses Licht liegt jetzt äh...
+[00:29:52] Am Mittelpunkt von dieser Kugel.
+[00:29:54] Und...
+[00:29:55] Ähm...
+[00:29:56] Hat diese Einstellung.
+[00:29:57] Ich wollte so ein...
+[00:29:58] So ein türkisfarbenes...
+[00:30:00] Mehr haben.
+[00:30:02] So...
+[00:30:03] Power...
+[00:30:04] Also die Stärke ist viel zu hell.
+[00:30:07] Das ganze Ding leuchtet ja.
+[00:30:09] Ich will eigentlich innen nur so ein Schimmern haben.
+[00:30:11] Deswegen mache ich jetzt mal drei.
+[00:30:14] Immer noch zu viel.
+[00:30:16] Immer noch zu viel.
+[00:30:18] Ähm...
+[00:30:19] Warum ist das so arg?
+[00:30:21] Achso...
+[00:30:26] Weil wir so kleine...
+[00:30:27] Äh...
+[00:30:28] Kleine...
+[00:30:30] Wie heißt das?
+[00:30:31] Objekte...
+[00:30:32] So...
+[00:30:33] Jetzt kommen wir mal langsam in die richtige Richtung.
+[00:30:36] 5 noch...
+[00:30:38] So...
+[00:30:40] Ja...
+[00:30:41] Genau.
+[00:30:42] Man kann hier diesen Radius noch definieren.
+[00:30:45] Innerhalb...
+[00:30:50] Also wenn dieser Radius nicht null ist.
+[00:30:52] Dann wird eben innerhalb dieses Radiuses die komplette Lichtenergie dann eben irgendwo hingemacht.
+[00:31:01] Also innerhalb von diesem Radius halt.
+[00:31:04] Ähm...
+[00:31:05] Wenn ich jetzt 1 cm mache und dieses Ding hat 2 cm, dann ist da halt wie vorhin bei dem Volume auch schon wieder fast das ganze Ding gefüllt.
+[00:31:17] Deswegen...
+[00:31:18] Äh...
+[00:31:19] Kann ich zum Beispiel hier auf 0,4...
+[00:31:23] Oder 0,3...
+[00:31:25] Dann bekommt es innen auch noch so ein leuchtendes...
+[00:31:29] Ja so ein leuchtendes...
+[00:31:31] Ja so ein leuchtendes Kern.
+[00:31:32] Und man sieht, je kleiner das wird, umso heller wird es.
+[00:31:35] Weil eben...
+[00:31:36] Die komplette Energie jetzt hiervon...
+[00:31:39] Dann...
+[00:31:40] In...
+[00:31:41] In diesem kleineren, äh...
+[00:31:43] Lichtobjekt steckt.
+[00:31:45] Das heißt hier...
+[00:31:46] Na gut, das ist dann vielleicht schon wieder zu wenig.
+[00:31:51] Lass ich es einfach mal auf dem.
+[00:31:54] Ähm...
+[00:31:55] Dieser Softfalloff macht es hier in dem Fall nicht viel aus.
+[00:32:00] Oder viel Unterschied.
+[00:32:02] Die restlichen Einstellungen können wir jetzt auch erstmal lassen.
+[00:32:09] Genau.
+[00:32:11] Und...
+[00:32:12] Ähm...
+[00:32:13] Dadurch...
+[00:32:14] Wird dieses Objekt jetzt eben nochmal...
+[00:32:17] Noch mal ein Stück...
+[00:32:19] Interessanter.
+[00:32:20] Ähm...
+[00:32:21] Aber ich mach das hier wieder auf 0.
+[00:32:24] Das finde ich irgendwie ein bisschen hübscher.
+[00:32:26] Deswegen...
+[00:32:28] Ja so...
+[00:32:32] Zurück zum Volume.
+[00:32:40] Dass wir das jetzt noch abschließen können.
+[00:32:43] Ähm...
+[00:32:44] Dafür...
+[00:32:47] Mache ich mir ein neues Objekt.
+[00:32:49] Und zwar...
+[00:32:51] Einfach nur...
+[00:32:53] Ähm...
+[00:32:55] Ja...
+[00:32:58] Vielleicht eine...
+[00:32:59] Kugel?
+[00:33:00] Kugel da.
+[00:33:02] Das ist ein MT-UVSphere.
+[00:33:08] Die ist ja...
+[00:33:10] Standardmäßig ziemlich groß.
+[00:33:12] So groß brauche ich sie eigentlich gar nicht.
+[00:33:16] Ähm...
+[00:33:17] Wahrscheinlich reicht ein 25.
+[00:33:19] Etwas hängt...
+[00:33:27] Okay, also...
+[00:33:50] 25 reicht jetzt erstmal hierfür.
+[00:33:53] Hier kommt jetzt eben kein Licht mehr von außen rein.
+[00:33:57] Deswegen...
+[00:33:58] Äh...
+[00:33:59] Sieht das Licht jetzt hier anders aus.
+[00:34:01] Und...
+[00:34:03] Diese...
+[00:34:04] Ähm...
+[00:34:05] Sphäre...
+[00:34:06] Die wir hier haben.
+[00:34:07] Die nenne ich jetzt einfach mal Volume.
+[00:34:09] Gebe ich natürlich auch ein neues Material.
+[00:34:13] Äh...
+[00:34:14] So...
+[00:34:20] Und...
+[00:34:21] Die Szene befindet sich ja jetzt innerhalb von der Kugel.
+[00:34:26] Die Oberfläche interessiert uns bei der Kugel aber nicht.
+[00:34:29] Deswegen nehme ich da jetzt dieses Oberflächen...
+[00:34:32] Äh...
+[00:34:33] Den Oberflächen-Shader weg.
+[00:34:35] Und dann wird es hier noch dunkler.
+[00:34:37] Weil die eben normalerweise so ein bisschen...
+[00:34:39] Ähm...
+[00:34:40] Ähm...
+[00:34:41] Grau ist.
+[00:34:42] Standardmäßig.
+[00:34:43] Und...
+[00:34:46] Wenn ich jetzt hier...
+[00:34:48] Ähm...
+[00:34:49] Ähm...
+[00:34:50] Mir...
+[00:34:51] So ein Volume...
+[00:34:52] Principled to Volume hinzufüge.
+[00:34:56] Den mit dem Volume verbinde.
+[00:35:00] Dann sieht es eigentlich erstmal wieder relativ normal aus.
+[00:35:05] Was sich aber geändert hat ist...
+[00:35:10] Wenn ich es mal von der Seite ein bisschen anschaue...
+[00:35:13] Hier...
+[00:35:14] Kommen jetzt solche Strahlen...
+[00:35:17] Von dieser Lichtquelle.
+[00:35:19] Wenn dieses Ding hier heller wäre...
+[00:35:26] 0,5...
+[00:35:31] Ja...
+[00:35:32] Zu wenig...
+[00:35:33] Würde man sehen, dass der dann irgendwann auch so einen leichten...
+[00:35:44] Clow bekommt.
+[00:35:46] Und...
+[00:35:47] Das liegt jetzt eben daran, dass diese...
+[00:35:50] Kugel...
+[00:35:51] Wie man jetzt auch hier sieht, weil es von oben Licht gibt.
+[00:35:55] Also wir haben hier von oben...
+[00:35:57] Glaube ich das Licht.
+[00:35:58] Genau.
+[00:35:59] Diese Kugel ist jetzt eben ein Volume.
+[00:36:03] Das heißt überall innerhalb von der...
+[00:36:05] Gilt jetzt...
+[00:36:06] Ähm...
+[00:36:07] Gilt jetzt...
+[00:36:08] Ähm...
+[00:36:09] Gilt jetzt...
+[00:36:10] Dieses Material.
+[00:36:12] Mit den Standardeinstellungen.
+[00:36:14] Und...
+[00:36:16] Vorhin habe ich das ja schon mal kurz gezeigt.
+[00:36:19] Und auch hier kann ich das machen.
+[00:36:21] Sieht man einfach...
+[00:36:23] Das ist dann wie so ein Nebel oder...
+[00:36:26] Rauch oder...
+[00:36:28] Irgendwas in die Richtung.
+[00:36:30] Und diese Lichter hier.
+[00:36:32] Das ist jetzt hier für dieses Subdivision Surface.
+[00:36:37] Leuchtet hier dann eben durch dieses Objekt durch.
+[00:36:43] Und dadurch entsteht natürlich hier auch so ein Schatten.
+[00:36:45] So wie man es kennt von...
+[00:36:47] Keine Ahnung...
+[00:36:48] Irgendwelchen...
+[00:36:49] Wenn man beim Nebel mit dem Auto unterwegs ist oder sowas.
+[00:36:58] Und das ist natürlich ganz cool.
+[00:37:01] Weil das hier...
+[00:37:02] Einen...
+[00:37:03] Effekt macht den man sonst halt nicht hat.
+[00:37:07] Und...
+[00:37:08] Ähm...
+[00:37:09] Das kann man natürlich noch ein bisschen...
+[00:37:11] Anpassen wie man will.
+[00:37:12] Also die Farbe und so weiter.
+[00:37:13] Density habe ich schon hoch gemacht.
+[00:37:15] Ähm...
+[00:37:17] Das hier war...
+[00:37:18] Eben die...
+[00:37:19] Wie sehr das auf die...
+[00:37:20] Beleuchtung reagiert.
+[00:37:21] Also wem die Strahlen zu arg sind.
+[00:37:22] Können das hier auch verändern.
+[00:37:23] Muss nicht deswegen die Density verändern.
+[00:37:24] Ähm...
+[00:37:25] Ähm...
+[00:37:28] Eben ist jetzt hier...
+[00:37:29] Auch...
+[00:37:30] Möglich.
+[00:37:31] Seht dann so aus.
+[00:37:32] Und...
+[00:37:33] Die...
+[00:37:34] Also man könnte das jetzt zum Beispiel für...
+[00:37:35] Nebel tagsüber verwenden.
+[00:37:36] Oder so.
+[00:37:37] Weil da...
+[00:37:40] Scheint ja dann von oben die Sonne...
+[00:37:41] drauf.
+[00:37:42] Und...
+[00:37:43] Und...
+[00:37:44] Die...
+[00:37:45] Also man könnte das jetzt zum Beispiel für...
+[00:37:50] Nebel tagsüber verwenden.
+[00:37:51] Oder so.
+[00:37:52] Weil da...
+[00:37:53] Scheint ja dann...
+[00:37:54] Von oben die Sonne drauf.
+[00:37:55] Und...
+[00:37:56] Durch diese vielen kleinen...
+[00:37:57] Wasserteilchen...
+[00:37:58] Wird das Licht in alle möglichen Richtungen.
+[00:38:00] Und dadurch wird es so diffus.
+[00:38:02] Und...
+[00:38:03] Man bekommt halt so einen Effekt wie jetzt hier.
+[00:38:05] Und...
+[00:38:06] Das kann man hier mit dieser Emission dann...
+[00:38:07] Eben...
+[00:38:08] Nachstellen.
+[00:38:09] Und die Black Body Intensity...
+[00:38:10] Weiß ich trotzdem nicht, was die macht.
+[00:38:11] Weil die macht hier auch nichts.
+[00:38:12] Und Temperature...
+[00:38:13] Wahrscheinlich genau das gleich.
+[00:38:14] Genau.
+[00:38:15] Ähm...
+[00:38:16] Was jetzt hier noch ganz interessant sein kann...
+[00:38:17] Ähm...
+[00:38:18] Das versuche ich jetzt mal ein bisschen weniger...
+[00:38:19] Intensiv...
+[00:38:20] Intensiv zu machen...
+[00:38:21] Aber auch hier kann ich...
+[00:38:22] Eben...
+[00:38:23] Mit Neues arbeiten...
+[00:38:24] Und das als Density...
+[00:38:25] Nehmen...
+[00:38:26] Und dann sehen...
+[00:38:27] Dass...
+[00:38:31] Das zwar noch vorhanden ist...
+[00:38:32] Aber nicht mehr so arg...
+[00:38:33] Deswegen mache ich da jetzt hier das Ganze mal ein bisschen kleiner...
+[00:38:35] Ähm...
+[00:38:36] Ähm...
+[00:38:37] Vielleicht...
+[00:38:38] Sieht man trotzdem...
+[00:38:39] Trotzdem erstmal nicht so viel...
+[00:38:40] Was man sieht...
+[00:38:41] Und hier hat mich...
+[00:38:42] Es kann sich dann hier mal ein bisschen...
+[00:38:43] Tief zu machen...
+[00:38:44] Aber auch hier kann ich...
+[00:38:45] Eben...
+[00:38:46] Ähm...
+[00:38:47] Ähm...
+[00:38:50] Und das als Density...
+[00:38:51] Indem...
+[00:38:52] Und dann sehen...
+[00:38:53] Dass...
+[00:38:54] Das...
+[00:38:55] Das zwar noch vorhanden ist...
+[00:38:58] Aber nicht mehr so arg...
+[00:38:59] Deswegen mache ich hier jetzt...
+[00:39:02] Hier das Ganze mal ein bisschen kleiner...
+[00:39:03] Ähm...
+[00:39:04] Vielleicht sieht man trotzdem erstmal nicht so viel, was man sehen sollte.
+[00:39:25] Man sieht es gegen das schwarze ein bisschen, hoffe ich mal bei dem Screensharing.
+[00:39:30] Das ist jetzt keine einheitliche Farbe mehr, wo jetzt hier eben dieses Volume gilt,
+[00:39:39] sondern durch dieses Noise bekommt es jetzt halt so wolkenmäßig so ein bisschen.
+[00:39:47] Es gibt glaube ich auch ein Cloud oder gab es das nicht mal?
+[00:39:54] Nee, nicht mehr. Es gab mal ein Cloud Noise, was zwar jetzt nicht unbedingt hundertprozentig wie Wolken aussah,
+[00:40:05] aber so ein bisschen halt. Vielleicht sieht man das ein bisschen besser, wenn ich das Licht von oben mal deaktiviere.
+[00:40:12] Ist ja auch nicht so richtig. Hat auch damit zu tun, dass die Density jetzt hier halt insgesamt durch diese Noise Texture
+[00:40:34] ein bisschen geringer ist. Aber auch hier können wir das natürlich ein bisschen ändern mit etwas mehr Kontrast
+[00:40:45] und Helligkeit. Und wenn ich dann den Kontrast ein bisschen zu hoch mache, weiß ich jetzt nicht, aber sollte man eigentlich sehen, dass da eben
+[00:41:04] das jetzt kein eintöniges Grau mehr ist, sondern halt hier so einen dunkleren Bereich ist, der aber auch von dem Schatten kommt.
+[00:41:14] Aber hier zum Beispiel. Und damit, ja, damit kann man einfach ganz, ganz nette Sachen machen.
+[00:41:24] Vor allem, wenn es darum geht, ja, den Rendering so ein bisschen Charakter zu geben, dass es nicht alles irgendwie so clean aussieht.
+[00:41:38] Genau. Ähm, ja, also für die Abgabe brauchen wir das nicht. Aber ich wollte es auf jeden Fall mal gezeigt haben.
+[00:41:53] Und dass es jetzt hier nicht so arg ist, mache ich das wieder ein bisschen runter. Ähm, genau. Also das wäre dann das.
+[00:42:12] Und damit, also ich habe irgendwas vergessen, glaube aber nicht. Damit hätten wir jetzt im Grunde erstmal, äh, die wichtigsten Sachen von den Materialien.
+[00:42:30] Gut, es gibt noch viele, viele Sachen mehr. Aber das ist jetzt mal hier irrelevant für uns. Ähm, deswegen lassen wir jetzt diese Materialien in der Form erstmal.
+[00:42:53] Wir haben aber bei dem Thema, ähm, noch einen Bereich, den wir letztes Mal schon so ein bisschen angeschnitten haben.
+[00:43:00] Heute auch wieder so ein bisschen, ähm, mit diesen Noise-Texturen. Und das ist das Thema, ähm, zum Beispiel Bildtexturen. Und Logos, solche Sachen, Schriftzüge.
+[00:43:18] Wenn man das irgendwo drauf machen will. Wie funktioniert so was. Dafür mache ich mir einfach ganz kurz, ähm, einen Würfel.
+[00:43:36] Den nehme ich mit 10. Ne, zu 4. Ähm, 4. Genau. So. Den mache ich jetzt hier halt irgendwo hin.
+[00:44:08] Hier hinten. Ein bisschen nach unten. Ein bisschen drehen. Und dann bekommt er noch einen Bevel-Modifier.
+[00:44:29] Hier ist jetzt der Vorteil. Ich habe ja diesen Würfel über dieses kleine Menü da, ähm, verkleinert, sozusagen.
+[00:44:42] Und deswegen bekommt er dann auch gleich die richtige Skalierung. Und, ähm, hier wollen wir vielleicht 0,5 cm.
+[00:44:54] Die Segmente, keine Ahnung, 5, dass es abgerundet wird. Und Autosmooth.
+[00:45:12] Zusätzlich dazu bekommt dieses Ding eben ein eigenes Material. Und dieses eigene Material ist eigentlich jetzt erstmal relativ zweitrangig, sage ich mal.
+[00:45:29] Ähm, ich mache irgendeinen Kunststoff. Also kein Metallic Roughness, nicht so hoch, äh, und der Rest ist eigentlich egal.
+[00:45:41] Hier ist so ein leichter Spiegel. Weil ich will jetzt hier, ähm, eben irgendwas, irgendeine Bilddatei drauf machen, sozusagen.
+[00:45:57] Ähm, beim letzten Mal hatten wir schon die, äh, UV-Map von, ähm, von irgendwas. Ich weiß gerade nicht mehr von was.
+[00:46:15] Und das machen wir jetzt hier mit diesem Würfel eben auch.
+[00:46:22] Mein Problem ist nur, dass das Ding wieder hier oben ist. Ich mache es jetzt mal hier runter.
+[00:46:29] Das dauert wahrscheinlich auch Nerven. So kann ich hier in diesen UV-Editing-Modus gehen.
+[00:46:35] Hier ist mein Würfel. Und man sieht die UV-Map hier links. Die ist sehr einfach und ist auch schon fertig, weil es ist ein Grundobjekt.
+[00:46:45] Und vom Grundobjekt kriegen wir im Blender die, äh, UV-Map umsonst mit. Und, ähm, hier ist es halt eben so, wie wenn man so einen Würfel aufklappt.
+[00:46:57] Weil genau das macht ja die UV-Map, die Oberfläche von so einem 3D-Objekt wird aufgeklappt, sodass, ähm, jede Stelle in diesem, ne, auf dieser Oberfläche, ähm, eine U- und V-Koordinate bekommt.
+[00:47:17] Das wir sagen können, von unserer Textur, die wir da drauf machen wollen, ist eben der, ähm, keine Ahnung, der Pixel bei U0 und bei V3.
+[00:47:35] So weiß Blender dann eben, was wo, ähm, sich befindet.
+[00:47:41] Und dafür machen wir uns jetzt hier einfach mal diese UV-Map, beziehungsweise Blender hat die für uns schon gemacht.
+[00:47:51] Aber wir machen jetzt mit der irgendwie was Cooles, vielleicht. Ähm, im Grunde geht es, wie gesagt, nur darum, eben zu wissen, wo ich auf diese Textur irgendwas machen kann.
+[00:48:04] Dass es dann halt auch da erscheint, wo ich es gerne hätte.
+[00:48:07] Und wenn ich mir das jetzt hier mal so anschaue, das hier ist diese, diese Seite da.
+[00:48:13] Ich schaue immer irgendwie von der Seite. Deswegen nehme ich jetzt mal dieses Face hier drüben.
+[00:48:21] Das ist das hier in der Mitte. Und bevor ich hier jetzt irgendwie irgendwas machen kann, muss ich mir erstmal eine Textur erstellen.
+[00:48:33] In dem Fall ist es eine Bilddatei. Das kann ich hier oben machen bei Image, glaube ich.
+[00:48:42] New, genau. Kann ich, äh, dem Namen geben. Ähm, Image.
+[00:48:48] Textur, Alpha, ja.
+[00:48:59] Width, Height, 1024, ja. Passt.
+[00:49:03] So. Jetzt habe ich hier ein Bild.
+[00:49:06] Ähm, hier mache ich das Rendern an. Sieht man, hat sich jetzt hier nichts getan.
+[00:49:15] Aber, was ich jetzt tun kann, ist eben in dem Bereich Texture Paint.
+[00:49:25] Jetzt natürlich auch mein guter Würfel nicht mehr gerendert wird. Ähm, habe ich jetzt hier wieder diese Remap.
+[00:49:41] Die hat jetzt hier noch den Zusatz von diesem Bevel Modifier. Und wenn ich jetzt hier diese Pinselgröße ein bisschen verändere, funktioniert das hier jetzt an der Stelle nicht mehr.
+[00:50:01] Und das liegt daran, dass ich meine Textur hier noch gar nicht gespeichert habe. Ich habe jetzt einfach nur dieses Bild erstellt, aber noch nicht gespeichert.
+[00:50:13] Das kann ich auch hier bei Image machen. Kann ich, ähm, save as. Und ich bin in meinem AKGE Ordner.
+[00:50:23] So, jetzt sieht man es auch. Ähm, einfach hier als, äh, Image.
+[00:50:30] Was man da halt so verwendet oder will. PNG ist für mich okay. Image Textur, PNG ist für mich okay.
+[00:50:37] Save as Image.
+[00:50:40] Jetzt habe ich eine richtige Bilddatei. Die könnte ich jetzt zum Beispiel auch in einem externen Programm öffnen und bearbeiten.
+[00:50:47] Also, keine Ahnung, in Gimp oder Photoshop oder sowas kann man damit dann weiterarbeiten.
+[00:50:53] Oder eben hier intern in Blender selber mit dem Texture Paint Tool, bei dem ich irgendwas vergessen habe, weshalb es nicht geht.
+[00:51:06] So, jetzt habe ich hier oben auf diesem kleinen Dropdown die Image Texture geladen.
+[00:51:16] Und mit viel Glück passiert jetzt was, wenn ich weiß auswähle.
+[00:51:25] Genau. Ich kann da jetzt draufmalen. Sieht wunderschön aus.
+[00:51:36] Hier hat sich jetzt leider noch nichts getan.
+[00:51:39] Und das liegt daran, dass ich jetzt hier bei diesem Objekt, bei dem Material, diese Textur einfach noch nicht verwende.
+[00:51:46] Das heißt, wenn ich nochmal zum Shading gehe und mir denke, ich würde jetzt gerne mal eine coole Textur verwenden.
+[00:51:58] Dann muss ich das machen, indem ich hier einmal die Texture Coordinate Note mir besorge.
+[00:52:10] Dann ein Image Texture Note glaube ich und ein Mapping.
+[00:52:20] So. Oder vielleicht brauche ich den Mapping nicht. Das muss ich gleich mal ausprobieren.
+[00:52:33] Um es jetzt einfach zu machen, mache ich jetzt hier einfach mal die Farbe auf die Base Color.
+[00:52:38] Ich habe da jetzt noch keine Image Texture definiert, deswegen wird das Pink.
+[00:52:43] Das ist Blenders Weg uns zu sagen, dass wir was vergessen haben.
+[00:52:48] Aber auch hier gibt es wieder dieses kleine Dropdown und da kann ich die Image Texture einfach auswählen.
+[00:52:54] Und dann ist es schwarz und ich habe hier mein schön gezeichnetes Zeichending dort.
+[00:53:03] Der Standard, wie das gemappt wird, wenn ich nichts anderes definiere, ist eben UV.
+[00:53:10] Deswegen ist das jetzt hier schon an der richtigen Stelle.
+[00:53:14] Um da aber sicher gehen zu können, kann ich über die Texture Coordinate eben hier auch den UV-Ausgang verwenden.
+[00:53:26] Hier in den Vektoreingang rein oder alternativ, wenn ich da noch irgendwie die Position verändern will,
+[00:53:34] warum auch immer, weil eigentlich die UV das für mich machen sollte, kann ich das hier eben dann auch noch in so eine Mapping Note reinmachen.
+[00:53:44] Das lasse ich jetzt aber hier weg.
+[00:53:46] So, also hier jetzt Save Image.
+[00:53:54] Das war jetzt hier das, was ich da drauf gemalt habe.
+[00:53:58] So habe ich jetzt diese Image Texture.
+[00:54:00] Diese Image Texture ist eben das, was ich hier in diesem Texture Paint gemacht habe.
+[00:54:06] Und wenn ich jetzt nochmal zu dem Texture Paint zurückgehe, kann ich auch hier direkt in 3D auf dieses Ding draufmalen.
+[00:54:21] Weil jetzt habe ich eben diese Textur verbunden mit dem Material.
+[00:54:27] Und das Material ist verbunden mit dem Würfel und deswegen wird es hier angezeigt.
+[00:54:33] Und dadurch, dass ich diese Datei erstellt habe und es miteinander verknüpft ist und die UV-Map vorhanden ist, wird es dann eben alles richtig gemappt.
+[00:54:47] Und wenn ich jetzt hier an der Kante hier oben irgendwas hin machen will, kann ich das natürlich machen, indem ich das hier in 3D mache.
+[00:54:59] Aber ich könnte es auch genauso gut hier einfach machen, weil ich ganz genau weiß dadurch, wie dieses Ding hier aufgefaltet ist, wo sich diese Ecke eben befindet.
+[00:55:17] Ich mache jetzt mal dieses da weg. Warum auch immer.
+[00:55:29] Und will jetzt mal noch so ein bisschen den sinnvolleren Anwendungsfall dafür zeigen.
+[00:55:41] Und zwar mache ich dann jetzt hier mal dieses Strength ein bisschen runter.
+[00:55:46] Ich mache wieder weiß als meine Farbe vom Pinsel.
+[00:55:52] Und mache jetzt mal hier.
+[00:55:54] Das ist jetzt hier an dieser Ecke, wo ich gerade sowieso bin.
+[00:56:00] Wie kann ich hier nochmal die Hardness einstellen?
+[00:56:07] Also hier gibt es auch so verschiedene vorgefertigte.
+[00:56:14] Ich nehme Airbrush immer noch ein bisschen arg, da kann man dann die Stärke verändern.
+[00:56:26] Das ist hier einfach so.
+[00:56:28] Ganz bisschen nur.
+[00:56:30] Ich mache immer noch zu stark.
+[00:56:34] Hier sieht man auch, dass ich da über die Ecke raus kann.
+[00:56:36] Also hier in den Bereich hier rein kommen.
+[00:56:38] Kante jetzt in dem Fall nicht Ecke.
+[00:56:42] Und wie und was erstmal komplett egal.
+[00:56:48] Das ist jetzt halt irgendwas.
+[00:56:50] Weil darüber kann ich natürlich sehr gut irgendwelche Effekte machen, ohne dass ich da jetzt großartig mit Materialien viel machen muss.
+[00:57:04] Weil wenn ich diese Image Texture jetzt nicht verwende als Farbe, sondern als Roughness Kanal Input.
+[00:57:14] Und dann vielleicht das Ganze doch mal noch schnell in Metall umwandeln.
+[00:57:18] Ist jetzt zwar ein bisschen unrealistisch, weil das jetzt halt hier dadurch, dass die Textur überall komplett schwarz ist, ein perfekter Spiegel ist.
+[00:57:33] Was es ja so in der Farbe nicht gibt.
+[00:57:35] Aber das ignorieren wir jetzt einfach mal.
+[00:57:37] Kann ich mir dann hier eben, wenn ich jetzt von so einem Metall ausgehe, irgendwelche stumpfen Ecken oder so was.
+[00:57:49] Oder so angeschliffene Bereiche hinmachen.
+[00:57:57] Und halt genau dahin, wo es Sinn ergibt und wo ich es gerne hätte.
+[00:58:01] Das heißt, wenn man jetzt irgendein Objekt modelt und man will sicher gehen, dass dieses Objekt eben so ein bisschen realistischer wirkt und vielleicht auch ein bisschen gebraucht wirkt, kann man das dann eben hier mitmachen.
+[00:58:24] Und hat dann eben den Vorteil, dass man das an die Stellen hin machen kann, wo es Sinn ergibt.
+[00:58:29] Also da wurde es in der normalen Welt eben auch auftritt.
+[00:58:34] Und ja, das ist einfach ganz cool, das so zu machen, zu machen und dann eben auch sich da ja auch so eine Library zum Beispiel aufbauen kann mit verschiedenen solchen Texturen.
+[00:58:50] Könnte zum Beispiel auch, wenn ich die Roughness in Ruhe lasse und das Ganze nicht metallisch nehmen, gibt es auch, ich hoffe mal, dass man das jetzt einigermaßen erkennen kann.
+[00:59:04] Also habe ich jetzt hier so ein Class oder, ja, keine Ahnung, Wasser, ich glaube 1,5, egal.
+[00:59:18] Wenn ich jetzt hier diese Image Texte in den Bereich IOR rein mache, ist jetzt hier ein bisschen arg, weil der Kontrast einfach zu groß ist.
+[00:59:32] Aber so kann ich eben ein Variable, also ein Variable sich anders brechendes Glas machen.
+[00:59:49] Einfach nur dadurch, dass ich hier eben diese Textur mache.
+[00:59:53] Und ich kann es natürlich eben auch auf zwei Dinge gleichzeitig anwenden.
+[00:59:57] Das heißt, hier an der Stelle, wo die Oberfläche irgendwas hat von dem Glas, hat eben auch das Innere von dem Glas irgendwie was so ein bisschen.
+[01:00:10] Und deswegen verhält sich das Licht da dann eben anders.
+[01:00:14] Aber auch hier, dadurch, dass es eben ganz schwarz ist, ist es jetzt hier unrealistisch.
+[01:00:21] Aber das sind so Anwendungsfälle für so Texture Maps, die man, die man haben könnte.
+[01:00:27] Das könnte man natürlich alles auch mit irgendeinem Neues machen, aber funktioniert nicht immer so gut.
+[01:00:33] Deswegen hat man die Möglichkeit, das eben von Hand zu machen.
+[01:00:39] Und der Vorteil ist einfach, auch hier, man kann sich verschiedene Dinge machen und die verwenden.
+[01:00:49] Man kann die Auflösung variieren, wenn man das einmal für Rendering braucht oder einmal für irgendwas anderes.
+[01:00:59] Und dann ist man einfach sehr flexibel und kann da viele Dinge mitmachen,
+[01:01:11] die auch hier wieder den Realismus von dem Objekt verbessern oder erhöhen, je nachdem, wie man es sagen will.
+[01:01:23] Genau. So, das wäre eben noch diese UV-Map-Geschichte.
+[01:01:33] Ich will jetzt hier auch gar nicht groß noch komplexere Maps erstellen, weil auch die für die Abgabe eigentlich irrelevant sind.
+[01:01:46] Deswegen denke ich, ist es ganz...
+[01:01:50] Ja, reicht es eigentlich aus, wenn man das eben mal grob mitbekommen hat, dass es das gibt und wie das ungefähr funktioniert.
+[01:02:00] Weil so komplexe Objekte unwrappen, also auffalten, ist sowieso nochmal so ein Thema für sich.
+[01:02:11] Das ist auch etwas, was nicht unbedingt oft Spaß macht.
+[01:02:25] Gerade wenn es jetzt um irgendwelche organischen Formen oder sowas geht,
+[01:02:29] muss man dann das irgendwie so hinbekommen, dass eben diese organischen Formen beibehalten werden und die Textur diesen folgt,
+[01:02:40] weil sonst halt irgendwie unrealistisch wirkt oder komisch wirkt.
+[01:02:43] Und das hier sind jetzt halt sehr einfache Objekte hier.
+[01:02:50] Das heißt, das wären alles Sachen, die okay wären zu machen.
+[01:02:53] Aber wenn man jetzt halt mal an so ein richtiges 3D-Objekt mit, keine Ahnung, hunderttausenden Faces denkt,
+[01:03:01] da wird es dann irgendwann mal schon ein bisschen anstrengend.
+[01:03:05] Und wie gesagt, für uns ist eigentlich wichtiger, dass wir uns das hier mal angeschaut haben,
+[01:03:14] dass man es mal gehört hat, dass man ungefähr weiß, wie es funktioniert und dann eventuell das einsetzen kann.
+[01:03:21] Weil das ist jetzt schon was, was man auch für die Abgabe am Ende machen kann,
+[01:03:26] dass man eben bestimmte Bereiche von dem Modell dann mit so einer UV-Map versieht,
+[01:03:35] um da dann diese Abnutzung zeigen zu können.
+[01:03:44] Und genau so, also auch vorher bei diesem Objekt hier mit dieser Metalloberfläche,
+[01:03:59] das ist im Grunde ja auch eigentlich nur dafür da, dass das halt irgendwie realistischer aussieht und nicht so perfekt,
+[01:04:10] weil perfekt ist irgendwie...
+[01:04:14] Ja, das gibt es halt nicht.
+[01:04:16] Gerade bei solchen Dingen.
+[01:04:18] Das muss man einmal in die Hand nehmen, dann sieht es komisch aus.
+[01:04:21] Ähm, genau.
+[01:04:23] Also,
+[01:04:24] UV-Maps, Texturen,
+[01:04:27] wir haben Materialien, ähm,
+[01:04:30] uns angeschaut.
+[01:04:33] Ich mach mal nochmal kurz,
+[01:04:35] ordne das mal ganz kurz ein bisschen sinnvoller an.
+[01:04:54] Ähm,
+[01:04:55] genau.
+[01:04:56] Materialien.
+[01:04:57] Und das ist jetzt so eben der zweite Schritt nach dem, äh,
+[01:05:04] äh,
+[01:05:06] Modeln.
+[01:05:07] Das heißt,
+[01:05:08] ich hab das schon mal,
+[01:05:15] also ich hab mal so ein Arrange Node Addon gehabt, das war richtig schlecht.
+[01:05:20] Und ich hatte auch mal eins, was eigentlich hier die komplette Node Struktur als Screenshot macht,
+[01:05:25] das war noch schlechter.
+[01:05:27] Aber,
+[01:05:28] ich guck gerne nochmal.
+[01:05:32] Node Arrange gibt's.
+[01:05:42] Ich probier's aus.
+[01:05:45] Was denn hier?
+[01:05:54] Range,
+[01:06:12] hätte ich jetzt nicht so gemacht, aber,
+[01:06:14] fast.
+[01:06:17] Ähm,
+[01:06:19] ne, also,
+[01:06:26] danke für den Hinweis, wie gesagt, ich hatte mal eins, das war echt,
+[01:06:30] das war gar nicht so richtig gut.
+[01:06:33] Ähm,
+[01:06:34] und das hier, das macht hier ja sogar solche,
+[01:06:36] Abzweigungen.
+[01:06:38] Ähm,
+[01:06:39] ich mach aber die Kurven mal noch auf, dass man das ja auch sehen kann.
+[01:06:44] Und dann mach ich's nochmal.
+[01:06:46] gut aus.
+[01:06:59] Ähm,
+[01:07:00] vielleicht gibt's da jetzt
+[01:07:02] Node.
+[01:07:04] Ich mach jetzt einfach so ein paar,
+[01:07:26] ein paar Screenshots und pack die hier mit rein,
+[01:07:30] von oben nach unten.
+[01:07:32] Ähm,
+[01:07:33] und hoffe, dass man alles lesen kann.
+[01:07:36] Genau.
+[01:07:49] Ähm,
+[01:07:50] ich weiß jetzt nicht, ob ich noch irgendwas sagen wollte.
+[01:07:52] und wenn ja, ob das irgendwas Wichtiges gewesen sein hätte können.
+[01:07:58] Aber,
+[01:07:59] ähm,
+[01:08:00] genau.
+[01:08:01] Ähm,
+[01:08:02] genau.
+[01:08:17] Einmal dieses,
+[01:08:19] ne, das ist laut,
+[01:08:21] hier ungefähr.
+[01:08:36] Genau.
+[01:08:37] Ne,
+[01:08:38] ansonsten werden wir uns dann, ähm,
+[01:08:41] nächstes Mal,
+[01:08:42] nächstes Mal ist, glaube ich, und übernächstes Mal ist, glaube ich, Projektwoche, ähm,
+[01:08:48] wenn wir uns nächstes Mal mit Licht beschäftigen, weil das eben auch noch ein wichtiges Thema ist, dass das nach was aussieht.
+[01:09:02] Wahrscheinlich dann auch noch, ähm, Rendering und vielleicht sogar noch die, die Kameras.
+[01:09:14] Aber das sehen wir dann.
+[01:09:16] Aber wir sind jetzt auf jeden Fall schon, schon gut, gut vorangekommen mit allem.
+[01:09:21] Und, ja, wie gesagt, beim, beim nächsten oder dann eben übernächstes Mal wird es dann drauf rauslaufen, dass wir damit auch fertig sind und alles besprochen haben, was wir brauchen für die Abgabe.
+[01:09:35] Ja, hier kann ich kurz was fragen.
+[01:09:38] Natürlich.
+[01:09:39] Äh, ich weiß, das ist ja schon ganz am Anfang angesprochen, aber es wäre vielleicht nicht schlecht, also ich weiß auch noch von einem anderen, der es braucht.
+[01:09:48] Vielleicht eine kurze Anweisung, also natürlich nicht, was da alles gemacht wird, das macht ja keinen Sinn, ich will kein Tutorial.
+[01:09:54] Aber eine Anweisung auf Ilias, was alles rein muss, damit man es nachbauen kann ohne Probleme.
+[01:10:00] Also nicht wie es gemacht wird, sondern was gesehen werden muss.
+[01:10:03] Das wäre vielleicht nicht schlecht, wenn es mit IT geht.
+[01:10:10] Das sind halt diese Materialien, das sind halt die Objekte.
+[01:10:15] Okay.
+[01:10:17] Ja, ich kann natürlich schon dazuschreiben, Würfe mit Image Texture und...
+[01:10:25] Genau sowas wäre nicht schlecht, dann kann man das auch mit einem anderen Tutorial gegebenenfalls einfach mal reingucken und da nachbauen.
+[01:10:32] Ja, aber dann ist ja trotzdem nicht klar, was das genau ist oder wie genau das dann sein soll oder wie genau das gemacht wurde hier.
+[01:10:41] Also wenn ich jetzt zum Beispiel dieses Material auf diese Kugel hier nehme, das ist...
+[01:10:48] Ja.
+[01:10:49] Wie soll ich das beschreiben? Das kann ich nicht beschreiben.
+[01:10:51] Ja, macht Sinn.
+[01:10:54] Sehr gut, da muss die kommen.
+[01:10:55] Ja.
+[01:10:56] Alles klar.
+[01:10:57] Gut.
+[01:10:58] Ähm.
+[01:10:59] Sonst noch Fragen?
+[01:11:05] Alles klar.
+[01:11:13] Dann schönen Abend noch und bis nächste Woche.
+[01:11:16] Bis nächste Woche.
+[01:11:17] Bis nächste Woche.

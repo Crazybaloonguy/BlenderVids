@@ -1,0 +1,92 @@
+[
+  {
+    "time": "00:06:15",
+    "filename": "01_einstieg_stand_teil3a.jpg",
+    "caption": "Ausgangsstand der Geometry Nodes aus Teil 3a"
+  },
+  {
+    "time": "00:10:15",
+    "filename": "02_aussenkappen_symmetrisch.jpg",
+    "caption": "Zweite Außenkappe dupliziert und per Multiply -1 symmetrisch verschoben"
+  },
+  {
+    "time": "00:11:45",
+    "filename": "03_node_group_erstellen.jpg",
+    "caption": "Node Group erstellt (Ctrl + G) mit Group Input, Output und Hierarchie-Pfad"
+  },
+  {
+    "time": "00:13:35",
+    "filename": "04_outer_part_eingeklappt.jpg",
+    "caption": "Umbenannte Node Group Outer Part eingeklappt mit Snapping-Magnet"
+  },
+  {
+    "time": "00:17:38",
+    "filename": "05_divide_ausgelagert_dissolve.jpg",
+    "caption": "Divide-Nodes in Hauptbaum ausgelagert und per Ctrl + X (Dissolve) in Gruppe entfernt"
+  },
+  {
+    "time": "00:23:42",
+    "filename": "06_inner_cube_und_zylinder.jpg",
+    "caption": "Cube-Mittelstück und überstehender Schnittzylinder (Depth x 2 gegen Coplanar-Fehler)"
+  },
+  {
+    "time": "00:28:32",
+    "filename": "07_inner_part_boolean_manifold.jpg",
+    "caption": "Mittelstück mit Mesh Boolean (Difference, Manifold) ausgeschnitten"
+  },
+  {
+    "time": "00:30:06",
+    "filename": "08_outer_und_inner_groups.jpg",
+    "caption": "Aufgeräumter Node-Tree mit den beiden Gruppen Outer Part und Inner Part"
+  },
+  {
+    "time": "00:31:56",
+    "filename": "09_array_node_parameter.jpg",
+    "caption": "Array-Node mit Count-Eingang und Offset-Optionen"
+  },
+  {
+    "time": "00:41:15",
+    "filename": "10_array_zentriert_mathe.jpg",
+    "caption": "Zentriertes Array über Subtract/Multiply und vollständige Parameter-Steuerung"
+  },
+  {
+    "time": "00:45:52",
+    "filename": "11_union_und_merge_by_distance.jpg",
+    "caption": "Mesh Boolean (Union, Manifold) und Merge by Distance (0.01 cm) verbinden alle Teile"
+  },
+  {
+    "time": "00:49:40",
+    "filename": "12_merge_vertex_count_pruefen.jpg",
+    "caption": "Socket-Inspektion zeigt Reduktion von 408 auf 400 Vertices nach Merge by Distance"
+  },
+  {
+    "time": "00:53:20",
+    "filename": "13_smooth_by_angle_ignore_sharpness.jpg",
+    "caption": "Smooth by Angle mit aktiviertem Ignore Sharpness für glatte Lochrundungen"
+  },
+  {
+    "time": "00:58:48",
+    "filename": "14_mesh_bevel_wireframe_problem.jpg",
+    "caption": "Wireframe zeigt unerwünschtes Beveln an vertikalen Rundungs-Kanten"
+  },
+  {
+    "time": "01:05:18",
+    "filename": "15_edge_angle_compare_selection.jpg",
+    "caption": "Edge Angle + To Radians + Compare (> 30°) als Selection für Mesh Bevel"
+  },
+  {
+    "time": "01:10:15",
+    "filename": "16_bevel_verfeinert_015mm.jpg",
+    "caption": "Feinerer Bevel (0.15 mm) und erhöhte Loch-Resolution in der Nahaufnahme"
+  },
+  {
+    "time": "01:18:22",
+    "filename": "17_set_material_group_input.jpg",
+    "caption": "Set Material mit Group Input verknüpft für Materialwahl im Modifier-Panel"
+  },
+  {
+    "time": "01:25:15",
+    "filename": "18_ergebnis_duplikate_balken.jpg",
+    "caption": "Fertiger parametrischer Aufbau mit unterschiedlich langen Balken-Duplikaten"
+  }
+]

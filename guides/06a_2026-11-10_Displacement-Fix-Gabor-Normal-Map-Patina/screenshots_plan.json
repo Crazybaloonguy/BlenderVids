@@ -1,0 +1,97 @@
+[
+  {
+    "time": "00:19:15",
+    "filename": "01_ausgangsstand_shader_und_objekt.jpg",
+    "caption": "Ausgangsstand aus dem vorherigen Teil im Shader Editor und 3D-Viewport"
+  },
+  {
+    "time": "00:21:05",
+    "filename": "02_displacement_node_korrektur.jpg",
+    "caption": "Korrekter Displacement-Node statt Vector Displacement mit Scale-Einstellung"
+  },
+  {
+    "time": "00:23:25",
+    "filename": "03_shader_aufbau_ueberblick.jpg",
+    "caption": "Aufgeräumter Shader-Aufbau: Glas-Zweig mit Fresnel, Gabor-Maske und Metall-Zweig"
+  },
+  {
+    "time": "00:27:05",
+    "filename": "04_kantenartefakte_und_subd_8.jpg",
+    "caption": "Nahaufnahme der ausgefransten Kanten trotz Subdivision Surface Level 8"
+  },
+  {
+    "time": "00:29:15",
+    "filename": "05_rgb_curves_weichere_kanten.jpg",
+    "caption": "Abgerundete RGB Curves reduzieren den harten Kantenkontrast"
+  },
+  {
+    "time": "00:32:15",
+    "filename": "06_diffuse_bsdf_debug_vorschau.jpg",
+    "caption": "Diffuse BSDF als temporärer Vorschau-Shader für einzelne Textur-Ausgänge"
+  },
+  {
+    "time": "00:37:30",
+    "filename": "07_gabor_value_mix_color_maske.jpg",
+    "caption": "Gabor-Value-Ausgang über Mix Color nur auf die Metallflächen beschränkt"
+  },
+  {
+    "time": "00:40:45",
+    "filename": "08_metall_abrundung_displacement.jpg",
+    "caption": "Abgerundetes Metall-Displacement und invertierter Glas/Metall-Vergleich"
+  },
+  {
+    "time": "00:44:50",
+    "filename": "09_zweite_rgb_curves_invertierung.jpg",
+    "caption": "Zweite RGB Curves (Kanal C) zur feinen Abstufung und direkten Invertierung"
+  },
+  {
+    "time": "00:50:15",
+    "filename": "10_displacement_scale_und_midlevel.jpg",
+    "caption": "Parameter des Displacement-Nodes: Space, Height, Midlevel und Scale"
+  },
+  {
+    "time": "00:55:50",
+    "filename": "11_gabor_value_loecher_ergebnis.jpg",
+    "caption": "Organische Loch- und Streifenstruktur über Gabor Value und angepasste RGB Curves"
+  },
+  {
+    "time": "00:58:45",
+    "filename": "12_weiche_uebergaenge_skalierung_35.jpg",
+    "caption": "Weichere Formen mit angepasster Gabor-Skalierung und Frequenz"
+  },
+  {
+    "time": "01:05:35",
+    "filename": "13_wave_texture_normal_map_test.jpg",
+    "caption": "Erster Normal-Map-Test mit Textur, Normal Map Node (Object Space) und Metall-Shader"
+  },
+  {
+    "time": "01:11:45",
+    "filename": "14_noise_texture_multifractal.jpg",
+    "caption": "Noise Texture im Modus Multifractal (Detail 10, Roughness 1) für feine Mikrostruktur"
+  },
+  {
+    "time": "01:13:30",
+    "filename": "15_normal_map_im_metall_shader.jpg",
+    "caption": "Noise Texture über Normal Map im Normal-Eingang des Metall-Shaders"
+  },
+  {
+    "time": "01:17:05",
+    "filename": "16_roughness_patina_gruenspan_effekt.jpg",
+    "caption": "Steuerung der Glossy-Roughness über Math-Nodes für angelaufene Patina-Stellen"
+  },
+  {
+    "time": "01:22:50",
+    "filename": "17_mix_color_maskierung_nur_metall.jpg",
+    "caption": "Maskierung der Noise Texture über Mix Color auf die Metall-Flächen"
+  },
+  {
+    "time": "01:24:40",
+    "filename": "18_mix_color_multiply_displacement.jpg",
+    "caption": "Kombiniertes Displacement über Mix Color (Multiply) mit dellenartiger Mikrostruktur"
+  },
+  {
+    "time": "01:26:55",
+    "filename": "19_brightness_contrast_feintuning_stand.jpg",
+    "caption": "Abschließendes Feintuning über Brightness/Contrast vor der Kurspause"
+  }
+]

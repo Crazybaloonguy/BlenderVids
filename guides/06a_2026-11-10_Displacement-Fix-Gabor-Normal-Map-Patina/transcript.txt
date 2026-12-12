@@ -1,0 +1,628 @@
+[00:17:12] So, ich hoffe, dass das Mikro geht. Es sieht so aus.
+[00:17:20] Genau, dann hallo zu einmal mehr AKG.
+[00:17:29] Leider hat mein Rechner heute wieder mal nicht so ganz gemacht, was ich wollte.
+[00:17:33] Und hat dieses komische Programm für diese Keys überhaupt nicht mehr geladen.
+[00:17:39] Warum, weiß ich nicht.
+[00:17:42] Jetzt ist es da.
+[00:17:44] Und jetzt kann ich es auch wieder hier reinbringen.
+[00:17:48] Und dann können wir da nämlich weitermachen.
+[00:17:52] Darf ich kurz was fragen?
+[00:17:54] Ja, natürlich.
+[00:17:55] Ich war letzte Woche nicht da.
+[00:17:57] Ich habe mitbekommen, dass man irgendwie mitarbeiten sollte.
+[00:18:00] Oder wollte ich mal fragen, wie man das nachholen kann?
+[00:18:03] Am besten Kommilitonen fragen.
+[00:18:08] Das ist meistens am sinnvollsten.
+[00:18:10] Ich meine, ich kann es auch sagen, beziehungsweise kurz zeigen, aber gerade jetzt so diese Material Dinge, die sind halt dann schon ein bisschen komplexer, als dass man das jetzt hier einfach so noch mal kurz wiederholen könnte.
+[00:18:27] Okay.
+[00:18:27] Aber gibt es da keine PDF etc., wo man als Anleitung nutzen kann, um das nachzubauen?
+[00:18:32] Ja, im Grunde gibt es, kann man ja die Blenderhilfe verwenden dafür.
+[00:18:39] Also das, was ich mache, das sind ja Standardsachen.
+[00:18:43] Das ist ja alles nichts Besonderes.
+[00:18:45] Das ist alles Grundfunktion von Blender.
+[00:18:48] Und das könnte man theoretisch auch mit dem Manual machen.
+[00:18:52] Und ich sage dann einfach, was die Anforderungen sind.
+[00:18:56] Das würde schon auch gehen.
+[00:18:58] Alles klar.
+[00:19:04] So, jetzt ist aber dieses Keyfenster doch wieder weg.
+[00:19:10] Okay, das war der Stand vom letzten Mal, was wir jetzt hier sehen.
+[00:19:34] Und ich habe mir das dann im Anschluss nochmal kurz angeschaut, weil das ja irgendwie nicht so richtig gemacht hat, was ich da wollte.
+[00:19:44] Hier mit diesem Displacement.
+[00:19:47] Und ich hatte doch den falschen Node.
+[00:19:50] Also der richtige Node ist nicht der Vektor-Displacement-Node, sondern der normale Displacement-Node.
+[00:19:59] Ich zeige mal ganz kurz, wie ich das dann angelegt habe, dass das dann alle mitmachen können.
+[00:20:07] Genau, also ich habe als Ausgang hier diese RGB-Curve-Node genommen und bin dann von dem in, achso, ne, der Invert-Color hat man glaube ich schon für, für, ähm, was ist das?
+[00:20:33] Ne, ich glaube nicht.
+[00:20:35] Das war, glaube ich, zum Testen.
+[00:20:36] Genau, also ich bin dann von da in den Invert-Color, von dem Invert-Color in das Displacement, in die Height und habe die Skalierung auf 0,0003 gesetzt und bin dann davon in den Material-Output zu Displacement.
+[00:21:00] Und so funktioniert es, dass dann halt dieses Displacement in alle Richtungen gleich wirkt und nicht nur in die eine.
+[00:21:12] Ich weiß jetzt nicht, ob sich hier bei Blenderung was verändert hat, aber irgendwie ist das alles so eng heute.
+[00:21:36] Genau, so ist es vielleicht schon ein bisschen besser.
+[00:21:38] Und so habe ich dann jetzt hier eben das hinbekommen, dass der Mix-Shader, ähm, den wir hier haben, genauso funktioniert.
+[00:21:53] Also da bin ich mir nicht sicher, ich glaube, dass so weit war man ja schon, dass, dass diese, diese Formen entstanden sind, aber irgendwie war dieses Displacement dann, ähm, so zur Seite geneigt.
+[00:22:05] Und das war eben, weil es diese falsche Note war.
+[00:22:09] Ich mache den, die Fuse hier mal weg, weil wir den gerade nicht brauchen.
+[00:22:14] Und hier unten, ähm, brauchen wir, brauchen wir das noch?
+[00:22:24] Ach, ich bin mir gerade nicht sicher.
+[00:22:30] Also es ist nicht verbunden mit irgendwas, also ist es vielleicht noch von mir, vom Test davon.
+[00:22:38] Ja, wahrscheinlich ist es das.
+[00:22:40] Ich mache das hier unten mal weg alles.
+[00:22:43] Ähm.
+[00:22:45] So, bleibt gleich.
+[00:22:47] Das heißt, was haben wir jetzt hier für, für einen Aufbau aktuell?
+[00:22:51] Wir haben einmal diesen Class BSTF und noch einen Class BSTF mit unterschiedlichen Farben.
+[00:23:02] Die werden in Abhängigkeit von diesem Renel, ähm, mit dem Mix-Shader verbunden.
+[00:23:10] Deswegen ist es hier eben so ein lila und randhin ein bisschen blau.
+[00:23:13] Das Ganze geht in diesen Mix-Shader hier rein.
+[00:23:18] Und von da aus geht es dann in den Output.
+[00:23:21] Der andere Zweig ist hier diese Gabor-Texture, die eben, ähm, mit der Phase über Brightest Contrast und die Kurven dann so abgewandelt wird,
+[00:23:37] Und dass, ähm, hier halt so ein harter Kontrast entsteht, den wir dann hier als Faktor für diesen Mix-Shader nehmen können.
+[00:23:48] Also, dass dann eben alles, was schwarz ist, eben das eine Material bekommt und alles, was weiß, ist das andere.
+[00:23:55] Und hier habe ich dann eben noch, ähm, einen zusätzlichen Mix-Shader für dieses Metall.
+[00:24:07] Und ich weiß nicht, was ich da dann noch...
+[00:24:13] Achso, okay, ich weiß es wieder.
+[00:24:15] Das war, das war so das Thema, dass das ja hier mit dieser Roughness, ähm, eigentlich ein sehr, sehr mattes Metall ist.
+[00:24:25] Erstmal, aber das dann eben trotzdem noch so eine Glanzschicht oben drauf hat.
+[00:24:32] Und das ist dann eben hier dieses Multi-Scatter-BSDF.
+[00:24:36] Und diesen Faktor hier, das hatte ich jetzt beim letzten Mal nicht, aber das wäre jetzt zum Beispiel eigentlich auch so ein Kandidat, wo es ganz gut wirkt manchmal, wenn man das, ähm, von so einem Fresnel dann bekommt.
+[00:24:50] Und, ähm, aber andersrum, deswegen brauchen wir jetzt hier noch ein Invert, Invert-Color, nö, ähm, was ist denn das für ein Wert?
+[00:25:15] Keine Ahnung.
+[00:25:16] Ähm, was können wir denn nach...
+[00:25:21] So, den da rein.
+[00:25:25] Und hier, oder negate, oder wie heißt das denn wohl?
+[00:25:42] Nö, ähm, gut, dann machen wir einfach ein Multiply.
+[00:25:47] Minus eins.
+[00:25:49] Vielleicht hilft es schon.
+[00:25:55] Ne, leider nicht.
+[00:25:59] Ähm, egal eigentlich.
+[00:26:01] Also, was jetzt hier eben passiert ist, dass die, ähm, diese Glossy-BSDF nur hier am Rand wirkt und eigentlich hätte ich es gerne andersrum gehabt, aber ich weiß es gerade nicht, wie man den Fresnel invertiert.
+[00:26:19] Deswegen mache ich das jetzt hier wieder mal weg.
+[00:26:22] Dann haben wir wieder den gleichen Zustand wie gerade eben, wo eben das Material auf allen...
+[00:26:31] Seiten gleich glänzt.
+[00:26:35] Was ich jetzt noch machen will, ähm, wir haben das jetzt hier ja schon ganz cool, dass das da eben mit einem Objekt so aussieht, als wäre das irgendwie aus mehreren gebaut.
+[00:26:51] Aber wenn man mal halt mal genauer hinschaut, dann sieht man hier noch so, so Kanten.
+[00:26:58] Und wenn man weiter weg ist, ist das kein Problem.
+[00:27:01] Ich habe hier, wie man hier sieht, den, ähm, Subdivision Surface Modifier auch schon auf 8 gestellt.
+[00:27:10] Einfach, ähm, weil 6 nicht gereicht hat.
+[00:27:15] Und auch von hier sieht man es trotzdem noch ein bisschen.
+[00:27:19] Das heißt, dann müssen wir mal schauen, wo man das liegt.
+[00:27:20] Der Hauptverdächtige ist eigentlich, ähm, entweder der Brightness and Contrast oder der RGB-Curve oder beides zusammen.
+[00:27:34] Ähm, weil...
+[00:27:36] Was ist das hier noch?
+[00:27:40] Weil die hier jetzt natürlich diesen, diesen harten Kontrast an der Kante erzeugen und dadurch, dass vielleicht zu viel ist.
+[00:27:50] Mit M, wie gesagt, kann man so einen Node muten, also deaktivieren, ohne ihn zu löschen.
+[00:27:58] Und bei den RGB-Curves ist es auf jeden Fall so, dass da was passiert.
+[00:28:07] Aber man sieht es auch hier, trotzdem geht es nicht weg.
+[00:28:10] Aber wir können jetzt noch mal schauen, was wir mit diesen Kurven machen können.
+[00:28:17] Ob man da die vielleicht noch ein bisschen weicher bekommen.
+[00:28:21] Weil das, was ich jetzt hier beim letzten Mal gemacht habe, mit fast ganz oben links im Eck, das war schon, ähm, schon sehr, ja, kontrastreich.
+[00:28:33] Und wenn ich das jetzt hier ein bisschen zurücknehme, sieht man, dass das auch schon wieder ein bisschen, bisschen weicher wird.
+[00:28:43] Und zusätzlich dazu könnte ich dann auch hier das nicht als Ecke machen, sondern abrunden.
+[00:28:58] Da ändert sich auch die Form so ein bisschen.
+[00:29:03] Und das wäre jetzt schon mal deutlich besser.
+[00:29:15] Würde ich jetzt einfach mal bei, bei dem Wert lassen.
+[00:29:20] Hier mit diesem Faktor, da wird einfach nur die Stärke von dem Ganzen noch, ähm, eingestellt.
+[00:29:27] Aber so ist es auf jeden Fall schon mal besser.
+[00:29:31] Es ist nicht ganz weg, aber es ist besser.
+[00:29:36] Hier sieht man es auch noch.
+[00:29:38] Das hängt jetzt einfach damit zusammen, dass das, was hier generiert wurde, eben in irgendeiner Form über den Kontrast und so weiter dann halt ein bisschen ausgefranst ist.
+[00:29:49] Man kann auch schauen, ob man hier bei der, also bei diesem Noise-Node, das noch ein bisschen verbessern kann.
+[00:30:00] Ähm, zum Beispiel, keine Ahnung, was passiert, wenn ich die Anisotropie ausmache.
+[00:30:08] Das geht nur auf die Form, Frequency, auch nur auf die Form, Skalierung wird wahrscheinlich, ja, auch nichts bringen.
+[00:30:22] Teilweise ist es so, dass man hier halt, ähm, dann noch bei den, ähm, neuesten Nodes, manche Dinge anpassen kann, die das dann ein bisschen verhindern.
+[00:30:32] Ähm, bei dem aber leider nicht.
+[00:30:37] Und was jetzt hier bei dem Kontrastthema eben sichtbar wird, dadurch, dass es jetzt keine so harte Abgrenzung mehr hat, sieht man jetzt hier halt, dass es irgendwie so ein bisschen verschwindet.
+[00:30:46] Also, dass es so ein bisschen verschwindet.
+[00:30:49] Und das ist jetzt nicht unbedingt das, was ich wollte.
+[00:30:52] Deswegen mache ich es jetzt doch wieder ein bisschen höher.
+[00:30:55] Vielleicht so.
+[00:31:00] Ja.
+[00:31:01] Das ist ja im Grunde eigentlich auch egal.
+[00:31:04] Ähm.
+[00:31:06] Und was ich aber noch machen kann, beziehungsweise was ich jetzt hier gerade sehe, was ich noch sagen wollte.
+[00:31:17] Weil, wenn ich diesen Kontrast nicht so arg mache, bekomme ich hier eben in dem Glas auch noch ein bisschen was von der Form ab, von diesem Rand.
+[00:31:29] Und dadurch habe ich hier jetzt auch so, äh, Verzerrungen, sodass das eben eigentlich so aussieht, als wäre das so ein bisschen eingelassen.
+[00:31:38] Das auch einen ganz coolen Effekt haben kann.
+[00:31:40] Ähm, was ich jetzt aber noch machen kann, und dafür war, glaube ich, dieses, äh, dieses eine Material, was da noch rumlag.
+[00:31:52] Also, diese eine Shader.
+[00:31:55] Ich mache mir jetzt einfach nochmal so ein, ähm, das ist eigentlich ganz egal.
+[00:32:02] Diffuse ist okay.
+[00:32:06] Den verbinde ich jetzt mal so lang hier mit, äh, dem Material Output.
+[00:32:11] Und hier ist jetzt so, ähm, man sieht die Form immer noch, aber die Farben und so weiter nicht mehr.
+[00:32:20] Das liegt daran, dass das Displacement ja noch miteinander, also damit verbunden ist.
+[00:32:24] Ähm, und was ich jetzt hier mit diesem Diffuse BSDF verbinde, ist einmal die Value.
+[00:32:32] In Color, dass ich die auch mal sehen kann.
+[00:32:35] Da ist es gar nicht schlecht, dass das Displacement sichtbar ist.
+[00:32:39] Weil, es wird ja vom gleichen Node generiert.
+[00:32:44] Das heißt, die Werte, die da aus den drei Ausgängen rauskommen, haben schon miteinander irgendwas zu tun.
+[00:32:52] Und vielleicht kann man die ja für irgendwas Sinnvolles nutzen.
+[00:32:57] Intensity schaue ich mir auch mal an.
+[00:33:03] Das sieht irgendwie weniger hilfreich aus.
+[00:33:08] Und nochmal als Erinnerung, wie die Face aussieht, ohne dass sie irgendwie bearbeitet ist.
+[00:33:18] Da sieht man auch, woher diese Zacken kommen.
+[00:33:21] Also, das ist eben diese, diese Grundform oder diese Grundtextur schon.
+[00:33:30] Ähm, und wie gesagt, eigentlich, bei manchen kann man da was dann gegen tun.
+[00:33:34] Indem man dann halt hier die, die Werte entsprechend anpasst.
+[00:33:42] Aber bei dem ist es irgendwie,
+[00:33:46] Ach ne, das war jetzt falsch.
+[00:33:48] Das ist ja noch das Displacement drin.
+[00:33:51] Das kommt ja vom Displacement, nicht von der Textur.
+[00:33:53] Genau.
+[00:33:54] Das ist einfach nur, weil hier halt jetzt,
+[00:33:58] ähm, diese scharfen Kontraste auf der einen Seite sind.
+[00:34:00] Und wir die dann jetzt halt hier noch kontrastreicher gemacht haben.
+[00:34:03] Aber, wie gesagt, die anderen beiden Werte gibt es ja auch noch.
+[00:34:08] Und ich nehme jetzt nochmal diesen Value-Wert und mach den da jetzt einfach nochmal drauf.
+[00:34:15] Und aktiviere nochmal mein Displacement.
+[00:34:19] Und wenn ich jetzt einfach nur so einen Brightness und Contrast, ähm, da mit reinmache.
+[00:34:29] Vor diesem Diffuse-BSDF.
+[00:34:33] Und den Contrast ein bisschen hochdrehe.
+[00:34:37] Die Brightness vielleicht nicht so viel runter.
+[00:34:50] Vielleicht so ein bisschen so.
+[00:34:53] Ähm.
+[00:34:55] Oder vielleicht auch so.
+[00:34:57] Nee.
+[00:35:01] So vielleicht.
+[00:35:02] Und was passiert, wenn man das noch ein bisschen höher macht?
+[00:35:06] Okay, nicht schlimm ist.
+[00:35:14] Wir haben jetzt hier diese Bereiche eben ein bisschen dominanter.
+[00:35:18] Was würde passieren, wenn wir das hier hochstellen?
+[00:35:22] Auch interessant.
+[00:35:24] Ja, sowas in die Richtung.
+[00:35:36] Das heißt, wir haben jetzt hier an manchen Stellen so schwarze Punkte.
+[00:35:40] Und sonst so ein bisschen, äh, was von, von so Schatten.
+[00:35:45] Und was ich jetzt hier als nächstes machen will, ist, zum einen mache ich ein Invert-Color-Node da dazwischen.
+[00:36:05] Der aber leider nicht das gemacht hat, was ich wollte.
+[00:36:08] Und was ich jetzt hier als nächstes machen will, ist, mit Mixed Color, zum einen, diese Farbe hier, die ich jetzt gerade mit diesem Brightness und Contrast angelegt habe, mit, ähm, welches war die hieß es?
+[00:36:44] Das war, glaube ich, das da hier.
+[00:37:01] So, genau.
+[00:37:02] Ähm, ich habe jetzt, ähm, A mit dem Output von den RGB-Kurven verbunden und auch den Faktoren.
+[00:37:15] Der Faktor bestimmt jetzt hier an der Stelle, welcher Teil eben, ähm, also welcher Teil von A oder B dann halt jeweils wirkt an der Stelle.
+[00:37:26] Ähm, ich musste jetzt doch nochmal umtauschen.
+[00:37:30] Genau, weil was ich jetzt gemacht habe, ist, ich habe jetzt hier das, was auf dem Glas liegt, habe ich jetzt komplett rausgenommen aus dieser Textur.
+[00:37:43] So, nur das, was auf dem Metallflächen liegt, hat jetzt diese schwarzen Flecken.
+[00:37:53] Und dadurch kann ich, wenn ich jetzt hier noch eins weitergehe, ähm, nochmal versuchen, diesen Invert Color auszuprobieren.
+[00:38:10] Weil ich nicht weiß, was der jetzt macht.
+[00:38:19] Keine Ahnung, ob das jetzt so schlecht zu sehen ist.
+[00:38:23] Ähm, schauen wir mal kurz an.
+[00:38:44] Sieht man echt schlecht.
+[00:38:45] Ich bin mir jetzt nicht sicher, ob, ob da jetzt hier diese Erhöhung einfach nur nicht so richtig, oder was heißt Erhöhung, die schwarzen Punkte, die jetzt eigentlich weiß sein sollten, nur nicht so richtig, ähm, sichtbar sind.
+[00:38:58] Aber ist, ist jetzt mal egal.
+[00:38:59] Wir machen jetzt mal so weiter, wie wir es jetzt hier haben.
+[00:39:03] Und, was wir jetzt damit machen können, ist, wir gehen jetzt hier mal in das Displays mit rein.
+[00:39:09] Statt eben diesem hier, in die Height.
+[00:39:17] Und das ist jetzt in dem Fall eben noch invertiert.
+[00:39:23] Und wir sehen hier noch diese Farben.
+[00:39:29] Das mache ich mal weg.
+[00:39:31] Dass es weiß bleibt.
+[00:39:38] Weil, das sieht man jetzt gerade noch nicht so gut, aber hier in dem Bereich, das sind ja, siehst du, zwei schwarzen Punkte drauf gewesen, ist es jetzt eben so, dass die, ähm, dass die hier so ein bisschen gerundet sind.
+[00:39:51] Und, wenn ich jetzt nochmal das hier reinmache, also hier, das ist jetzt nicht mehr flach da, sondern eben gerundet.
+[00:40:02] Und, jetzt ist nur die Überlegung, weil, wie gesagt, wenn ich hier wieder den normalen Shader, also diesen Mix-Shader von vorhin mit reinnehme,
+[00:40:14] dann ist es jetzt eben genau falsch rum.
+[00:40:19] Die Glasflächen sind außen, oder weiter außen als die Metallflächen.
+[00:40:28] Was interessant aussieht, aber jetzt nicht das, was ich unbedingt wollte.
+[00:40:33] Und dafür war dieses Invert-Color eigentlich gedacht.
+[00:40:43] Und hier jetzt im, ähm, Displacement, es sieht so aus, als würde es funktionieren.
+[00:40:52] Man sieht, dass diese Metallflächen jetzt irgendwie mehr abgerundet sind.
+[00:40:56] Die sind nicht mehr so, dass sie einfach hier komplett rausgehen, sondern wir haben jetzt hier so ein bisschen eine abgerundete Form.
+[00:41:05] Und, wenn ich jetzt hier auch diesen, also hier die, die, das sieht man ganz gut.
+[00:41:17] Hier dieser Bereich, der ist jetzt oben flach, das kommt daher, dass die jetzt eben schwarz sind.
+[00:41:22] Schwarz ist dann eben Maximum und weiß in dem Fall Minimum.
+[00:41:26] Wenn wir es hier dann invertieren, das ist eigentlich andersrum, aber es ist egal.
+[00:41:29] Ja, und das bedeutet, dass wir uns um diese Farben nochmal ein bisschen kümmern sollten.
+[00:41:39] Dazu nehme ich einfach nochmal dieses hier und gehe dann mal damit nochmal hier rein.
+[00:41:53] Ich sehe jetzt hier irgendwie trotzdem nicht diese, diese Flächen irgendwie, ich weiß nicht, woran das liegt.
+[00:42:01] Aber hier sieht man sehr, also, was haben wir hier? Komplett schwarz, komplett schwarz.
+[00:42:09] Bedeutet, unsere Brightness und Contrast hier an der Stelle ist nicht so optimal.
+[00:42:13] Den nehme ich mal raus und nehme mir stattdessen nochmal solche Curves, die da rein.
+[00:42:25] Und da reicht auf jeden Fall hier C, das ist die kombinierte Kanalauswahl, weil wir ja eh nur schwarz-weiß wollen.
+[00:42:38] Und was ich damit machen kann, ist, ich kann genauso da mit Kontrast machen,
+[00:42:43] indem ich hier diese Kurve eben mehr in Richtung S bewege,
+[00:42:48] was zusätzlich den Vorteil hat, dass ich da eigentlich noch viel mehr Möglichkeiten habe,
+[00:42:57] die so anzupassen, wie ich sie gerne hätte.
+[00:43:00] Also diese ganze Grauabstufung, die jetzt hier auf einmal sind, die gab es ja vorher gar nicht.
+[00:43:06] Was ich auch machen kann, wenn ich hier mal die einfach so gesehen umdrehe,
+[00:43:15] dann kann ich die hier direkt invertieren und brauche diesen Invert-Color-Dings nicht,
+[00:43:28] wo ich nicht weiß, was der überhaupt macht, weil ich es nicht sehe.
+[00:43:32] Und so kann ich jetzt mit oben dunkler machen und mit unten heller, oder wie ist es jetzt?
+[00:43:51] Ist das jetzt richtig?
+[00:43:52] Ja, genau, also ich mache jetzt die linke Seite, wenn ich die runter mache, wird es dunkler
+[00:44:08] und die rechte Seite ist nach wie vor die helle Seite, die aber dunkler wird, je höher das Ding wird.
+[00:44:18] Genau, und wenn ich das jetzt hier ziemlich weit nach unten mache,
+[00:44:21] dann bekomme ich hier eben so helle Bereiche und auf der anderen Seite eben so dunkle Bereiche.
+[00:44:32] Was ich dann noch machen kann, ist, wenn ich das nicht ganz ins Eck mache,
+[00:44:37] dann kann ich noch ein bisschen mit der Helligkeit oder Dunkelheit Dinge machen, also anpassen.
+[00:44:45] Aber ich würde jetzt einfach mal das so in der Richtung lassen.
+[00:45:04] Ja, jetzt ist es noch ein bisschen kontrastreicher.
+[00:45:07] Genau, so lasse ich es jetzt mal.
+[00:45:09] Und nehme mir hier diesen Invert-Color-Note erstmal weg.
+[00:45:21] Warum ist das jetzt so?
+[00:45:35] Okay, achso, ist das jetzt, weil das jetzt falsch rum ist.
+[00:45:38] Ich möchte mal kurz schauen, das Zultat mal hier drauf mappen.
+[00:45:56] Okay, es ist nur die Frage, ist das jetzt die Ding, also ist es das Richtige oder das Falsche?
+[00:46:07] So rum ist es eigentlich richtig.
+[00:46:13] Das Display ist trotzdem falsch rum, aber das ist mir jetzt gerade erstmal egal.
+[00:46:21] Dann nehme ich mir eben doch nochmal so einen Invert-Color.
+[00:46:24] Ich mache den da dazwischen und habe dann, wenn ich meinen eigentlichen Shader da wieder hinmache,
+[00:46:42] hier jetzt in dem Metall auch eine andere Oberfläche, aber die ist jetzt hier wiederum anders, als ich eigentlich will.
+[00:46:48] Woran es liegt, vielleicht muss ich einfach noch einen Invert-Color hier dazwischen machen.
+[00:47:03] Also, was so ein bisschen der Nachteil ist bei diesen ganzen vielen verschiedenen Nodes ist,
+[00:47:10] dass es dann irgendwann mal ein bisschen undurchsichtig und, ja, unübersichtlich wird.
+[00:47:17] Was jetzt genau, wofür und warum und so.
+[00:47:20] Und da passiert dann eben das teilweise auch so, dass man dann nicht mehr so richtig weiß, was jetzt hier,
+[00:47:29] in welche Richtung invertiert werden muss oder sollte oder nicht.
+[00:47:35] So ist es jetzt die richtige Richtung.
+[00:47:42] Also, was heißt die richtige Richtung?
+[00:47:45] Die ursprünglich von mir angedachte Richtung.
+[00:47:47] Aber ich muss ganz ehrlich sagen, ich finde es andersrum fast cooler.
+[00:47:54] Da ist bloß wieder das Problem, weil genau das, was ich hier eigentlich mit dem machen will,
+[00:47:58] dass hier diese Ränder weniger so kaputt aussehen.
+[00:48:02] Was hier so ist, weil eben das da nicht so hoch wird.
+[00:48:13] Aber das sieht irgendwie nicht so interessant aus.
+[00:48:20] Ich mache den mal weg und lasse es mal so.
+[00:48:24] Und wir haben ja auch noch andere Möglichkeiten, da vielleicht was zu machen.
+[00:48:30] Und so ist es eben, dass man dann teilweise, während man solche Sachen macht, dann halt irgendwie den Plan ändert,
+[00:48:42] weil irgendwie das sich ein bisschen anders entwickelt, als man eigentlich dachte.
+[00:48:47] Wenn wir uns nochmal diesen Displacement-Node anschauen,
+[00:48:49] den haben wir uns jetzt noch gar nicht angeschaut.
+[00:48:52] Standardmäßig ist der, glaube ich, auf, ich weiß nicht, auf was eingestellt.
+[00:48:56] In dem Fall macht es nicht viel aus, weil es, glaube ich, der gleiche Space ist, bei dem, was wir haben.
+[00:49:04] Die Skalierung ist höher.
+[00:49:05] Wenn die eben auf 1 oder irgendwas steht, dann ist hier halt kaputt.
+[00:49:13] Das Ding ist schon wieder pausiert.
+[00:49:15] Super.
+[00:49:18] Warum?
+[00:49:24] Genau, also hier, das stelle ich wieder auf 0,903, sonst bringt das nichts.
+[00:49:29] Und ich kann jetzt hier schon auch mit der Skalierung noch ein bisschen runtergehen.
+[00:49:39] Dann ist es auch nicht so schlimm mit diesen Kanten.
+[00:49:44] Aber dann ist eben auch die Form insgesamt weniger, weil eben die Skalierung,
+[00:49:50] durch die Skalierung unterschiedliche Höhen halt noch deutlicher gemacht werden.
+[00:49:54] Mit Level, da kann ich definieren, wo das sozusagen anfängt,
+[00:50:03] diese Displacement-Extrusion.
+[00:50:09] 0,5 ist eben so der Mittelwert.
+[00:50:12] Aber manchmal, wenn man das eben, dass zum Beispiel die,
+[00:50:17] also der Radius von so einer Kugel beibehalten wird,
+[00:50:20] und dann kann man hier das Mid-Level eben so weit verändern,
+[00:50:26] dass auch mit Displacement dieser Radius gleich bleibt.
+[00:50:35] So, ich gehe jetzt hier nochmal von diesem Invert-Color in diesen Diffuse-BSDF.
+[00:50:46] Das ist ja unser, das hier ist jetzt unsere Displacement-Map.
+[00:50:52] Und wenn ich das Displacement kurz deaktiviere,
+[00:51:03] sehen wir, dass wir hier so sehr, sehr harte Kanten haben.
+[00:51:08] Und das ist, wie gesagt, eben so ein bisschen das Problem dabei.
+[00:51:13] Was ein bisschen schade ist, es gibt keinen Blur-Node.
+[00:51:16] Also es gibt jetzt keine Möglichkeit,
+[00:51:18] hier einfach eine Note hinzumachen,
+[00:51:21] der hier jetzt das Ganze ein bisschen weich zeichnet.
+[00:51:24] Sonst wäre das einfach.
+[00:51:32] Ich gehe nochmal kurz hier hin.
+[00:51:37] Und in dem Fall ist es jetzt eben leider wirklich so,
+[00:51:42] dass es halt einfach auch an dieser Phase an sich liegt,
+[00:51:46] weil die eben schon von vornherein so einen harten Kontrast hat.
+[00:51:52] Und ich dachte eigentlich, dass man was dagegen tun kann.
+[00:51:55] Es gibt auch Möglichkeiten,
+[00:51:57] in Blender sowas wie ein Blur zu simulieren hier bei diesen Materialien.
+[00:52:04] Aber das ist, ja, das ist eigentlich sinnlos, das irgendwie zu zeigen,
+[00:52:13] weil es irgendwie ein bisschen komisch ist.
+[00:52:16] Da muss man dann eben sein,
+[00:52:18] also dieses Material dann 16 Mal in eigentlich den gleichen Note,
+[00:52:24] aber da haben wir ein bisschen anders eingestellt,
+[00:52:25] das reinmachen und hinterher wieder miteinander verbinden.
+[00:52:31] Und bei jedem von diesen 16 Zwischenschritten
+[00:52:34] wird es dann so ein bisschen verschoben
+[00:52:36] und dadurch wird es dann unscharf.
+[00:52:39] Also kann man schon machen,
+[00:52:40] ist aber jetzt nicht besonders gut.
+[00:52:42] Deswegen lassen wir das jetzt mal hier.
+[00:52:45] Und schauen wir einfach mal,
+[00:52:46] ob man mit den anderen auch noch was Besseres hinbekommen.
+[00:52:50] Das hier ist jetzt diese Intensity-Ausgang.
+[00:52:52] Das gibt nur Flecken.
+[00:52:56] Selbst wenn wir das hier deaktivieren.
+[00:53:07] Also hier, das sind einfach nur so Flecken.
+[00:53:10] Dieser Value war das mit diesen Streifen, kann man sagen.
+[00:53:19] Das ist vielleicht interessanter.
+[00:53:22] Deswegen würde ich jetzt mal mit dem weitermachen wollen.
+[00:53:28] Ja, ich mache nachher noch einen Screenshot davon.
+[00:53:41] Lieber um, keine Ahnung.
+[00:53:48] Vielleicht sowas in die Richtung.
+[00:54:02] Ja, keine Ahnung.
+[00:54:03] Also es würde jetzt auf jeden Fall nicht so sein,
+[00:54:04] wie das andere, was wir gerade eben hatten.
+[00:54:07] Aber vielleicht funktioniert es trotzdem.
+[00:54:09] Das Placement wieder an.
+[00:54:12] Das ist jetzt viel kleinteiliger und hat schon auch so,
+[00:54:21] wie heißt das Wort, eben so verpixelte Kanten, kann man sagen, vielleicht.
+[00:54:28] Da können wir aber jetzt in dem Fall wahrscheinlich was mit diesen beiden Brightness, Contrast und RGB Curves was machen,
+[00:54:41] weil da jetzt im Gegensatz zu vorher wahrscheinlich hier diese Node dran schuld ist.
+[00:54:48] Okay, beziehungsweise hier ist der Contrast auch echt hoch.
+[00:55:13] Ich bleibe da bei dem und mache mal diesen Punkt, nein, das war der ganze Node.
+[00:55:23] Diesen Punkt weg.
+[00:55:24] Das ist der Standard.
+[00:55:25] Und hier, dann kriegt das so Löcher.
+[00:55:43] Ach cool.
+[00:55:54] Ja, also das ist auch so das, was ich gerade vorhin schon gesagt habe.
+[00:55:58] Also wenn man jetzt nicht ein komplett definiertes Ziel oder eine Vorgabe hat,
+[00:56:06] dann kann man da, während man irgendwas macht, echt noch coole Sachen entdecken.
+[00:56:16] Ich lasse es jetzt mal so.
+[00:56:17] Und mache kurz hier diesen Shader wieder dahin.
+[00:56:32] Hat was.
+[00:56:34] Hier ist immer noch ein bisschen was von diesen Geriffelten da.
+[00:56:41] Aber die Formen sind jetzt auf jeden Fall deutlich weicher als vorher.
+[00:56:51] Gestellt ein Zentimeter.
+[00:56:59] Also das ist einiges besser jetzt.
+[00:57:01] Und was jetzt halt bei dieser Noise-Texture nicht so ganz optimal ist, ist halt so ein Bereich wie hier,
+[00:57:14] wo das so unscharf ist, weil es dann halt hier so einen Fleck gibt.
+[00:57:18] Und auch die Wände hier jetzt eher klassisch sind als metallisch.
+[00:57:30] Also auch da gibt es noch Punkte, die man verbessern kann.
+[00:57:39] Aber ich lasse es jetzt einfach mal so, wie es ist, dass wir jetzt mal hier so eine Form haben.
+[00:57:47] Was man sich dann hier jetzt vielleicht noch überlegen kann, weil eben jetzt hier recht, dass alles recht kleinteilig ist, ob man dann doch hier vorne an der Skalierung noch was macht.
+[00:58:05] Na, dann sieht es ein bisschen hässlicher aus.
+[00:58:22] Vielleicht so.
+[00:58:23] 3,5 klingt gut.
+[00:58:25] Noch mal zur Sicherheit schauen, was die Frequenz macht.
+[00:58:34] 3,8.
+[00:58:38] Nein, das war das, was es ein bisschen geradliniger macht.
+[00:58:42] Ja, also egal.
+[00:58:45] Auch die Werte jetzt hier für die Übung sind im Prinzip erstmal egal.
+[00:58:49] Das soll halt irgendwas in die Richtung dabei rauskommen.
+[00:58:55] Und damit haben wir jetzt hier erstmal, finde ich, ein ganz, ganz interessantes Material.
+[00:59:08] Ohne, dass wir jetzt hier groß was haben, modeln müssen.
+[00:59:12] Aber wir sind jetzt trotz allem nicht am Ende von dem Ganzen.
+[00:59:18] Wir haben ja noch so ein paar Möglichkeiten, dieses Material noch ein bisschen künstlich komplexer zu machen.
+[00:59:29] Um da alles mögliche mit reinzunehmen, dass man mal gesehen hat, wie das funktioniert.
+[00:59:34] Ich lösche jetzt mal so lange hier kurz die Sachen, die ich noch mal brauche.
+[00:59:38] Und mache einmal Speichern.
+[00:59:40] Weil wir haben ja noch andere Möglichkeiten.
+[00:59:46] Weil, was haben wir jetzt gemacht?
+[00:59:48] Durch dieses Display sind wir jetzt die Form von diesem Metall und von diesem Glas gemacht.
+[00:59:56] Und jetzt zum Beispiel, wenn man jetzt das Metall nehmen würde, könnte das ja zum Beispiel auch noch ein bisschen mehr Struktur haben.
+[01:00:10] Und da gibt es dann solche Dinge wie die normalen Map.
+[01:00:14] Normalen hatten wir beim Modeln.
+[01:00:18] Das ist eben die Orthogonale zur Face-Fläche.
+[01:00:25] Und dadurch, dass diese Richtung bekannt ist, kann über eine Map auch so Strukturen erzeugt werden,
+[01:00:47] die dann eben zum Beispiel über das Displacement auch Geometrie erzeugen können.
+[01:00:54] Hier gibt es so einen Eingang beim Displacement.
+[01:00:59] Es gibt aber auch bei den BSDF-Shadern so einen normalen Eingang.
+[01:01:08] Und ich würde jetzt mal über diesen Weg gehen wollen.
+[01:01:15] Dazu mache ich mir mal noch einen zusätzlichen Neuss.
+[01:01:24] Das ist Note.
+[01:01:28] Ich weiß gar nicht mehr, was hat man dann schon alles ausprobiert.
+[01:01:36] Hätte ich jetzt eigentlich diesen Diffuse behalten sollen.
+[01:01:45] Diffuse BSDF.
+[01:01:47] Weil hier im Gegensatz zu den Geometry-Nodes gibt es ja leider keine Fior-Node.
+[01:01:58] Warum auch immer.
+[01:02:00] Wir können mal mit dem hierher gehen.
+[01:02:04] Einfach mal kurz schauen, wie der so aussieht.
+[01:02:08] Ach, das ist der.
+[01:02:09] Stimmt.
+[01:02:28] Ja, den können wir verwenden.
+[01:02:33] Sinuson ist vielleicht ganz interessant.
+[01:02:35] Das hat dann wieder den gleichen Charakter, wie das, was wir da vorhin hatten.
+[01:02:42] In der normalen Map vielleicht nicht optimal.
+[01:02:54] Ich nehme mal hier Triangle.
+[01:02:56] Und dann, was ich aber auf jeden Fall machen will, ist hier einmal diese Distortion.
+[01:03:03] Dass das Ganze so ein bisschen verzerrt.
+[01:03:05] Skalierung, vielleicht irgendwas in die Richtung.
+[01:03:19] Detail lasse ich auf 2.
+[01:03:24] Der Rest lasse ich auch auf 2.
+[01:03:25] Äh, auf dem, was es ist.
+[01:03:27] Genau.
+[01:03:28] So.
+[01:03:28] Dann habe ich jetzt das.
+[01:03:31] Also es liegt jetzt einfach mal nur hier auf diesem Objekt drauf.
+[01:03:33] Ganz normal.
+[01:03:34] Und das ist ein Farbausgang.
+[01:03:39] Der Normal hat einen Vektoreingang.
+[01:03:42] Das heißt, ich muss auf irgendeine Weise diese Farbe, die ich hier habe, in irgendeinem Vektoroutput umwandeln.
+[01:03:50] Und da gibt es auch wieder zwei Nodes.
+[01:04:00] Einmal den Normal und einmal den Displacement Normal Map Note.
+[01:04:06] Wo ich auch hier, also das hier ist der falsche.
+[01:04:14] Auf jeden Fall.
+[01:04:16] Bei dem weiß ich es nämlich, wenn ich ihn sehe.
+[01:04:18] Das ist von dem Ding selbst.
+[01:04:23] Ich muss mal kurz hier schauen.
+[01:04:29] Dieses hier.
+[01:04:31] Hier gibt es den normalen Normal Note.
+[01:04:37] Der ist aber auch falsch.
+[01:04:45] Ich probiere jetzt trotzdem mal den Normal Map.
+[01:04:48] Gehen wir hier mit in die Farbe rein.
+[01:04:51] Und hier auch in die Farbe wieder rein.
+[01:04:55] Dann passiert irgendwas mit komischen Farben.
+[01:04:58] Okay, wir nehmen hier die Farbe weg und machen es hier mal auf die Normal drauf.
+[01:05:10] Dann, obwohl jetzt hier keine Farbe ist, wird es hier schwarz.
+[01:05:17] Tension Space will ich sowieso nicht.
+[01:05:19] Ich mache Object Space.
+[01:05:22] Dann hier, das ist nur die Richtung sozusagen.
+[01:05:31] OpenGL macht das anders als DirectX.
+[01:05:33] Und hier ist dann noch die Stärke.
+[01:05:37] Die stelle ich mal auf 0,25.
+[01:05:43] Und hier macht es jetzt noch nicht so viel Sinn.
+[01:05:48] Und es sieht irgendwie nicht so interessant aus.
+[01:05:51] Deswegen nehme ich jetzt hier mal diesen Output und mache ihn hier mal in unser Displacement mit rein.
+[01:05:58] Wo dann nicht viel passiert.
+[01:06:01] Nur hier so ein bisschen.
+[01:06:02] Wenn wir es in unsere Metall Textur oder unseren Metall Shader rein machen, an der Stelle passiert gerade nichts, weil wir das unterbrochen haben, sehe ich, dass jetzt hier irgendwas passiert damit.
+[01:06:26] Und was ich dann jetzt hier auch mal machen kann, zum Beispiel hier jetzt doch mal nochmal auf die Saison umstellen, was jetzt an der Stelle gar nicht so viel ausmacht.
+[01:06:56] In dem Fall macht es jetzt hier irgendwie, hat es jetzt hier nicht so einen großen Einfluss.
+[01:07:12] Da wäre es sinnvoller, wenn man statt dieser Normal Map den Factor nehmen würde zum Beispiel und den Roughness reinmachen.
+[01:07:21] Dann hätte man hier eben Stellen, die glänzen und welche, die nicht glänzen, in Abhängigkeit von dieser Texture.
+[01:07:31] Deswegen schauen wir jetzt mal doch noch nach einem anderen Noise, was da vielleicht doch ein bisschen besser funktioniert.
+[01:07:42] Wenn wir mal kurz, wie das aussieht, würde das wohl gehen.
+[01:08:05] Vielleicht.
+[01:08:06] Gleichförmig.
+[01:08:19] Nur irgendwie die Möglichkeit, er hätte es anzuschauen, bevor man es anklicken muss.
+[01:08:33] Gradient, ist das Lichter?
+[01:08:37] Ach, das geht nicht.
+[01:08:52] Ich habe Value rausgenommen, nicht die Farbe.
+[01:09:12] Und habe kein Input Seed.
+[01:09:14] Was könnte ich jetzt als Input Vektor nehmen?
+[01:09:22] Und mir zufällig irgendwo ein...
+[01:09:26] Nö.
+[01:09:30] Das ist der Coordinate.
+[01:09:34] Wenn ich jetzt hier einfach mal testweise...
+[01:09:39] Sieht auch super gut, macht gar nichts aus.
+[01:09:50] Schade.
+[01:09:53] Das fällt mir ein, was gut und Neues sein könnte.
+[01:09:58] Das hat man auch schon mal...
+[01:10:06] Noise.
+[01:10:12] Noise.
+[01:10:16] Ich glaube, das war auch nicht das, was man erwartet.
+[01:10:24] Okay, aber mehr als das andere Zeug.
+[01:10:27] Also, ich nehme jetzt einfach mal den.
+[01:10:29] Gehe hier hoch mit der Skalierung, dass es kleiner wird.
+[01:10:33] Und warum das so rum ist, weiß ich nicht.
+[01:10:38] Normalize kann man sogar ausschalten.
+[01:10:40] 3D lasse ich auf jeden Fall drin.
+[01:10:41] Und ich glaube, Faktor gibt das Ganze dann in schwarz-weiß.
+[01:10:51] Und hier die verschiedenen kann man sich auch mal anschauen.
+[01:10:57] Das ist jetzt hier nur so leicht erst mal.
+[01:11:00] Das hat so Linien.
+[01:11:04] Das ist ganz cool.
+[01:11:07] Das ist beides zusammen.
+[01:11:11] Und das ist so irgendwas.
+[01:11:13] Ich nehme mal das normale Multifractal.
+[01:11:16] So.
+[01:11:17] Skalierung habe ich gemacht.
+[01:11:18] Das ist ein bisschen kleiner geworden.
+[01:11:20] Roughness will ich höher.
+[01:11:29] So mache ich auf 1.
+[01:11:30] Detail will ich auch mehr.
+[01:11:36] Mache ich 10 ungefähr.
+[01:11:39] Laconarity, was weiß ich, was das überhaupt ist.
+[01:11:42] Irgendwas wie ein Kontrast oder so.
+[01:11:53] Die Distortion.
+[01:11:55] Nein, die lasse ich per 0.
+[01:12:01] So.
+[01:12:03] Damit habe ich jetzt hier so eine hübsche, gesprenkelte Oberfläche.
+[01:12:08] Und ich nehme jetzt hier mal wieder meinen normalen Shader mit rein.
+[01:12:17] Der jetzt gerade wieder normal aussieht.
+[01:12:24] Kann jetzt, kann jetzt in dem Fall das hier mal da rein machen.
+[01:12:41] Und das hier mal hier rein machen.
+[01:12:48] So.
+[01:12:48] Und jetzt habe ich
+[01:12:51] erst mal den Effekt, den ich eigentlich haben will.
+[01:12:55] Der jetzt aber hier noch im Displacement drin steckt.
+[01:12:58] Was jetzt bedeutet,
+[01:13:01] dass, also je nachdem, wie jetzt diese Displacement Note überhaupt funktioniert,
+[01:13:05] dass es dann jetzt hier auch auf die Geometrie Einfluss hat.
+[01:13:08] Das ist nicht das, wofür man den Normal Map normalerweise verwendet.
+[01:13:11] Deswegen gehe ich jetzt mal mit der hier nochmal zurück zu diesem Metall Shader und stecke das da in die Normal Map rein.
+[01:13:26] Und da hat es jetzt mehr den Einfluss, den ich da erst haben wollte.
+[01:13:31] Die Normal Map an sich, das ist eigentlich, wie gesagt,
+[01:13:38] es ist halt eine Bilddatei.
+[01:13:41] Und die hat drei verschiedene Farbmöglichkeiten.
+[01:13:45] Und je nachdem, wie die Farben angeordnet sind, weiß der Renderer,
+[01:13:56] in welche Richtung das Pixel an der Stelle zeigt sozusagen,
+[01:14:00] weil ja die normalen Richtungen bekannt ist.
+[01:14:02] Und dadurch kann dann beim Rendering
+[01:14:05] so der Eindruck von so, ja, von so Details erzeugt werden,
+[01:14:15] obwohl da keine Geometrie dahinter ist.
+[01:14:17] Und das ist halt dadurch, dass es dreidimensional theoretisch ist,
+[01:14:23] eben genauer und realistischer, als wenn man das jetzt einfach mit einer Bandmap macht.
+[01:14:27] Und hier ist es jetzt nicht so, dass das großartig die Oberfläche erst mal beeinflusst.
+[01:14:38] Würde das vielleicht tun, wenn ich hier diesem Glanzding auch noch das gebe.
+[01:14:47] Bei dem Glanzding ist es sinnvoller eigentlich,
+[01:14:51] das Ganze hier bei der Roughness reinzumachen.
+[01:15:04] Nur, dass es zu viel ist.
+[01:15:05] Aber rein von der Sache her, wenn ich jetzt dieses Glossy-Ding,
+[01:15:18] wenn ich diesen Wert hier in der Tieren könnte,
+[01:15:26] vielleicht geht es hier, sieht fast so aus, oder?
+[01:15:52] Keine Ahnung, dass es hier ein bisschen grünlich wird.
+[01:15:57] Und ich mache einmal kurz nochmal so einen Math-Note
+[01:16:10] und mache hier aber Multipline nicht, sondern Add.
+[01:16:21] Ja, das hat auf jeden Fall, also es funktioniert auf jeden Fall.
+[01:16:27] Genau, jetzt ist es weniger.
+[01:16:29] Das heißt, mit Minus 1 funktioniert es schon.
+[01:16:33] Und wenn ich jetzt hier mit Add noch was hinzufüge,
+[01:16:38] dann kriege ich jetzt hier halt an der von dieser Noise-Texture bestimmten Stelle
+[01:16:43] diese matte Oberfläche.
+[01:16:52] Und dadurch wird es da dann halt so ein bisschen grün an der Stelle.
+[01:16:56] Und das können wir dann hier eben über diesen Math-Note steuern.
+[01:17:06] Ja, vielleicht so.
+[01:17:07] Dadurch wirkt es so ein bisschen, wie soll ich sagen,
+[01:17:13] gebraucht, alt, antik, was weiß ich.
+[01:17:18] Hat das ja hin und wieder, dass so ein Metall so ein bisschen anläuft.
+[01:17:22] Das wäre dann das.
+[01:17:23] Und das grüne, gut, das ist jetzt kein Kupfer.
+[01:17:26] Bei Kupfer könnte man dann irgendwie in Richtung Grünspan denken.
+[01:17:29] Ähm, genau.
+[01:17:33] So.
+[01:17:35] Ist jetzt hier ein bisschen arg bei der Normal-Map,
+[01:17:37] dann kann ich hier auch runde gehen von der, ähm, Stärke.
+[01:17:42] Dass es eben mehr so ein Schimmer von diesem Zeug ist.
+[01:17:46] Und wenn ich dann will,
+[01:17:49] wie gesagt, natürlich kann ich das auch noch
+[01:17:51] hier mit in, äh, das Displacement reinmachen.
+[01:18:00] Nur da muss ich ein bisschen aufpassen.
+[01:18:02] Weil
+[01:18:04] das jetzt hier auf dieses Glas auch wirkt.
+[01:18:08] Und das will ich jetzt nicht unbedingt haben,
+[01:18:10] sondern ich will das halt für dieses Metall haben.
+[01:18:13] Das heißt, ich kann jetzt diese Map nicht einfach so verwenden.
+[01:18:19] Aber, was ich machen kann,
+[01:18:20] weil ich ja hier sowieso diese Noise-Texture habe.
+[01:18:26] Und wenn ich mir jetzt noch mal kurz das Ergebnis hiervon anschaue,
+[01:18:37] habe ich ja dieses hier.
+[01:18:38] dann kann ich hinter diesem Mix-Shader
+[01:18:44] noch einen zweiten Mix-Shader machen.
+[01:18:47] Äh, Mix-Color.
+[01:18:49] Note, nicht Shader.
+[01:18:50] So, das kriegt dieses hier.
+[01:18:56] Ähm, und wir nehmen den Output von diesem Faktor mit da rein.
+[01:19:06] Das sieht man schon, was passiert.
+[01:19:10] Weil jetzt der Faktor halt komplett auf 1 ist.
+[01:19:15] Also auf B.
+[01:19:16] Das will ich aber nicht.
+[01:19:20] Deswegen gebe ich mir den Faktor auch noch hier für den Faktor.
+[01:19:24] Dann wird es hier ein bisschen besser.
+[01:19:26] Ist aber immer noch sehr, sehr arg.
+[01:19:32] Deswegen gehe ich hier jetzt von einem reinen Mix,
+[01:19:35] was das halt einfach zusammen mixt, wächst.
+[01:19:38] Und gehe mehr in Richtung wie,
+[01:19:43] oh Gott, das Multiply ist ganz cool.
+[01:19:50] Oder, das ist zu arg.
+[01:19:57] Das ist ja noch Ärger.
+[01:19:59] Overlay ist auch oft gut.
+[01:20:04] Ja, ne, ich mache lieber mal nur Multiply.
+[01:20:08] Das ist kein Screen.
+[01:20:10] Screen geht in die andere Richtung.
+[01:20:13] Multiply, dann werden das zu Löcher.
+[01:20:17] Das Problem, was ich aber jetzt hier trotzdem habe,
+[01:20:20] und das muss ich hier vorher noch machen,
+[01:20:23] ist, dass ich in den Bereichen, wo das Glas jetzt hier eben
+[01:20:27] die gleichen Effekte habe.
+[01:20:28] Und das will ich jetzt nicht unbedingt haben.
+[01:20:31] Deswegen muss ich auch hier
+[01:20:34] einmal
+[01:20:36] mir
+[01:20:40] genau
+[01:20:45] einen Mixcolor nehmen.
+[01:20:51] noch einen, den ich dann mal hier runter mache.
+[01:21:01] Dessen Faktor bekomme ich von hier oben.
+[01:21:02] Das ist ja das, was hier die Trennung Glas und Metall macht.
+[01:21:07] Das kann ich hier nehmen als Faktor und dann nehme ich als A oder B den Output von den RGB-Curves.
+[01:21:24] Das kann ich auch mal hier in den Schädel rein, dass man da sieht, was da gerade passiert.
+[01:21:32] Ähm, genau, und dann brauche ich eben noch den Output von diesem Noise-Ding und das ist natürlich nicht das, was ich wollte.
+[01:21:51] Und ich verstehe spontan gar nicht, warum.
+[01:21:55] Also, was haben wir hier? Hier ist dieses Noise, ähm, und B ist doch eigentlich nur das Falsch, ach so, ja, das war das Displacement, das war das Problem.
+[01:22:23] Ähm, das ist ja noch aktiv gewesen, genau, also so, und jetzt nehme ich mir von hier nochmal diesen Faktor, Faktor in A, und dann ist es jetzt so, wie ich es wollte, das heißt, hier habe ich jetzt nur eben diese, ähm, diese, ähm, diese Noise-Textur auf dem schwarzen Bereich und nicht auf, auf dem anderen auch, und
+[01:22:54] dann kann ich jetzt, ähm, dann kann ich jetzt hier, ähm, wo muss ich jetzt hin, bin ich wieder ein bisschen verwirrt, genau, jetzt muss ich dieses hier, glaube ich, hier reinmachen, genau so.
+[01:23:32] Und jetzt, ähm, passiert eben das, ich habe hier über diesen Mix, Color-Mix-Node, ähm, diese, ähm, diese, ähm, diese Noise-Textur, ähm, hier drüber gemacht, ähm, die RGB-Kurven machen das gleiche wie vorhin, geht hier in dieses Mix-Ding rein, ähm, und von diesem Mix-Ding sind es, ähm, dieses, ähm, nächste Mix-Ding, Multiply,
+[01:24:00] Da sieht es dann so aus, ähm, ähm, wobei das, das ist, was wir jetzt gar nicht mehr brauchen, weil wir das ja durch das hier drüben ersetzt haben,
+[01:24:13] und da wollten wir Multiply, so, und, wenn wir jetzt das Display-Stand wieder aktivieren, ähm, diesen Shader hier mal wegmachen,
+[01:24:32] ne, falsch, nicht den Shader wegmachen, den Color-Input von dem Shader,
+[01:24:35] Dann sieht man jetzt hier eben diese vielen kleinen, äh, äh, ja, was weiß ich, Dellen, Hüppelchen, keine Ahnung,
+[01:24:47] die jetzt aktuell noch ziemlich, ziemlich hoch sind und ziemlich arg sind, was sicherlich auch mit diesen RGB-Curves zu tun hat.
+[01:24:58] Deswegen ist hier die Überlegung, ähm, das umzudrehen, das heißt, ich nehme das Ganze so,
+[01:25:14] und, ähm, von hier oben in diese RGB-Curves und von denen in diesen, ähm, B-Slot.
+[01:25:26] Slot, von der Stärke ist es immer noch zu arg, aber es sieht irgendwie, ach, jetzt habe ich, jetzt habe ich Slot umgedreht,
+[01:25:41] aber es ist, ne, ich will es nicht umdrehen, ähm, genau, hier diese Kurven, die braucht man für dieses,
+[01:25:54] aber ich kann hier ja, ähm, noch so ein Brightness and Contrast hinzufügen,
+[01:26:00] vor dieses Multiply und wenn ich den auf, ähm, minus, Komma, drei, Komma, fünf, dann wird es eben ein bisschen,
+[01:26:18] ein bisschen, äh, weniger stark. Komma, sieben, ja, so ungefähr. Einfach, dass das so ein bisschen Struktur bekommt.
+[01:26:27] Und dann gehen wir wieder zurück, hier den Shader mit reinzunehmen, man können dann noch mal schauen.
+[01:26:41] Und es ist immer noch viel zu arg, deswegen, ähm,
+[01:26:47] gehe ich hier jetzt mal lieber auf minus drei. Das war zu viel. Hier, ah, so ist es auch ganz interessant.
+[01:27:12] Ähm, ja, macht jetzt gerade irgendwie nicht mehr das, was ich will, ähm, aber ich würde sagen,
+[01:27:26] dann machen wir nach der Pause weiter. Um, ja, kurz nachhalb, würde ich sagen.
+[01:27:32] Und dann machen wir nach der Pause.

@@ -1,0 +1,4819 @@
+[00:00:02] Bei Generate, Subdivision, Surface, Hierarchie gerade jetzt auch, was die, dann sieht es so aus, Punkte und so weiter, also nicht besonders gut.
+[00:00:14] Einmal den Bevel da drauf, dann haben wir den Mirror da drauf, Subdivision drauf und dieses Ding, habe ich jetzt noch was vergessen.
+[00:00:29] Nee, nee, nee, das war alles, aber es sieht halt nicht gut aus.
+[00:00:34] Und das wirkt jetzt eben daran, dass dieses Subdivision Surface Modifier eben in der Standardeinstellung erstmal einfach alles macht, was es hier in dem Modell gibt.
+[00:00:49] Und da müssten wir jetzt uns halt eine Möglichkeit suchen, das einzuschränken.
+[00:00:56] Dazu wechsle ich einfach nochmal kurz in den Editiermodus und mache mit N dieses kleine Dings da wieder auf.
+[00:01:06] Und schauen wir jetzt mal hier die verschiedenen Bereiche an.
+[00:01:15] Also ich kann mir hier dann auch zum Beispiel diese Ad-Staaten anzeigen lassen, diese hier.
+[00:01:23] Und da mache ich es im Grunde genauso wie bei dem, irgendwie bin ich heute ein bisschen hängend.
+[00:01:39] Wie bei diesem Bevel hier vorne auch, dass ich hier eben mit diesen Ad-Starter-Werten arbeite.
+[00:01:50] Nur nehme ich jetzt hier nicht die Bevel Weight, weil für Subdivision das nichts bringt, sondern wir nehmen die Crease.
+[00:01:58] Das Crease ist eben so eine Falte und der Modifier, wie gesagt, zieht es erstmal einfach so glatt.
+[00:02:09] Der achtet da nicht so besonders groß drauf, was hier jetzt halt vorhanden ist als Umgebung.
+[00:02:16] Und deswegen muss ich dem jetzt eben das sagen, wo hier eben die Abrundung stattfinden soll und wo nicht.
+[00:02:32] Und da kann ich jetzt eben die Kanten auswählen.
+[00:02:40] Ich bin jetzt hier mal im Kantenmodus und es wäre einfach einmal drumherum.
+[00:02:50] So, gut, ich hätte ja auch das Face auswählen können, aber egal.
+[00:02:53] Jetzt kann ich hier diese Mean Crease erhöhen, auf 1.
+[00:03:00] Ich mache mal das gleiche unten auch und mache das über das Face.
+[00:03:06] Auch das auf 1.
+[00:03:10] Und dann sieht es zumindest schon wieder normal aus, dieses Objekt.
+[00:03:18] Und wenn ich jetzt hier den Subdivision Modifier verändere, dann sieht man jetzt hier,
+[00:03:23] dass sich da schon neue Faces gebildet haben, aber die eigentliche Grundform nicht abgerundet wird.
+[00:03:34] Das heißt, da sehe ich trotzdem dann noch hier eben diese Anbindung an euer Objekt, an die Tafel.
+[00:03:47] Diese Anbindung nicht an die Tafel, jetzt habe ich parallel noch was anderes gesehen, sondern eben hier an den Rest von dem ganzen Ding.
+[00:04:01] Und so wie das jetzt hier aufgebaut ist, weil wir hier diese Crease gesetzt haben,
+[00:04:15] ist das Problem an der Stelle jetzt eben, dass da diese nicht besonders runden Kanten entstehen.
+[00:04:25] Also die Kanten hier werden nicht abgerundet.
+[00:04:28] Was abgerundet wird, ist eben der Teil innerhalb der Fläche, der mir jetzt in dem Fall nichts bringt.
+[00:04:35] Und deswegen ist der Ansatz an sich ganz gut, weil ich hier über diese Crease-Einstellung eben auch im Nachhinein
+[00:04:52] noch irgendwelche Kanten wieder, also das Objekt abrunden kann, aber nicht darauf angewiesen bin, dass alles abgerundet wird,
+[00:05:01] sondern ich kann bestimmte Teile davon ausnehmen über diese Einstellung.
+[00:05:06] Und der nächste Vorteil davon ist eben, dass ich das auch nicht nur entweder an- oder ausschalten kann,
+[00:05:15] sondern da gibt es eben die Möglichkeit, das über den Wert von 0 bis 1 eigentlich zu machen,
+[00:05:29] sodass das dann auch mehr oder weniger sein kann.
+[00:05:37] Ich frage mich jetzt nur, warum man das gerade jetzt überhaupt nicht sieht.
+[00:05:43] Ich probiere es mal hier.
+[00:05:44] Das hat jetzt 0 und wird wahrscheinlich von dem beeinflusst.
+[00:05:59] Genau so.
+[00:06:03] Und einfach zur Demonstration, dass ich hier jetzt eben auch alle möglichen Werte eintragen kann
+[00:06:14] und dann eben sich diese Rundung langsam aufbaut.
+[00:06:22] Wenn ich das noch ein bisschen erhöhe, dann sieht man das auch noch besser.
+[00:06:26] Dann kann ich hier mit den Werten eben von komplett abgerundet bis eckig das Ganze machen.
+[00:06:33] Und das ist dann natürlich ganz praktisch, vor allem, weil ich in einem Objekt unterschiedliche Einstellungen machen kann.
+[00:06:44] Ich kann halt jeder Kante die Einstellung geben, die es braucht.
+[00:06:47] Und dann bekommt mir hier eben diese Rundung dann auch im Nachhinein noch hin.
+[00:06:57] Dadurch, dass ich aber jetzt hier gerade noch das Problem habe, dass es da nicht so gut funktioniert,
+[00:07:08] warum weiß ich gerade gar nicht, weil die Verbindung zwischen den verschiedenen Objekten besteht.
+[00:07:14] Also, wenn ich da nochmal Merge bei Distance mache, removed 0 Vertices, das heißt also, das ist auf jeden Fall miteinander verbunden.
+[00:07:27] Die Normals sahen eigentlich so aus, als wären sie richtig gelegen.
+[00:07:33] Aber offensichtlich hat irgendwas doch nicht so 100% gepasst.
+[00:07:44] Weil jetzt, nachdem ich es hier oben rausgenommen habe, hat es funktioniert.
+[00:07:49] Wenn wir das gerade nochmal einfach mit dehnen.
+[00:07:59] Ja, okay.
+[00:08:01] Also, hier war in dem Mesh offensichtlich noch irgendwas noch nicht optimal.
+[00:08:05] Was ich jetzt gemacht habe, war zum einen das Merge bei Distance,
+[00:08:11] wo die Vertices, die es ja nah aneinander liegen, verschmolzen werden,
+[00:08:18] verschmolzen wurden, wenn es welche gehabt hätte, weil die Meldung unten hat 0 angezeigt.
+[00:08:26] Das heißt, das war dann höchstwahrscheinlich die normalen Richtungen.
+[00:08:30] Und das will ich jetzt nochmal kurz überprüfen, deswegen gehe ich jetzt nochmal zurück.
+[00:08:35] Das war das.
+[00:08:37] Recalculate.
+[00:08:38] Merge bei Distance.
+[00:08:40] Genau.
+[00:08:41] Ich war hier, habe Merge bei Distance gemacht.
+[00:08:46] Hier unten, Removed Zero Vertices.
+[00:08:49] Das heißt, das war nicht der Grund, warum das hier jetzt so komisch aussieht.
+[00:08:54] Das nächste, was ich gemacht hatte, war die normalen Richtungen.
+[00:08:58] Die normalen Richtungen ist einfach nur,
+[00:09:04] und jetzt, wenn ich mir das so anschaue, ist das natürlich logisch.
+[00:09:09] Keine Ahnung, warum ich das vorher nicht gesehen habe.
+[00:09:11] Was wir hatten, war ein Zylinder.
+[00:09:14] Der Zylinder wird so angelegt, wie ein Zylinder normalerweise sein muss.
+[00:09:18] Das heißt, die normalen Richtungen von einem Zylinder, also die Richtung, die angibt, welche Seite von einem Face außen ist und welche innen ist,
+[00:09:33] die zeigt nach außen, weil man ja einen Zylinder eben von außen sieht.
+[00:09:41] Wir haben jetzt das aber so eingebaut, dass man das Innere sieht.
+[00:09:48] Das heißt, dass diese vier, wenn ich das hier mal kurz deaktiviere, diese vier Faces sind die von dem Zylinder und die zeigen normalerweise nach außen,
+[00:10:03] weil der Zylinder halt so funktioniert.
+[00:10:06] Hier bei mir oder bei uns ist es jetzt so, dass der, dass das ja jetzt hier ein Teil vom Äußeren ist.
+[00:10:15] Das heißt, diese vier Faces liegen falsch rum.
+[00:10:17] Und ja, deswegen muss ich da natürlich drauf achten, so ein bisschen.
+[00:10:26] Habe ich jetzt in dem Fall nicht gemacht, deswegen kam ich da kurz raus.
+[00:10:35] Aber wie gesagt, wenn man jetzt das einfach so macht, dass man da nochmal dieses Recalculate Outside ausführt,
+[00:10:46] dann bekommen auch diese Faces hier die normalen Richtung, die sie brauchen.
+[00:10:50] Eben hier, weil es diese Kreise zum Mittelpunkt an die Stelle zeigend.
+[00:10:59] Und wie gesagt, dann funktioniert auch auf einmal der Modifier so, wie er soll.
+[00:11:03] Das heißt, wenn ich jetzt mal diese Edges, die ich hier noch wieder rausgenommen habe,
+[00:11:09] wieder auf, achso, ich habe jetzt, ich brauche nur das Untere, auf 1 mache.
+[00:11:21] Und gleichzeitig eben diese beiden hier auch wieder auf 1.
+[00:11:28] Ich will jetzt einfach mal hier eine harte Kante haben.
+[00:11:31] Dann passt das hier auch.
+[00:11:34] Das heißt, es ist schön rund alles und nicht so, wie ich es hatte.
+[00:11:38] Genau, was sagt uns das?
+[00:11:42] Das sagt uns im Grunde nur das, dass wir auch bei den, wie heißt das Wort,
+[00:11:59] bei den einfachen Dingen auf die Basics für jetzt die normalen Richtung achten müssen.
+[00:12:06] Das ist so ein Standardfall, der halt relativ einfach zu übersehen ist.
+[00:12:14] Und dann funktionieren die Tools nicht richtig, so wie jetzt gerade eben bei mir,
+[00:12:18] dass man da dann halt überlegen muss, woran das jetzt lag,
+[00:12:23] oder woran es liegt, dass es nicht mehr tut oder nicht richtig tut.
+[00:12:26] Und dann sind es halt so Kleinigkeiten wie, dass vielleicht mal zwei Vertices zu dicht aneinander liegen,
+[00:12:34] wenn man das nicht erkennt, weil man halt denkt, das wäre nur eins
+[00:12:36] oder dann eben die normalen Richtung bei manchen Objekten nicht passt.
+[00:12:42] Eine Möglichkeit, das besser erkennen zu können, ist, wenn man das Backface Culling anschaltet.
+[00:12:52] Und zwar gibt es das hier bei dem Shading-Modus vom Viewport,
+[00:12:57] kann man hier Backface Culling aktivieren.
+[00:12:59] Und das Backface Culling macht nichts anderes, als dass die Backfaces,
+[00:13:06] also die Faces, die man von hinten sieht, transparent dargestellt werden.
+[00:13:15] Ich mache jetzt das zur Demonstration einfach nochmal kurz rückgängig,
+[00:13:20] bis ich hier bin.
+[00:13:23] Und jetzt sehe ich, dass ich hier reinschauen kann in dieses Objekt.
+[00:13:32] Obwohl ich da ja jetzt gerade vorhin von dem Zylinder diese Faces hingemacht habe.
+[00:13:40] Und das kommt allein von dem Backface Culling.
+[00:13:46] Ursprünglich eher so eine Performance-Sache.
+[00:13:50] Das heißt, wenn jetzt eine Render-Engine oder halt eine Spiele-Engine,
+[00:13:54] die Backfaces, also die Rückseiten der Faces, nicht rendern muss,
+[00:14:04] muss er halt die Hälfte nur rendern.
+[00:14:05] Und deswegen kann man das ausschalten.
+[00:14:11] Und dann ist die Performance vielleicht besser.
+[00:14:14] Hier ist es weniger ein Performance-Thema,
+[00:14:16] sondern mehr halt so ein, gerade jetzt für solche Sachen,
+[00:14:20] ein ganz interessantes und hilfreiches Werkzeug,
+[00:14:23] weil man hier dann halt eben sieht,
+[00:14:25] okay, an der Stelle ist es irgendwie falsch,
+[00:14:28] dass die hier transparent sind und innen sichtbar
+[00:14:32] und außerdem die kleinen Linien passen nicht.
+[00:14:36] Deswegen muss ich meine normalen umdrehen.
+[00:14:46] Nachteil, man kann die auswählen, aber man sieht sie halt gar nicht mehr.
+[00:14:52] Deshalb mache ich das hier mal noch kurz aus.
+[00:14:57] Nehme mir die 4 und mache jetzt hier mal das Flip.
+[00:15:01] Passiert genau das Gleiche, wie wenn ich Recalculate Outside mache,
+[00:15:07] nur eben halt auf diese 4 Phases beschränkt.
+[00:15:12] was gut ist, wenn man eben weiß, welche Phases Probleme machen
+[00:15:24] oder welche man anders haben will, aus welchen Gründen auch immer.
+[00:15:30] Gut, ich gebe dem nochmal ein Auto Smooth und dann haben wir jetzt hier den ersten Ausschnitt,
+[00:15:52] der an sich auch ganz gut aussieht, außer hier, wo die zusammenstoßen.
+[00:15:57] Und da ist es jetzt dann vielleicht eine gute Idee, mal kurz zu kontrollieren,
+[00:16:04] wie die Position von diesen Vertices hier an der Stelle ist.
+[00:16:10] Also gehe ich wieder in den Editiermodus,
+[00:16:12] lasse N an, nehme mir aber Vertex-Modus,
+[00:16:18] wähle 1 aus
+[00:16:19] und dieses hat jetzt x0, x ist diese Richtung.
+[00:16:27] Das sieht eigentlich ganz gut aus.
+[00:16:32] Das hier hat in y auch 0
+[00:16:35] und das hier hat in y auch 0.
+[00:16:42] Das heißt, die Position von diesen Vertices passt.
+[00:16:46] Das heißt, die sind hier alle auf den Achsen jeweils,
+[00:16:50] zu denen sie halt gehören.
+[00:16:51] Und wenn ich das so eben
+[00:16:58] jetzt dieses Problem habe,
+[00:17:03] dass sich da diese kleine Nase bildet,
+[00:17:05] dann kann es manchmal davon kommen,
+[00:17:07] dass diese Vertices nicht komplett auf dieser Ebene liegen,
+[00:17:10] also in dem Fall die yz- und xz-Ebene,
+[00:17:16] sondern, dass die da so ein bisschen ganz minimal daneben liegen
+[00:17:21] und dann passiert das irgendwie,
+[00:17:23] dass dann halt solche Bereiche entstehen,
+[00:17:26] die nicht optimal aussehen.
+[00:17:29] Wenn das der Fall ist,
+[00:17:31] dann würde das reichen,
+[00:17:35] die hier eben auf die richtigen Koordinaten zu bringen,
+[00:17:38] also jeden von den Punkten dann eben auf x0 bei dem hier
+[00:17:45] und hier bei dem hier auf y0,
+[00:17:51] was wie gesagt jetzt schon so ist.
+[00:17:57] Man kann auch kontrollieren,
+[00:17:58] ob hier bei den Vertices
+[00:18:00] irgendwelche Werte auszusehen hier eingetragen wurden.
+[00:18:03] Dann ist aber alles soweit okay.
+[00:18:13] Dann gibt es
+[00:18:18] auch noch die Möglichkeit,
+[00:18:24] mal noch schnell
+[00:18:25] bei dem Mirror Modifier reinzuschauen.
+[00:18:31] Teilweise ist es so,
+[00:18:32] in dem Fall glaube ich jetzt nicht,
+[00:18:34] aber zeigen wollte ich es trotzdem.
+[00:18:37] Teilweise ist es so,
+[00:18:38] dass hier das Merging eben auch nicht richtig eingestellt ist
+[00:18:40] oder aus ist sogar.
+[00:18:42] Und in dem Fall sind es ja hier Punkte,
+[00:18:45] die gemerged werden
+[00:18:47] und gemerged werden müssen,
+[00:18:51] weil die komplett aufeinander sitzen,
+[00:18:54] was dann eben Probleme machen kann.
+[00:18:59] Deswegen hier ein bisschen drauf achten
+[00:19:01] und man sieht,
+[00:19:03] dass das auf jeden Fall was macht,
+[00:19:04] dieses Merge,
+[00:19:06] aber eben nicht ganz das,
+[00:19:09] was man sich erhofft.
+[00:19:12] Ich mache da jetzt mal den Wert
+[00:19:13] einfach ein bisschen größer.
+[00:19:16] Dann geht es kaputt.
+[00:19:20] Bleib mal bei 0,1 war es glaube ich.
+[00:19:25] Genau, diese Rundung,
+[00:19:30] die kommt jetzt eben daher,
+[00:19:32] wie dieses Auto-Smoothing eingestellt ist
+[00:19:35] von dem Objekt.
+[00:19:37] Das heißt,
+[00:19:39] wenn ich hier mal ganz kurz
+[00:19:41] hier bei den Modifierern schaue,
+[00:19:54] gibt es hier unten dieses Smooth Buying Angle,
+[00:19:56] also Weichzeichnen in Abhängigkeit vom Winkel.
+[00:20:00] Das hat den Vorteil
+[00:20:02] gegenüber dem normalen Smooth,
+[00:20:06] was hier solche Probleme verursacht,
+[00:20:10] dass hier eben drauf achtgelegt wurde,
+[00:20:13] dass das Winkel abhängig funktioniert.
+[00:20:19] Also das sieht man ja hier unten auch,
+[00:20:20] da kann man den Winkel eintragen
+[00:20:22] und dann macht er das Shading halt eben so,
+[00:20:26] dass es dann so aussieht,
+[00:20:28] wie es jetzt hier aussieht.
+[00:20:31] Das heißt,
+[00:20:31] man hat die scharfen Kanten,
+[00:20:33] man hat aber auch die abgerundeten Stellen
+[00:20:35] und das hier,
+[00:20:37] wie gesagt,
+[00:20:38] wenn ich das mal ein bisschen runter stelle,
+[00:20:43] dann sieht man,
+[00:20:44] dass hier dann eben auch diese Kante wieder auftaucht.
+[00:20:47] Das wird jetzt hier eben durch diese
+[00:20:49] Smoothing-Geschichte überdeckt,
+[00:20:53] aber es ist halt keine Geometrie da,
+[00:20:55] die jetzt so aussieht,
+[00:20:56] wie es aussehen würde,
+[00:20:58] wenn man einen kompletten Ring macht.
+[00:21:00] Und dafür,
+[00:21:02] also da kann man im Grunde
+[00:21:04] jetzt hier gar nicht so viel machen,
+[00:21:06] es sei denn,
+[00:21:11] dass eben,
+[00:21:12] wie vorhin gesagt,
+[00:21:13] hier die Koordinaten nicht hundertprozentig passen.
+[00:21:16] Das können wir jetzt aber auch nochmal schauen.
+[00:21:20] Hier
+[00:21:20] unten drauf schaue,
+[00:21:24] das hier kurz aus.
+[00:21:35] Sieht es aber eigentlich in Ordnung aus?
+[00:21:37] Keine Ahnung.
+[00:21:38] Also es ist unterschiedlich.
+[00:21:40] Manchmal sind das relativ einfache Sachen,
+[00:21:41] wie zum Beispiel die Vertex-Positionen.
+[00:21:45] unterscheiden sich so ein bisschen.
+[00:21:48] Oder
+[00:21:49] das ist halt
+[00:21:50] das Problem,
+[00:21:56] dass die nicht miteinander verbunden werden
+[00:21:57] mit dem Merching,
+[00:21:58] was wir jetzt hinten in der Mirror-Modifier gesehen haben.
+[00:22:00] Am Ende ist es so,
+[00:22:04] dass es halt auch einfach
+[00:22:05] nicht die allerbeste,
+[00:22:08] die allerbeste Möglichkeit ist,
+[00:22:11] das zu machen.
+[00:22:16] Und was ich dann halt überlegen muss,
+[00:22:18] reicht das, reicht das nicht.
+[00:22:22] Aber
+[00:22:22] ich probiere mal noch eine Sache,
+[00:22:28] auch wenn ich das irgendwie
+[00:22:29] so vom
+[00:22:30] Gefühl her
+[00:22:33] eigentlich sagen würde,
+[00:22:35] das bringt nichts.
+[00:22:39] Ne, da wird es noch schlimmer.
+[00:22:41] Okay, passt.
+[00:22:43] Ja,
+[00:22:46] wenn das jetzt was ist,
+[00:22:47] wo man damit leben kann,
+[00:22:49] dass es nicht unbedingt
+[00:22:50] hundertprozentig
+[00:22:51] nach Rundung aussieht
+[00:22:53] an der Stelle,
+[00:22:55] dann kann man das so lassen.
+[00:22:56] und
+[00:23:00] wenn nicht,
+[00:23:01] dann
+[00:23:01] gibt es zum Glück
+[00:23:03] andere Möglichkeiten,
+[00:23:06] die wir uns dann
+[00:23:07] gleich dann
+[00:23:08] auch anschauen werden.
+[00:23:09] Ich würde es
+[00:23:10] aber vorher
+[00:23:11] dann gleich noch
+[00:23:12] Pause machen.
+[00:23:14] Eine Sache noch,
+[00:23:15] die ich noch sagen wollte,
+[00:23:17] zu
+[00:23:19] dem Programm
+[00:23:20] selbst,
+[00:23:23] einfach nur als
+[00:23:24] Wiederholung nochmal
+[00:23:25] vom letzten Mal zum Teil,
+[00:23:27] der
+[00:23:27] kann Autosave machen,
+[00:23:29] macht auf jeden Fall
+[00:23:29] eine Versionierung,
+[00:23:31] das kann man in den
+[00:23:32] Preferences einstellen
+[00:23:33] und diese Versionierung
+[00:23:35] würde ich auf jeden Fall
+[00:23:36] anlassen.
+[00:23:37] Im einfachsten Fall,
+[00:23:38] also im
+[00:23:39] Default State
+[00:23:40] macht er halt immer
+[00:23:41] eine,
+[00:23:43] also verschiebt das
+[00:23:44] aktuelle Projekt
+[00:23:46] in eine Punkt
+[00:23:49] Blend 1 Datei
+[00:23:50] und
+[00:23:50] die
+[00:23:51] neu geöffnete Datei
+[00:23:53] wird dann eben
+[00:23:54] die Punkt Blend Datei,
+[00:23:57] wenn man es speichert.
+[00:24:02] Vorsicht,
+[00:24:02] das ist ein bisschen
+[00:24:03] Kabel.
+[00:24:07] Genau.
+[00:24:08] So.
+[00:24:10] Jetzt haben wir
+[00:24:12] bei diesem Objekt
+[00:24:13] eine Rundung
+[00:24:14] über den
+[00:24:16] Bevel Modifier.
+[00:24:18] Wir haben
+[00:24:19] ein
+[00:24:19] selbst
+[00:24:20] gemodeltes
+[00:24:23] Loch,
+[00:24:24] sozusagen,
+[00:24:27] welches wir
+[00:24:27] mit den
+[00:24:28] Creases
+[00:24:29] und dem
+[00:24:30] Subdivision
+[00:24:30] Modifier
+[00:24:31] schön
+[00:24:32] abrunden.
+[00:24:36] Und
+[00:24:37] wenn man sich
+[00:24:41] jetzt hier mal
+[00:24:42] dieses Mesh
+[00:24:42] anschaut,
+[00:24:44] vor allem jetzt hier,
+[00:24:45] wo wir Dinge
+[00:24:46] hinzugefügt haben,
+[00:24:48] sieht man,
+[00:24:48] dass dieses Mesh
+[00:24:49] eben aus diesen
+[00:24:50] zwei großen Flächen
+[00:24:51] besteht
+[00:24:51] und diese zwei
+[00:24:52] großen Flächen
+[00:24:52] haben,
+[00:24:53] wenn ich
+[00:24:54] das kurz lese,
+[00:24:56] 1, 2, 3, 4, 5,
+[00:24:59] 6, 7,
+[00:25:00] 8 Punkte.
+[00:25:02] Das ist aber nur
+[00:25:03] eine Fläche.
+[00:25:05] Das sind dann diese
+[00:25:06] NGONs,
+[00:25:09] die
+[00:25:09] von den
+[00:25:12] Polygonen
+[00:25:14] abgeleiteten
+[00:25:15] sind,
+[00:25:16] Sinn,
+[00:25:17] was den
+[00:25:17] Namen angeht.
+[00:25:20] Polygon
+[00:25:20] ist
+[00:25:22] im Prinzip
+[00:25:23] auch ein
+[00:25:24] Vieleck,
+[00:25:26] wird aber
+[00:25:27] jetzt im 3D-Bereich
+[00:25:28] dann eben
+[00:25:29] für
+[00:25:30] alles ab
+[00:25:31] einem
+[00:25:31] Dreieck
+[00:25:33] verwendet,
+[00:25:33] als Überbegriff.
+[00:25:37] Und dann gibt es
+[00:25:38] eben noch
+[00:25:38] diese
+[00:25:39] Trees,
+[00:25:40] also
+[00:25:40] T-R-I-S,
+[00:25:43] was die
+[00:25:44] Bezeichnung
+[00:25:44] für die
+[00:25:45] Dreiecke
+[00:25:46] in der
+[00:25:46] Oberfläche ist.
+[00:25:47] Und die
+[00:25:48] Quartz,
+[00:25:48] was eben
+[00:25:49] dann
+[00:25:50] Vierge
+[00:25:50] ist.
+[00:25:51] Das hier
+[00:25:52] ist jetzt
+[00:25:52] ein NGON.
+[00:25:56] NGONs,
+[00:25:57] ich habe das
+[00:25:57] die Tage
+[00:25:58] extra noch mal
+[00:26:00] nachgelesen,
+[00:26:01] dass ich das
+[00:26:02] dann einigermaßen
+[00:26:03] sinnvoll
+[00:26:03] sagen kann,
+[00:26:05] weil sich
+[00:26:05] da das
+[00:26:06] die letzten
+[00:26:07] paar Jahre
+[00:26:07] schon auch
+[00:26:08] ein bisschen
+[00:26:08] verändert hat.
+[00:26:10] NGONs
+[00:26:10] haben
+[00:26:11] natürlich
+[00:26:12] viele Vorteile.
+[00:26:13] Sie sind
+[00:26:13] einfacher,
+[00:26:14] sie sind
+[00:26:15] speicherer,
+[00:26:16] sparender,
+[00:26:20] sie sind
+[00:26:21] teilweise
+[00:26:21] flexibler,
+[00:26:24] aber man hat
+[00:26:25] natürlich auch
+[00:26:25] Nachteile,
+[00:26:26] dass sie
+[00:26:26] eben
+[00:26:27] teilweise ein
+[00:26:29] bisschen komplex
+[00:26:30] zu bearbeiten
+[00:26:30] sind,
+[00:26:32] teilweise
+[00:26:33] auch ein
+[00:26:34] bisschen
+[00:26:35] komplex
+[00:26:41] sein können,
+[00:26:43] weil dann
+[00:26:43] halt
+[00:26:43] keine Ahnung
+[00:26:44] ein NGON,
+[00:26:45] wo
+[00:26:45] zehn Punkte
+[00:26:47] dran sind,
+[00:26:48] geht vielleicht noch
+[00:26:49] darüber hinaus,
+[00:26:50] wird es dann
+[00:26:50] teilweise ein
+[00:26:51] bisschen schwierig
+[00:26:51] und
+[00:26:54] je nachdem
+[00:26:56] kann es nach wie
+[00:26:58] vor vorkommen,
+[00:26:59] dass die auch
+[00:26:59] irgendwelche
+[00:26:59] Ränderfehler
+[00:27:00] produzieren oder
+[00:27:02] Schädigfehler
+[00:27:02] produzieren.
+[00:27:06] An sich
+[00:27:08] ist es jetzt
+[00:27:09] erst mal
+[00:27:09] kein Stress
+[00:27:10] damit zu arbeiten,
+[00:27:11] also gerade
+[00:27:11] für sowas
+[00:27:12] wie hier,
+[00:27:13] wenn ich
+[00:27:14] jetzt mir
+[00:27:14] mal
+[00:27:14] dann
+[00:27:16] die
+[00:27:19] aus dem
+[00:27:21] Editor-Modus
+[00:27:21] rausgehe,
+[00:27:24] sehe ich ja
+[00:27:24] hier
+[00:27:25] das
+[00:27:29] Objekt
+[00:27:29] und
+[00:27:32] die
+[00:27:34] jetzt habe ich
+[00:27:45] mich so ein
+[00:27:46] bisschen in
+[00:27:46] so eine
+[00:27:46] Sackgasse
+[00:27:47] reingeredet,
+[00:27:55] ja,
+[00:27:59] ich
+[00:27:59] also
+[00:28:01] NGON
+[00:28:01] was man
+[00:28:04] jetzt hier
+[00:28:04] nicht sieht
+[00:28:05] ist
+[00:28:06] irgendwelche
+[00:28:08] Ränderfehler,
+[00:28:09] das einzige
+[00:28:09] was wir
+[00:28:09] an Fehler
+[00:28:10] haben
+[00:28:10] ist das
+[00:28:11] da
+[00:28:11] mit
+[00:28:11] diesen
+[00:28:11] mit
+[00:28:12] diesen
+[00:28:12] Kanten
+[00:28:13] von
+[00:28:13] diesem
+[00:28:14] viergeteilten
+[00:28:15] Objekt
+[00:28:16] das hat
+[00:28:17] jetzt aber
+[00:28:18] erst mal
+[00:28:19] mit dem
+[00:28:19] Shading
+[00:28:19] wenig
+[00:28:20] bis gar
+[00:28:21] nichts
+[00:28:21] zu tun
+[00:28:21] und
+[00:28:23] bei den
+[00:28:24] NGONs
+[00:28:24] kann es
+[00:28:25] eben sein
+[00:28:25] dass
+[00:28:25] Shading
+[00:28:26] Fehler
+[00:28:26] entstehen
+[00:28:27] weil NGONs
+[00:28:28] dadurch
+[00:28:28] dass die
+[00:28:29] ja
+[00:28:29] viele
+[00:28:30] Punkte
+[00:28:30] haben
+[00:28:30] können
+[00:28:31] auch
+[00:28:32] uneben
+[00:28:33] sein
+[00:28:33] können
+[00:28:33] wenn man
+[00:28:34] was hat
+[00:28:35] was uneben
+[00:28:36] ist
+[00:28:36] und dann
+[00:28:38] am Ende
+[00:28:38] wieder
+[00:28:39] auf
+[00:28:39] Dreiecke
+[00:28:40] reduziert
+[00:28:41] werden
+[00:28:41] muss
+[00:28:41] weil
+[00:28:43] die
+[00:28:43] Grafikkarten
+[00:28:44] eben so
+[00:28:44] arbeiten
+[00:28:45] dann
+[00:28:46] ist es
+[00:28:47] halt
+[00:28:47] teilweise
+[00:28:48] so
+[00:28:48] dass
+[00:28:48] man
+[00:28:48] unschöne
+[00:28:50] Effekte
+[00:28:51] bekommt
+[00:28:51] weil
+[00:28:52] man
+[00:28:52] diesen
+[00:28:52] Prozess
+[00:28:53] dann
+[00:28:53] nicht
+[00:28:53] mehr
+[00:28:57] so dass
+[00:28:57] man
+[00:28:57] eben
+[00:28:57] diese
+[00:28:58] NGONs
+[00:28:59] zwar
+[00:29:03] verwendet
+[00:29:03] hat
+[00:29:03] aber
+[00:29:05] eben
+[00:29:05] weniger
+[00:29:07] gern
+[00:29:07] verwendet
+[00:29:08] hat
+[00:29:08] also
+[00:29:09] zu der
+[00:29:10] Zeit
+[00:29:10] als
+[00:29:11] ich
+[00:29:11] damit
+[00:29:11] angefangen
+[00:29:12] habe
+[00:29:12] zumindest
+[00:29:15] in der
+[00:29:16] Software
+[00:29:16] mit der
+[00:29:16] ich
+[00:29:17] gelernt
+[00:29:17] habe
+[00:29:17] Cinema 4D
+[00:29:18] gab es
+[00:29:18] keine
+[00:29:18] NGONs
+[00:29:19] da gab es
+[00:29:19] eben
+[00:29:20] halt
+[00:29:21] Polygone
+[00:29:23] mit
+[00:29:23] drei
+[00:29:24] oder
+[00:29:24] vier
+[00:29:25] Kanten
+[00:29:25] und
+[00:29:28] die
+[00:29:28] kamen
+[00:29:28] dann
+[00:29:28] irgendwann
+[00:29:28] mal
+[00:29:29] und
+[00:29:30] dann
+[00:29:30] war
+[00:29:30] das
+[00:29:31] ganz
+[00:29:31] nett
+[00:29:31] aber
+[00:29:31] bei
+[00:29:32] vielen
+[00:29:32] Dingen
+[00:29:34] war es
+[00:29:34] auch
+[00:29:34] ein
+[00:29:34] bisschen
+[00:29:35] schwierig
+[00:29:35] die
+[00:29:35] zu
+[00:29:35] verwenden
+[00:29:36] und
+[00:29:37] deswegen
+[00:29:38] war
+[00:29:39] lange
+[00:29:40] Zeit
+[00:29:40] die
+[00:29:41] Empfehlung
+[00:29:42] Vierecke
+[00:29:42] zu nehmen
+[00:29:43] Vierecke
+[00:29:44] haben
+[00:29:44] verschiedene
+[00:29:45] Vorteile
+[00:29:45] zum
+[00:29:47] einen
+[00:29:47] ist
+[00:29:50] definiert
+[00:29:50] wie
+[00:29:51] die
+[00:29:51] in
+[00:29:52] Dreiecke
+[00:29:52] zerteilt
+[00:29:54] werden
+[00:29:54] können
+[00:29:54] beim
+[00:29:55] Rendering
+[00:29:56] weil es
+[00:29:57] immer nur
+[00:29:57] zwei
+[00:29:57] Möglichkeiten
+[00:29:58] gibt
+[00:29:58] das
+[00:29:59] heißt
+[00:29:59] wenn man
+[00:30:00] so ein
+[00:30:00] viergeiges
+[00:30:01] Polygon
+[00:30:01] oder
+[00:30:02] Phase
+[00:30:02] macht
+[00:30:02] dann
+[00:30:03] weiß
+[00:30:04] man
+[00:30:04] währenddessen
+[00:30:05] schon
+[00:30:05] wie
+[00:30:06] sowas
+[00:30:06] unterteilt
+[00:30:07] wird
+[00:30:08] wenn es
+[00:30:09] dann
+[00:30:09] darum geht
+[00:30:10] das
+[00:30:10] auf die
+[00:30:11] Grafikkarte
+[00:30:11] zu bringen
+[00:30:12] bei so einem
+[00:30:12] Ngon
+[00:30:13] gibt es
+[00:30:14] halt alle
+[00:30:15] möglichen
+[00:30:15] verschiedenen
+[00:30:16] Möglichkeiten
+[00:30:17] also wenn
+[00:30:17] ich das
+[00:30:18] jetzt mal
+[00:30:18] hier
+[00:30:18] mach
+[00:30:18] kurz
+[00:30:19] es
+[00:30:20] gibt
+[00:30:20] hier
+[00:30:20] nämlich
+[00:30:20] auch
+[00:30:21] die
+[00:30:21] Möglichkeit
+[00:30:21] einfach
+[00:30:22] Faces
+[00:30:22] zu
+[00:30:23] triangulieren
+[00:30:23] also
+[00:30:24] in
+[00:30:24] Träge
+[00:30:25] um
+[00:30:25] zu
+[00:30:25] bauen
+[00:30:26] gibt es
+[00:30:29] zwei
+[00:30:30] Methoden
+[00:30:30] einmal
+[00:30:30] das
+[00:30:31] Clip
+[00:30:31] und
+[00:30:31] einmal
+[00:30:31] das
+[00:30:32] Beauty
+[00:30:32] ist
+[00:30:34] in
+[00:30:34] beiden
+[00:30:34] Fällen
+[00:30:34] jetzt
+[00:30:34] nicht
+[00:30:35] so
+[00:30:35] optimal
+[00:30:35] und
+[00:30:37] gerade
+[00:30:39] jetzt
+[00:30:40] wenn es
+[00:30:40] darum geht
+[00:30:40] auch
+[00:30:40] Deformationen
+[00:30:42] zu machen
+[00:30:43] für
+[00:30:43] Charakteranimation
+[00:30:44] oder so
+[00:30:45] das sind
+[00:30:46] eben
+[00:30:46] so
+[00:30:46] Vierecke
+[00:30:47] oder
+[00:30:48] Quads
+[00:30:48] einfach
+[00:30:48] besser
+[00:30:49] geeignet
+[00:30:50] für
+[00:30:50] das
+[00:30:51] was
+[00:30:51] wir
+[00:30:51] machen
+[00:30:51] ist
+[00:30:52] es
+[00:30:53] relativ
+[00:30:53] egal
+[00:30:54] solange
+[00:30:55] das
+[00:30:56] Rendering
+[00:30:56] nicht
+[00:30:57] irgendwelche
+[00:30:57] Fehler
+[00:30:57] zeigt
+[00:30:58] aber
+[00:30:59] das ist
+[00:31:00] ein
+[00:31:00] Thema
+[00:31:00] zu dem
+[00:31:01] kommen
+[00:31:01] wir
+[00:31:02] dann
+[00:31:02] eben
+[00:31:02] wenn
+[00:31:02] wir
+[00:31:02] mit
+[00:31:03] dem
+[00:31:03] Rendering
+[00:31:04] beginnen
+[00:31:06] und das
+[00:31:06] ist
+[00:31:06] relativ
+[00:31:07] am
+[00:31:07] Ende
+[00:31:07] von
+[00:31:08] dem
+[00:31:08] Ganzen
+[00:31:08] genau
+[00:31:12] dann
+[00:31:12] würde
+[00:31:12] ich
+[00:31:12] sagen
+[00:31:12] machen
+[00:31:12] wir
+[00:31:13] bis
+[00:31:13] halb
+[00:31:14] ungefähr
+[00:31:14] Pause
+[00:31:14] und
+[00:31:17] dann
+[00:31:18] machen
+[00:31:18] wir
+[00:31:18] hier
+[00:31:18] noch
+[00:31:18] zwei
+[00:31:19] Löcher
+[00:31:19] in
+[00:52:14] machen
+[00:52:16] wir
+[00:52:16] mal
+[00:52:16] weiter
+[00:52:17] genau
+[00:52:28] also
+[00:52:29] wir
+[00:52:30] haben
+[00:52:30] hier
+[00:52:30] eben
+[00:52:33] das
+[00:52:33] Ding
+[00:52:34] ist
+[00:52:34] passiert
+[00:52:35] unser
+[00:52:53] Loch
+[00:52:54] von
+[00:52:54] gerade
+[00:52:55] eben
+[00:52:55] und
+[00:52:56] wie gesagt
+[00:52:56] es gibt
+[00:52:56] doch
+[00:52:57] andere
+[00:52:57] Möglichkeiten
+[00:52:57] solche
+[00:52:58] Löcher
+[00:52:58] zu
+[00:52:58] machen
+[00:52:59] deswegen
+[00:53:00] schauen
+[00:53:01] wir
+[00:53:01] uns
+[00:53:08] brauche
+[00:53:08] ich
+[00:53:08] jetzt
+[00:53:08] hier
+[00:53:09] wieder
+[00:53:09] irgendwie
+[00:53:10] die
+[00:53:10] Möglichkeit
+[00:53:11] unabhängig
+[00:53:16] jetzt
+[00:53:16] von
+[00:53:17] dem
+[00:53:17] Bereich
+[00:53:17] hier
+[00:53:17] irgendwas
+[00:53:19] zu
+[00:53:19] machen
+[00:53:20] deswegen
+[00:53:21] wechsle
+[00:53:22] ich
+[00:53:22] mal
+[00:53:22] am
+[00:53:23] besten
+[00:53:24] in
+[00:53:24] eine
+[00:53:25] Ansicht
+[00:53:25] von
+[00:53:25] oben
+[00:53:26] und
+[00:53:28] mache
+[00:53:28] mir
+[00:53:28] jetzt
+[00:53:28] hier
+[00:53:28] einfach
+[00:53:29] mit
+[00:53:29] dem
+[00:53:29] Loop
+[00:53:29] Cut
+[00:53:29] nochmal
+[00:53:30] zwei
+[00:53:30] Schnitte
+[00:53:30] achso
+[00:53:38] jetzt
+[00:53:38] habe
+[00:53:39] ich
+[00:53:39] hier
+[00:53:39] zu
+[00:53:39] viel
+[00:53:39] verändert
+[00:53:40] deswegen
+[00:53:41] funktioniert
+[00:53:41] das
+[00:53:41] nicht
+[00:53:42] mehr
+[00:53:42] so
+[00:53:42] wie
+[00:53:42] ursprünglich
+[00:53:44] dann
+[00:53:45] mache
+[00:53:47] ich es
+[00:53:47] mit dem
+[00:53:48] Messer
+[00:53:49] also mit
+[00:53:49] dem
+[00:53:49] Knife
+[00:53:50] und
+[00:53:52] da ist es
+[00:53:53] jetzt auch
+[00:53:53] erstmal
+[00:53:54] relativ
+[00:53:54] egal
+[00:53:54] ich
+[00:53:55] gehe
+[00:53:56] hier
+[00:53:56] irgendwo
+[00:53:56] in die
+[00:53:57] Richtung
+[00:53:57] hin
+[00:53:57] drücke
+[00:53:58] A
+[00:53:59] dafür
+[00:53:59] dass
+[00:53:59] das
+[00:54:00] auf
+[00:54:00] die
+[00:54:00] Winkel
+[00:54:01] beschränkt
+[00:54:02] ist
+[00:54:03] und
+[00:54:03] C
+[00:54:04] dass
+[00:54:04] eben
+[00:54:05] das
+[00:54:05] komplette
+[00:54:05] Objekt
+[00:54:06] durchgeschnitten
+[00:54:07] wird
+[00:54:07] und nicht
+[00:54:07] nur
+[00:54:08] das
+[00:54:08] was
+[00:54:08] ich
+[00:54:12] macht
+[00:54:13] das
+[00:54:14] gleiche
+[00:54:14] dann
+[00:54:14] hier
+[00:54:14] noch
+[00:54:15] nach
+[00:54:15] unten
+[00:54:15] nachdem
+[00:54:16] ich
+[00:54:16] da
+[00:54:16] ein
+[00:54:16] bisschen
+[00:54:16] zur
+[00:54:16] Seide
+[00:54:17] gegangen
+[00:54:17] bin
+[00:54:17] wenn
+[00:54:18] ich
+[00:54:19] die
+[00:54:19] beiden
+[00:54:19] habe
+[00:54:19] ich
+[00:54:20] einfach
+[00:54:20] auf
+[00:54:21] enter
+[00:54:21] ich
+[00:54:23] habe
+[00:54:23] meine
+[00:54:23] neuen
+[00:54:24] Schnitte
+[00:54:24] und
+[00:54:28] die
+[00:54:30] kann
+[00:54:30] ich
+[00:54:54] ab
+[00:54:55] befehl
+[00:54:57] dem
+[00:54:59] die
+[00:54:59] dann
+[00:54:59] wie
+[00:55:00] vorhin
+[00:55:00] die
+[00:55:01] die
+[00:55:01] vertices
+[00:55:01] hin und
+[00:55:02] herschieben
+[00:55:02] kann
+[00:55:02] falls
+[00:55:03] man
+[00:55:03] ein
+[00:55:03] bisschen
+[00:55:03] mehr
+[00:55:03] platz
+[00:55:04] braucht
+[00:55:04] und
+[00:55:10] was
+[00:55:11] ich
+[00:55:11] dann
+[00:55:11] jetzt
+[00:55:11] hier
+[00:55:12] mit
+[00:55:12] machen
+[00:55:13] will
+[00:55:13] ist
+[00:55:14] ich
+[00:55:17] will
+[00:55:18] das
+[00:55:19] jetzt
+[00:55:19] hier
+[00:55:19] eigentlich
+[00:55:20] auf die
+[00:55:20] gleiche
+[00:55:21] art
+[00:55:21] und
+[00:55:21] weise
+[00:55:21] machen
+[00:55:21] wie
+[00:55:22] diese
+[00:55:22] rundung
+[00:55:23] hier
+[00:55:23] weil
+[00:55:24] es
+[00:55:25] an
+[00:55:26] sich
+[00:55:26] eine
+[00:55:26] relativ
+[00:55:27] einfache
+[00:55:27] möglich
+[00:55:28] ist
+[00:55:28] so
+[00:55:29] eine
+[00:55:29] rundung
+[00:55:29] zu
+[00:55:29] machen
+[00:55:29] dazu
+[00:55:31] muss
+[00:55:32] ich
+[00:55:32] auch
+[00:55:32] so
+[00:55:32] ein paar
+[00:55:32] dinge
+[00:55:33] beachten
+[00:55:33] dass
+[00:55:34] das
+[00:55:34] nicht
+[00:55:35] irgendwie
+[00:55:35] eiförmig
+[00:55:36] wird
+[00:55:36] zum
+[00:55:38] einen
+[00:55:38] brauche
+[00:55:39] ich
+[00:55:39] hier
+[00:55:39] ein
+[00:55:40] quadrat
+[00:55:41] beziehungsweise
+[00:55:46] mehr
+[00:55:49] zwei
+[00:55:50] quadrate
+[00:55:50] deswegen
+[00:55:54] nehme
+[00:55:54] ich mir
+[00:55:55] jetzt
+[00:55:55] als erstes
+[00:55:56] mal
+[00:55:56] hier
+[00:56:02] wie lang
+[00:56:03] hier
+[00:56:04] die
+[00:56:04] denn
+[00:56:05] so
+[00:56:05] sind
+[00:56:05] nachdem
+[00:56:06] das
+[00:56:06] vorhin
+[00:56:07] unsere
+[00:56:07] radios
+[00:56:07] war
+[00:56:07] den
+[00:56:08] wir
+[00:56:08] gesehen
+[00:56:08] haben
+[00:56:08] sind
+[00:56:09] diese
+[00:56:10] 0,5
+[00:56:10] zentimeter
+[00:56:11] das
+[00:56:12] bedeutet
+[00:56:12] dass
+[00:56:14] ich
+[00:56:14] jetzt
+[00:56:14] diese
+[00:56:15] edges
+[00:56:17] erstmal
+[00:56:18] 0,5
+[00:56:19] zentimeter
+[00:56:20] zu den
+[00:56:20] anderen
+[00:56:20] hinschieb
+[00:56:21] oder
+[00:56:22] ne
+[00:56:22] so
+[00:56:23] hinschieb
+[00:56:24] dass
+[00:56:24] die
+[00:56:24] 0,5
+[00:56:25] zentimeter
+[00:56:25] auseinander
+[00:56:25] sind
+[00:56:26] hier
+[00:56:28] um
+[00:56:28] gibt
+[00:56:29] es
+[00:56:29] diesen
+[00:56:30] zogel
+[00:56:30] x-ray
+[00:56:31] button
+[00:56:31] der
+[00:56:32] das
+[00:56:33] so
+[00:56:33] ein
+[00:56:33] bisschen
+[00:56:33] transparent
+[00:56:34] macht
+[00:56:34] dadurch
+[00:56:35] kann
+[00:56:36] ich
+[00:56:36] dann
+[00:56:36] eben
+[00:56:36] auch
+[00:56:37] unsichtbare
+[00:56:39] weil
+[00:56:40] verdeckte
+[00:56:41] kanten
+[00:56:42] auswählen
+[00:56:43] mein
+[00:56:45] snapping
+[00:56:47] auf die
+[00:56:48] vertices
+[00:56:49] ist noch
+[00:56:49] an
+[00:56:50] das
+[00:56:52] heißt
+[00:56:52] wenn
+[00:56:52] ich
+[00:56:55] slide
+[00:56:56] nehme
+[00:56:57] raste
+[00:56:58] das
+[00:56:58] da
+[00:56:59] ein
+[00:56:59] und
+[00:57:04] da
+[00:57:05] ich
+[00:57:05] jetzt
+[00:57:05] hier
+[00:57:06] nur
+[00:57:06] das
+[00:57:06] ganze
+[00:57:07] mit
+[00:57:07] dem
+[00:57:07] faktor
+[00:57:07] verschieben
+[00:57:08] kann
+[00:57:08] mache
+[00:57:11] ich
+[00:57:11] das
+[00:57:11] nächste
+[00:57:11] jetzt
+[00:57:12] in
+[00:57:13] y
+[00:57:13] richtung
+[00:57:14] so wie
+[00:57:20] ich
+[00:57:20] jetzt
+[00:57:20] hier
+[00:57:20] dieses
+[00:57:20] objekt
+[00:57:21] platziert
+[00:57:21] habe
+[00:57:22] ich
+[00:57:24] mache
+[00:57:24] mal
+[00:57:24] bis
+[00:57:25] hier
+[00:57:25] so
+[00:57:25] bevor
+[00:57:27] ich
+[00:57:27] das
+[00:57:27] mache
+[00:57:27] weil
+[00:57:27] sonst
+[00:57:28] ist
+[00:57:28] die
+[00:57:28] selektion
+[00:57:29] weg
+[00:57:29] so
+[00:57:31] wie
+[00:57:31] ich
+[00:57:31] das
+[00:57:31] objekt
+[00:57:32] hier
+[00:57:32] platziert
+[00:57:33] habe
+[00:57:33] was
+[00:57:33] natürlich
+[00:57:34] absicht
+[00:57:34] war
+[00:57:34] weil
+[00:57:35] es
+[00:57:36] damit
+[00:57:36] einfacher
+[00:57:36] geht
+[00:57:37] es
+[00:57:38] ist
+[00:57:38] überhaupt
+[00:57:38] kein
+[00:57:39] problem
+[00:57:39] das
+[00:57:39] in
+[00:57:39] y
+[00:57:39] richtung
+[00:57:40] zu
+[00:57:40] verschieben
+[00:57:41] weil
+[00:57:41] hier
+[00:57:41] eben
+[00:57:42] diese
+[00:57:42] kanten
+[00:57:42] entlang
+[00:57:43] y
+[00:57:44] verlaufen
+[00:57:44] wenn
+[00:57:48] das
+[00:57:48] aber
+[00:57:48] mal
+[00:57:48] nicht
+[00:57:48] so
+[00:57:49] ist
+[00:57:49] dann
+[00:57:52] hat
+[00:57:53] man
+[00:57:53] trotzdem
+[00:57:53] möglichkeiten
+[00:57:54] das
+[00:57:56] ganze
+[00:57:57] so
+[00:57:57] zu
+[00:57:58] bearbeiten
+[00:57:59] dass
+[00:57:59] das
+[00:58:00] in
+[00:58:00] die
+[00:58:00] richtige
+[00:58:00] richtung
+[00:58:01] dann
+[00:58:01] auch
+[00:58:01] jeweils
+[00:58:02] zeigt
+[00:58:02] und
+[00:58:04] auch
+[00:58:05] wenn
+[00:58:05] wie
+[00:58:05] gesagt
+[00:58:06] das
+[00:58:06] hier
+[00:58:06] nicht
+[00:58:07] so
+[00:58:07] wichtig
+[00:58:07] ist
+[00:58:08] würde
+[00:58:09] ich
+[00:58:09] das
+[00:58:09] trotzdem
+[00:58:10] mal
+[00:58:10] ganz
+[00:58:10] kurz
+[00:58:10] machen
+[00:58:10] weil
+[00:58:13] das
+[00:58:14] manchmal
+[00:58:14] einfach
+[00:58:16] manche
+[00:58:18] bearbeiten
+[00:58:19] schritte
+[00:58:19] überhaupt
+[00:58:19] es
+[00:58:20] möglich
+[00:58:20] macht
+[00:58:20] vor allem
+[00:58:21] eben
+[00:58:21] wie gesagt
+[00:58:22] bei
+[00:58:22] irgendwelchen
+[00:58:22] objekten
+[00:58:23] die
+[00:58:23] nicht
+[00:58:23] gut
+[00:58:24] ausgerichtet
+[00:58:25] sind
+[00:58:25] dazu
+[00:58:27] gehe ich
+[00:58:28] einmal
+[00:58:29] in den
+[00:58:29] Face
+[00:58:29] Modus
+[00:58:30] wähle
+[00:58:32] mir hier
+[00:58:32] da muss man
+[00:58:33] dann auf
+[00:58:33] diese kleinen
+[00:58:33] Punkte
+[00:58:34] drücken
+[00:58:34] zum
+[00:58:35] Beispiel
+[00:58:35] dieses
+[00:58:36] Face
+[00:58:36] aus
+[00:58:36] und
+[00:58:38] drücke
+[00:58:38] jetzt hier
+[00:58:39] bei
+[00:58:39] View
+[00:58:39] entweder
+[00:58:40] oder
+[00:58:41] über die
+[00:58:41] Suche
+[00:58:41] oder
+[00:58:42] über
+[00:58:42] NumPAD
+[00:58:43] slash
+[00:58:45] glaube ich
+[00:58:45] auf
+[00:58:47] Align
+[00:58:47] View
+[00:58:48] Align
+[00:58:49] View
+[00:58:49] to
+[00:58:49] Active
+[00:58:50] das ist
+[00:58:51] Shift
+[00:58:52] NumPAD
+[00:58:53] 7
+[00:58:53] ich nehme
+[00:58:56] Top
+[00:58:57] und
+[00:58:58] jetzt
+[00:58:59] wird
+[00:59:00] meine
+[00:59:01] Ansicht
+[00:59:01] auf
+[00:59:03] dieses
+[00:59:04] Face
+[00:59:05] ausgerichtet
+[00:59:05] ist
+[00:59:07] jetzt hier
+[00:59:07] relativ
+[00:59:08] unspektakulär
+[00:59:10] deswegen
+[00:59:10] mache ich
+[00:59:11] es jetzt
+[00:59:11] mal noch
+[00:59:11] um es zu
+[00:59:13] zeigen
+[00:59:13] kurz mit
+[00:59:13] so einem
+[00:59:14] Face
+[00:59:14] das ist
+[00:59:18] jetzt
+[00:59:18] ja
+[00:59:18] bevor ich
+[00:59:19] das mache
+[00:59:20] das ist
+[00:59:20] ja
+[00:59:21] so ein
+[00:59:21] Face
+[00:59:21] wenn
+[00:59:23] ich
+[00:59:23] an dem
+[00:59:23] irgendwas
+[00:59:24] verändern
+[00:59:24] wollen
+[00:59:25] würde
+[00:59:25] wo ich
+[00:59:27] irgendwie
+[00:59:27] auf die
+[00:59:27] Achsenrichtung
+[00:59:28] angewiesen
+[00:59:29] bin
+[00:59:29] dann
+[00:59:30] wäre
+[00:59:30] es
+[00:59:30] schwierig
+[00:59:31] es gibt
+[00:59:32] hier
+[00:59:32] diese
+[00:59:33] Möglichkeit
+[00:59:33] einzustellen
+[00:59:35] was
+[00:59:37] die
+[00:59:38] Basis
+[00:59:40] für die
+[00:59:40] Transformation
+[00:59:41] ist
+[00:59:41] also zum
+[00:59:42] Beispiel
+[00:59:42] für eine
+[00:59:42] Rotation
+[00:59:43] oder so
+[00:59:43] da gibt
+[00:59:44] es
+[00:59:44] diese
+[00:59:44] Normal
+[00:59:45] Richtung
+[00:59:46] und
+[00:59:49] wenn
+[00:59:51] ich
+[00:59:51] jetzt
+[00:59:51] zum
+[00:59:52] Beispiel
+[00:59:52] dieses
+[00:59:55] Ding
+[00:59:56] hier
+[00:59:56] verschieben
+[00:59:56] will
+[00:59:57] und
+[00:59:59] mal
+[00:59:59] auf
+[01:00:00] Z
+[01:00:00] drücke
+[01:00:00] man
+[01:00:02] sieht
+[01:00:02] jetzt
+[01:00:02] die
+[01:00:02] blaue
+[01:00:03] Linie
+[01:00:04] nicht
+[01:00:04] für
+[01:00:05] die
+[01:00:05] Z
+[01:00:05] Achse
+[01:00:06] aber
+[01:00:07] die
+[01:00:07] Z
+[01:00:07] Achse
+[01:00:08] ist
+[01:00:08] immer
+[01:00:09] die
+[01:00:09] normalen
+[01:00:09] Richtung
+[01:00:09] und
+[01:00:12] entlang
+[01:00:13] der
+[01:00:14] kann
+[01:00:14] ich
+[01:00:25] die
+[01:00:26] x
+[01:00:26] Richtung
+[01:00:27] zu
+[01:00:27] der
+[01:00:27] normalen
+[01:00:28] hin
+[01:00:28] so
+[01:00:30] gibt
+[01:00:30] es
+[01:00:30] verschiedene
+[01:00:31] unter
+[01:00:32] anderem
+[01:00:32] gibt
+[01:00:33] es
+[01:00:33] da
+[01:00:34] auch
+[01:00:34] wenn
+[01:00:34] ich
+[01:00:34] das
+[01:00:35] mal
+[01:00:35] kurz
+[01:00:35] mit
+[01:00:35] diesem
+[01:00:36] face
+[01:00:36] mache
+[01:00:37] muss man
+[01:00:39] ein bisschen
+[01:00:39] vorsichtig
+[01:00:39] sein
+[01:00:40] wenn man
+[01:00:40] das
+[01:00:40] gemacht
+[01:00:41] hat
+[01:00:41] dass
+[01:00:41] man
+[01:00:41] nicht
+[01:00:42] die
+[01:00:42] Kamera
+[01:00:43] dreht
+[01:00:43] weil
+[01:00:43] sonst
+[01:00:43] ist
+[01:00:44] die
+[01:00:44] Ansicht
+[01:00:44] wieder
+[01:00:44] weg
+[01:00:45] das
+[01:00:46] sehe
+[01:00:47] ich
+[01:00:47] jetzt
+[01:00:47] hier
+[01:00:47] habe
+[01:00:48] ich
+[01:00:56] wenn ich
+[01:00:57] jetzt
+[01:00:57] hier
+[01:00:57] statt
+[01:00:57] normal
+[01:00:58] oder
+[01:00:58] global
+[01:00:58] oder
+[01:00:58] local
+[01:00:59] view
+[01:00:59] auswähle
+[01:01:00] dann
+[01:01:01] ist
+[01:01:03] die
+[01:01:03] Achse
+[01:01:03] genauso
+[01:01:05] wie
+[01:01:05] meine
+[01:01:05] Ansicht
+[01:01:06] ist
+[01:01:06] das heißt
+[01:01:08] wenn ich
+[01:01:08] jetzt
+[01:01:08] hier
+[01:01:08] G
+[01:01:09] drücke
+[01:01:09] um
+[01:01:09] das
+[01:01:09] zu
+[01:01:09] verschieben
+[01:01:10] kann
+[01:01:11] ich
+[01:01:11] mit
+[01:01:11] x
+[01:01:12] das
+[01:01:13] nach
+[01:01:13] rechts
+[01:01:13] und
+[01:01:13] links
+[01:01:14] bewegen
+[01:01:14] mit
+[01:01:16] y
+[01:01:16] nach
+[01:01:17] oben
+[01:01:17] und
+[01:01:17] nach
+[01:01:17] unten
+[01:01:18] und
+[01:01:19] mit
+[01:01:20] z
+[01:01:20] eben
+[01:01:21] vor
+[01:01:26] weil
+[01:01:27] ich
+[01:01:27] auf
+[01:01:28] der
+[01:01:28] einen
+[01:01:28] seite
+[01:01:29] eben
+[01:01:31] das
+[01:01:32] nicht
+[01:01:32] drehen
+[01:01:33] darf
+[01:01:33] weil
+[01:01:33] sonst
+[01:01:33] diese
+[01:01:34] Ansicht
+[01:01:34] weg
+[01:01:34] ist
+[01:01:34] und
+[01:01:35] auf
+[01:01:35] der
+[01:01:35] anderen
+[01:01:36] seite
+[01:01:36] aber
+[01:01:36] nicht
+[01:01:36] sehe
+[01:01:36] wie weit
+[01:01:37] ich
+[01:01:37] das
+[01:01:37] verschiebe
+[01:01:37] wenn
+[01:01:37] ich
+[01:01:59] einfach
+[01:01:59] zu
+[01:02:00] diesem
+[01:02:00] face
+[01:02:01] in
+[01:02:01] die
+[01:02:01] nähe
+[01:02:02] so
+[01:02:03] dass
+[01:02:03] ich
+[01:02:03] das
+[01:02:03] sehen
+[01:02:03] kann
+[01:02:04] ach
+[01:02:05] das
+[01:02:06] ist
+[01:02:06] komisch
+[01:02:07] weil
+[01:02:09] er
+[01:02:09] dann
+[01:02:09] auch
+[01:02:09] diese
+[01:02:10] steuerung
+[01:02:11] verändert
+[01:02:12] weil
+[01:02:12] das
+[01:02:12] dann
+[01:02:12] oben
+[01:02:13] ist
+[01:02:13] das
+[01:02:14] ist
+[01:02:15] ein
+[01:02:15] bisschen
+[01:02:15] nervig
+[01:02:15] aber
+[01:02:16] egal
+[01:02:16] so
+[01:02:17] sieht
+[01:02:17] man
+[01:02:17] es
+[01:02:17] einigermaßen
+[01:02:18] wenn
+[01:02:19] ich
+[01:02:35] ein bisschen
+[01:02:35] komisch
+[01:02:36] ist
+[01:02:36] dann
+[01:02:37] sieht
+[01:02:37] man
+[01:02:37] dass
+[01:02:37] ich
+[01:02:37] jetzt
+[01:02:38] hier
+[01:02:38] eben
+[01:02:38] entlang
+[01:02:39] der
+[01:02:40] normalen
+[01:02:41] von dem
+[01:02:41] von dem
+[01:02:44] face
+[01:02:44] das
+[01:02:44] auch
+[01:02:45] jetzt
+[01:02:45] so
+[01:02:45] verschieben
+[01:02:45] kann
+[01:02:46] was
+[01:02:50] ganz
+[01:02:50] praktisch
+[01:02:50] ist
+[01:02:51] und
+[01:02:51] ja
+[01:02:52] viele
+[01:02:53] Dinge
+[01:02:53] wie
+[01:02:54] gesagt
+[01:02:54] von
+[01:02:57] geht
+[01:02:58] nicht
+[01:02:58] oder
+[01:02:59] geht
+[01:03:08] jetzt
+[01:03:08] gehe
+[01:03:09] ich
+[01:03:09] aber
+[01:03:09] zurück
+[01:03:09] hier
+[01:03:10] und
+[01:03:11] kann
+[01:03:15] hier
+[01:03:16] erstmal
+[01:03:16] auf
+[01:03:17] view
+[01:03:17] perspective
+[01:03:19] autographic
+[01:03:20] wieder
+[01:03:21] die
+[01:03:21] perspektivische
+[01:03:22] Ansicht
+[01:03:23] an
+[01:03:23] zeigen
+[01:03:25] und
+[01:03:26] trotzdem
+[01:03:27] ist das
+[01:03:27] hier
+[01:03:27] dann
+[01:03:27] jetzt
+[01:03:28] so
+[01:03:28] komisch
+[01:03:31] ich weiß
+[01:03:32] nicht
+[01:03:32] ob ich
+[01:03:32] die
+[01:03:32] irgendwo
+[01:03:32] zurücksetzen
+[01:03:33] kann
+[01:03:34] aber
+[01:03:50] ich
+[01:03:54] nämlich
+[01:03:54] hier
+[01:03:54] auf
+[01:03:55] frame
+[01:03:55] selected
+[01:03:56] oder
+[01:03:56] auf
+[01:03:57] frame
+[01:03:58] all
+[01:03:58] mache
+[01:03:59] dann
+[01:04:00] sieht er
+[01:04:01] das
+[01:04:01] trotzdem
+[01:04:01] nicht
+[01:04:02] wieder
+[01:04:02] oh
+[01:04:17] jetzt
+[01:04:17] gerade
+[01:04:17] nicht
+[01:04:18] oh
+[01:04:19] nein
+[01:04:20] oh
+[01:04:20] nein
+[01:04:20] oh
+[01:04:20] nein
+[01:04:21] ich
+[01:04:22] den
+[01:04:22] Firefox
+[01:04:23] aufmachen
+[01:04:23] ich habe
+[01:04:26] auszusehen
+[01:04:27] das
+[01:04:27] Blender
+[01:04:28] Manual
+[01:04:28] gestartet
+[01:04:31] das
+[01:04:34] muss ich
+[01:04:35] kurz
+[01:04:37] rückgängig
+[01:04:46] machen
+[01:04:46] so
+[01:04:47] wie auch
+[01:05:02] immer
+[01:05:03] also
+[01:05:03] es ist
+[01:05:04] jetzt
+[01:05:04] hier
+[01:05:04] gerade
+[01:05:04] bei
+[01:05:04] mir
+[01:05:04] etwas
+[01:05:05] so
+[01:05:05] ein
+[01:05:05] bisschen
+[01:05:05] dadurch
+[01:05:05] dass
+[01:05:06] ich
+[01:05:06] diese
+[01:05:06] Ansicht
+[01:05:07] so
+[01:05:07] verändert
+[01:05:08] habe
+[01:05:08] verdreht
+[01:05:09] und so
+[01:05:10] ist es
+[01:05:10] jetzt
+[01:05:11] aber
+[01:05:11] gerade
+[01:05:11] auch mal
+[01:05:11] egal
+[01:05:12] weil
+[01:05:13] wir
+[01:05:13] wollten
+[01:05:14] danach
+[01:05:14] schauen
+[01:05:14] wie
+[01:05:15] wir
+[01:05:15] jetzt
+[01:05:15] hier
+[01:05:16] diese
+[01:05:17] diese
+[01:05:19] Fläche
+[01:05:19] hier
+[01:05:20] quadratisch
+[01:05:20] machen
+[01:05:21] können
+[01:05:21] und
+[01:05:23] so
+[01:05:24] wie
+[01:05:24] wir es
+[01:05:24] jetzt
+[01:05:24] hier
+[01:05:24] haben
+[01:05:25] entlang
+[01:05:26] der
+[01:05:26] Y
+[01:05:26] Achse
+[01:05:27] ist es
+[01:05:27] relativ
+[01:05:28] oder
+[01:05:28] es
+[01:05:28] komplett
+[01:05:29] einfach
+[01:05:29] deswegen
+[01:05:30] machen
+[01:05:31] wir
+[01:05:33] mit
+[01:05:33] Shift
+[01:05:33] Tab
+[01:05:34] wieder
+[01:05:34] mein
+[01:05:34] Snapping
+[01:05:35] an
+[01:05:35] mit
+[01:05:37] G
+[01:05:37] für
+[01:05:37] Grab
+[01:05:38] und
+[01:05:39] Y
+[01:05:39] da
+[01:05:41] kommt
+[01:05:42] die
+[01:05:42] kleine
+[01:05:42] Falle
+[01:05:43] man muss
+[01:05:44] diese
+[01:05:45] Teile
+[01:05:45] hier
+[01:05:45] auch
+[01:05:45] wieder
+[01:05:45] umschalten
+[01:05:46] in dem
+[01:05:47] Fall
+[01:05:47] auf
+[01:05:49] Global
+[01:05:49] stellen
+[01:05:50] das
+[01:05:50] würde
+[01:05:50] jetzt
+[01:05:50] auch
+[01:05:50] hier
+[01:05:51] mit
+[01:05:52] Komma
+[01:05:53] im
+[01:05:54] Viewport
+[01:05:54] gehen
+[01:05:55] also
+[01:05:55] das
+[01:05:56] ist
+[01:05:56] dann
+[01:05:56] so
+[01:05:56] ein
+[01:05:57] Pi
+[01:05:57] Menü
+[01:05:58] Komma
+[01:05:59] drückt
+[01:06:00] und
+[01:06:00] 4
+[01:06:01] dann
+[01:06:03] stellst
+[01:06:03] es
+[01:06:04] hier
+[01:06:04] auf
+[01:06:04] Global
+[01:06:04] um
+[01:06:04] und
+[01:06:16] eine
+[01:06:16] drei
+[01:06:17] Edges
+[01:06:17] verschieben
+[01:06:18] zu
+[01:06:18] diesen
+[01:06:19] anderen
+[01:06:19] hin
+[01:06:19] die
+[01:06:20] dürfen
+[01:06:20] jetzt
+[01:06:21] hier
+[01:06:21] einfach
+[01:06:22] mal
+[01:06:22] auf
+[01:06:22] den
+[01:06:22] sein
+[01:06:23] und
+[01:06:24] ich
+[01:06:24] mache
+[01:06:24] einen
+[01:06:25] zweiten
+[01:06:25] Verschiebevorgang
+[01:06:28] entlang
+[01:06:29] Y
+[01:06:29] und
+[01:06:31] tippe
+[01:06:32] jetzt einfach
+[01:06:32] Punkt 5
+[01:06:33] und
+[01:06:37] dann
+[01:06:37] ist
+[01:06:37] jetzt
+[01:06:37] hier
+[01:06:37] wie man
+[01:06:38] sieht
+[01:06:38] sowohl
+[01:06:41] die
+[01:06:42] Richtung
+[01:06:42] als auch
+[01:06:43] die
+[01:06:43] Richtung
+[01:06:43] 0,5
+[01:06:44] Zentimeter
+[01:06:45] genau
+[01:06:50] was
+[01:06:51] jetzt
+[01:06:51] hier
+[01:06:52] eben
+[01:06:52] diese
+[01:06:54] diese
+[01:06:55] quadratische
+[01:06:56] Form
+[01:06:56] macht
+[01:06:56] und
+[01:06:59] einen
+[01:07:01] Denkfehler
+[01:07:01] den ich
+[01:07:02] jetzt
+[01:07:02] natürlich
+[01:07:02] wieder mal
+[01:07:03] gemacht
+[01:07:04] habe
+[01:07:05] weil ich
+[01:07:07] jetzt von
+[01:07:08] diesem 0,5
+[01:07:09] ausgehe
+[01:07:09] aber wir
+[01:07:10] haben den
+[01:07:10] Kreis
+[01:07:10] hier 0,35
+[01:07:11] gemacht
+[01:07:12] glaube ich
+[01:07:12] das heißt
+[01:07:13] ich brauche
+[01:07:13] keine 0,5
+[01:07:14] sondern 0,35
+[01:07:15] bedeutet
+[01:07:17] irgendwas
+[01:07:23] hat gepiept
+[01:07:23] keine Ahnung
+[01:07:24] bedeutet
+[01:07:27] dass ich
+[01:07:29] hier
+[01:07:30] das nochmal
+[01:07:30] rückgängig
+[01:07:31] mache
+[01:07:31] kurz
+[01:07:31] und
+[01:07:35] G
+[01:07:35] Y
+[01:07:36] Punkt
+[01:07:38] 3,45
+[01:07:38] und dann
+[01:07:44] außerdem
+[01:07:44] hier eben
+[01:07:46] auch noch
+[01:07:46] einen
+[01:07:46] Schnitt
+[01:07:48] brauche
+[01:07:48] aber
+[01:07:50] davor mache
+[01:07:50] ich jetzt
+[01:07:51] hier einfach
+[01:07:51] nochmal
+[01:07:51] einen Schnitt
+[01:07:52] weil wir
+[01:07:52] ja die
+[01:07:53] zwei
+[01:07:53] Hälften
+[01:07:53] brauchen
+[01:07:54] und
+[01:07:56] dazu
+[01:07:58] wechsle ich
+[01:08:00] wieder in die
+[01:08:00] Ansicht
+[01:08:00] von oben
+[01:08:01] mache
+[01:08:03] mit
+[01:08:04] K
+[01:08:07] mein
+[01:08:07] Messer
+[01:08:08] an
+[01:08:08] klicke
+[01:08:10] einmal
+[01:08:11] A
+[01:08:12] für
+[01:08:12] Winkelbeschränkung
+[01:08:13] und C
+[01:08:14] um
+[01:08:14] durchs ganze
+[01:08:15] Objekt
+[01:08:15] durchzuschneiden
+[01:08:16] ich
+[01:08:17] klicke
+[01:08:17] Enter
+[01:08:18] schon habe ich
+[01:08:19] meinen Schnitt
+[01:08:19] mit dem
+[01:08:20] mache ich
+[01:08:20] jetzt genau
+[01:08:21] das gleiche
+[01:08:21] wie gerade
+[01:08:22] eben
+[01:08:22] das heißt
+[01:08:33] gewählt
+[01:08:33] auf
+[01:08:36] diesen
+[01:08:38] vorherigen
+[01:08:38] Schnitt
+[01:08:39] und dann
+[01:08:39] mache ich
+[01:08:40] das gleiche
+[01:08:41] rückgängig
+[01:08:42] plus eben
+[01:08:42] mit
+[01:08:43] 0,35
+[01:08:45] und
+[01:08:49] ich wechsle
+[01:08:51] nochmal
+[01:08:51] die Ansicht
+[01:08:52] von oben
+[01:08:53] so
+[01:08:54] jetzt brauche ich
+[01:08:59] eben hier noch
+[01:08:59] einen Schnitt
+[01:09:00] dass ich hier
+[01:09:00] diese 0,35
+[01:09:01] hinbekomme
+[01:09:02] auch das
+[01:09:03] mache ich
+[01:09:04] einfach wieder
+[01:09:04] hier mit
+[01:09:04] diesem
+[01:09:05] Knife
+[01:09:06] da kann ich
+[01:09:07] dann hier
+[01:09:07] auch an
+[01:09:08] diese
+[01:09:08] Edges
+[01:09:09] hin
+[01:09:09] snappen
+[01:09:10] obwohl ich
+[01:09:11] hier nur
+[01:09:11] den
+[01:09:12] Vertex
+[01:09:14] Snap
+[01:09:15] Modus
+[01:09:16] anhabe
+[01:09:16] kann auch
+[01:09:17] hier wieder
+[01:09:18] A drücken
+[01:09:18] und C
+[01:09:20] um
+[01:09:20] durch das
+[01:09:21] komplette
+[01:09:21] Objekt
+[01:09:21] durchzuschneiden
+[01:09:22] weil auf der
+[01:09:22] Unterseite
+[01:09:23] brauche ich
+[01:09:23] sie auch
+[01:09:24] und
+[01:09:25] kann
+[01:09:26] dann
+[01:09:26] hier
+[01:09:27] am
+[01:09:27] Ende
+[01:09:27] auch
+[01:09:28] bei
+[01:09:31] dieser
+[01:09:32] Kante
+[01:09:32] einrasten
+[01:09:33] klicken
+[01:09:35] Enter
+[01:09:37] und
+[01:09:38] ich
+[01:09:38] habe
+[01:09:38] den
+[01:09:39] Schnitt
+[01:09:39] sowohl
+[01:09:40] hier
+[01:09:40] oben
+[01:09:40] als auch
+[01:09:41] hier
+[01:09:41] unten
+[01:09:42] das
+[01:09:43] einzige
+[01:09:44] was ich
+[01:09:44] jetzt
+[01:09:45] noch
+[01:09:45] machen
+[01:09:45] muss
+[01:09:46] ist
+[01:09:46] ich
+[01:09:47] bewege
+[01:09:48] die
+[01:09:48] jetzt
+[01:09:48] entlang
+[01:09:50] der
+[01:09:50] x-Achse
+[01:09:51] bis
+[01:09:52] hier
+[01:09:52] zu
+[01:09:52] diesem
+[01:09:53] Nullpunkt
+[01:09:54] weil
+[01:09:57] er eben
+[01:09:57] hier
+[01:09:57] direkt
+[01:09:58] auf der
+[01:09:58] y-Achse
+[01:09:59] liegt
+[01:09:59] und
+[01:10:00] gehe
+[01:10:00] jetzt
+[01:10:01] in
+[01:10:01] x-Richtung
+[01:10:02] um
+[01:10:03] diese
+[01:10:03] 0,35
+[01:10:04] dass
+[01:10:06] ich
+[01:10:06] eben
+[01:10:06] dann
+[01:10:07] den
+[01:10:11] gleichen
+[01:10:11] Wert
+[01:10:11] bekomme
+[01:10:11] wie
+[01:10:12] bei
+[01:10:12] dem
+[01:10:12] Loch
+[01:10:12] von
+[01:10:12] vorhin
+[01:10:13] dafür
+[01:10:20] habe
+[01:10:20] ich
+[01:10:20] jetzt
+[01:10:21] diese
+[01:10:22] beiden
+[01:10:22] Quadrate
+[01:10:25] die
+[01:10:28] mache
+[01:10:29] ich
+[01:10:29] jetzt
+[01:10:29] einfach
+[01:10:30] mal
+[01:10:30] weg
+[01:10:30] also
+[01:10:31] gehe ich
+[01:10:32] in
+[01:10:32] den
+[01:10:32] Phase
+[01:10:32] Modus
+[01:10:33] wähle
+[01:10:34] die
+[01:10:40] löschen
+[01:10:41] und
+[01:10:44] jetzt
+[01:10:46] mache
+[01:10:46] ich
+[01:10:46] hier
+[01:10:46] auch
+[01:10:46] mal
+[01:10:47] diesen
+[01:10:47] X-Ray
+[01:10:49] Modus
+[01:10:50] wieder
+[01:10:50] aus
+[01:10:50] der
+[01:10:50] ist
+[01:10:51] manchmal
+[01:10:51] ein
+[01:10:51] bisschen
+[01:10:51] verwirrend
+[01:10:52] wieso
+[01:10:55] habe
+[01:10:55] ich
+[01:11:14] das
+[01:11:15] ist
+[01:11:15] sowieso
+[01:11:16] so
+[01:11:16] ein
+[01:11:16] bisschen
+[01:11:16] über
+[01:11:17] die
+[01:11:17] Methode
+[01:11:18] mal
+[01:11:19] geht
+[01:11:19] es
+[01:11:19] einigermaßen
+[01:11:20] mal
+[01:11:20] geht
+[01:11:20] es
+[01:11:21] nicht
+[01:11:21] so
+[01:11:21] gut
+[01:11:21] muss
+[01:11:22] man
+[01:11:22] ein
+[01:11:22] bisschen
+[01:11:23] schauen
+[01:11:23] es
+[01:11:24] gibt
+[01:11:24] nämlich
+[01:11:24] mehrere
+[01:11:25] Möglichkeiten
+[01:11:27] die
+[01:11:27] eine
+[01:11:28] Möglichkeit
+[01:11:28] ist
+[01:11:28] wenn
+[01:11:29] ich
+[01:11:30] mal
+[01:11:30] wieder
+[01:11:30] hier
+[01:11:30] den
+[01:11:30] Edge
+[01:11:30] Modus
+[01:11:31] an
+[01:11:31] dass
+[01:11:44] mehr
+[01:11:45] das
+[01:11:46] was
+[01:11:47] wir
+[01:11:47] hier
+[01:11:47] haben
+[01:11:47] eben
+[01:11:49] keine
+[01:11:49] Dreieck
+[01:11:50] erstellen
+[01:11:50] sondern
+[01:11:51] das
+[01:11:52] so
+[01:11:52] offen
+[01:11:52] lassen
+[01:11:52] ich
+[01:11:53] würde
+[01:11:54] jetzt
+[01:11:54] einfach
+[01:11:54] mal
+[01:11:54] mit
+[01:11:54] dem
+[01:11:55] anfangen
+[01:11:55] und
+[01:11:56] wenn
+[01:11:56] es
+[01:11:56] nichts
+[01:11:57] wird
+[01:11:57] dann
+[01:11:57] können
+[01:11:57] wir
+[01:11:58] es
+[01:11:58] immer
+[01:11:58] noch
+[01:11:58] rückgängig
+[01:11:58] machen
+[01:11:59] aber
+[01:12:01] ich
+[01:12:01] muss
+[01:12:14] das
+[01:12:15] auswählen
+[01:12:15] und
+[01:12:15] dann
+[01:12:15] einfach
+[01:12:16] nur
+[01:12:16] f
+[01:12:16] drück
+[01:12:16] geht
+[01:12:22] es
+[01:12:22] nämlich
+[01:12:23] relativ
+[01:12:23] schnell
+[01:12:24] und
+[01:12:25] bevor
+[01:12:25] ich
+[01:12:25] jetzt
+[01:12:25] irgendwas
+[01:12:26] mache
+[01:12:26] was
+[01:12:28] jetzt
+[01:12:28] hier
+[01:12:29] mit
+[01:12:29] mit
+[01:12:30] Dings
+[01:12:30] zu tun
+[01:12:30] hat
+[01:12:31] mit
+[01:12:31] irgendwelchen
+[01:12:32] Modifier
+[01:12:33] oder so
+[01:12:33] wähle
+[01:12:34] ich
+[01:12:34] mit
+[01:12:34] A
+[01:12:34] einmal
+[01:12:35] alles
+[01:12:35] aus
+[01:12:36] und
+[01:12:36] drück
+[01:12:36] Shift
+[01:12:37] N
+[01:12:38] und
+[01:12:39] Shift
+[01:12:40] N
+[01:12:40] ist
+[01:12:40] der
+[01:12:40] Befehl
+[01:12:41] für
+[01:12:41] Recalculate
+[01:12:43] Normals
+[01:12:43] also
+[01:12:50] weil es
+[01:12:51] kein
+[01:12:52] Fehler
+[01:12:52] ist
+[01:12:52] mit
+[01:12:53] MB
+[01:12:53] zu
+[01:12:53] schauen
+[01:12:54] ob
+[01:12:55] ich
+[01:12:55] vielleicht
+[01:12:55] hier
+[01:12:56] irgendwelche
+[01:12:56] Vertices
+[01:12:57] habe
+[01:12:57] die
+[01:12:57] übereinander
+[01:12:58] liegen
+[01:12:59] könnten
+[01:13:00] so
+[01:13:02] dann
+[01:13:02] haben wir
+[01:13:03] das
+[01:13:03] wenn
+[01:13:05] ich
+[01:13:05] das
+[01:13:05] jetzt
+[01:13:06] einfach
+[01:13:07] mal
+[01:13:08] so
+[01:13:09] mache
+[01:13:09] also
+[01:13:10] raus
+[01:13:10] gehe
+[01:13:10] aus
+[01:13:11] diesem
+[01:13:11] bearbeiten
+[01:13:11] Modus
+[01:13:12] dann
+[01:13:13] springt
+[01:13:13] hier
+[01:13:13] diese
+[01:13:14] Subdivision
+[01:13:14] Surface
+[01:13:15] Modifier
+[01:13:15] direkt
+[01:13:15] wieder
+[01:13:16] an
+[01:13:16] und
+[01:13:17] ich
+[01:13:18] sehe
+[01:13:18] dann
+[01:13:18] schon
+[01:13:18] dass
+[01:13:19] prinzipiell
+[01:13:21] das
+[01:13:21] ganze
+[01:13:21] hier
+[01:13:21] funktioniert
+[01:13:22] hat
+[01:13:22] aber
+[01:13:22] halt
+[01:13:23] nicht
+[01:13:23] so
+[01:13:23] optimal
+[01:13:24] sage
+[01:13:25] ich
+[01:13:25] jetzt
+[01:13:25] mal
+[01:13:25] deswegen
+[01:13:27] fange
+[01:13:28] ich
+[01:13:28] jetzt
+[01:13:28] als
+[01:13:28] erstes
+[01:13:29] damit
+[01:13:29] an
+[01:13:29] dass
+[01:13:30] ich
+[01:13:30] auch
+[01:13:30] diese
+[01:13:31] Kanten
+[01:13:31] die
+[01:13:32] wir
+[01:13:32] jetzt
+[01:13:32] hier
+[01:13:32] neu
+[01:13:33] dazugefügt
+[01:13:34] haben
+[01:13:34] auswähle
+[01:13:36] also
+[01:13:37] nur
+[01:13:38] die
+[01:13:38] liegenden
+[01:13:39] sage
+[01:13:40] ich
+[01:13:49] increase
+[01:13:49] wert
+[01:13:50] von
+[01:13:50] 1
+[01:13:50] gebe
+[01:13:50] dass
+[01:13:52] ich
+[01:13:53] zumindest
+[01:13:53] hier
+[01:13:54] diese
+[01:13:55] harten
+[01:13:55] Kanten
+[01:13:56] bekomme
+[01:13:56] und
+[01:14:02] das
+[01:14:03] nächste
+[01:14:05] ist
+[01:14:07] dann
+[01:14:07] jetzt
+[01:14:07] eben
+[01:14:08] diese
+[01:14:09] diese
+[01:14:13] Kanten
+[01:14:14] hier
+[01:14:14] die
+[01:14:15] im
+[01:14:16] Exen
+[01:14:16] vertikal
+[01:14:18] mit hier
+[01:14:22] reinzunehmen
+[01:14:23] in diesen
+[01:14:24] Bevel
+[01:14:24] Modifier
+[01:14:24] und das
+[01:14:25] war
+[01:14:25] eben
+[01:14:25] hier
+[01:14:25] dieses
+[01:14:26] Bevel
+[01:14:26] Weight
+[01:14:27] und
+[01:14:28] wenn man
+[01:14:29] das
+[01:14:29] dann
+[01:14:29] so
+[01:14:29] sich
+[01:14:29] anschaut
+[01:14:30] hat
+[01:14:32] es
+[01:14:32] erstaunlicherweise
+[01:14:33] sogar
+[01:14:34] funktioniert
+[01:14:34] fast
+[01:14:37] aber
+[01:14:39] im
+[01:14:40] Prinzip
+[01:14:40] hat es
+[01:14:40] funktioniert
+[01:14:41] das heißt
+[01:14:41] wir haben
+[01:14:42] jetzt
+[01:14:42] hier
+[01:14:42] relativ
+[01:14:44] einfach
+[01:14:45] eben
+[01:14:45] dann
+[01:14:46] so
+[01:14:46] einen
+[01:14:46] Kreis
+[01:14:52] hinbekommen
+[01:14:52] die
+[01:14:54] vertragen
+[01:14:54] sich
+[01:14:54] jetzt
+[01:14:54] hier
+[01:14:59] Kreis
+[01:15:04] wegen
+[01:15:06] den
+[01:15:06] Kreis
+[01:15:07] Einstellungen
+[01:15:08] das
+[01:15:10] heißt
+[01:15:11] weil
+[01:15:13] gute
+[01:15:16] Frage
+[01:15:16] was heißt
+[01:15:17] das
+[01:15:17] wie
+[01:15:17] kriege ich
+[01:15:17] das
+[01:15:18] hin
+[01:15:18] ich
+[01:15:19] mache
+[01:15:19] das
+[01:15:19] hier
+[01:15:20] nochmal
+[01:15:20] rückgängig
+[01:15:21] dass es
+[01:15:23] wieder
+[01:15:23] so
+[01:15:24] aussieht
+[01:15:24] und
+[01:15:27] fange
+[01:15:27] jetzt
+[01:15:27] mal
+[01:15:27] damit
+[01:15:27] an
+[01:15:28] also
+[01:15:28] zuerst
+[01:15:28] gebe
+[01:15:29] ich
+[01:15:35] von
+[01:15:35] 1
+[01:15:35] dann
+[01:15:37] wird
+[01:15:37] das
+[01:15:37] eben
+[01:15:38] und
+[01:15:40] wie
+[01:15:41] wir
+[01:15:41] es
+[01:15:41] gerne
+[01:15:42] hätten
+[01:15:42] aber
+[01:15:45] dadurch
+[01:15:46] dass
+[01:15:46] hier
+[01:15:46] jetzt
+[01:15:47] die
+[01:15:47] Mean
+[01:15:48] Crease
+[01:15:49] fehlt
+[01:15:50] funktioniert
+[01:15:51] eben
+[01:15:52] das
+[01:15:52] mit
+[01:15:52] dem
+[01:15:52] Subdivision
+[01:15:52] Surface
+[01:15:53] Modifier
+[01:15:54] jetzt
+[01:15:54] hier
+[01:15:54] an
+[01:15:54] der
+[01:15:54] Stelle
+[01:15:55] nicht
+[01:15:55] die
+[01:15:58] Kanten
+[01:15:59] hier
+[01:15:59] kann
+[01:15:59] ich
+[01:16:00] aber
+[01:16:00] nicht
+[01:16:00] auswählen
+[01:16:00] weil
+[01:16:01] die
+[01:16:01] sind
+[01:16:01] ja
+[01:16:01] generiert
+[01:16:02] bedeutet
+[01:16:03] was
+[01:16:05] ich
+[01:16:08] hinten
+[01:16:08] nehme
+[01:16:08] und
+[01:16:09] den
+[01:16:09] auch
+[01:16:10] Crease
+[01:16:11] 1
+[01:16:12] gebe
+[01:16:12] da
+[01:16:14] bin ich
+[01:16:20] gerade
+[01:16:21] gar nicht
+[01:16:22] sicher
+[01:16:23] wie
+[01:16:23] genau
+[01:16:24] man
+[01:16:24] sowas
+[01:16:26] dann
+[01:16:26] eigentlich
+[01:16:26] hinbekommt
+[01:16:27] nur mit
+[01:16:28] den
+[01:16:28] Modifier
+[01:16:29] weil
+[01:16:30] mit
+[01:16:30] den
+[01:16:30] Modifier
+[01:16:31] hat
+[01:16:32] man
+[01:16:32] wenn man
+[01:16:33] sowas
+[01:16:33] macht
+[01:16:34] schon
+[01:16:34] relativ
+[01:16:35] schnell
+[01:16:38] irgendwelche
+[01:16:38] Einschränkungen
+[01:16:39] jetzt
+[01:16:42] das hier
+[01:16:42] wahrscheinlich
+[01:16:43] genau
+[01:16:50] das
+[01:16:52] Problem
+[01:16:52] ist
+[01:16:53] dass
+[01:16:55] als ich
+[01:16:56] es
+[01:16:56] eigentlich
+[01:16:56] gemacht
+[01:16:57] habe
+[01:16:57] oder
+[01:16:57] vorbereitet
+[01:16:58] habe
+[01:16:58] habe
+[01:16:58] ich es
+[01:16:59] andersrum
+[01:16:59] gemacht
+[01:16:59] habe
+[01:17:01] ich damit
+[01:17:01] angefangen
+[01:17:01] und
+[01:17:02] habe
+[01:17:02] auch
+[01:17:02] zwei
+[01:17:03] verschiedene
+[01:17:03] Objekte
+[01:17:04] deswegen
+[01:17:04] gemacht
+[01:17:04] ich
+[01:17:13] unterschiedliche
+[01:17:13] zu
+[01:17:14] verteilen
+[01:17:14] deswegen
+[01:17:15] ist mir
+[01:17:16] das
+[01:17:16] da
+[01:17:16] gar
+[01:17:17] nicht
+[01:17:17] aufgefallen
+[01:17:17] dass
+[01:17:17] das
+[01:17:18] dann
+[01:17:18] da
+[01:17:18] mit
+[01:17:18] dem
+[01:17:19] Add
+[01:17:20] Crease
+[01:17:21] nicht
+[01:17:21] richtig
+[01:17:21] funktioniert
+[01:17:22] ok
+[01:17:27] jetzt
+[01:17:27] machen wir
+[01:17:29] einfach mal
+[01:17:29] weiter so
+[01:17:30] lang
+[01:17:30] ich
+[01:17:30] sehe
+[01:17:30] gerade
+[01:17:31] dass
+[01:17:31] ich
+[01:17:31] hier
+[01:17:31] glaube ich
+[01:17:32] den
+[01:17:32] Bevel
+[01:17:34] Weight
+[01:17:35] ist
+[01:17:50] den habe
+[01:17:50] ich
+[01:17:50] auf 0,5
+[01:17:51] cm
+[01:17:51] eingestellt
+[01:17:52] weil das
+[01:17:52] eben
+[01:17:52] hier
+[01:17:52] der
+[01:17:53] Radius
+[01:17:53] ist
+[01:17:53] den
+[01:17:54] ich
+[01:17:54] haben
+[01:17:54] will
+[01:17:54] hier
+[01:17:56] will
+[01:17:56] ich
+[01:17:56] aber
+[01:17:56] ja
+[01:17:56] nur
+[01:17:56] 0,35
+[01:17:57] haben
+[01:17:58] deswegen
+[01:17:58] sieht
+[01:18:00] das
+[01:18:00] jetzt
+[01:18:00] wenn man
+[01:18:01] sich
+[01:18:01] von oben
+[01:18:01] anschaut
+[01:18:02] vor allem
+[01:18:03] so
+[01:18:03] ein bisschen
+[01:18:05] komisch
+[01:18:05] aus
+[01:18:05] weil es
+[01:18:06] hier
+[01:18:06] eben
+[01:18:06] nicht
+[01:18:06] mehr
+[01:18:06] ganz
+[01:18:07] abgerundet
+[01:18:07] also
+[01:18:08] nicht
+[01:18:08] einen
+[01:18:10] Halbkreis
+[01:18:10] gibt
+[01:18:11] sondern
+[01:18:11] einfach
+[01:18:11] nur
+[01:18:12] hier
+[01:18:12] so
+[01:18:12] ein
+[01:18:12] abgerundetes
+[01:18:13] Teil
+[01:18:14] und
+[01:18:15] das
+[01:18:15] liegt
+[01:18:15] an
+[01:18:15] einer
+[01:18:16] Einstellung
+[01:18:16] von
+[01:18:17] dem
+[01:18:17] Bevel
+[01:18:17] Modifier
+[01:18:18] bei dem
+[01:18:19] ist
+[01:18:19] nämlich
+[01:18:19] standardmäßig
+[01:18:20] immer
+[01:18:21] dieses
+[01:18:21] Clamp
+[01:18:21] Overlap
+[01:18:22] an
+[01:18:22] und
+[01:18:25] das
+[01:18:25] führt
+[01:18:25] dazu
+[01:18:26] dass
+[01:18:26] jetzt
+[01:18:27] an
+[01:18:27] der
+[01:18:27] einen
+[01:18:27] Ecke
+[01:18:28] eben
+[01:18:28] der
+[01:18:29] Radius
+[01:18:29] auf 0,35
+[01:18:30] begrenzt
+[01:18:31] wird
+[01:18:31] weil
+[01:18:31] eben
+[01:18:31] dieses
+[01:18:32] Ding
+[01:18:33] hier
+[01:18:33] maximal
+[01:18:33] 0,35
+[01:18:34] kann
+[01:18:35] und
+[01:18:39] man
+[01:18:40] sieht
+[01:18:40] jetzt
+[01:18:41] hier
+[01:18:41] wenn
+[01:18:42] ich
+[01:18:42] das
+[01:18:42] ausschalte
+[01:18:43] passiert
+[01:18:43] hier
+[01:18:43] gar
+[01:18:49] sind
+[01:18:50] meistens
+[01:18:50] ein
+[01:18:51] Zeichen
+[01:18:51] dafür
+[01:18:51] dass
+[01:18:51] irgendwas
+[01:18:52] nicht
+[01:18:52] optimal
+[01:18:53] ist
+[01:18:53] das
+[01:18:54] bedeutet
+[01:18:55] wir
+[01:18:55] nehmen
+[01:18:55] dann
+[01:18:55] jetzt
+[01:18:55] hier
+[01:18:56] von
+[01:18:57] raus
+[01:18:57] wir
+[01:19:00] nehmen
+[01:19:01] die
+[01:19:02] da
+[01:19:02] hier
+[01:19:05] raus
+[01:19:06] beziehungsweise
+[01:19:09] müssen
+[01:19:10] es
+[01:19:10] gar
+[01:19:11] nicht
+[01:19:11] ganz
+[01:19:11] raus
+[01:19:12] nehmen
+[01:19:12] sondern
+[01:19:13] brauchen
+[01:19:13] bloß
+[01:19:14] irgendwie
+[01:19:14] die
+[01:19:15] Möglichkeit
+[01:19:15] zu
+[01:19:15] überlegen
+[01:19:16] 0,35
+[01:19:18] von
+[01:19:19] 0,5
+[01:19:21] und das
+[01:19:23] dann
+[01:19:24] umrechnen
+[01:19:24] so
+[01:19:24] das
+[01:19:25] ist
+[01:19:25] halt
+[01:19:25] eben
+[01:19:25] von
+[01:19:27] 100%
+[01:19:29] oder
+[01:19:30] sowas
+[01:19:30] das
+[01:19:32] mache
+[01:19:32] ich mal
+[01:19:32] kurz
+[01:19:33] hier
+[01:19:33] neben
+[01:19:33] dran
+[01:19:35] dann
+[01:19:38] nehme
+[01:19:38] ich
+[01:19:39] das
+[01:19:47] 0,7
+[01:19:49] laut
+[01:19:50] meiner
+[01:19:51] Berechnung
+[01:19:54] genau
+[01:19:55] das
+[01:19:56] war
+[01:19:56] ja
+[01:19:56] der
+[01:19:56] Vorteil
+[01:19:57] von
+[01:19:57] dem
+[01:19:57] Mean
+[01:19:59] Battle
+[01:19:59] Grade
+[01:20:00] dass
+[01:20:00] ich
+[01:20:00] hier
+[01:20:00] auch
+[01:20:01] eben
+[01:20:01] die
+[01:20:02] Werte
+[01:20:02] anpassen
+[01:20:04] kann
+[01:20:04] das
+[01:20:05] heißt
+[01:20:05] ich
+[01:20:06] brauche
+[01:20:06] nicht
+[01:20:06] immer
+[01:20:06] entweder
+[01:20:07] 0,5
+[01:20:08] oder 0
+[01:20:09] sondern
+[01:20:10] ich kann
+[01:20:11] eben
+[01:20:11] dann
+[01:20:12] auch
+[01:20:12] solche
+[01:20:12] Dinge
+[01:20:12] machen
+[01:20:13] wie
+[01:20:13] jetzt
+[01:20:13] hier
+[01:20:13] ich
+[01:20:32] 10
+[01:20:33] wieder
+[01:20:33] das
+[01:20:33] schön
+[01:20:34] rund
+[01:20:34] ist
+[01:20:34] dann
+[01:20:42] ist
+[01:20:45] nämlich
+[01:20:46] die
+[01:20:46] Überlegung
+[01:20:47] was
+[01:20:54] nicht
+[01:20:54] umdrehen
+[01:20:55] könnte
+[01:20:56] also
+[01:21:00] hier
+[01:21:01] bei dem
+[01:21:02] Subdivision
+[01:21:03] Surface
+[01:21:03] Modifier
+[01:21:04] gibt es
+[01:21:05] diese
+[01:21:05] Advanced
+[01:21:06] Einstellungen
+[01:21:06] Einstellungen
+[01:21:06] und
+[01:21:08] da
+[01:21:09] gibt es
+[01:21:09] den
+[01:21:10] Standardwert
+[01:21:10] Use
+[01:21:11] Creases
+[01:21:11] das
+[01:21:12] ist
+[01:21:12] das
+[01:21:12] was
+[01:21:12] wir
+[01:21:12] hier
+[01:21:13] immer
+[01:21:13] eingestellt
+[01:21:13] haben
+[01:21:14] der
+[01:21:16] ist
+[01:21:17] eigentlich
+[01:21:17] immer
+[01:21:17] an
+[01:21:17] deswegen
+[01:21:18] ist
+[01:21:18] es
+[01:21:18] okay
+[01:21:18] nur
+[01:21:19] aber
+[01:21:19] falls
+[01:21:20] man
+[01:21:20] den
+[01:21:20] mal
+[01:21:20] deaktivieren
+[01:21:22] will
+[01:21:22] aus
+[01:21:22] welchen
+[01:21:22] Gründen
+[01:21:23] auch
+[01:21:48] Möglichkeit
+[01:21:49] hat
+[01:21:49] das
+[01:21:53] umzudrehen
+[01:21:53] dass ich
+[01:21:54] halt
+[01:21:54] sagt
+[01:21:54] er soll
+[01:21:55] nur
+[01:21:55] auf
+[01:21:55] den
+[01:21:56] Bereich
+[01:21:57] hier
+[01:21:57] wirken
+[01:21:59] und
+[01:21:59] nicht
+[01:21:59] aufs
+[01:22:01] ganze
+[01:22:01] Objekt
+[01:22:01] aber
+[01:22:03] ich glaube
+[01:22:03] das geht
+[01:22:04] nicht
+[01:22:04] aber
+[01:22:11] egal
+[01:22:12] ich
+[01:22:12] deaktiviere
+[01:22:13] mal ganz
+[01:22:13] kurz
+[01:22:13] zurück
+[01:22:18] zu diesem
+[01:22:18] Loch
+[01:22:18] das
+[01:22:19] ja
+[01:22:19] trotzdem
+[01:22:22] sehr gut
+[01:22:22] aussieht
+[01:22:23] und eben
+[01:22:24] hier
+[01:22:24] den
+[01:22:25] Vorteil
+[01:22:25] hat
+[01:22:25] dass
+[01:22:27] ich
+[01:22:28] mich
+[01:22:28] hier
+[01:22:29] nicht
+[01:22:30] drauf
+[01:22:30] festlegen
+[01:22:31] muss
+[01:22:31] wie
+[01:22:31] rund
+[01:22:32] das
+[01:22:32] ist
+[01:22:33] beziehungsweise
+[01:22:33] also
+[01:22:34] wie
+[01:22:34] unterteilt
+[01:22:34] das
+[01:22:34] ist
+[01:22:35] weil
+[01:22:35] ich
+[01:22:35] immer
+[01:22:36] die
+[01:22:36] Möglichkeit
+[01:22:36] habe
+[01:22:37] über
+[01:22:37] diesen
+[01:22:38] Bevel
+[01:22:38] Modifier
+[01:22:39] die
+[01:22:41] Rundungsstufen
+[01:22:42] zu definieren
+[01:22:43] und
+[01:22:46] das
+[01:22:48] kann
+[01:22:48] ich
+[01:22:48] ja
+[01:22:49] bei
+[01:22:49] dem
+[01:22:49] anderen
+[01:22:52] Kreis
+[01:22:52] hier
+[01:22:52] auch
+[01:22:53] wenn
+[01:22:54] der
+[01:22:54] Subdivision
+[01:22:55] Surface
+[01:22:55] Modifier
+[01:22:56] läuft
+[01:22:56] indem
+[01:22:57] ich
+[01:22:57] einfach
+[01:22:58] hier
+[01:22:58] die
+[01:22:58] Settings
+[01:22:58] von
+[01:22:59] dem
+[01:22:59] einstelle
+[01:22:59] das
+[01:23:00] heißt
+[01:23:01] wenn
+[01:23:01] ich
+[01:23:01] den
+[01:23:01] auf
+[01:23:02] 1
+[01:23:02] stelle
+[01:23:02] das
+[01:23:05] normal
+[01:23:05] dann
+[01:23:06] ist
+[01:23:06] er
+[01:23:06] immer noch
+[01:23:07] ein bisschen
+[01:23:08] eckig
+[01:23:08] und je
+[01:23:11] höre ich
+[01:23:11] den
+[01:23:11] stell
+[01:23:11] umso
+[01:23:12] besser
+[01:23:12] wird
+[01:23:12] der
+[01:23:12] halt
+[01:23:13] nur
+[01:23:15] mit
+[01:23:16] dem
+[01:23:16] Problem
+[01:23:17] das
+[01:23:18] ist
+[01:23:19] mit
+[01:23:19] dem
+[01:23:19] anderen
+[01:23:20] zusammen
+[01:23:20] sich
+[01:23:20] nicht
+[01:23:21] so
+[01:23:21] gut
+[01:23:21] verträgt
+[01:23:22] aber
+[01:23:29] egal
+[01:23:29] erstmal
+[01:23:30] rein
+[01:23:30] von
+[01:23:31] der
+[01:23:31] Sache
+[01:23:31] hinterher
+[01:23:31] haben wir
+[01:23:36] eben
+[01:23:37] diesen
+[01:23:37] Vorteil
+[01:23:38] dass
+[01:23:38] das
+[01:23:38] hier
+[01:23:39] auch
+[01:23:39] ziemlich
+[01:23:40] einfach
+[01:23:41] geht
+[01:23:41] und
+[01:23:42] ich
+[01:23:42] auch
+[01:23:42] hinterher
+[01:23:43] zum
+[01:23:43] Beispiel
+[01:23:44] diese
+[01:23:46] Flächen
+[01:23:47] die
+[01:23:48] ich
+[01:23:48] dann
+[01:23:49] jetzt
+[01:23:49] hier
+[01:23:49] so
+[01:23:49] beschnitten
+[01:23:50] habe
+[01:23:50] oder
+[01:23:50] ausgeschnitten
+[01:23:51] habe
+[01:23:51] mit
+[01:23:55] dem
+[01:23:55] Befehl
+[01:23:56] XL
+[01:23:57] für
+[01:23:57] Limited
+[01:23:58] Dissolve
+[01:23:59] oder
+[01:24:00] Dissolve
+[01:24:01] auch
+[01:24:03] wieder
+[01:24:04] in diese
+[01:24:04] NGONs
+[01:24:05] umwandeln
+[01:24:05] kann
+[01:24:06] das
+[01:24:08] macht
+[01:24:09] jetzt hier
+[01:24:10] keinen
+[01:24:11] Unterschied
+[01:24:11] also macht
+[01:24:12] nichts
+[01:24:12] kaputt
+[01:24:12] und
+[01:24:15] hat
+[01:24:15] halt
+[01:24:16] dann
+[01:24:16] einfach
+[01:24:16] den
+[01:24:16] Vorteil
+[01:24:16] dass
+[01:24:17] man
+[01:24:17] weniger
+[01:24:18] anfassen
+[01:24:21] muss
+[01:24:21] wenn man
+[01:24:21] irgendwas
+[01:24:21] bearbeiten
+[01:24:22] will
+[01:24:22] und
+[01:24:23] für
+[01:24:23] die
+[01:24:23] Art
+[01:24:24] hätte
+[01:24:25] ich
+[01:24:25] das
+[01:24:25] nicht
+[01:24:25] zweimal
+[01:24:25] schneiden
+[01:24:26] müssen
+[01:24:26] da
+[01:24:27] hätte
+[01:24:27] das
+[01:24:27] gereicht
+[01:24:28] wenn
+[01:24:28] ich
+[01:24:28] es
+[01:24:28] einmal
+[01:24:28] geschnitten
+[01:24:29] hätte
+[01:24:29] und
+[01:24:30] hier
+[01:24:30] eben
+[01:24:31] dann
+[01:24:31] nicht
+[01:24:31] zweimal
+[01:24:33] den
+[01:24:33] Radius
+[01:24:33] sondern
+[01:24:34] einfach
+[01:24:35] einmal
+[01:24:35] direkt
+[01:24:36] den
+[01:24:38] Durchmesser
+[01:24:38] zu nehmen
+[01:24:39] wie man
+[01:24:39] jetzt
+[01:24:39] hier
+[01:24:39] sieht
+[01:24:40] mit
+[01:24:40] 0,7
+[01:24:41] und
+[01:24:43] das
+[01:24:43] dann
+[01:24:43] in
+[01:24:43] den
+[01:24:43] Bevel
+[01:24:43] Modifier
+[01:24:44] mit
+[01:24:44] rein
+[01:24:44] zu
+[01:24:45] nehmen
+[01:24:45] das
+[01:24:48] wäre
+[01:24:49] eben
+[01:24:50] die
+[01:24:50] zweite
+[01:24:50] Möglichkeit
+[01:24:51] gewesen
+[01:24:51] das
+[01:24:52] hier
+[01:24:57] komplett
+[01:24:58] weg
+[01:24:58] das
+[01:24:59] heißt
+[01:24:59] ich
+[01:24:59] kann
+[01:24:59] auch
+[01:24:59] das
+[01:25:00] crease
+[01:25:00] raus
+[01:25:00] nehmen
+[01:25:01] bin
+[01:25:01] sicher
+[01:25:02] dass
+[01:25:02] wir
+[01:25:02] das
+[01:25:02] noch
+[01:25:02] bei
+[01:25:03] irgendwas
+[01:25:03] anderem
+[01:25:03] verwenden
+[01:25:04] können
+[01:25:04] genau
+[01:25:10] weil
+[01:25:11] das
+[01:25:11] ist
+[01:25:12] auch
+[01:25:12] dann
+[01:25:12] schneller
+[01:25:12] hier
+[01:25:13] und
+[01:25:14] man
+[01:25:14] sieht
+[01:25:15] auch
+[01:25:15] direkt
+[01:25:15] eben
+[01:25:16] auch
+[01:25:16] den
+[01:25:16] Unterschied
+[01:25:16] das
+[01:25:17] ist
+[01:25:18] jetzt
+[01:25:18] halt
+[01:25:18] ein
+[01:25:18] fester
+[01:25:19] Wert
+[01:25:19] weil
+[01:25:20] ich
+[01:25:21] hier
+[01:25:21] jetzt
+[01:25:21] an
+[01:25:21] der
+[01:25:21] Stelle
+[01:25:22] eben
+[01:25:23] definieren
+[01:25:25] musste
+[01:25:26] wie
+[01:25:26] viel
+[01:25:26] Unterteilung
+[01:25:27] dieser
+[01:25:28] Zylinder
+[01:25:28] hat
+[01:25:28] den
+[01:25:28] ich
+[01:25:28] dafür
+[01:25:29] verwendet
+[01:25:29] habe
+[01:25:29] hier
+[01:25:36] habe
+[01:25:37] ich
+[01:25:38] eben
+[01:25:38] die
+[01:25:38] Möglichkeit
+[01:25:38] das
+[01:25:39] parametrisch
+[01:25:39] zu
+[01:25:53] in so
+[01:25:53] Programme
+[01:25:53] wie
+[01:25:54] Blender
+[01:25:54] ja
+[01:25:57] was soll ich
+[01:25:58] sagen
+[01:25:58] zwar
+[01:26:00] meistens
+[01:26:02] schon irgendwie
+[01:26:02] funktionieren
+[01:26:03] aber
+[01:26:03] nicht optimal
+[01:26:04] funktionieren
+[01:26:05] weil die
+[01:26:05] dafür
+[01:26:05] eigentlich
+[01:26:06] nicht
+[01:26:06] ausgelegt
+[01:26:07] sind
+[01:26:07] CAD
+[01:26:09] Programme
+[01:26:09] können
+[01:26:10] das
+[01:26:10] besser
+[01:26:10] aber
+[01:26:12] dass
+[01:26:12] es gibt
+[01:26:12] machen
+[01:26:13] es
+[01:26:13] trotzdem
+[01:26:13] mal
+[01:26:13] in
+[01:26:14] anderen
+[01:26:15] Bereichen
+[01:26:17] in
+[01:26:18] dem
+[01:26:18] Programm
+[01:26:18] funktioniert
+[01:26:19] es
+[01:26:19] nämlich
+[01:26:19] auch
+[01:26:19] ganz
+[01:26:19] gut
+[01:26:19] und
+[01:26:21] es
+[01:26:22] geht
+[01:26:22] dabei
+[01:26:23] um
+[01:26:23] den
+[01:26:23] Boolean
+[01:26:24] Modifier
+[01:26:24] klein
+[01:26:29] damit sie
+[01:26:30] nicht
+[01:26:30] nerven
+[01:26:31] dafür
+[01:26:33] bleibe ich
+[01:26:34] erstmal
+[01:26:34] im
+[01:26:34] Objekt
+[01:26:34] Modus
+[01:26:35] und
+[01:26:36] mache
+[01:26:36] mir
+[01:26:36] mal
+[01:26:36] wieder
+[01:26:37] einen
+[01:26:37] Zylinder
+[01:26:37] Shift
+[01:26:39] A
+[01:26:39] kann
+[01:26:40] ich
+[01:26:40] hier
+[01:26:40] dieses
+[01:26:40] Add
+[01:26:40] Menü
+[01:26:41] auf
+[01:26:41] rufen
+[01:26:42] und
+[01:26:43] mit
+[01:26:43] einfach
+[01:26:44] tippen
+[01:26:45] kann
+[01:26:45] ich
+[01:26:45] dann
+[01:26:46] tippen
+[01:26:46] bekomme
+[01:26:48] dann
+[01:26:48] ein
+[01:26:48] Zylinder
+[01:26:49] Objekt
+[01:26:51] gleich
+[01:26:53] wie
+[01:26:53] vorhin
+[01:26:53] stelle
+[01:26:55] das gleiche
+[01:26:56] ein
+[01:26:56] Radius
+[01:26:57] 0,35
+[01:26:58] 0,1
+[01:27:01] Depth
+[01:27:02] und
+[01:27:03] Z
+[01:27:04] dann
+[01:27:04] wieder
+[01:27:06] auf
+[01:27:06] 0,05
+[01:27:09] glaube ich
+[01:27:10] 0,05
+[01:27:11] dann ist es
+[01:27:12] genauso hoch
+[01:27:13] wie dieses
+[01:27:13] Ding
+[01:27:13] deswegen
+[01:27:15] mache ich
+[01:27:15] mal
+[01:27:15] diese
+[01:27:16] Depth
+[01:27:17] auf
+[01:27:17] 0,2
+[01:27:19] sodass
+[01:27:20] ich
+[01:27:20] dann
+[01:27:21] links und
+[01:27:22] rechts
+[01:27:22] oben und
+[01:27:24] unten
+[01:27:24] so ein bisschen
+[01:27:24] überstand
+[01:27:26] habe
+[01:27:26] dem
+[01:27:29] gebe ich
+[01:27:30] auch
+[01:27:30] ein
+[01:27:31] Shade
+[01:27:32] Auto
+[01:27:33] Smooth
+[01:27:33] und
+[01:27:35] dann
+[01:27:36] verschiebe ich
+[01:27:37] dann über
+[01:27:37] GY
+[01:27:38] hier in
+[01:27:40] den
+[01:27:40] Bereich
+[01:27:40] wo halt
+[01:27:41] bisher noch
+[01:27:42] kein
+[01:27:42] Loch ist
+[01:27:43] so
+[01:27:44] und
+[01:27:54] dann gehe ich
+[01:27:54] wieder auf
+[01:27:55] dieses
+[01:27:55] Objekt
+[01:27:55] was mir
+[01:27:57] jetzt hier
+[01:27:58] alles wieder
+[01:27:58] ausgeklappt hat
+[01:27:59] zum Glück
+[01:27:59] Add
+[01:28:01] Modifier
+[01:28:02] Generate
+[01:28:03] Boolean
+[01:28:04] und
+[01:28:08] keine Ahnung
+[01:28:10] das ist so
+[01:28:11] so eine
+[01:28:12] Art
+[01:28:14] zu arbeiten
+[01:28:14] die es auch
+[01:28:15] in vielen anderen
+[01:28:15] Programmen gibt
+[01:28:16] wie gesagt
+[01:28:17] in CAD
+[01:28:17] aber auch
+[01:28:20] in Grafikprogrammen
+[01:28:21] wo dann eben
+[01:28:22] Teile voneinander
+[01:28:24] abgezogen werden
+[01:28:28] oder
+[01:28:28] die
+[01:28:29] zusammen
+[01:28:31] gefügt
+[01:28:32] werden
+[01:28:33] das
+[01:28:34] funktioniert
+[01:28:34] hier eben
+[01:28:35] alles
+[01:28:35] über solche
+[01:28:36] Booleans
+[01:28:37] und
+[01:28:38] erstmal
+[01:28:40] ist es
+[01:28:40] relativ
+[01:28:42] stressfrei
+[01:28:42] ich kann
+[01:28:43] hier einfach
+[01:28:43] über
+[01:28:43] diesen
+[01:28:44] kleinen
+[01:28:44] über
+[01:28:45] diese
+[01:28:46] kleine
+[01:28:46] Pipette
+[01:28:46] mein
+[01:28:47] Objekt
+[01:28:47] auswählen
+[01:28:48] oder
+[01:28:48] hier
+[01:28:48] drin
+[01:28:49] in dem
+[01:28:50] Fall
+[01:28:50] ist es
+[01:28:50] einfach
+[01:28:50] weil ich
+[01:28:51] halt
+[01:28:51] nur
+[01:28:51] Zylinder
+[01:28:51] habe
+[01:28:52] aber
+[01:28:53] ich
+[01:28:54] mache
+[01:28:54] es
+[01:28:54] dann
+[01:28:54] doch
+[01:28:54] mal
+[01:28:55] mit
+[01:28:55] der
+[01:28:55] ach
+[01:28:57] das hat
+[01:28:57] sich
+[01:28:58] jetzt
+[01:28:58] schon
+[01:28:58] genommen
+[01:28:59] ohne
+[01:29:01] dass
+[01:29:01] ich es
+[01:29:01] zeigen
+[01:29:01] konnte
+[01:29:02] genau
+[01:29:02] klicke ich
+[01:29:04] einfach
+[01:29:04] an
+[01:29:04] und
+[01:29:05] dann
+[01:29:05] wird
+[01:29:05] es
+[01:29:05] hier
+[01:29:05] mit
+[01:29:05] reingenommen
+[01:29:06] und
+[01:29:07] wenn
+[01:29:07] ich
+[01:29:21] der
+[01:29:23] Float
+[01:29:23] das ist
+[01:29:24] der
+[01:29:24] schlechteste
+[01:29:25] und
+[01:29:25] schnellste
+[01:29:26] weil
+[01:29:28] der
+[01:29:28] eben
+[01:29:29] sehr oft
+[01:29:30] einfach
+[01:29:30] gar
+[01:29:30] nichts
+[01:29:31] macht
+[01:29:31] exakt
+[01:29:34] funktioniert
+[01:29:35] in den
+[01:29:36] meisten
+[01:29:37] Fällen
+[01:29:37] sehr
+[01:29:37] gut
+[01:29:38] und
+[01:29:43] Manifold
+[01:29:44] funktioniert
+[01:29:48] auch
+[01:29:48] nicht
+[01:29:49] immer
+[01:29:49] aber
+[01:29:49] wenn er
+[01:29:50] funktioniert
+[01:29:50] ist er
+[01:29:51] extrem
+[01:29:51] schnell
+[01:29:51] da
+[01:29:53] ist
+[01:29:53] jetzt
+[01:29:53] die
+[01:29:53] Frage
+[01:29:54] woran
+[01:29:54] das
+[01:29:54] bei
+[01:29:55] dem
+[01:29:55] liegt
+[01:29:55] das
+[01:29:56] damit
+[01:29:56] zu
+[01:29:56] tun
+[01:29:57] das
+[01:29:59] Zylinder
+[01:30:03] nehmen
+[01:30:03] nicht
+[01:30:03] dieses
+[01:30:04] Ding
+[01:30:04] keine Ahnung
+[01:30:14] ich weiß
+[01:30:15] nicht so
+[01:30:15] hundertprozentig
+[01:30:16] was
+[01:30:16] was mit
+[01:30:17] dem
+[01:30:17] los
+[01:30:17] ist
+[01:30:18] manchmal
+[01:30:18] und
+[01:30:20] Manifold
+[01:30:21] Meshes
+[01:30:21] but
+[01:30:21] gives
+[01:30:22] better
+[01:30:22] Results
+[01:30:23] Egal
+[01:30:28] ich
+[01:30:30] lasse
+[01:30:30] es
+[01:30:31] jetzt
+[01:30:31] einfach
+[01:30:31] mal
+[01:30:31] auf dem
+[01:30:31] den
+[01:30:33] wir
+[01:30:33] dann
+[01:30:33] schon
+[01:30:34] haben
+[01:30:34] bei
+[01:30:35] dem
+[01:30:41] Bullieren
+[01:30:42] ist es
+[01:30:42] schon so
+[01:30:43] dass es
+[01:30:44] am
+[01:30:44] sinnvollsten
+[01:30:44] ist
+[01:30:45] wenn die
+[01:30:45] immer so
+[01:30:45] ein
+[01:30:46] bisschen
+[01:30:46] Luft
+[01:30:48] haben
+[01:30:48] also
+[01:30:49] wenn man
+[01:30:49] den
+[01:30:49] Zylinder
+[01:30:49] nochmal
+[01:30:50] einblendet
+[01:30:50] eben
+[01:30:51] diesen
+[01:30:51] Überstand
+[01:30:52] weil
+[01:30:53] die
+[01:30:54] teilweise
+[01:30:55] gerade
+[01:30:56] diese
+[01:30:56] Float
+[01:30:56] Solver
+[01:30:58] das
+[01:30:59] nicht so
+[01:30:59] gern haben
+[01:31:00] wenn
+[01:31:00] die
+[01:31:01] Faces
+[01:31:01] übereinander
+[01:31:02] liegen
+[01:31:02] da
+[01:31:05] kann es
+[01:31:05] Probleme
+[01:31:06] geben
+[01:31:06] aber
+[01:31:08] das
+[01:31:08] ist
+[01:31:08] jetzt
+[01:31:08] hier
+[01:31:08] so
+[01:31:08] eine
+[01:31:09] Möglichkeit
+[01:31:09] sowas
+[01:31:09] zu
+[01:31:10] machen
+[01:31:10] gerade
+[01:31:11] für
+[01:31:11] so
+[01:31:12] Löcher
+[01:31:14] oder
+[01:31:14] sowas
+[01:31:15] ist
+[01:31:15] es
+[01:31:15] ziemlich
+[01:31:16] praktisch
+[01:31:16] aber
+[01:31:18] wie
+[01:31:18] gesagt
+[01:31:18] es
+[01:31:36] polieren
+[01:31:37] rechen
+[01:31:39] methoden
+[01:31:40] da
+[01:31:42] ist
+[01:31:43] also
+[01:31:44] hier geht es
+[01:31:44] ja nur
+[01:31:45] darum
+[01:31:45] irgendwelche
+[01:31:45] koordinaten
+[01:31:46] zu haben
+[01:31:47] und
+[01:31:48] in
+[01:31:49] CRD
+[01:31:49] sind es
+[01:31:51] eben
+[01:31:51] nicht nur
+[01:31:51] koordinaten
+[01:31:52] sondern
+[01:31:52] halt
+[01:31:53] auch
+[01:31:53] irgendwelche
+[01:31:56] formeln
+[01:31:56] und so
+[01:31:56] zeug
+[01:31:57] und
+[01:31:57] dann
+[01:31:57] kann
+[01:31:58] man
+[01:31:58] das
+[01:31:58] schön
+[01:31:58] miteinander
+[01:31:58] verrechnen
+[01:31:59] und
+[01:32:00] hier
+[01:32:00] muss
+[01:32:00] man
+[01:32:00] das
+[01:32:00] Ganze
+[01:32:01] halt
+[01:32:01] irgendwie
+[01:32:01] so
+[01:32:01] ein
+[01:32:01] bisschen
+[01:32:02] komplexer
+[01:32:06] machen
+[01:32:06] indem
+[01:32:07] man
+[01:32:07] halt
+[01:32:07] aus
+[01:32:08] den
+[01:32:08] verschiedenen
+[01:32:09] Koordinaten
+[01:32:10] von den
+[01:32:10] Punkten
+[01:32:10] und
+[01:32:11] Zeug
+[01:32:11] das
+[01:32:12] versucht
+[01:32:14] nachzubauen
+[01:32:16] zusätzlich
+[01:32:19] dazu
+[01:32:20] und
+[01:32:21] das
+[01:32:22] könnte
+[01:32:23] dann
+[01:32:23] vielleicht
+[01:32:23] schon
+[01:32:23] so
+[01:32:24] ein
+[01:32:24] bisschen
+[01:32:24] zeigen
+[01:32:27] was
+[01:32:27] so
+[01:32:27] meine
+[01:32:28] Präferenz
+[01:32:28] hierbei
+[01:32:29] ist
+[01:32:29] zusätzlich
+[01:32:30] dazu
+[01:32:30] hat
+[01:32:30] es
+[01:32:31] genau
+[01:32:31] das
+[01:32:31] gleiche
+[01:32:32] Problem
+[01:32:32] wie
+[01:32:32] der
+[01:32:34] Bereich
+[01:32:35] hier
+[01:32:35] also
+[01:32:36] dieses
+[01:32:36] mittlere
+[01:32:37] Loch
+[01:32:37] wenn ich
+[01:32:38] den
+[01:32:38] Zylinder
+[01:32:39] einmal
+[01:32:39] gemacht
+[01:32:39] habe
+[01:32:39] kann
+[01:32:40] ich
+[01:32:40] die
+[01:32:40] Unterteilung
+[01:32:40] von
+[01:32:40] dem
+[01:32:41] Zylinder
+[01:32:41] nicht
+[01:32:41] mehr
+[01:32:41] anpassen
+[01:32:42] das
+[01:32:43] heißt
+[01:32:43] der
+[01:32:43] hat
+[01:32:44] 32
+[01:32:44] weil
+[01:32:45] ich
+[01:32:45] vergessen
+[01:32:45] habe
+[01:32:45] die
+[01:32:45] Zahl
+[01:32:46] zu
+[01:32:46] verändern
+[01:32:46] das
+[01:32:47] heißt
+[01:32:47] er
+[01:32:47] hat
+[01:32:47] jetzt
+[01:32:48] 32
+[01:32:48] das
+[01:32:48] ist
+[01:32:49] unter
+[01:32:49] Umständen
+[01:32:50] zu
+[01:32:50] viel
+[01:32:51] oder so
+[01:32:51] das
+[01:32:51] heißt
+[01:32:51] ich
+[01:32:52] kann
+[01:32:52] den
+[01:32:52] eigentlich
+[01:32:52] nochmal
+[01:32:52] machen
+[01:32:53] bei
+[01:32:54] einem
+[01:32:54] Grundobjekt
+[01:32:54] ist
+[01:33:10] schon
+[01:33:10] gesagt
+[01:33:11] relativ
+[01:33:12] fragil
+[01:33:16] ist
+[01:33:16] dieses
+[01:33:17] dieses
+[01:33:17] polieren
+[01:33:18] thema
+[01:33:18] in
+[01:33:18] so
+[01:33:18] 3D
+[01:33:19] programm
+[01:33:19] das
+[01:33:19] ist
+[01:33:19] auch
+[01:33:20] nichts
+[01:33:20] wo
+[01:33:21] blende
+[01:33:21] irgendwie
+[01:33:21] probleme
+[01:33:23] hat
+[01:33:24] sondern
+[01:33:25] das
+[01:33:25] war
+[01:33:25] 4D
+[01:33:27] zum
+[01:33:27] Beispiel
+[01:33:27] zu
+[01:33:28] der
+[01:33:28] Zeit
+[01:33:29] als
+[01:33:29] ich
+[01:33:29] das
+[01:33:29] genutzt
+[01:33:29] habe
+[01:33:30] war
+[01:33:30] genauso
+[01:33:30] so
+[01:33:33] was
+[01:33:33] ähnliches
+[01:33:33] wie
+[01:33:34] modifier
+[01:33:34] das
+[01:33:34] hieß
+[01:33:35] da
+[01:33:35] anders
+[01:33:35] und
+[01:33:35] hat
+[01:33:35] ein
+[01:33:35] bisschen
+[01:33:36] anders
+[01:33:36] funktioniert
+[01:33:37] und
+[01:33:38] da
+[01:33:39] gab
+[01:33:39] es
+[01:33:39] eben
+[01:33:39] auch
+[01:33:39] so
+[01:33:39] bulieren
+[01:33:40] Teile
+[01:33:42] und
+[01:33:44] die
+[01:33:44] waren
+[01:33:44] ebenso
+[01:33:46] schwierig
+[01:33:48] wie
+[01:33:53] abhängig
+[01:33:54] davon
+[01:33:54] haben
+[01:33:55] wir
+[01:33:55] jetzt
+[01:33:56] dieses
+[01:33:58] objekt
+[01:33:58] mit
+[01:33:59] vier
+[01:33:59] löchern
+[01:33:59] statt
+[01:34:00] fünf
+[01:34:00] warum
+[01:34:01] das
+[01:34:01] weil
+[01:34:02] ich
+[01:34:03] hier
+[01:34:03] eben
+[01:34:04] den
+[01:34:05] bollieren
+[01:34:06] hinzugefügt
+[01:34:06] habe
+[01:34:07] und
+[01:34:07] dann
+[01:34:07] diese
+[01:34:08] reihenfolge
+[01:34:09] immer
+[01:34:09] gilt
+[01:34:09] und
+[01:34:10] hat
+[01:34:11] dazu
+[01:34:12] geführt
+[01:34:13] dass
+[01:34:13] diese
+[01:34:13] bollieren
+[01:34:14] modifier
+[01:34:14] ganz
+[01:34:14] am
+[01:34:14] Ende
+[01:34:15] erst
+[01:34:15] dazu
+[01:34:15] kann
+[01:34:16] das
+[01:34:18] heißt
+[01:34:18] er
+[01:34:19] macht
+[01:34:19] hier
+[01:34:19] einen
+[01:34:19] Schnitt
+[01:34:19] aber
+[01:34:20] da
+[01:34:25] muss ich
+[01:34:25] das
+[01:34:25] vor
+[01:34:26] dem
+[01:34:26] mirror
+[01:34:26] modifier
+[01:34:27] machen
+[01:34:27] ja
+[01:34:32] okay
+[01:34:32] mach halt
+[01:34:33] das
+[01:34:34] nicht so
+[01:34:35] wie ich
+[01:34:35] will
+[01:34:36] so
+[01:34:38] warum
+[01:34:38] wird
+[01:34:39] der
+[01:34:39] jetzt
+[01:34:39] hier
+[01:34:39] wieder
+[01:34:39] angezeigt
+[01:34:40] hat
+[01:34:42] damit
+[01:34:42] zu tun
+[01:34:43] dass
+[01:34:43] jetzt
+[01:34:43] hier
+[01:34:43] irgendwas
+[01:34:43] wieder
+[01:34:44] nicht
+[01:34:44] passt
+[01:34:44] mit
+[01:34:44] den
+[01:34:44] Einstellungen
+[01:34:45] funktioniert
+[01:34:52] auch
+[01:34:53] hier
+[01:34:53] nicht
+[01:34:53] genau
+[01:34:58] hier
+[01:34:58] muss
+[01:34:59] man
+[01:34:59] jetzt
+[01:34:59] diese
+[01:34:59] self
+[01:35:00] intersection
+[01:35:00] aktivieren
+[01:35:02] bei
+[01:35:02] den
+[01:35:02] solver
+[01:35:03] options
+[01:35:03] warum
+[01:35:04] weiß
+[01:35:04] ich
+[01:35:05] nicht
+[01:35:05] so
+[01:35:05] richtig
+[01:35:05] ich
+[01:35:06] glaube
+[01:35:06] das
+[01:35:06] hat
+[01:35:06] einfach
+[01:35:06] damit
+[01:35:07] zu
+[01:35:07] tun
+[01:35:07] dass
+[01:35:10] das
+[01:35:11] in diesem
+[01:35:11] mirror
+[01:35:12] modifier
+[01:35:14] nicht
+[01:35:20] richtig
+[01:35:20] verschmolzen
+[01:35:22] wird
+[01:35:22] sonst
+[01:35:22] sodass
+[01:35:23] dann
+[01:35:23] hier
+[01:35:23] eben
+[01:35:24] keine
+[01:35:25] richtigen
+[01:35:25] löcher
+[01:35:26] entstehen
+[01:35:26] irgendwie
+[01:35:27] so
+[01:35:27] schätze
+[01:35:28] ich
+[01:35:28] mal
+[01:35:28] das
+[01:35:32] sollte
+[01:35:32] man
+[01:35:33] auch
+[01:35:33] noch
+[01:35:33] anschalten
+[01:35:33] hole
+[01:35:35] intolerant
+[01:35:36] better
+[01:35:36] results
+[01:35:37] wenn
+[01:35:37] there
+[01:35:37] are
+[01:35:37] holes
+[01:35:38] allow
+[01:35:41] self
+[01:35:42] intersection
+[01:35:42] in
+[01:35:43] operands
+[01:35:44] genau
+[01:35:44] so
+[01:35:48] sieht es dann aus
+[01:35:51] also hier
+[01:35:51] dieses mit dem
+[01:35:53] level
+[01:35:53] das hier
+[01:35:54] mit
+[01:35:55] von
+[01:35:55] hand
+[01:35:56] und hier
+[01:35:57] das mit
+[01:35:57] dem
+[01:35:57] boolean
+[01:35:58] und da
+[01:36:03] mache ich mal das aus
+[01:36:05] dann fehlen hier sogar die faces
+[01:36:09] und bei self intersection
+[01:36:12] funktioniert das gar nicht
+[01:36:13] weil der dann
+[01:36:14] ich weiß nicht genau
+[01:36:15] warum jetzt in dem Fall
+[01:36:16] aber dafür gibt es die
+[01:36:20] Optionen
+[01:36:23] äh
+[01:36:23] falsch
+[01:36:24] ich muss
+[01:36:24] hier
+[01:36:25] genau
+[01:36:26] der Vorteil
+[01:36:27] von dem boolean
+[01:36:28] ist natürlich
+[01:36:29] dass ich
+[01:36:30] trotzdem
+[01:36:31] relativ
+[01:36:32] stressfrei
+[01:36:33] ähm
+[01:36:34] das fixen
+[01:36:36] kann hier mit
+[01:36:37] diesen
+[01:36:37] mit diesen
+[01:36:38] äh
+[01:36:38] Unterteilungen
+[01:36:39] weil
+[01:36:40] ich
+[01:36:41] natürlich
+[01:36:41] trotz
+[01:36:42] allem
+[01:36:42] einfach
+[01:36:44] mir
+[01:36:45] immer
+[01:36:46] einen
+[01:36:46] neuen
+[01:36:46] Zylinder
+[01:36:48] machen kann
+[01:36:49] also
+[01:36:49] dass der aber
+[01:36:51] an der gleichen
+[01:36:51] Stelle ist
+[01:36:52] muss ich entweder
+[01:36:52] dem seine
+[01:36:53] Y-Position
+[01:36:55] übernehmen
+[01:36:55] oder
+[01:36:57] ich
+[01:36:57] hab mir
+[01:36:58] letztes Mal
+[01:36:59] schon
+[01:36:59] nehmen wir
+[01:37:01] mit Shift
+[01:37:01] S
+[01:37:02] diesen
+[01:37:03] 3D-Cursor
+[01:37:04] mit
+[01:37:04] Cursor to
+[01:37:05] Selected
+[01:37:06] also Nummer 2
+[01:37:07] den
+[01:37:08] habe ich
+[01:37:09] irgendwann mal
+[01:37:09] ausgeblendet
+[01:37:10] weil er im
+[01:37:10] Weg war
+[01:37:11] aber nein
+[01:37:13] und das ist
+[01:37:13] jetzt in der
+[01:37:14] Standarddatei
+[01:37:15] drin
+[01:37:15] naja
+[01:37:16] genau
+[01:37:17] also
+[01:37:18] ähm
+[01:37:19] den Zylinder
+[01:37:22] auswählen
+[01:37:23] Shift
+[01:37:25] S
+[01:37:26] Cursor
+[01:37:26] to
+[01:37:26] Selected
+[01:37:27] genau
+[01:37:28] dann hat
+[01:37:29] sich der
+[01:37:30] jetzt
+[01:37:30] hier an
+[01:37:31] den
+[01:37:31] Ursprung
+[01:37:31] von dem
+[01:37:32] Zylinder
+[01:37:32] verschoben
+[01:37:33] und wenn
+[01:37:34] ich
+[01:37:34] jetzt
+[01:37:34] mit
+[01:37:35] Shift
+[01:37:36] A
+[01:37:36] einen
+[01:37:38] neuen
+[01:37:38] Zylinder
+[01:37:39] mache
+[01:37:39] der
+[01:37:41] dann
+[01:37:43] erstmal
+[01:37:44] die
+[01:37:44] gleichen
+[01:37:45] Einstellungen
+[01:37:45] hat
+[01:37:46] aber
+[01:37:46] es ist
+[01:37:46] ein neues
+[01:37:47] Objekt
+[01:37:47] wie man
+[01:37:47] sieht
+[01:37:47] Zylinder
+[01:37:48] Punkt
+[01:37:48] 001
+[01:37:49] den
+[01:37:50] anderen
+[01:37:50] blende
+[01:37:51] ich mal
+[01:37:51] aus
+[01:37:51] ich
+[01:37:54] blende
+[01:37:54] nicht
+[01:37:54] aus
+[01:37:55] ich
+[01:37:57] mache
+[01:37:57] erst
+[01:37:58] die
+[01:37:59] Einstellung
+[01:38:00] gehe
+[01:38:04] hier
+[01:38:04] von
+[01:38:04] den
+[01:38:04] 32
+[01:38:04] zum Beispiel
+[01:38:05] auf
+[01:38:05] die
+[01:38:05] 64
+[01:38:06] hoch
+[01:38:06] und
+[01:38:07] blende
+[01:38:08] dann
+[01:38:08] den
+[01:38:09] nicht
+[01:38:10] so
+[01:38:10] schön
+[01:38:10] aus
+[01:38:11] mache
+[01:38:11] den
+[01:38:12] hier
+[01:38:12] noch
+[01:38:12] auf
+[01:38:12] Auto
+[01:38:12] Smooth
+[01:38:13] gehe
+[01:38:15] zu
+[01:38:15] meinem
+[01:38:15] Cube
+[01:38:16] zu
+[01:38:19] den
+[01:38:19] Modifier
+[01:38:19] und
+[01:38:21] nehme
+[01:38:21] jetzt
+[01:38:21] statt
+[01:38:21] dem
+[01:38:22] Zylinder
+[01:38:22] hier
+[01:38:23] einfach
+[01:38:23] den
+[01:38:23] Zylinder
+[01:38:24] Punkt
+[01:38:24] 001
+[01:38:25] und
+[01:38:27] dann
+[01:38:27] sieht
+[01:38:27] man
+[01:38:28] dass
+[01:38:29] hier
+[01:38:29] das
+[01:38:31] Ganze
+[01:38:31] auch
+[01:38:32] schön
+[01:38:33] rund
+[01:38:33] ist
+[01:38:33] ohne
+[01:38:34] dass
+[01:38:34] ich
+[01:38:34] hier
+[01:38:34] irgendwelche
+[01:38:35] Abstufungen
+[01:38:35] so
+[01:38:35] richtig
+[01:38:36] sehe
+[01:38:36] ein bisschen
+[01:38:37] wenn man
+[01:38:37] ganz genau
+[01:38:38] hinschaut
+[01:38:38] noch
+[01:38:38] aber
+[01:38:39] das ist
+[01:38:40] auch
+[01:38:40] ich meine
+[01:38:41] das ist
+[01:38:41] teilweise
+[01:38:42] Zentimeter
+[01:38:42] Breit
+[01:38:43] in
+[01:38:43] Wirklichkeit
+[01:38:44] ist
+[01:38:44] das ist
+[01:38:46] jetzt
+[01:38:46] schon
+[01:38:46] relativ
+[01:38:48] groß
+[01:38:48] dargestellt
+[01:38:49] so
+[01:38:52] das
+[01:38:56] passt
+[01:38:56] das
+[01:39:00] sind
+[01:39:00] jetzt
+[01:39:00] so
+[01:39:01] ich
+[01:39:01] sage
+[01:39:01] ich
+[01:39:02] mal
+[01:39:02] die
+[01:39:02] einfachen
+[01:39:03] die
+[01:39:04] einfachen
+[01:39:04] Möglichkeiten
+[01:39:07] hier
+[01:39:07] sowas
+[01:39:08] zu
+[01:39:08] machen
+[01:39:08] Vorteil
+[01:39:10] ist
+[01:39:11] eben
+[01:39:11] bei
+[01:39:12] denen
+[01:39:12] bei
+[01:39:14] den
+[01:39:14] äußeren
+[01:39:15] dass
+[01:39:16] die
+[01:39:16] mal
+[01:39:18] mehr
+[01:39:18] mal
+[01:39:18] weniger
+[01:39:18] parametrisch
+[01:39:19] sind
+[01:39:19] das heißt
+[01:39:20] ich
+[01:39:21] kann
+[01:39:21] eben
+[01:39:22] bei
+[01:39:23] dem
+[01:39:23] bevel
+[01:39:23] problemlos
+[01:39:25] hier
+[01:39:25] über
+[01:39:25] den
+[01:39:25] modifier
+[01:39:26] einstellen
+[01:39:26] wie
+[01:39:27] stark
+[01:39:28] unterteilt
+[01:39:28] das
+[01:39:28] Ganze
+[01:39:29] sein
+[01:39:29] soll
+[01:39:29] bei
+[01:39:31] dem
+[01:39:31] Zylinder
+[01:39:32] ist
+[01:39:32] das
+[01:39:32] schon
+[01:39:32] wieder
+[01:39:33] ein
+[01:39:33] bisschen
+[01:39:33] schwieriger
+[01:39:34] und
+[01:39:35] hier
+[01:39:35] bei
+[01:39:35] dem
+[01:39:35] was
+[01:39:36] ich
+[01:39:36] selber
+[01:39:36] reingemacht
+[01:39:36] habe
+[01:39:37] geht
+[01:39:37] es
+[01:39:37] eigentlich
+[01:39:37] gar
+[01:39:37] nicht
+[01:39:38] was
+[01:39:41] aber
+[01:39:41] jetzt
+[01:39:41] hier
+[01:39:42] alle
+[01:39:42] drei
+[01:39:42] methoden
+[01:39:43] gemeinsam
+[01:39:44] haben
+[01:39:45] wenn ich
+[01:39:47] mir
+[01:39:47] jetzt
+[01:39:48] dieses
+[01:39:48] dieses
+[01:39:49] objekt
+[01:39:49] in
+[01:39:49] wirklichkeit
+[01:39:50] anschaue
+[01:39:50] und
+[01:39:51] feststelle
+[01:39:52] dass
+[01:39:54] die
+[01:39:54] löcher
+[01:39:55] viel
+[01:39:55] kleiner
+[01:39:55] sind
+[01:39:55] habe
+[01:39:58] ich
+[01:39:58] jetzt
+[01:39:59] hier
+[01:40:00] so
+[01:40:00] ein
+[01:40:00] bisschen
+[01:40:00] ein
+[01:40:00] problem
+[01:40:01] weil
+[01:40:02] wenn ich
+[01:40:03] mal
+[01:40:03] editier
+[01:40:03] modus
+[01:40:04] reingehe
+[01:40:04] dann
+[01:40:07] habe
+[01:40:09] ich
+[01:40:09] zum beispiel
+[01:40:10] die
+[01:40:10] möglichkeit
+[01:40:11] einfach
+[01:40:11] zu
+[01:40:12] sagen
+[01:40:12] ja gut
+[01:40:13] kein
+[01:40:13] problem
+[01:40:14] ich
+[01:40:15] skaliert
+[01:40:16] es
+[01:40:17] und
+[01:40:18] dann
+[01:40:18] habe
+[01:40:18] ich
+[01:40:18] schon
+[01:40:25] so skaliert
+[01:40:26] bekomme
+[01:40:27] wie ich
+[01:40:27] es gerne
+[01:40:27] hätte
+[01:40:28] weil
+[01:40:31] das
+[01:40:32] jetzt
+[01:40:33] hier
+[01:40:33] eben
+[01:40:34] auf
+[01:40:35] den
+[01:40:36] median
+[01:40:38] point
+[01:40:38] also
+[01:40:38] den
+[01:40:39] durchschnittspunkt
+[01:40:41] von der
+[01:40:41] auswahl
+[01:40:42] geht
+[01:40:42] das ist
+[01:40:43] dieses
+[01:40:43] menu
+[01:40:44] hier
+[01:40:44] daneben
+[01:40:45] bei
+[01:40:46] transform
+[01:40:46] pivot
+[01:40:47] point
+[01:40:47] standardmäßig
+[01:40:49] median
+[01:40:50] gibt es
+[01:40:53] auch
+[01:40:53] die
+[01:40:53] möglichkeit
+[01:40:54] individual
+[01:40:54] origins
+[01:40:55] zu
+[01:40:55] nehmen
+[01:40:56] das
+[01:40:56] heißt
+[01:40:56] jede
+[01:40:57] jedes
+[01:40:58] objekt
+[01:40:58] für
+[01:40:59] sich
+[01:40:59] selber
+[01:40:59] aber
+[01:41:02] also
+[01:41:02] nicht
+[01:41:03] jedes
+[01:41:03] objekt
+[01:41:03] aber
+[01:41:04] jede
+[01:41:04] auswahl
+[01:41:04] für
+[01:41:04] sich
+[01:41:04] selber
+[01:41:05] in dem
+[01:41:06] fall
+[01:41:06] macht
+[01:41:06] es
+[01:41:06] keinen
+[01:41:07] unterschied
+[01:41:07] bei
+[01:41:10] active
+[01:41:11] element
+[01:41:11] das
+[01:41:11] ist
+[01:41:12] jetzt
+[01:41:12] hier
+[01:41:12] dieses
+[01:41:12] macht
+[01:41:16] aber
+[01:41:16] nur
+[01:41:16] den
+[01:41:16] unterschied
+[01:41:17] dass
+[01:41:17] es
+[01:41:17] eben
+[01:41:17] dass
+[01:41:18] die
+[01:41:18] skalierung
+[01:41:19] eben
+[01:41:19] von
+[01:41:19] dem
+[01:41:19] ausgeht
+[01:41:21] und
+[01:41:22] wieder
+[01:41:22] weg
+[01:41:22] geht
+[01:41:22] was
+[01:41:23] mir
+[01:41:24] jetzt
+[01:41:24] hier
+[01:41:24] auch
+[01:41:25] nichts
+[01:41:25] bringt
+[01:41:25] 3d
+[01:41:28] cursor
+[01:41:28] gut
+[01:41:31] der
+[01:41:31] sitzt
+[01:41:32] da
+[01:41:32] hinten
+[01:41:32] von
+[01:41:32] vorhin
+[01:41:33] wenn
+[01:41:34] ich
+[01:41:34] dann
+[01:41:35] jetzt
+[01:41:35] aber
+[01:41:35] wieder
+[01:41:35] auf
+[01:41:36] 0 0 0
+[01:41:36] setze
+[01:41:37] dass er sich
+[01:41:42] wieder hier im
+[01:41:42] ursprung
+[01:41:43] befindet
+[01:41:43] ist das
+[01:41:45] für
+[01:41:45] das was ich
+[01:41:46] hier habe
+[01:41:47] fast die
+[01:41:47] richtige
+[01:41:48] einstellung
+[01:41:48] das einzige
+[01:41:49] problem
+[01:41:50] was jetzt hier
+[01:41:50] noch passiert
+[01:41:51] ist
+[01:41:51] dass der
+[01:41:52] nach
+[01:41:52] unten
+[01:41:52] also
+[01:41:53] dass die
+[01:41:53] skalierung
+[01:41:54] sich
+[01:42:04] 0
+[01:42:05] müsste der 3d kurs
+[01:42:05] auf
+[01:42:05] z
+[01:42:06] ữ
+[01:42:07] 0 5
+[01:42:10] wenn ich
+[01:42:14] jetzt
+[01:42:14] das ganze
+[01:42:15] skalier
+[01:42:15] dann
+[01:42:17] skaliert
+[01:42:18] sie in die
+[01:42:18] richtige
+[01:42:18] richtung
+[01:42:19] aber
+[01:42:20] es
+[01:42:21] wird
+[01:42:21] auch
+[01:42:22] in
+[01:42:22] z
+[01:42:22] richtung
+[01:42:22] kleiner
+[01:42:23] was
+[01:42:23] ich
+[01:42:23] in
+[01:42:24] dem
+[01:42:24] fall
+[01:42:24] gar
+[01:42:24] nicht
+[01:42:24] haben
+[01:42:25] will
+[01:42:25] deswegen
+[01:42:26] nochmal
+[01:42:27] abbrechen
+[01:42:28] mit
+[01:42:28] rechter
+[01:42:28] maustaste
+[01:42:29] S-Shift-Z.
+[01:42:33] Die Skalierung wird jetzt
+[01:42:36] auf die XY-Ebene
+[01:42:42] beschränkt. Das heißt, ich kann das ganz
+[01:42:47] normal skalieren, aber es wird immer nur
+[01:42:50] in Richtung X und Y skaliert. Die Z-Richtung
+[01:42:57] wird nicht skaliert. Die bleibt immer bei 0,1, egal was ich hier eingebe.
+[01:42:59] Das ist dann für sowas hier
+[01:43:05] natürlich ganz praktisch. Damit kann man das hier schon machen.
+[01:43:14] Dann ist das viel kleiner.
+[01:43:20] Funktioniert. Ich habe aber keinen
+[01:43:22] Wert. Ich kann jetzt hier nicht irgendwie sagen,
+[01:43:27] das Durchmessens soll X sein.
+[01:43:30] Das muss ich irgendwie ernähren.
+[01:43:34] Oder mir ein Hilfsobjekt machen.
+[01:43:37] Was natürlich geht.
+[01:43:39] Also ich kann
+[01:43:40] hier aus dem Objekt kurz rausgehen
+[01:43:43] und mit
+[01:43:46] Shift-A
+[01:43:46] einen Cube erstellen.
+[01:43:49] der dann
+[01:43:51] einfach nur 0,35
+[01:43:58] Kantenlänge hat.
+[01:44:08] Ich überlege gerade, was ich überhaupt machen will.
+[01:44:11] Weil die 0,35 haben wir gesagt, das ist zu groß.
+[01:44:14] Also mache ich 0,5 Kantenlänge.
+[01:44:17] So ist sinnvoll.
+[01:44:18] Den setze ich positionsmäßig auf Y.25
+[01:44:29] oder minus.
+[01:44:32] Dann ist er auf der rechten Seite.
+[01:44:34] Und dann wechsle ich wieder hier in mein Objekt rein.
+[01:44:39] Und wenn das jetzt funktioniert, was fraglich ist, könnte ich dann hiermit das auf die Größe bringen.
+[01:44:54] Dann habe ich es ungefähr angenähert.
+[01:44:55] Hier beim Snapping, wenn ich sowas machen will, dann muss ich hier bei Scale auch noch dieses Effekt anschalten, wenn ich was rotieren will bei Rotate, sodass das eben damit auch irgendwas anfängt.
+[01:45:13] Das heißt, ich drücke nochmal auf S und dann kann sich das hier hin snappen.
+[01:45:22] Ist jetzt hier ein bisschen blöd, weil das hier nicht viel bringt.
+[01:45:30] Deswegen gehe ich mal in den Vertex-Modus, wähle zuletzt hier zum Beispiel diesen Punkt aus.
+[01:45:41] Der weiße Punkt ist der, der zuletzt ausgewählt wurde.
+[01:45:44] Verstelle dieses hier auf gar nichts.
+[01:46:01] Drücke einfach mal S zum Skalieren.
+[01:46:06] Achso, nee, jetzt weiß ich wieder.
+[01:46:08] Ich muss hier jetzt bei dem, am besten mache ich den Transform-Pivot-Point auch mal zurück auf Median.
+[01:46:17] Ist jetzt hierfür egal, aber ist meistens ganz gut, solche Sachen wieder auf die Standards zurückzustellen, weil man sich sonst fragt, warum es nicht funktioniert.
+[01:46:25] Hier muss ich jetzt nämlich ganz kurz noch definieren, dass die Snap-Base, also das, was sich mit einem anderen oder an ein anderes Objekt hin snappen kann, das Active Element ist.
+[01:46:47] Also in dem Fall dieses Active Vertex.
+[01:46:50] Wenn ich das jetzt mit S-Shift-Z vergrößere und hier hin snap, dann sieht man, dass es jetzt eben genau so ist, dass das genau auf dieser Kante liegt.
+[01:47:06] Weil das aktuelle Vertex, das weiße, eben die Kante davon werden soll, also auf der Kante davon liegen soll, von diesem Würfel.
+[01:47:18] Und wenn ich dann jetzt hier die ganzen Einstellungen gemacht habe, dass es hier nur in X und Y Richtung skaliert wird, dass ich hier hin snapen kann, dann funktioniert das auch.
+[01:47:34] Und wenn ich dann hier auf Enter drücke, dann bekomme ich jetzt hier halt diesen Kreis, der eben diese 0,5, nee, doch, was war das jetzt?
+[01:47:55] Durchmesser von 0,5 hat, glaube ich.
+[01:47:57] So, genau, dann kann ich den hier eigentlich wieder wegmachen, beziehungsweise, ja, es sieht auf jeden Fall nicht schlecht aus.
+[01:48:10] Und was hattet ihr hier nochmal für Daten?
+[01:48:16] Der hat die 0,5, also, ja.
+[01:48:21] Es funktioniert, es funktioniert auch hier, hierbei.
+[01:48:25] Ich muss einfach den Bereich da auch entsprechend skalieren, dass ich dann hier eben von diesen 0,35 auf 0,25 komme.
+[01:48:42] Aber das würde gehen.
+[01:48:44] Und bei dem Bulieren müsste ich dann halt wieder einen anderen Zylinder bauen,
+[01:48:50] was natürlich jetzt bei vielen Objekten gar nicht so spaßig ist.
+[01:48:56] Deswegen gibt es eine weitere Möglichkeit, den Blender zu modeln.
+[01:49:06] Das sind diese Geometry Nodes.
+[01:49:09] Da ist es aber so, dass ich da jetzt eigentlich ungern wegen 25 Minuten anfangen würde,
+[01:49:14] weil das auf jeden Fall ein etwas komplexeres und umfangreicheres Thema ist.
+[01:49:21] Deswegen überlege ich jetzt ganz kurz, ob wir noch irgendwas anderes machen können vorher,
+[01:49:27] dass wir dann nächste Woche einfach Geometry Nodes machen könnten.
+[01:49:41] Ja, wir machen jetzt hier mal noch kurz was an diesem Objekt.
+[01:49:46] Und zwar haben wir ja jetzt für die Rundung von dem Mittleren und von dem hier diesen Bevel Modifier verwendet.
+[01:49:58] Der Bevel Modifier ist selber, ist aber ein Modifier, der relativ viele Funktionen eigentlich machen kann.
+[01:50:13] Das, was wir jetzt hier haben, ist einfach eine Abrundung.
+[01:50:18] Wenn ich jetzt dann nochmal einen mache, dann sieht man, dass der erstmal gar nicht funktioniert.
+[01:50:26] Das hat sicherlich auch mit dem Offset zu tun, weil das halt auch so ein ganz kleines Objekt ist.
+[01:50:33] Das heißt, wenn ich den Offset auf 1 stelle, ist trotzdem nichts.
+[01:51:13] Okay, wir machen ein anderes Objekt dafür kurz.
+[01:51:19] Weil durch den Mirror, glaube ich, passt jetzt hier das von den Größenverhältnissen nicht mehr.
+[01:51:32] Und der Bevel ist ziemlich empfindlich, was die Größe angeht, weil er halt eben mit irgendeiner Größe rechnen muss.
+[01:51:38] Aber muss ja nicht immer sein, dass es irgendwie ein sinnvolles Objekt ist, um etwas zu zeigen, sondern ich nehme jetzt einfach einen Cube, weil der relativ einfach ist, was das angeht.
+[01:51:54] Weil ich mache den an, also ich erstelle den, mache den Bevel Modifier hin und es ist schon irgendwas passiert.
+[01:52:05] Und die Art von Dingen, die ich mit dem hauptsächlich mache, sind eigentlich halt wirklich so Abrundungen von irgendwelchen Kanten.
+[01:52:17] Das funktioniert problemlos und sehr einfach, indem ich eben eine passende Amount auswähle für dieses Objekt.
+[01:52:29] Und dieses Objekt hat 2 cm Kantenlänge.
+[01:52:37] Das heißt, 10 cm sind ein bisschen viel, werden sowieso geklemmt.
+[01:52:41] Das habe ich vorhin schon mal, weil wenn ich das ausschalte, passiert sowas und dafür ist eben dieser Clamp-Modus da, dass das nicht passieren kann, weil es eben nicht größer werden kann, als dieses Objekt selber ist und dadurch solche Fehler nicht entstehen.
+[01:53:07] Wenn ich eine Kantenlänge von 2 habe, dann kann ich hier maximal 1 cm eingeben und bekomme das gleiche Ergebnis, wie ich jetzt hier sehe.
+[01:53:19] Deswegen gehe ich jetzt einfach mal auf 0,2 vielleicht.
+[01:53:23] 0,1 ist sogar noch okay.
+[01:53:29] Habe dann hier jetzt erstmal den Standard mit einer Abkantung und kann hier, wie gesagt, dann eben die Segmente erhöhen auf 12 cm.
+[01:53:41] oder so und dann wird das Ganze schön rund.
+[01:53:44] Shade Auto Smooth sieht man dann auch die Linien dazwischen nicht mehr.
+[01:53:51] Und gerade jetzt, wenn es dann in die Richtung geht, dass man irgendwelche Elemente, irgendwelche Objekte realistisch rendern möchte oder darstellen möchte,
+[01:54:06] ist es wichtig, dass man sowas macht, weil wenn man sich mal so ein bisschen umschaut und auch mal das eine oder andere in die Hand nimmt,
+[01:54:22] dann merkt man, dass es eben in Wirklichkeit selten ist, dass was eine wirklich 100% gerade 90 Grad zum Beispiel Kante hat.
+[01:54:37] So ein Tisch hat aus gutem Grund meistens die Kanten ein bisschen abgerundet.
+[01:54:45] Irgendwelche Metallgegenstände genauso.
+[01:54:48] Und so ist es hier im 3D-Programm natürlich auch, wenn ich realistisch rendern will, weil solche Würfel gibt es halt kaum.
+[01:55:03] Genau, also dafür ist dieser Unbevel-Modifier auch sehr praktisch.
+[01:55:16] Wie gesagt, hier haben wir jetzt eben das Problem, dass dieses Objekt mit diesem Aufbau für den Unbevel-Modifier nicht mehr funktioniert.
+[01:55:26] Das ist dann aber auch so ein Grund, wieso wir nächstes Mal die Geometrien uns anschauen,
+[01:55:37] weil die eben da noch viel mehr Möglichkeiten geben, wie man mit diesen Objekten zusammen
+[01:55:51] die verändern kann oder die bearbeiten kann oder generieren kann, je nachdem, wie man sagen will oder was man machen will.
+[01:56:06] Genau, aber dazu dann nächste Woche mehr.
+[01:56:12] Mit den Geometry Notes werden wir uns auch nicht nur eine Art zu Modeln anschauen,
+[01:56:21] sondern dann gibt es auch mindestens zwei, die interessant sind.
+[01:56:28] Und genau, wie gesagt, jetzt macht es keinen Sinn mehr, damit zu starten.
+[01:56:35] Deswegen würde ich jetzt noch fragen, ob es Fragen gibt zu irgendwas.
+[01:56:48] Und wenn es keine mehr geben sollte, wünsche ich einen schönen Abend und dann bis nächste Woche.
+[01:56:55] Wenn es doch noch irgendwas gibt, was vielleicht auch jetzt hier nicht in dem Bereich, wo alle Sinn besprochen werden soll.
+[01:57:07] Ich bin jetzt auf jeden Fall noch zehn Minuten auf jeden Fall dran.
+[01:57:12] Also dann gerne da noch Fragen.
+[01:57:14] Ansonsten, wie gesagt, schönen Abend.
+[01:57:19] Ciao, schönen Abend.
+[01:57:20] Tschüss.
+[01:57:24] Tschüss.
+[01:57:24] Tschüss.

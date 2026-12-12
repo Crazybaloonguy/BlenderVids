@@ -1,0 +1,17 @@
+{
+  "source_path": "D:\\BlenderVids\\Video_2026-10-20_15-49-42.mp4",
+  "duration_seconds": 5287.57,
+  "duration_hms": "01:28:08",
+  "resolution": "2560x1440",
+  "audio_streams": [
+    "Stream #0:1[0x2](und): Audio: opus (Opus / 0x7375704F), 48000 Hz, stereo, fltp, 99 kb/s (default)"
+  ],
+  "model": "large-v3-turbo",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "language": "de",
+  "detected_language": "de",
+  "language_probability": 1,
+  "segment_count": 1598,
+  "transcription_elapsed_seconds": 140.93
+}

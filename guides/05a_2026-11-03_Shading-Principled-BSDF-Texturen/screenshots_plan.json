@@ -1,0 +1,102 @@
+[
+  {
+    "time": "00:11:55",
+    "filename": "01_shading_workspace_ueberblick.jpg",
+    "caption": "Shading-Workspace in Blender mit Node-Editor und Material-Preview/Viewport"
+  },
+  {
+    "time": "00:18:20",
+    "filename": "02_principled_bsdf_metallic_roughness.jpg",
+    "caption": "Principled BSDF: Metallic- und Roughness-Steuerung am Metall-Material"
+  },
+  {
+    "time": "00:23:55",
+    "filename": "03_kunststoff_material_new_slot.jpg",
+    "caption": "Dupliziertes Objekt mit neuem Material-Slot für Kunststoff (Metallic = 0)"
+  },
+  {
+    "time": "00:32:25",
+    "filename": "04_transmission_milchglas_ior.jpg",
+    "caption": "Transmission mit IOR und erhöhter Roughness für einen Milchglas-Effekt"
+  },
+  {
+    "time": "00:35:55",
+    "filename": "05_coat_klarlack_und_tint.jpg",
+    "caption": "Coat-Layer (Klarlack) mit eigenem IOR und Tint über dem Grundmaterial"
+  },
+  {
+    "time": "00:40:40",
+    "filename": "06_anisotropic_metall_schliff.jpg",
+    "caption": "Anisotropic-Parameter für gerichtete Reflexionen wie bei gebürstetem Metall"
+  },
+  {
+    "time": "00:44:15",
+    "filename": "07_fake_user_und_material_slot.jpg",
+    "caption": "Material aus Slot entfernen und Fake User zum Schutz ungenutzter Materialien aktivieren"
+  },
+  {
+    "time": "00:51:45",
+    "filename": "08_subsurface_scattering_spot_light.jpg",
+    "caption": "Subsurface Scattering mit Spot-Licht von unten und eingestellten RGB-Radien"
+  },
+  {
+    "time": "01:01:45",
+    "filename": "09_emission_kegel_principled.jpg",
+    "caption": "Neuer Kegel als leuchtendes Objekt über Emission Color und Strength"
+  },
+  {
+    "time": "01:08:50",
+    "filename": "10_emission_shader_noise_texture.jpg",
+    "caption": "Dedizierter Emission-Shader angesteuert durch Noise Texture (Multifractal)"
+  },
+  {
+    "time": "01:10:28",
+    "filename": "11_noise_math_node_strength.jpg",
+    "caption": "Math-Node zwischen Noise Texture und Emission Strength zur Intensitätssteuerung"
+  },
+  {
+    "time": "01:15:05",
+    "filename": "12_mehrere_material_slots_assign.jpg",
+    "caption": "Mehrere Material-Slots auf einem Objekt über Edit Mode und Assign zuweisen"
+  },
+  {
+    "time": "01:19:00",
+    "filename": "13_sheen_samt_effekt.jpg",
+    "caption": "Sheen-Einstellungen für samtartige Randaufhellungen an Oberflächen"
+  },
+  {
+    "time": "01:24:05",
+    "filename": "14_thin_film_seifenblase.jpg",
+    "caption": "Thin Film (Thickness & IOR) kombiniert mit Transmission für Seifenblasen-Optik"
+  },
+  {
+    "time": "01:55:25",
+    "filename": "15_quad_kugel_subd_und_cast.jpg",
+    "caption": "Saubere Quad-Kugel aus Cube mit Subdivision Surface und Cast-Modifier"
+  },
+  {
+    "time": "02:01:00",
+    "filename": "16_voronoi_texture_manhattan.jpg",
+    "caption": "Voronoi Texture mit Manhattan-Distanzmetrik auf der Quad-Kugel"
+  },
+  {
+    "time": "02:03:55",
+    "filename": "17_texture_coordinate_mapping_node.jpg",
+    "caption": "Texture Coordinate und Mapping-Node zur Steuerung der Texturprojektion"
+  },
+  {
+    "time": "02:07:35",
+    "filename": "18_uv_editing_sphere_projection.jpg",
+    "caption": "UV Editing Workspace mit UV-Map und Projektionsoptionen"
+  },
+  {
+    "time": "02:17:20",
+    "filename": "19_gabor_texture_bright_contrast.jpg",
+    "caption": "Gabor Texture (Phase-Output) mit Bright/Contrast als Schwarz-Weiß-Maske"
+  },
+  {
+    "time": "02:20:15",
+    "filename": "20_mix_shader_zwei_materialien.jpg",
+    "caption": "Mix Shader kombiniert zwei separate Shader anhand der Gabor-Maske"
+  }
+]

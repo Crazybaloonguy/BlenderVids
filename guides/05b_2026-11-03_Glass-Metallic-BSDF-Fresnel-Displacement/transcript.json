@@ -1,0 +1,4850 @@
+[
+  {
+    "start": 0.62,
+    "end": 2.4,
+    "start_hms": "00:00:01",
+    "text": "Ich nehme einen anderen."
+  },
+  {
+    "start": 2.4,
+    "end": 9.32,
+    "start_hms": "00:00:02",
+    "text": "Und zwar nehme ich auf jeden Fall einen Class."
+  },
+  {
+    "start": 12.08,
+    "end": 24.82,
+    "start_hms": "00:00:12",
+    "text": "Also das sind jetzt hier diese speziellen BSDF, die eben dann eine bestimmte Funktion haben, sozusagen."
+  },
+  {
+    "start": 26.54,
+    "end": 32.16,
+    "start_hms": "00:00:27",
+    "text": "In dem Fall ist es jetzt halt hier dieses Class und da sieht man dann auch schon gut durch."
+  },
+  {
+    "start": 33.58,
+    "end": 42.44,
+    "start_hms": "00:00:34",
+    "text": "Hier gibt es dann so Einstellungen, die so ein bisschen steuern, wie da dann eben dieses Licht durchgeleitet wird."
+  },
+  {
+    "start": 43.44,
+    "end": 44.78,
+    "start_hms": "00:00:43",
+    "text": "Standard ist hier okay."
+  },
+  {
+    "start": 45.98,
+    "end": 48.8,
+    "start_hms": "00:00:46",
+    "text": "Ich kann dem Class natürlich eine Farbe geben."
+  },
+  {
+    "start": 50.54,
+    "end": 57.16,
+    "start_hms": "00:00:51",
+    "text": "Und ich weiß nicht, wenn es leicht pläulich ist."
+  },
+  {
+    "start": 59.55,
+    "end": 63.49,
+    "start_hms": "00:01:00",
+    "text": "Dann ein Index of Refraction, auch hier natürlich wieder."
+  },
+  {
+    "start": 63.49,
+    "end": 68.59,
+    "start_hms": "00:01:03",
+    "text": "Da bleibe ich einfach mal bei 1,5."
+  },
+  {
+    "start": 70.23,
+    "end": 72.89,
+    "start_hms": "00:01:10",
+    "text": "Das ist ein richtiges Class."
+  },
+  {
+    "start": 74.59,
+    "end": 82.97,
+    "start_hms": "00:01:15",
+    "text": "Und die Roughness macht jetzt hier halt wieder diesen milchigen Effekt."
+  },
+  {
+    "start": 82.97,
+    "end": 94.61,
+    "start_hms": "00:01:23",
+    "text": "Und kann man erst mal lassen."
+  },
+  {
+    "start": 96.11,
+    "end": 100.91,
+    "start_hms": "00:01:36",
+    "text": "Der zweite Shader soll ein..."
+  },
+  {
+    "start": 110.96,
+    "end": 112.48,
+    "start_hms": "00:01:51",
+    "text": "Ach, ich nehme doch mal Metallic."
+  },
+  {
+    "start": 112.48,
+    "end": 122.37,
+    "start_hms": "00:01:52",
+    "text": "So, das ist dann der andere Bereich."
+  },
+  {
+    "start": 125.03,
+    "end": 126.35,
+    "start_hms": "00:02:05",
+    "text": "Der ist..."
+  },
+  {
+    "start": 127.35,
+    "end": 129.89,
+    "start_hms": "00:02:07",
+    "text": "Auch hier kann man die Distribution wieder verändern."
+  },
+  {
+    "start": 131.43,
+    "end": 139.09,
+    "start_hms": "00:02:11",
+    "text": "Ich lasse die Einstellungen bei diesem F82 Tint."
+  },
+  {
+    "start": 139.09,
+    "end": 146.08,
+    "start_hms": "00:02:19",
+    "text": "Ich mache die Roughness geringer."
+  },
+  {
+    "start": 146.22,
+    "end": 149.18,
+    "start_hms": "00:02:26",
+    "text": "Also ich will schon das so ein bisschen matt haben, aber eben nicht so arg."
+  },
+  {
+    "start": 151.53,
+    "end": 152.41,
+    "start_hms": "00:02:32",
+    "text": "So in die Richtung."
+  },
+  {
+    "start": 152.41,
+    "end": 159.65,
+    "start_hms": "00:02:32",
+    "text": "Das hier ist jetzt so ein Fresnel, Fresnel Method."
+  },
+  {
+    "start": 159.65,
+    "end": 174.53,
+    "start_hms": "00:02:40",
+    "text": "Also das Fresnel steuert eben die Spiegelung, je nachdem, wie die Form von dem Objekt ist."
+  },
+  {
+    "start": 174.53,
+    "end": 184.47,
+    "start_hms": "00:02:55",
+    "text": "Wenn man zum Beispiel am C steht, an so einem Steg oder sowas, und auf den C rausschaut, dann spiegelt ja die Wasseroberfläche."
+  },
+  {
+    "start": 185.61,
+    "end": 190.13,
+    "start_hms": "00:03:06",
+    "text": "Wenn ich aber vor mir genau nach unten schaue, ins Wasser rein, dann sehe ich da ja bis auf den Grund."
+  },
+  {
+    "start": 190.13,
+    "end": 206.71,
+    "start_hms": "00:03:10",
+    "text": "Und das liegt eben an diesem Fresnel-Effekt, der irgendwie in Abhängigkeit von dem Winkel, wie diese Lichtstrahlen auf die Wasseroberfläche treffen, irgendwas mit denen macht."
+  },
+  {
+    "start": 206.87,
+    "end": 212.55,
+    "start_hms": "00:03:27",
+    "text": "So, dass man das dann eben mal als Spiegelung sieht oder halt dann als Nichtspiegelung."
+  },
+  {
+    "start": 213.09,
+    "end": 216.67,
+    "start_hms": "00:03:33",
+    "text": "Vielleicht polarisiert das Licht irgendwie, keine Ahnung."
+  },
+  {
+    "start": 216.67,
+    "end": 220.81,
+    "start_hms": "00:03:37",
+    "text": "Und das kann man hier jetzt halt separat einstellen."
+  },
+  {
+    "start": 221.61,
+    "end": 222.53,
+    "start_hms": "00:03:42",
+    "text": "Die Base Color."
+  },
+  {
+    "start": 223.73,
+    "end": 232.12,
+    "start_hms": "00:03:44",
+    "text": "Da nehme ich mal eine Farbe."
+  },
+  {
+    "start": 232.46,
+    "end": 236.62,
+    "start_hms": "00:03:52",
+    "text": "Wobei, ich nehme mal sowas Goldenes vielleicht."
+  },
+  {
+    "start": 239.6,
+    "end": 239.88,
+    "start_hms": "00:04:00",
+    "text": "So."
+  },
+  {
+    "start": 240.64,
+    "end": 247.88,
+    "start_hms": "00:04:01",
+    "text": "Und die Edge Tint, also das, was man dann an der Ecke sieht, das wird ein bisschen intensiver."
+  },
+  {
+    "start": 247.88,
+    "end": 264.16,
+    "start_hms": "00:04:08",
+    "text": "Hier sieht man es auch so ein bisschen, wenn ich das jetzt auf eine ganz komische Farbe mache, ist es extremer."
+  },
+  {
+    "start": 265.62,
+    "end": 267.02,
+    "start_hms": "00:04:26",
+    "text": "Aber ich will es gar nicht so extrem."
+  },
+  {
+    "start": 267.16,
+    "end": 274.2,
+    "start_hms": "00:04:27",
+    "text": "Deswegen, was ich auch machen kann, ich kann per Drag & Drop diese Farbe hier nach da unten ziehen."
+  },
+  {
+    "start": 274.2,
+    "end": 291.2,
+    "start_hms": "00:04:34",
+    "text": "Dann habe ich jetzt hier zwei identische und dann jetzt zum Beispiel bei der einfach nur die Helligkeit verändern oder die Saturation hochdrehen oder auch beides."
+  },
+  {
+    "start": 291.2,
+    "end": 296.76,
+    "start_hms": "00:04:51",
+    "text": "Wie eben das dann gut aussieht."
+  },
+  {
+    "start": 299.32,
+    "end": 300.02,
+    "start_hms": "00:04:59",
+    "text": "Ja, so vielleicht."
+  },
+  {
+    "start": 302.62,
+    "end": 303.94,
+    "start_hms": "00:05:03",
+    "text": "Nicht so arke."
+  },
+  {
+    "start": 304.6,
+    "end": 305.26,
+    "start_hms": "00:05:05",
+    "text": "Ein bisschen halt."
+  },
+  {
+    "start": 306.02,
+    "end": 306.3,
+    "start_hms": "00:05:06",
+    "text": "Genau."
+  },
+  {
+    "start": 306.94,
+    "end": 308.08,
+    "start_hms": "00:05:07",
+    "text": "Roughness hat man schon."
+  },
+  {
+    "start": 311.13,
+    "end": 311.73,
+    "start_hms": "00:05:11",
+    "text": "So."
+  },
+  {
+    "start": 313.57,
+    "end": 314.49,
+    "start_hms": "00:05:14",
+    "text": "Anisotropie."
+  },
+  {
+    "start": 314.49,
+    "end": 333.53,
+    "start_hms": "00:05:14",
+    "text": "Wie gesagt, das ist so dieser Effekt, dass die Oberfläche eben nicht uniform ist von den Richtungen her, sondern halt so ein bisschen sich variiert."
+  },
+  {
+    "start": 335.69,
+    "end": 337.13,
+    "start_hms": "00:05:36",
+    "text": "Lasse ich jetzt hier aber auch weg."
+  },
+  {
+    "start": 337.13,
+    "end": 351.03,
+    "start_hms": "00:05:37",
+    "text": "Und damit habe ich jetzt eigentlich schon ein ganz, ganz interessantes Material erst mal, das eben aus zwei komplett unterschiedlichen Bestandteilen besteht."
+  },
+  {
+    "start": 352.49,
+    "end": 356.61,
+    "start_hms": "00:05:52",
+    "text": "Aber es wäre ja langweilig, wenn wir hier aufhören."
+  },
+  {
+    "start": 356.61,
+    "end": 365.49,
+    "start_hms": "00:05:57",
+    "text": "Weil so ist es jetzt halt einfach nur ein Glas und halt so was anderes, so ein Metall da drüber."
+  },
+  {
+    "start": 366.01,
+    "end": 370.21,
+    "start_hms": "00:06:06",
+    "text": "Wir haben aber das Problem, dass hier zum Beispiel an den Rändern das noch so durchscheint."
+  },
+  {
+    "start": 370.95,
+    "end": 372.99,
+    "start_hms": "00:06:11",
+    "text": "Also es ist keine harte Kante."
+  },
+  {
+    "start": 374.35,
+    "end": 386.21,
+    "start_hms": "00:06:14",
+    "text": "Und das liegt daran, dass wenn wir uns nochmal das hier drauf machen, dass es hier halt jetzt nicht 100% weiß wird."
+  },
+  {
+    "start": 388.21,
+    "end": 396.73,
+    "start_hms": "00:06:28",
+    "text": "Und da ich aber die Form jetzt hier beibehalten will, mache ich an diesem einen Brightness Contrast erst mal nichts mehr."
+  },
+  {
+    "start": 397.89,
+    "end": 401.97,
+    "start_hms": "00:06:38",
+    "text": "Sondern, da kann man auch mal schauen, was es alles gibt."
+  },
+  {
+    "start": 402.09,
+    "end": 414.53,
+    "start_hms": "00:06:42",
+    "text": "Hier gibt es nämlich bei Color, gibt es verschiedene Tools, die man vielleicht auch aus irgendwelchen Bildbearbeitungsprogrammen oder sowas kennt."
+  },
+  {
+    "start": 414.53,
+    "end": 421.87,
+    "start_hms": "00:06:55",
+    "text": "Und da gibt es dann auch Kurven zum Beispiel."
+  },
+  {
+    "start": 425.71,
+    "end": 430.63,
+    "start_hms": "00:07:06",
+    "text": "Oder Gamma, weiß ich jetzt nicht, ob das das Richtige ist."
+  },
+  {
+    "start": 431.17,
+    "end": 432.91,
+    "start_hms": "00:07:11",
+    "text": "Wir nehmen jetzt mal die Kurven."
+  },
+  {
+    "start": 432.91,
+    "end": 438.25,
+    "start_hms": "00:07:13",
+    "text": "Und das mache ich jetzt mal hier hin so lang, weil ich das gerade auf dem Output habe."
+  },
+  {
+    "start": 439.37,
+    "end": 448.91,
+    "start_hms": "00:07:19",
+    "text": "Weil bei den Kurven kann ich, hier Combined brauche ich, also ich muss jetzt nicht nach den Farben das verändern, sondern Combined reicht."
+  },
+  {
+    "start": 448.91,
+    "end": 461.09,
+    "start_hms": "00:07:29",
+    "text": "Dann kann ich mir hier reinklicken und dann hier dadurch eben diese Farbe verändern, dieses Schwarz-Weiß-Bild."
+  },
+  {
+    "start": 461.09,
+    "end": 471.43,
+    "start_hms": "00:07:41",
+    "text": "Und man sieht schon, dass je nachdem, wie ich diese Kurve hindrehe, dieses Transparente da mehr oder weniger weg geht."
+  },
+  {
+    "start": 471.43,
+    "end": 473.87,
+    "start_hms": "00:07:51",
+    "text": "Standard ist ungefähr so."
+  },
+  {
+    "start": 476.58,
+    "end": 478.78,
+    "start_hms": "00:07:57",
+    "text": "So wäre in die andere Richtung, aber die ist nicht gut."
+  },
+  {
+    "start": 479.78,
+    "end": 495.22,
+    "start_hms": "00:08:00",
+    "text": "Wenn ich es dann hier oben in das Eck rein bewege, dann ist es eigentlich ziemlich gut von der Separation her."
+  },
+  {
+    "start": 495.58,
+    "end": 497.62,
+    "start_hms": "00:08:16",
+    "text": "Hier sieht man auch so eine leichte Unschärfe."
+  },
+  {
+    "start": 497.62,
+    "end": 513.01,
+    "start_hms": "00:08:18",
+    "text": "Je weiter man das ins Eck, aber nicht ganz ins Eck macht, wird es noch ein bisschen schärfer."
+  },
+  {
+    "start": 513.41,
+    "end": 516.13,
+    "start_hms": "00:08:33",
+    "text": "Aber für das, was wir damit machen wollen, reicht es so auf jeden Fall."
+  },
+  {
+    "start": 516.95,
+    "end": 521.01,
+    "start_hms": "00:08:37",
+    "text": "Und wenn ich dann eben hier diesen Output in Faktor rein mache,"
+  },
+  {
+    "start": 522.83,
+    "end": 529.58,
+    "start_hms": "00:08:43",
+    "text": "ich kann dann auch noch, da gibt es, das hat man gerade gesehen im Menü,"
+  },
+  {
+    "start": 530.12,
+    "end": 533.94,
+    "start_hms": "00:08:50",
+    "text": "es gibt noch dieses RGB to BW,"
+  },
+  {
+    "start": 533.94,
+    "end": 539.13,
+    "start_hms": "00:08:54",
+    "text": "macht er eigentlich automatisch selber."
+  },
+  {
+    "start": 540.35,
+    "end": 543.11,
+    "start_hms": "00:09:00",
+    "text": "Ich weiß nicht, ob es irgendwie was bringt, wenn man es selber macht."
+  },
+  {
+    "start": 545.51,
+    "end": 548.17,
+    "start_hms": "00:09:06",
+    "text": "Und ich lasse es jetzt einfach mal drin."
+  },
+  {
+    "start": 549.37,
+    "end": 551.63,
+    "start_hms": "00:09:09",
+    "text": "Aber von der Sache her ist es jetzt eben genau so."
+  },
+  {
+    "start": 551.63,
+    "end": 561.69,
+    "start_hms": "00:09:12",
+    "text": "Wer hat jetzt hier schöne, schön definierte Metallteile und der Rest eben Glas."
+  },
+  {
+    "start": 563.79,
+    "end": 566.63,
+    "start_hms": "00:09:24",
+    "text": "Und jetzt kann ich hier weitermachen."
+  },
+  {
+    "start": 567.65,
+    "end": 576.13,
+    "start_hms": "00:09:28",
+    "text": "Dieser Mix-Shader zum Beispiel könnte relativ weit am Ende von der ganzen Kette stehen."
+  },
+  {
+    "start": 577.51,
+    "end": 587.41,
+    "start_hms": "00:09:38",
+    "text": "Und ich könnte den anderen jetzt eben noch zusätzliche Dinge mitgeben."
+  },
+  {
+    "start": 587.41,
+    "end": 595.35,
+    "start_hms": "00:09:47",
+    "text": "Gerade wenn ich jetzt mal mir bei diesen Shadern nochmal gucke, was es gibt."
+  },
+  {
+    "start": 595.35,
+    "end": 602.27,
+    "start_hms": "00:09:55",
+    "text": "Und diese Glossy-BSDF ist ganz interessant."
+  },
+  {
+    "start": 605.42,
+    "end": 613.12,
+    "start_hms": "00:10:05",
+    "text": "Also wenn man den Principled-BSDF nicht nimmt, weil man hier irgendwelche besonderen Sachen machen will,"
+  },
+  {
+    "start": 613.74,
+    "end": 616.98,
+    "start_hms": "00:10:14",
+    "text": "dann kann man diesen Glossy zum Beispiel als Klarlack verwenden."
+  },
+  {
+    "start": 616.98,
+    "end": 628.28,
+    "start_hms": "00:10:17",
+    "text": "Und zwar brauche ich dann jetzt hier einen, ich probiere es mal mit dem Edge-Shader."
+  },
+  {
+    "start": 628.28,
+    "end": 639.32,
+    "start_hms": "00:10:28",
+    "text": "Da kommt dann der hier rein und der hier rein und der hier dann hier rein."
+  },
+  {
+    "start": 640.84,
+    "end": 648.66,
+    "start_hms": "00:10:41",
+    "text": "Und die sind jetzt halt einfach irgendwie verbunden, beziehungsweise gar nicht."
+  },
+  {
+    "start": 648.66,
+    "end": 653.8,
+    "start_hms": "00:10:49",
+    "text": "Das ist das Problem bei dem Edge-Shader."
+  },
+  {
+    "start": 653.94,
+    "end": 664.49,
+    "start_hms": "00:10:54",
+    "text": "Bei dem Edge-Shader muss man sich dann über so Alpha-Kanäle das dann machen, wie man das gerne hätte."
+  },
+  {
+    "start": 664.49,
+    "end": 678.47,
+    "start_hms": "00:11:04",
+    "text": "Deswegen nehme ich mir jetzt doch wieder den Mix-Shader, weil der ist der, der mir jetzt hier mehr bringt, als hier."
+  },
+  {
+    "start": 679.43,
+    "end": 685.29,
+    "start_hms": "00:11:19",
+    "text": "Und standardmäßig habe ich hier einfach diesen Faktor, wo ich sagen kann, so viel von dem oder so viel von dem."
+  },
+  {
+    "start": 686.89,
+    "end": 701.31,
+    "start_hms": "00:11:27",
+    "text": "Und ich will aber ja eigentlich hier von dem gar nichts großartig sehen,"
+  },
+  {
+    "start": 701.79,
+    "end": 705.37,
+    "start_hms": "00:11:42",
+    "text": "sondern eigentlich nur diese Spiegelung haben."
+  },
+  {
+    "start": 705.37,
+    "end": 711.97,
+    "start_hms": "00:11:45",
+    "text": "Und sobald ich hier die Roughness runterdrehe, sieht man, dass genau das passiert,"
+  },
+  {
+    "start": 712.19,
+    "end": 719.27,
+    "start_hms": "00:11:52",
+    "text": "weil die Roughness dafür sorgt, dass eben das Licht mehr gestreut wird,"
+  },
+  {
+    "start": 719.79,
+    "end": 724.07,
+    "start_hms": "00:12:00",
+    "text": "was dann zur Folge hat, dass eben diese Farbe von diesem Ding mehr durchkommt."
+  },
+  {
+    "start": 726.54,
+    "end": 733.98,
+    "start_hms": "00:12:07",
+    "text": "Was auch noch ganz cool ist als zusätzlichen Farbeffekt."
+  },
+  {
+    "start": 733.98,
+    "end": 742.38,
+    "start_hms": "00:12:14",
+    "text": "Und wenn ich die Roughness dann entsprechend ein bisschen runter, oder halt sehr viel runterdrehe,"
+  },
+  {
+    "start": 744.0,
+    "end": 750.74,
+    "start_hms": "00:12:24",
+    "text": "dann bleibt eben von diesem Clawsey-BSDF erstmal hauptsächlich diese Spiegelung übrig."
+  },
+  {
+    "start": 750.74,
+    "end": 766.62,
+    "start_hms": "00:12:31",
+    "text": "Und diesen Faktor kann ich dann nur dafür verwenden, eben die Stärke jeweils einzustellen."
+  },
+  {
+    "start": 767.64,
+    "end": 776.92,
+    "start_hms": "00:12:48",
+    "text": "Weil hier sieht man, schwarz ist dann alles, was jetzt hier nicht spiegelt."
+  },
+  {
+    "start": 776.92,
+    "end": 784.96,
+    "start_hms": "00:12:57",
+    "text": "Und deswegen kann man da dann eben, wenn man den Wert entsprechend einstellt,"
+  },
+  {
+    "start": 784.96,
+    "end": 792.04,
+    "start_hms": "00:13:05",
+    "text": "hier diesen Effekt bekommen, dass es dann eben so eine Art Klarlack über diesen Metall drüber ist."
+  },
+  {
+    "start": 794.6,
+    "end": 800.32,
+    "start_hms": "00:13:15",
+    "text": "Das Einzige, was jetzt bei der Art erstmal ein bisschen nervig ist,"
+  },
+  {
+    "start": 800.32,
+    "end": 805.64,
+    "start_hms": "00:13:20",
+    "text": "ist, dass hier dann eben, dass auch ein bisschen dunkler dann wird."
+  },
+  {
+    "start": 806.66,
+    "end": 811.22,
+    "start_hms": "00:13:27",
+    "text": "Aber deswegen hier so 0,3 oder sowas, dann funktioniert das eigentlich ganz gut."
+  },
+  {
+    "start": 816.29,
+    "end": 818.89,
+    "start_hms": "00:13:36",
+    "text": "Es hat einen hübschen Effekt."
+  },
+  {
+    "start": 825.82,
+    "end": 826.22,
+    "start_hms": "00:13:46",
+    "text": "Gut."
+  },
+  {
+    "start": 826.22,
+    "end": 832.02,
+    "start_hms": "00:13:46",
+    "text": "Was man auch sieht ist, wenn man jetzt mal hier sich das obere anschaut,"
+  },
+  {
+    "start": 833.46,
+    "end": 835.52,
+    "start_hms": "00:13:53",
+    "text": "da ist jetzt eben diese Spiegelung von dem Licht."
+  },
+  {
+    "start": 836.98,
+    "end": 846.42,
+    "start_hms": "00:13:57",
+    "text": "Und da ist jetzt wirklich dieses Glas komplett unabhängig von dem Clawsey-BSDF."
+  },
+  {
+    "start": 846.9,
+    "end": 849.08,
+    "start_hms": "00:14:07",
+    "text": "Das heißt, wenn ich die Roughness von dem Glas erhöhe,"
+  },
+  {
+    "start": 849.52,
+    "end": 852.3,
+    "start_hms": "00:14:10",
+    "text": "sieht man dann halt hier auch weniger von dieser Spiegelung."
+  },
+  {
+    "start": 852.3,
+    "end": 860.88,
+    "start_hms": "00:14:12",
+    "text": "Genau."
+  },
+  {
+    "start": 862.38,
+    "end": 865.0,
+    "start_hms": "00:14:22",
+    "text": "Wenn ich mich jetzt mal noch um das Glas kümmern will,"
+  },
+  {
+    "start": 865.66,
+    "end": 867.88,
+    "start_hms": "00:14:26",
+    "text": "kann ich hier bei"
+  },
+  {
+    "start": 867.88,
+    "end": 869.88,
+    "start_hms": "00:14:28",
+    "text": "Texture,"
+  },
+  {
+    "start": 871.24,
+    "end": 875.82,
+    "start_hms": "00:14:31",
+    "text": "das ist das Falsche,"
+  },
+  {
+    "start": 879.02,
+    "end": 880.86,
+    "start_hms": "00:14:39",
+    "text": "also theoretisch nicht,"
+  },
+  {
+    "start": 881.26,
+    "end": 886.58,
+    "start_hms": "00:14:41",
+    "text": "schon,"
+  },
+  {
+    "start": 889.24,
+    "end": 891.6,
+    "start_hms": "00:14:49",
+    "text": "kann ich bei Color"
+  },
+  {
+    "start": 891.6,
+    "end": 894.76,
+    "start_hms": "00:14:52",
+    "text": "oder bei Input,"
+  },
+  {
+    "start": 894.76,
+    "end": 895.9,
+    "start_hms": "00:14:55",
+    "text": "Input,"
+  },
+  {
+    "start": 900.41,
+    "end": 903.39,
+    "start_hms": "00:15:00",
+    "text": "gut, könnte ich eine konstante Farbe nehmen,"
+  },
+  {
+    "start": 903.61,
+    "end": 924.74,
+    "start_hms": "00:15:04",
+    "text": "Ich überlege gerade,"
+  },
+  {
+    "start": 924.84,
+    "end": 926.46,
+    "start_hms": "00:15:25",
+    "text": "weil ich würde jetzt ganz gerne hier"
+  },
+  {
+    "start": 926.46,
+    "end": 932.28,
+    "start_hms": "00:15:26",
+    "text": "so ein Gradient noch dazu machen,"
+  },
+  {
+    "start": 933.28,
+    "end": 937.64,
+    "start_hms": "00:15:33",
+    "text": "dass dieses Glas auch so ein bisschen eine andere Farbe bekommt."
+  },
+  {
+    "start": 939.84,
+    "end": 942.92,
+    "start_hms": "00:15:40",
+    "text": "Aber da bin ich jetzt gerade,"
+  },
+  {
+    "start": 943.5,
+    "end": 947.02,
+    "start_hms": "00:15:44",
+    "text": "weiß ich jetzt gerade gar nicht, wie es geht."
+  },
+  {
+    "start": 948.06,
+    "end": 949.12,
+    "start_hms": "00:15:48",
+    "text": "ColorRamp warst du es?"
+  },
+  {
+    "start": 951.32,
+    "end": 952.8,
+    "start_hms": "00:15:51",
+    "text": "Das kann es sein, dass es das war."
+  },
+  {
+    "start": 952.8,
+    "end": 960.25,
+    "start_hms": "00:15:53",
+    "text": "Hier unten"
+  },
+  {
+    "start": 960.25,
+    "end": 962.13,
+    "start_hms": "00:16:00",
+    "text": "vielleicht"
+  },
+  {
+    "start": 962.13,
+    "end": 965.17,
+    "start_hms": "00:16:02",
+    "text": "ein Rotton."
+  },
+  {
+    "start": 966.79,
+    "end": 968.67,
+    "start_hms": "00:16:07",
+    "text": "Ich weiß jetzt nur nicht, wie der das verteilt."
+  },
+  {
+    "start": 981.93,
+    "end": 983.55,
+    "start_hms": "00:16:22",
+    "text": "Ja, der mischt das nur lustig."
+  },
+  {
+    "start": 986.1,
+    "end": 987.82,
+    "start_hms": "00:16:26",
+    "text": "Das ist nicht so gut."
+  },
+  {
+    "start": 989.02,
+    "end": 989.48,
+    "start_hms": "00:16:29",
+    "text": "Egal."
+  },
+  {
+    "start": 992.95,
+    "end": 994.03,
+    "start_hms": "00:16:33",
+    "text": "Gibt andere Möglichkeiten."
+  },
+  {
+    "start": 994.03,
+    "end": 996.05,
+    "start_hms": "00:16:34",
+    "text": "Zum Beispiel gibt es hier bei Input"
+  },
+  {
+    "start": 996.05,
+    "end": 999.75,
+    "start_hms": "00:16:36",
+    "text": "auch direkt die Möglichkeit,"
+  },
+  {
+    "start": 1000.11,
+    "end": 1001.91,
+    "start_hms": "00:16:40",
+    "text": "die Fresnel-Werte zu"
+  },
+  {
+    "start": 1001.91,
+    "end": 1003.99,
+    "start_hms": "00:16:42",
+    "text": "bekommen"
+  },
+  {
+    "start": 1003.99,
+    "end": 1007.52,
+    "start_hms": "00:16:44",
+    "text": "und"
+  },
+  {
+    "start": 1007.52,
+    "end": 1009.7,
+    "start_hms": "00:16:48",
+    "text": "daraus einen Faktor"
+  },
+  {
+    "start": 1009.7,
+    "end": 1012.08,
+    "start_hms": "00:16:50",
+    "text": "zu machen."
+  },
+  {
+    "start": 1013.66,
+    "end": 1014.08,
+    "start_hms": "00:16:54",
+    "text": "Und"
+  },
+  {
+    "start": 1014.08,
+    "end": 1015.8,
+    "start_hms": "00:16:54",
+    "text": "wenn ich dann"
+  },
+  {
+    "start": 1015.8,
+    "end": 1017.58,
+    "start_hms": "00:16:56",
+    "text": "zum Beispiel"
+  },
+  {
+    "start": 1017.58,
+    "end": 1019.56,
+    "start_hms": "00:16:58",
+    "text": "mein"
+  },
+  {
+    "start": 1019.56,
+    "end": 1020.72,
+    "start_hms": "00:17:00",
+    "text": "Glass-Shader"
+  },
+  {
+    "start": 1020.72,
+    "end": 1021.04,
+    "start_hms": "00:17:01",
+    "text": "habe,"
+  },
+  {
+    "start": 1022.38,
+    "end": 1023.52,
+    "start_hms": "00:17:02",
+    "text": "den dupliziere,"
+  },
+  {
+    "start": 1025.66,
+    "end": 1026.78,
+    "start_hms": "00:17:06",
+    "text": "aber nicht da hin tue,"
+  },
+  {
+    "start": 1032.36,
+    "end": 1033.46,
+    "start_hms": "00:17:12",
+    "text": "den dupliziere,"
+  },
+  {
+    "start": 1046.06,
+    "end": 1047.5,
+    "start_hms": "00:17:26",
+    "text": "der hat sich da rein gemacht."
+  },
+  {
+    "start": 1047.5,
+    "end": 1050.84,
+    "start_hms": "00:17:28",
+    "text": "So,"
+  },
+  {
+    "start": 1050.84,
+    "end": 1053.12,
+    "start_hms": "00:17:31",
+    "text": "dupliziere ich den"
+  },
+  {
+    "start": 1053.12,
+    "end": 1056.1,
+    "start_hms": "00:17:33",
+    "text": "und hole mir noch mal so einen Mix-Shader"
+  },
+  {
+    "start": 1056.1,
+    "end": 1060.77,
+    "start_hms": "00:17:36",
+    "text": "und"
+  },
+  {
+    "start": 1060.77,
+    "end": 1063.43,
+    "start_hms": "00:17:41",
+    "text": "der Faktor wird eben der Faktor von dem"
+  },
+  {
+    "start": 1063.43,
+    "end": 1065.25,
+    "start_hms": "00:17:43",
+    "text": "Fresnel-Input"
+  },
+  {
+    "start": 1065.25,
+    "end": 1068.01,
+    "start_hms": "00:17:45",
+    "text": "und ich nehme mir jetzt hier"
+  },
+  {
+    "start": 1068.01,
+    "end": 1070.49,
+    "start_hms": "00:17:48",
+    "text": "eine andere Farbe."
+  },
+  {
+    "start": 1070.67,
+    "end": 1072.47,
+    "start_hms": "00:17:51",
+    "text": "Zum Beispiel würde ich da gerne"
+  },
+  {
+    "start": 1072.47,
+    "end": 1075.03,
+    "start_hms": "00:17:52",
+    "text": "vielleicht irgendwie"
+  },
+  {
+    "start": 1075.03,
+    "end": 1075.91,
+    "start_hms": "00:17:55",
+    "text": "mehr, was"
+  },
+  {
+    "start": 1075.91,
+    "end": 1076.49,
+    "start_hms": "00:17:56",
+    "text": "in den richtigen"
+  },
+  {
+    "start": 1076.49,
+    "end": 1077.37,
+    "start_hms": "00:17:56",
+    "text": "Lila haben."
+  },
+  {
+    "start": 1080.86,
+    "end": 1081.3,
+    "start_hms": "00:18:01",
+    "text": "Dann"
+  },
+  {
+    "start": 1081.3,
+    "end": 1083.78,
+    "start_hms": "00:18:01",
+    "text": "sehe ich jetzt gerade gar nicht so viel,"
+  },
+  {
+    "start": 1086.66,
+    "end": 1087.24,
+    "start_hms": "00:18:07",
+    "text": "weil"
+  },
+  {
+    "start": 1087.24,
+    "end": 1089.46,
+    "start_hms": "00:18:07",
+    "text": "ich"
+  },
+  {
+    "start": 1089.46,
+    "end": 1094.1,
+    "start_hms": "00:18:09",
+    "text": "mit den 1,5"
+  },
+  {
+    "start": 1094.1,
+    "end": 1095.24,
+    "start_hms": "00:18:14",
+    "text": "Index of Refraction"
+  },
+  {
+    "start": 1095.24,
+    "end": 1095.9,
+    "start_hms": "00:18:15",
+    "text": "eben"
+  },
+  {
+    "start": 1095.9,
+    "end": 1098.1,
+    "start_hms": "00:18:16",
+    "text": "ja, das ist halt relativ wenig"
+  },
+  {
+    "start": 1098.1,
+    "end": 1098.96,
+    "start_hms": "00:18:18",
+    "text": "für so einen"
+  },
+  {
+    "start": 1098.96,
+    "end": 1099.72,
+    "start_hms": "00:18:19",
+    "text": "Fresnel-Effekt."
+  },
+  {
+    "start": 1100.24,
+    "end": 1100.66,
+    "start_hms": "00:18:20",
+    "text": "Deswegen"
+  },
+  {
+    "start": 1100.66,
+    "end": 1103.18,
+    "start_hms": "00:18:21",
+    "text": "stelle ich das einfach mal ein bisschen hoch"
+  },
+  {
+    "start": 1103.18,
+    "end": 1105.16,
+    "start_hms": "00:18:23",
+    "text": "und dann sehe ich jetzt hier eben"
+  },
+  {
+    "start": 1105.16,
+    "end": 1106.0,
+    "start_hms": "00:18:25",
+    "text": "da wird es"
+  },
+  {
+    "start": 1106.0,
+    "end": 1106.54,
+    "start_hms": "00:18:26",
+    "text": "Lila"
+  },
+  {
+    "start": 1106.54,
+    "end": 1107.32,
+    "start_hms": "00:18:27",
+    "text": "und hier ist es"
+  },
+  {
+    "start": 1107.32,
+    "end": 1107.96,
+    "start_hms": "00:18:27",
+    "text": "Blau."
+  },
+  {
+    "start": 1108.14,
+    "end": 1108.54,
+    "start_hms": "00:18:28",
+    "text": "Das heißt"
+  },
+  {
+    "start": 1108.54,
+    "end": 1111.42,
+    "start_hms": "00:18:29",
+    "text": "es funktioniert,"
+  },
+  {
+    "start": 1111.6,
+    "end": 1112.22,
+    "start_hms": "00:18:32",
+    "text": "es ist nur"
+  },
+  {
+    "start": 1112.22,
+    "end": 1114.62,
+    "start_hms": "00:18:32",
+    "text": "nur wenig"
+  },
+  {
+    "start": 1114.62,
+    "end": 1115.86,
+    "start_hms": "00:18:35",
+    "text": "wenig"
+  },
+  {
+    "start": 1115.86,
+    "end": 1117.0,
+    "start_hms": "00:18:36",
+    "text": "schön"
+  },
+  {
+    "start": 1117.0,
+    "end": 1118.9,
+    "start_hms": "00:18:37",
+    "text": "also es ist kein schöner Übergang"
+  },
+  {
+    "start": 1118.9,
+    "end": 1120.48,
+    "start_hms": "00:18:39",
+    "text": "aber"
+  },
+  {
+    "start": 1120.48,
+    "end": 1121.64,
+    "start_hms": "00:18:40",
+    "text": "man sieht eben,"
+  },
+  {
+    "start": 1122.06,
+    "end": 1122.9,
+    "start_hms": "00:18:42",
+    "text": "dass der Effekt"
+  },
+  {
+    "start": 1122.9,
+    "end": 1124.02,
+    "start_hms": "00:18:43",
+    "text": "wirklich dann auch von der"
+  },
+  {
+    "start": 1124.02,
+    "end": 1127.46,
+    "start_hms": "00:18:44",
+    "text": "von der Kameraposition"
+  },
+  {
+    "start": 1127.46,
+    "end": 1128.04,
+    "start_hms": "00:18:47",
+    "text": "abhängt."
+  },
+  {
+    "start": 1129.08,
+    "end": 1129.44,
+    "start_hms": "00:18:49",
+    "text": "Das heißt"
+  },
+  {
+    "start": 1129.44,
+    "end": 1131.24,
+    "start_hms": "00:18:49",
+    "text": "es ist immer nur"
+  },
+  {
+    "start": 1131.24,
+    "end": 1132.14,
+    "start_hms": "00:18:51",
+    "text": "dieser äußere Rand,"
+  },
+  {
+    "start": 1132.38,
+    "end": 1133.36,
+    "start_hms": "00:18:52",
+    "text": "der Lila ist"
+  },
+  {
+    "start": 1133.36,
+    "end": 1134.9,
+    "start_hms": "00:18:53",
+    "text": "und der Rest ist eben Blau."
+  },
+  {
+    "start": 1136.64,
+    "end": 1141.92,
+    "start_hms": "00:18:57",
+    "text": "Ich tauschen"
+  },
+  {
+    "start": 1141.92,
+    "end": 1143.22,
+    "start_hms": "00:19:02",
+    "text": "vielleicht sieht es dann auch"
+  },
+  {
+    "start": 1143.22,
+    "end": 1144.04,
+    "start_hms": "00:19:03",
+    "text": "ganz gut aus."
+  },
+  {
+    "start": 1153.24,
+    "end": 1154.26,
+    "start_hms": "00:19:13",
+    "text": "Bloß dieser Übergang,"
+  },
+  {
+    "start": 1154.34,
+    "end": 1155.3,
+    "start_hms": "00:19:14",
+    "text": "der ist ein bisschen hässlich."
+  },
+  {
+    "start": 1156.3,
+    "end": 1157.12,
+    "start_hms": "00:19:16",
+    "text": "Wo liegt das?"
+  },
+  {
+    "start": 1182.32,
+    "end": 1183.22,
+    "start_hms": "00:19:42",
+    "text": "Also leicht."
+  },
+  {
+    "start": 1185.82,
+    "end": 1186.58,
+    "start_hms": "00:19:46",
+    "text": "So ein bisschen halt,"
+  },
+  {
+    "start": 1186.66,
+    "end": 1187.38,
+    "start_hms": "00:19:47",
+    "text": "dass man da so ein bisschen"
+  },
+  {
+    "start": 1187.38,
+    "end": 1187.96,
+    "start_hms": "00:19:47",
+    "text": "das sieht,"
+  },
+  {
+    "start": 1188.8,
+    "end": 1190.08,
+    "start_hms": "00:19:49",
+    "text": "dass sich da ein bisschen"
+  },
+  {
+    "start": 1190.08,
+    "end": 1190.66,
+    "start_hms": "00:19:50",
+    "text": "was tut."
+  },
+  {
+    "start": 1191.78,
+    "end": 1192.12,
+    "start_hms": "00:19:52",
+    "text": "Und"
+  },
+  {
+    "start": 1192.12,
+    "end": 1195.62,
+    "start_hms": "00:19:52",
+    "text": "so"
+  },
+  {
+    "start": 1195.62,
+    "end": 1197.0,
+    "start_hms": "00:19:56",
+    "text": "kann man jetzt hier"
+  },
+  {
+    "start": 1197.0,
+    "end": 1198.3,
+    "start_hms": "00:19:57",
+    "text": "im Grunde"
+  },
+  {
+    "start": 1198.3,
+    "end": 1200.02,
+    "start_hms": "00:19:58",
+    "text": "alles Mögliche machen."
+  },
+  {
+    "start": 1200.74,
+    "end": 1201.18,
+    "start_hms": "00:20:01",
+    "text": "Und"
+  },
+  {
+    "start": 1201.18,
+    "end": 1206.36,
+    "start_hms": "00:20:01",
+    "text": "vor allem ist halt der Vorteil,"
+  },
+  {
+    "start": 1206.68,
+    "end": 1207.26,
+    "start_hms": "00:20:07",
+    "text": "dass die"
+  },
+  {
+    "start": 1207.26,
+    "end": 1209.82,
+    "start_hms": "00:20:07",
+    "text": "Sachen, die ich jetzt hier mache,"
+  },
+  {
+    "start": 1210.04,
+    "end": 1211.34,
+    "start_hms": "00:20:10",
+    "text": "komplett prozedural sind."
+  },
+  {
+    "start": 1211.46,
+    "end": 1211.74,
+    "start_hms": "00:20:11",
+    "text": "Das heißt,"
+  },
+  {
+    "start": 1211.86,
+    "end": 1212.72,
+    "start_hms": "00:20:12",
+    "text": "alles basiert auf"
+  },
+  {
+    "start": 1212.72,
+    "end": 1213.46,
+    "start_hms": "00:20:13",
+    "text": "irgendwelchen"
+  },
+  {
+    "start": 1213.46,
+    "end": 1215.08,
+    "start_hms": "00:20:13",
+    "text": "Zahlen"
+  },
+  {
+    "start": 1215.08,
+    "end": 1216.62,
+    "start_hms": "00:20:15",
+    "text": "und"
+  },
+  {
+    "start": 1216.62,
+    "end": 1218.18,
+    "start_hms": "00:20:17",
+    "text": "dadurch"
+  },
+  {
+    "start": 1218.18,
+    "end": 1219.9,
+    "start_hms": "00:20:18",
+    "text": "habe ich eben"
+  },
+  {
+    "start": 1219.9,
+    "end": 1220.44,
+    "start_hms": "00:20:20",
+    "text": "den Vorteil,"
+  },
+  {
+    "start": 1220.52,
+    "end": 1221.04,
+    "start_hms": "00:20:21",
+    "text": "dass ich das"
+  },
+  {
+    "start": 1221.04,
+    "end": 1222.42,
+    "start_hms": "00:20:21",
+    "text": "im Grunde so groß"
+  },
+  {
+    "start": 1222.42,
+    "end": 1223.14,
+    "start_hms": "00:20:22",
+    "text": "rendern kann,"
+  },
+  {
+    "start": 1223.24,
+    "end": 1223.76,
+    "start_hms": "00:20:23",
+    "text": "wie ich will,"
+  },
+  {
+    "start": 1225.04,
+    "end": 1225.9,
+    "start_hms": "00:20:25",
+    "text": "ohne irgendwelche"
+  },
+  {
+    "start": 1225.9,
+    "end": 1227.1,
+    "start_hms": "00:20:26",
+    "text": "Qualitätseinbußen."
+  },
+  {
+    "start": 1227.1,
+    "end": 1230.58,
+    "start_hms": "00:20:27",
+    "text": "was jetzt aber"
+  },
+  {
+    "start": 1230.58,
+    "end": 1233.62,
+    "start_hms": "00:20:31",
+    "text": "noch so ein bisschen"
+  },
+  {
+    "start": 1233.62,
+    "end": 1234.32,
+    "start_hms": "00:20:34",
+    "text": "schade ist,"
+  },
+  {
+    "start": 1235.32,
+    "end": 1236.86,
+    "start_hms": "00:20:35",
+    "text": "ich habe hier jetzt"
+  },
+  {
+    "start": 1236.86,
+    "end": 1238.3,
+    "start_hms": "00:20:37",
+    "text": "eigentlich die"
+  },
+  {
+    "start": 1238.3,
+    "end": 1241.22,
+    "start_hms": "00:20:38",
+    "text": "zwei Materialien"
+  },
+  {
+    "start": 1241.22,
+    "end": 1242.18,
+    "start_hms": "00:20:41",
+    "text": "auf dieser Kugel"
+  },
+  {
+    "start": 1242.18,
+    "end": 1243.54,
+    "start_hms": "00:20:42",
+    "text": "und"
+  },
+  {
+    "start": 1243.54,
+    "end": 1245.22,
+    "start_hms": "00:20:44",
+    "text": "das eine Material"
+  },
+  {
+    "start": 1245.22,
+    "end": 1248.02,
+    "start_hms": "00:20:45",
+    "text": "könnte so ein bisschen"
+  },
+  {
+    "start": 1248.02,
+    "end": 1249.86,
+    "start_hms": "00:20:48",
+    "text": "könnte so ein bisschen"
+  },
+  {
+    "start": 1249.86,
+    "end": 1252.1,
+    "start_hms": "00:20:50",
+    "text": "oder beide könnten ein bisschen"
+  },
+  {
+    "start": 1252.1,
+    "end": 1253.12,
+    "start_hms": "00:20:52",
+    "text": "Struktur vertragen."
+  },
+  {
+    "start": 1253.12,
+    "end": 1256.02,
+    "start_hms": "00:20:53",
+    "text": "Wir haben"
+  },
+  {
+    "start": 1256.02,
+    "end": 1256.76,
+    "start_hms": "00:20:56",
+    "text": "hier"
+  },
+  {
+    "start": 1256.76,
+    "end": 1257.48,
+    "start_hms": "00:20:57",
+    "text": "noch"
+  },
+  {
+    "start": 1257.48,
+    "end": 1258.14,
+    "start_hms": "00:20:57",
+    "text": "eine"
+  },
+  {
+    "start": 1258.14,
+    "end": 1258.8,
+    "start_hms": "00:20:58",
+    "text": "Option,"
+  },
+  {
+    "start": 1259.34,
+    "end": 1259.7,
+    "start_hms": "00:20:59",
+    "text": "die sich"
+  },
+  {
+    "start": 1259.7,
+    "end": 1260.52,
+    "start_hms": "00:21:00",
+    "text": "Displacement"
+  },
+  {
+    "start": 1260.52,
+    "end": 1261.3,
+    "start_hms": "00:21:01",
+    "text": "nennt"
+  },
+  {
+    "start": 1261.3,
+    "end": 1262.64,
+    "start_hms": "00:21:01",
+    "text": "und"
+  },
+  {
+    "start": 1262.64,
+    "end": 1263.38,
+    "start_hms": "00:21:03",
+    "text": "eine Option,"
+  },
+  {
+    "start": 1263.56,
+    "end": 1263.74,
+    "start_hms": "00:21:04",
+    "text": "die sich"
+  },
+  {
+    "start": 1263.74,
+    "end": 1264.82,
+    "start_hms": "00:21:04",
+    "text": "Volume nennt."
+  },
+  {
+    "start": 1265.82,
+    "end": 1266.34,
+    "start_hms": "00:21:06",
+    "text": "Wir fangen mit"
+  },
+  {
+    "start": 1266.34,
+    "end": 1267.1,
+    "start_hms": "00:21:06",
+    "text": "Displacement an."
+  },
+  {
+    "start": 1268.76,
+    "end": 1269.56,
+    "start_hms": "00:21:09",
+    "text": "Dazu muss ich aber"
+  },
+  {
+    "start": 1269.56,
+    "end": 1270.26,
+    "start_hms": "00:21:10",
+    "text": "ganz kurz die"
+  },
+  {
+    "start": 1270.26,
+    "end": 1271.12,
+    "start_hms": "00:21:10",
+    "text": "Einstellung von"
+  },
+  {
+    "start": 1271.12,
+    "end": 1271.76,
+    "start_hms": "00:21:11",
+    "text": "diesem Material"
+  },
+  {
+    "start": 1271.76,
+    "end": 1272.26,
+    "start_hms": "00:21:12",
+    "text": "verändern."
+  },
+  {
+    "start": 1272.58,
+    "end": 1273.04,
+    "start_hms": "00:21:13",
+    "text": "Und zwar"
+  },
+  {
+    "start": 1273.04,
+    "end": 1274.58,
+    "start_hms": "00:21:13",
+    "text": "ist es standardmäßig"
+  },
+  {
+    "start": 1274.58,
+    "end": 1275.32,
+    "start_hms": "00:21:15",
+    "text": "immer auf"
+  },
+  {
+    "start": 1275.32,
+    "end": 1277.16,
+    "start_hms": "00:21:15",
+    "text": "Bump Only."
+  },
+  {
+    "start": 1277.94,
+    "end": 1278.72,
+    "start_hms": "00:21:18",
+    "text": "Ich will aber"
+  },
+  {
+    "start": 1278.72,
+    "end": 1279.9,
+    "start_hms": "00:21:19",
+    "text": "Displacement Only."
+  },
+  {
+    "start": 1279.9,
+    "end": 1285.32,
+    "start_hms": "00:21:20",
+    "text": "Was das bedeutet"
+  },
+  {
+    "start": 1285.32,
+    "end": 1285.86,
+    "start_hms": "00:21:25",
+    "text": "ist,"
+  },
+  {
+    "start": 1286.74,
+    "end": 1287.44,
+    "start_hms": "00:21:27",
+    "text": "das sind einfach"
+  },
+  {
+    "start": 1287.44,
+    "end": 1288.66,
+    "start_hms": "00:21:27",
+    "text": "zwei verschiedene"
+  },
+  {
+    "start": 1288.66,
+    "end": 1294.0,
+    "start_hms": "00:21:29",
+    "text": "Berechnungsarten"
+  },
+  {
+    "start": 1294.0,
+    "end": 1294.74,
+    "start_hms": "00:21:34",
+    "text": "von so einer"
+  },
+  {
+    "start": 1294.74,
+    "end": 1295.94,
+    "start_hms": "00:21:35",
+    "text": "Oberfläche,"
+  },
+  {
+    "start": 1296.74,
+    "end": 1299.58,
+    "start_hms": "00:21:37",
+    "text": "von so einer"
+  },
+  {
+    "start": 1299.58,
+    "end": 1300.62,
+    "start_hms": "00:21:40",
+    "text": "Oberflächenstruktur."
+  },
+  {
+    "start": 1301.46,
+    "end": 1302.58,
+    "start_hms": "00:21:41",
+    "text": "Das eine ist"
+  },
+  {
+    "start": 1302.58,
+    "end": 1305.14,
+    "start_hms": "00:21:43",
+    "text": "einfach nur"
+  },
+  {
+    "start": 1305.14,
+    "end": 1306.72,
+    "start_hms": "00:21:45",
+    "text": "so ein Effekt,"
+  },
+  {
+    "start": 1306.8,
+    "end": 1307.52,
+    "start_hms": "00:21:47",
+    "text": "sage ich jetzt mal,"
+  },
+  {
+    "start": 1307.66,
+    "end": 1308.98,
+    "start_hms": "00:21:48",
+    "text": "der in Abhängigkeit"
+  },
+  {
+    "start": 1308.98,
+    "end": 1310.18,
+    "start_hms": "00:21:49",
+    "text": "von Kamerawinkel"
+  },
+  {
+    "start": 1310.18,
+    "end": 1311.26,
+    "start_hms": "00:21:50",
+    "text": "uns dem Licht"
+  },
+  {
+    "start": 1311.26,
+    "end": 1312.42,
+    "start_hms": "00:21:51",
+    "text": "versucht,"
+  },
+  {
+    "start": 1313.14,
+    "end": 1313.82,
+    "start_hms": "00:21:53",
+    "text": "so eine"
+  },
+  {
+    "start": 1313.82,
+    "end": 1316.08,
+    "start_hms": "00:21:54",
+    "text": "Oberflächenstruktur"
+  },
+  {
+    "start": 1316.08,
+    "end": 1318.52,
+    "start_hms": "00:21:56",
+    "text": "zu simulieren."
+  },
+  {
+    "start": 1319.18,
+    "end": 1319.46,
+    "start_hms": "00:21:59",
+    "text": "Und beim"
+  },
+  {
+    "start": 1319.46,
+    "end": 1320.3,
+    "start_hms": "00:21:59",
+    "text": "Displacement"
+  },
+  {
+    "start": 1320.3,
+    "end": 1321.28,
+    "start_hms": "00:22:00",
+    "text": "wird wirklich"
+  },
+  {
+    "start": 1321.28,
+    "end": 1321.96,
+    "start_hms": "00:22:01",
+    "text": "echte"
+  },
+  {
+    "start": 1321.96,
+    "end": 1326.6,
+    "start_hms": "00:22:02",
+    "text": "Geometrie"
+  },
+  {
+    "start": 1326.6,
+    "end": 1328.18,
+    "start_hms": "00:22:07",
+    "text": "gemacht."
+  },
+  {
+    "start": 1328.96,
+    "end": 1329.38,
+    "start_hms": "00:22:09",
+    "text": "Das heißt,"
+  },
+  {
+    "start": 1330.4,
+    "end": 1331.64,
+    "start_hms": "00:22:10",
+    "text": "wir haben"
+  },
+  {
+    "start": 1331.64,
+    "end": 1332.74,
+    "start_hms": "00:22:12",
+    "text": "hier sogar"
+  },
+  {
+    "start": 1332.74,
+    "end": 1333.62,
+    "start_hms": "00:22:13",
+    "text": "noch so eine"
+  },
+  {
+    "start": 1333.62,
+    "end": 1335.04,
+    "start_hms": "00:22:14",
+    "text": "Zusatzmöglichkeit,"
+  },
+  {
+    "start": 1335.14,
+    "end": 1335.42,
+    "start_hms": "00:22:15",
+    "text": "was das"
+  },
+  {
+    "start": 1335.42,
+    "end": 1336.38,
+    "start_hms": "00:22:15",
+    "text": "Modeling angeht."
+  },
+  {
+    "start": 1336.38,
+    "end": 1338.24,
+    "start_hms": "00:22:16",
+    "text": "Dazu"
+  },
+  {
+    "start": 1338.24,
+    "end": 1341.7,
+    "start_hms": "00:22:18",
+    "text": "brauche ich"
+  },
+  {
+    "start": 1341.7,
+    "end": 1342.14,
+    "start_hms": "00:22:22",
+    "text": "aber"
+  },
+  {
+    "start": 1342.14,
+    "end": 1344.42,
+    "start_hms": "00:22:22",
+    "text": "als"
+  },
+  {
+    "start": 1344.42,
+    "end": 1345.8,
+    "start_hms": "00:22:24",
+    "text": "allererstes"
+  },
+  {
+    "start": 1345.8,
+    "end": 1346.32,
+    "start_hms": "00:22:26",
+    "text": "mal so"
+  },
+  {
+    "start": 1346.32,
+    "end": 1346.46,
+    "start_hms": "00:22:26",
+    "text": "ein"
+  },
+  {
+    "start": 1346.46,
+    "end": 1347.32,
+    "start_hms": "00:22:26",
+    "text": "Displacement"
+  },
+  {
+    "start": 1347.32,
+    "end": 1348.34,
+    "start_hms": "00:22:27",
+    "text": "Node."
+  },
+  {
+    "start": 1349.46,
+    "end": 1350.2,
+    "start_hms": "00:22:29",
+    "text": "Da gibt es"
+  },
+  {
+    "start": 1350.2,
+    "end": 1351.0,
+    "start_hms": "00:22:30",
+    "text": "verschiedene"
+  },
+  {
+    "start": 1351.0,
+    "end": 1352.12,
+    "start_hms": "00:22:31",
+    "text": "und egal"
+  },
+  {
+    "start": 1352.12,
+    "end": 1352.82,
+    "start_hms": "00:22:32",
+    "text": "was ich tue,"
+  },
+  {
+    "start": 1352.94,
+    "end": 1353.46,
+    "start_hms": "00:22:33",
+    "text": "ich kann mir"
+  },
+  {
+    "start": 1353.46,
+    "end": 1354.0,
+    "start_hms": "00:22:33",
+    "text": "nicht merken,"
+  },
+  {
+    "start": 1354.08,
+    "end": 1354.32,
+    "start_hms": "00:22:34",
+    "text": "welcher"
+  },
+  {
+    "start": 1354.32,
+    "end": 1354.94,
+    "start_hms": "00:22:34",
+    "text": "welcher ist."
+  },
+  {
+    "start": 1361.14,
+    "end": 1361.54,
+    "start_hms": "00:22:41",
+    "text": "Das hier"
+  },
+  {
+    "start": 1361.54,
+    "end": 1361.72,
+    "start_hms": "00:22:42",
+    "text": "ist,"
+  },
+  {
+    "start": 1361.82,
+    "end": 1362.1,
+    "start_hms": "00:22:42",
+    "text": "glaube ich,"
+  },
+  {
+    "start": 1362.1,
+    "end": 1362.9,
+    "start_hms": "00:22:42",
+    "text": "der richtige."
+  },
+  {
+    "start": 1364.18,
+    "end": 1364.7,
+    "start_hms": "00:22:44",
+    "text": "Vector"
+  },
+  {
+    "start": 1364.7,
+    "end": 1365.54,
+    "start_hms": "00:22:45",
+    "text": "Displacement,"
+  },
+  {
+    "start": 1365.68,
+    "end": 1366.38,
+    "start_hms": "00:22:46",
+    "text": "den nehme ich mal."
+  },
+  {
+    "start": 1366.94,
+    "end": 1367.66,
+    "start_hms": "00:22:47",
+    "text": "Nehme mir"
+  },
+  {
+    "start": 1367.66,
+    "end": 1368.74,
+    "start_hms": "00:22:48",
+    "text": "von den"
+  },
+  {
+    "start": 1368.74,
+    "end": 1369.3,
+    "start_hms": "00:22:49",
+    "text": "RGB"
+  },
+  {
+    "start": 1369.3,
+    "end": 1370.14,
+    "start_hms": "00:22:49",
+    "text": "Curves"
+  },
+  {
+    "start": 1370.14,
+    "end": 1371.6,
+    "start_hms": "00:22:50",
+    "text": "den Output"
+  },
+  {
+    "start": 1371.6,
+    "end": 1374.59,
+    "start_hms": "00:22:52",
+    "text": "in den"
+  },
+  {
+    "start": 1374.59,
+    "end": 1375.03,
+    "start_hms": "00:22:55",
+    "text": "Vector"
+  },
+  {
+    "start": 1375.03,
+    "end": 1376.31,
+    "start_hms": "00:22:55",
+    "text": "und von"
+  },
+  {
+    "start": 1376.31,
+    "end": 1377.23,
+    "start_hms": "00:22:56",
+    "text": "Displacement"
+  },
+  {
+    "start": 1377.23,
+    "end": 1378.65,
+    "start_hms": "00:22:57",
+    "text": "nach"
+  },
+  {
+    "start": 1378.65,
+    "end": 1379.39,
+    "start_hms": "00:22:59",
+    "text": "Displacement"
+  },
+  {
+    "start": 1379.39,
+    "end": 1381.19,
+    "start_hms": "00:22:59",
+    "text": "und ich sehe,"
+  },
+  {
+    "start": 1381.31,
+    "end": 1381.77,
+    "start_hms": "00:23:01",
+    "text": "es passiert"
+  },
+  {
+    "start": 1381.77,
+    "end": 1382.93,
+    "start_hms": "00:23:02",
+    "text": "direkt irgendwas,"
+  },
+  {
+    "start": 1383.93,
+    "end": 1384.43,
+    "start_hms": "00:23:04",
+    "text": "weil"
+  },
+  {
+    "start": 1384.43,
+    "end": 1385.35,
+    "start_hms": "00:23:04",
+    "text": "dieser Wert"
+  },
+  {
+    "start": 1385.35,
+    "end": 1385.79,
+    "start_hms": "00:23:05",
+    "text": "einfach zu"
+  },
+  {
+    "start": 1385.79,
+    "end": 1386.25,
+    "start_hms": "00:23:06",
+    "text": "groß ist"
+  },
+  {
+    "start": 1386.25,
+    "end": 1386.61,
+    "start_hms": "00:23:06",
+    "text": "jetzt hier"
+  },
+  {
+    "start": 1386.61,
+    "end": 1387.05,
+    "start_hms": "00:23:07",
+    "text": "aktuell."
+  },
+  {
+    "start": 1389.42,
+    "end": 1389.88,
+    "start_hms": "00:23:09",
+    "text": "Deswegen"
+  },
+  {
+    "start": 1389.88,
+    "end": 1391.24,
+    "start_hms": "00:23:10",
+    "text": "mache ich"
+  },
+  {
+    "start": 1391.24,
+    "end": 1391.54,
+    "start_hms": "00:23:11",
+    "text": "da einfach"
+  },
+  {
+    "start": 1391.54,
+    "end": 1391.84,
+    "start_hms": "00:23:12",
+    "text": "mal noch"
+  },
+  {
+    "start": 1391.84,
+    "end": 1392.18,
+    "start_hms": "00:23:12",
+    "text": "eine Null"
+  },
+  {
+    "start": 1392.18,
+    "end": 1392.62,
+    "start_hms": "00:23:12",
+    "text": "dazwischen"
+  },
+  {
+    "start": 1392.62,
+    "end": 1395.06,
+    "start_hms": "00:23:13",
+    "text": "und"
+  },
+  {
+    "start": 1395.06,
+    "end": 1396.02,
+    "start_hms": "00:23:15",
+    "text": "selbst"
+  },
+  {
+    "start": 1396.02,
+    "end": 1396.44,
+    "start_hms": "00:23:16",
+    "text": "dann ist"
+  },
+  {
+    "start": 1396.44,
+    "end": 1396.72,
+    "start_hms": "00:23:16",
+    "text": "es noch"
+  },
+  {
+    "start": 1396.72,
+    "end": 1397.36,
+    "start_hms": "00:23:17",
+    "text": "zu arg."
+  },
+  {
+    "start": 1405.31,
+    "end": 1410.54,
+    "start_hms": "00:23:25",
+    "text": "Ganz"
+  },
+  {
+    "start": 1410.54,
+    "end": 1410.92,
+    "start_hms": "00:23:31",
+    "text": "wenig"
+  },
+  {
+    "start": 1410.92,
+    "end": 1411.24,
+    "start_hms": "00:23:31",
+    "text": "ist es"
+  },
+  {
+    "start": 1411.24,
+    "end": 1411.42,
+    "start_hms": "00:23:31",
+    "text": "jetzt"
+  },
+  {
+    "start": 1411.42,
+    "end": 1411.74,
+    "start_hms": "00:23:31",
+    "text": "gerade."
+  },
+  {
+    "start": 1414.7,
+    "end": 1415.1,
+    "start_hms": "00:23:35",
+    "text": "machen"
+  },
+  {
+    "start": 1415.1,
+    "end": 1415.46,
+    "start_hms": "00:23:35",
+    "text": "will."
+  },
+  {
+    "start": 1415.58,
+    "end": 1415.96,
+    "start_hms": "00:23:36",
+    "text": "Ich will"
+  },
+  {
+    "start": 1415.96,
+    "end": 1416.2,
+    "start_hms": "00:23:36",
+    "text": "hier"
+  },
+  {
+    "start": 1416.2,
+    "end": 1416.56,
+    "start_hms": "00:23:36",
+    "text": "auf"
+  },
+  {
+    "start": 1416.56,
+    "end": 1417.06,
+    "start_hms": "00:23:37",
+    "text": "Object"
+  },
+  {
+    "start": 1417.06,
+    "end": 1417.78,
+    "start_hms": "00:23:37",
+    "text": "Space"
+  },
+  {
+    "start": 1417.78,
+    "end": 1419.5,
+    "start_hms": "00:23:38",
+    "text": "wechseln"
+  },
+  {
+    "start": 1419.5,
+    "end": 1421.3,
+    "start_hms": "00:23:40",
+    "text": "und"
+  },
+  {
+    "start": 1421.3,
+    "end": 1421.7,
+    "start_hms": "00:23:41",
+    "text": "jetzt"
+  },
+  {
+    "start": 1421.7,
+    "end": 1422.26,
+    "start_hms": "00:23:42",
+    "text": "gehe ich"
+  },
+  {
+    "start": 1422.26,
+    "end": 1422.6,
+    "start_hms": "00:23:42",
+    "text": "hier mit"
+  },
+  {
+    "start": 1422.6,
+    "end": 1423.18,
+    "start_hms": "00:23:43",
+    "text": "der Skalierung"
+  },
+  {
+    "start": 1423.18,
+    "end": 1423.6,
+    "start_hms": "00:23:43",
+    "text": "mal auf"
+  },
+  {
+    "start": 1423.6,
+    "end": 1425.26,
+    "start_hms": "00:23:44",
+    "text": "0,0002."
+  },
+  {
+    "start": 1433.47,
+    "end": 1434.05,
+    "start_hms": "00:23:53",
+    "text": "Es macht"
+  },
+  {
+    "start": 1434.05,
+    "end": 1434.49,
+    "start_hms": "00:23:54",
+    "text": "noch nicht"
+  },
+  {
+    "start": 1434.49,
+    "end": 1434.77,
+    "start_hms": "00:23:54",
+    "text": "das,"
+  },
+  {
+    "start": 1434.87,
+    "end": 1435.11,
+    "start_hms": "00:23:55",
+    "text": "was ich"
+  },
+  {
+    "start": 1435.11,
+    "end": 1435.47,
+    "start_hms": "00:23:55",
+    "text": "gerne"
+  },
+  {
+    "start": 1435.47,
+    "end": 1436.23,
+    "start_hms": "00:23:55",
+    "text": "hätte,"
+  },
+  {
+    "start": 1437.63,
+    "end": 1438.17,
+    "start_hms": "00:23:58",
+    "text": "was aber"
+  },
+  {
+    "start": 1438.17,
+    "end": 1438.63,
+    "start_hms": "00:23:58",
+    "text": "auch"
+  },
+  {
+    "start": 1438.63,
+    "end": 1439.83,
+    "start_hms": "00:23:59",
+    "text": "daran liegen"
+  },
+  {
+    "start": 1439.83,
+    "end": 1440.29,
+    "start_hms": "00:24:00",
+    "text": "kann,"
+  },
+  {
+    "start": 1441.73,
+    "end": 1441.97,
+    "start_hms": "00:24:02",
+    "text": "dass"
+  },
+  {
+    "start": 1441.97,
+    "end": 1442.23,
+    "start_hms": "00:24:02",
+    "text": "die"
+  },
+  {
+    "start": 1442.23,
+    "end": 1442.95,
+    "start_hms": "00:24:02",
+    "text": "Unterteilung"
+  },
+  {
+    "start": 1442.95,
+    "end": 1443.21,
+    "start_hms": "00:24:03",
+    "text": "von"
+  },
+  {
+    "start": 1443.21,
+    "end": 1443.49,
+    "start_hms": "00:24:03",
+    "text": "dem"
+  },
+  {
+    "start": 1443.49,
+    "end": 1444.13,
+    "start_hms": "00:24:03",
+    "text": "Modifier"
+  },
+  {
+    "start": 1444.13,
+    "end": 1444.43,
+    "start_hms": "00:24:04",
+    "text": "nicht"
+  },
+  {
+    "start": 1444.43,
+    "end": 1446.99,
+    "start_hms": "00:24:04",
+    "text": "genug"
+  },
+  {
+    "start": 1446.99,
+    "end": 1447.31,
+    "start_hms": "00:24:07",
+    "text": "sind."
+  },
+  {
+    "start": 1451.44,
+    "end": 1451.76,
+    "start_hms": "00:24:11",
+    "text": "Ich stelle"
+  },
+  {
+    "start": 1451.76,
+    "end": 1452.02,
+    "start_hms": "00:24:12",
+    "text": "die jetzt"
+  },
+  {
+    "start": 1452.02,
+    "end": 1452.36,
+    "start_hms": "00:24:12",
+    "text": "mal hier"
+  },
+  {
+    "start": 1452.36,
+    "end": 1452.5,
+    "start_hms": "00:24:12",
+    "text": "auf"
+  },
+  {
+    "start": 1452.5,
+    "end": 1452.92,
+    "start_hms": "00:24:12",
+    "text": "6,"
+  },
+  {
+    "start": 1453.02,
+    "end": 1453.36,
+    "start_hms": "00:24:13",
+    "text": "dass es"
+  },
+  {
+    "start": 1453.36,
+    "end": 1453.64,
+    "start_hms": "00:24:13",
+    "text": "das"
+  },
+  {
+    "start": 1453.64,
+    "end": 1454.14,
+    "start_hms": "00:24:14",
+    "text": "Maximum"
+  },
+  {
+    "start": 1454.14,
+    "end": 1454.38,
+    "start_hms": "00:24:14",
+    "text": "was"
+  },
+  {
+    "start": 1454.38,
+    "end": 1455.36,
+    "start_hms": "00:24:14",
+    "text": "standardmäßig"
+  },
+  {
+    "start": 1455.36,
+    "end": 1455.8,
+    "start_hms": "00:24:15",
+    "text": "geht"
+  },
+  {
+    "start": 1455.8,
+    "end": 1457.52,
+    "start_hms": "00:24:16",
+    "text": "und"
+  },
+  {
+    "start": 1457.52,
+    "end": 1458.06,
+    "start_hms": "00:24:18",
+    "text": "dann"
+  },
+  {
+    "start": 1458.06,
+    "end": 1458.26,
+    "start_hms": "00:24:18",
+    "text": "sieht"
+  },
+  {
+    "start": 1458.26,
+    "end": 1458.38,
+    "start_hms": "00:24:18",
+    "text": "man"
+  },
+  {
+    "start": 1458.38,
+    "end": 1458.54,
+    "start_hms": "00:24:18",
+    "text": "schon"
+  },
+  {
+    "start": 1458.54,
+    "end": 1458.8,
+    "start_hms": "00:24:19",
+    "text": "eher,"
+  },
+  {
+    "start": 1459.0,
+    "end": 1459.02,
+    "start_hms": "00:24:19",
+    "text": "dass"
+  },
+  {
+    "start": 1459.02,
+    "end": 1459.44,
+    "start_hms": "00:24:19",
+    "text": "das"
+  },
+  {
+    "start": 1459.44,
+    "end": 1459.7,
+    "start_hms": "00:24:19",
+    "text": "Ding"
+  },
+  {
+    "start": 1459.7,
+    "end": 1460.48,
+    "start_hms": "00:24:20",
+    "text": "diese"
+  },
+  {
+    "start": 1460.48,
+    "end": 1463.06,
+    "start_hms": "00:24:20",
+    "text": "Form"
+  },
+  {
+    "start": 1463.06,
+    "end": 1463.64,
+    "start_hms": "00:24:23",
+    "text": "bekommt,"
+  },
+  {
+    "start": 1464.32,
+    "end": 1464.58,
+    "start_hms": "00:24:24",
+    "text": "die"
+  },
+  {
+    "start": 1464.58,
+    "end": 1466.68,
+    "start_hms": "00:24:25",
+    "text": "diese"
+  },
+  {
+    "start": 1466.68,
+    "end": 1467.36,
+    "start_hms": "00:24:27",
+    "text": "Textur"
+  },
+  {
+    "start": 1467.36,
+    "end": 1468.02,
+    "start_hms": "00:24:27",
+    "text": "erzeugt"
+  },
+  {
+    "start": 1468.02,
+    "end": 1468.3,
+    "start_hms": "00:24:28",
+    "text": "hat,"
+  },
+  {
+    "start": 1470.9,
+    "end": 1471.76,
+    "start_hms": "00:24:31",
+    "text": "aber"
+  },
+  {
+    "start": 1471.76,
+    "end": 1472.34,
+    "start_hms": "00:24:32",
+    "text": "falschrum."
+  },
+  {
+    "start": 1473.74,
+    "end": 1474.02,
+    "start_hms": "00:24:34",
+    "text": "Also"
+  },
+  {
+    "start": 1474.02,
+    "end": 1474.4,
+    "start_hms": "00:24:34",
+    "text": "ich würde"
+  },
+  {
+    "start": 1474.4,
+    "end": 1475.26,
+    "start_hms": "00:24:34",
+    "text": "gerne"
+  },
+  {
+    "start": 1475.26,
+    "end": 1475.5,
+    "start_hms": "00:24:35",
+    "text": "haben,"
+  },
+  {
+    "start": 1475.7,
+    "end": 1475.72,
+    "start_hms": "00:24:36",
+    "text": "dass"
+  },
+  {
+    "start": 1475.72,
+    "end": 1476.68,
+    "start_hms": "00:24:36",
+    "text": "dieses"
+  },
+  {
+    "start": 1476.68,
+    "end": 1477.04,
+    "start_hms": "00:24:37",
+    "text": "Metall"
+  },
+  {
+    "start": 1477.04,
+    "end": 1477.42,
+    "start_hms": "00:24:37",
+    "text": "außen"
+  },
+  {
+    "start": 1477.42,
+    "end": 1477.96,
+    "start_hms": "00:24:37",
+    "text": "aufliegt."
+  },
+  {
+    "start": 1479.04,
+    "end": 1479.52,
+    "start_hms": "00:24:39",
+    "text": "Deswegen"
+  },
+  {
+    "start": 1479.52,
+    "end": 1480.78,
+    "start_hms": "00:24:40",
+    "text": "nehme"
+  },
+  {
+    "start": 1480.78,
+    "end": 1481.14,
+    "start_hms": "00:24:41",
+    "text": "ich mir"
+  },
+  {
+    "start": 1481.14,
+    "end": 1481.64,
+    "start_hms": "00:24:41",
+    "text": "einen"
+  },
+  {
+    "start": 1481.64,
+    "end": 1483.1,
+    "start_hms": "00:24:42",
+    "text": "Inward"
+  },
+  {
+    "start": 1483.1,
+    "end": 1483.5,
+    "start_hms": "00:24:43",
+    "text": "Color"
+  },
+  {
+    "start": 1483.5,
+    "end": 1483.9,
+    "start_hms": "00:24:44",
+    "text": "Note,"
+  },
+  {
+    "start": 1486.03,
+    "end": 1486.29,
+    "start_hms": "00:24:46",
+    "text": "den"
+  },
+  {
+    "start": 1487.31,
+    "end": 1492.62,
+    "start_hms": "00:24:47",
+    "text": "schwarz-weiß-Map"
+  },
+  {
+    "start": 1492.62,
+    "end": 1494.02,
+    "start_hms": "00:24:53",
+    "text": "invertiert,"
+  },
+  {
+    "start": 1494.1,
+    "end": 1494.44,
+    "start_hms": "00:24:54",
+    "text": "sodass"
+  },
+  {
+    "start": 1494.44,
+    "end": 1495.46,
+    "start_hms": "00:24:54",
+    "text": "schwarz-weiß"
+  },
+  {
+    "start": 1495.46,
+    "end": 1495.82,
+    "start_hms": "00:24:55",
+    "text": "wird und"
+  },
+  {
+    "start": 1495.82,
+    "end": 1496.32,
+    "start_hms": "00:24:56",
+    "text": "weiß-schwarz"
+  },
+  {
+    "start": 1496.32,
+    "end": 1498.04,
+    "start_hms": "00:24:56",
+    "text": "und"
+  },
+  {
+    "start": 1498.04,
+    "end": 1498.74,
+    "start_hms": "00:24:58",
+    "text": "dann"
+  },
+  {
+    "start": 1498.74,
+    "end": 1500.1,
+    "start_hms": "00:24:59",
+    "text": "macht"
+  },
+  {
+    "start": 1500.1,
+    "end": 1500.34,
+    "start_hms": "00:25:00",
+    "text": "es"
+  },
+  {
+    "start": 1500.34,
+    "end": 1501.2,
+    "start_hms": "00:25:00",
+    "text": "eben"
+  },
+  {
+    "start": 1501.2,
+    "end": 1501.56,
+    "start_hms": "00:25:01",
+    "text": "genau das,"
+  },
+  {
+    "start": 1501.68,
+    "end": 1501.84,
+    "start_hms": "00:25:02",
+    "text": "was ich"
+  },
+  {
+    "start": 1501.84,
+    "end": 1502.02,
+    "start_hms": "00:25:02",
+    "text": "will."
+  },
+  {
+    "start": 1504.76,
+    "end": 1504.94,
+    "start_hms": "00:25:05",
+    "text": "Und"
+  },
+  {
+    "start": 1504.94,
+    "end": 1505.42,
+    "start_hms": "00:25:05",
+    "text": "hier bei"
+  },
+  {
+    "start": 1505.42,
+    "end": 1505.84,
+    "start_hms": "00:25:05",
+    "text": "diesem"
+  },
+  {
+    "start": 1505.84,
+    "end": 1508.1,
+    "start_hms": "00:25:06",
+    "text": "Modifier,"
+  },
+  {
+    "start": 1508.24,
+    "end": 1508.6,
+    "start_hms": "00:25:08",
+    "text": "also das"
+  },
+  {
+    "start": 1508.6,
+    "end": 1509.32,
+    "start_hms": "00:25:09",
+    "text": "ist immer noch zu"
+  },
+  {
+    "start": 1509.32,
+    "end": 1510.06,
+    "start_hms": "00:25:09",
+    "text": "wenig Unterteilung"
+  },
+  {
+    "start": 1510.06,
+    "end": 1510.26,
+    "start_hms": "00:25:10",
+    "text": "dafür,"
+  },
+  {
+    "start": 1510.34,
+    "end": 1510.78,
+    "start_hms": "00:25:10",
+    "text": "dass es gut"
+  },
+  {
+    "start": 1510.78,
+    "end": 1511.32,
+    "start_hms": "00:25:11",
+    "text": "aussieht,"
+  },
+  {
+    "start": 1511.88,
+    "end": 1512.12,
+    "start_hms": "00:25:12",
+    "text": "bei dem"
+  },
+  {
+    "start": 1512.12,
+    "end": 1512.5,
+    "start_hms": "00:25:12",
+    "text": "Modifier"
+  },
+  {
+    "start": 1512.5,
+    "end": 1513.0,
+    "start_hms": "00:25:12",
+    "text": "kann ich"
+  },
+  {
+    "start": 1513.0,
+    "end": 1513.84,
+    "start_hms": "00:25:13",
+    "text": "zwar"
+  },
+  {
+    "start": 1513.84,
+    "end": 1514.5,
+    "start_hms": "00:25:14",
+    "text": "maximal"
+  },
+  {
+    "start": 1514.5,
+    "end": 1514.92,
+    "start_hms": "00:25:14",
+    "text": "6"
+  },
+  {
+    "start": 1514.92,
+    "end": 1515.58,
+    "start_hms": "00:25:15",
+    "text": "hier"
+  },
+  {
+    "start": 1515.58,
+    "end": 1516.04,
+    "start_hms": "00:25:16",
+    "text": "über"
+  },
+  {
+    "start": 1516.04,
+    "end": 1516.54,
+    "start_hms": "00:25:16",
+    "text": "dieses"
+  },
+  {
+    "start": 1516.54,
+    "end": 1516.96,
+    "start_hms": "00:25:17",
+    "text": "Feld"
+  },
+  {
+    "start": 1516.96,
+    "end": 1517.88,
+    "start_hms": "00:25:17",
+    "text": "direkt"
+  },
+  {
+    "start": 1517.88,
+    "end": 1518.44,
+    "start_hms": "00:25:18",
+    "text": "eingeben,"
+  },
+  {
+    "start": 1518.88,
+    "end": 1519.08,
+    "start_hms": "00:25:19",
+    "text": "aber"
+  },
+  {
+    "start": 1519.08,
+    "end": 1519.26,
+    "start_hms": "00:25:19",
+    "text": "wenn"
+  },
+  {
+    "start": 1519.26,
+    "end": 1519.46,
+    "start_hms": "00:25:19",
+    "text": "ich"
+  },
+  {
+    "start": 1519.46,
+    "end": 1519.86,
+    "start_hms": "00:25:19",
+    "text": "eine"
+  },
+  {
+    "start": 1519.86,
+    "end": 1520.2,
+    "start_hms": "00:25:20",
+    "text": "Zahl"
+  },
+  {
+    "start": 1520.2,
+    "end": 1520.58,
+    "start_hms": "00:25:20",
+    "text": "eingebe,"
+  },
+  {
+    "start": 1520.66,
+    "end": 1520.82,
+    "start_hms": "00:25:21",
+    "text": "komme"
+  },
+  {
+    "start": 1520.82,
+    "end": 1520.94,
+    "start_hms": "00:25:21",
+    "text": "ich"
+  },
+  {
+    "start": 1520.94,
+    "end": 1521.16,
+    "start_hms": "00:25:21",
+    "text": "auch"
+  },
+  {
+    "start": 1521.16,
+    "end": 1521.5,
+    "start_hms": "00:25:21",
+    "text": "höher."
+  },
+  {
+    "start": 1523.9,
+    "end": 1524.26,
+    "start_hms": "00:25:24",
+    "text": "Und"
+  },
+  {
+    "start": 1524.26,
+    "end": 1524.84,
+    "start_hms": "00:25:24",
+    "text": "dann"
+  },
+  {
+    "start": 1524.84,
+    "end": 1526.16,
+    "start_hms": "00:25:25",
+    "text": "kommen wir"
+  },
+  {
+    "start": 1526.16,
+    "end": 1526.36,
+    "start_hms": "00:25:26",
+    "text": "schon"
+  },
+  {
+    "start": 1526.36,
+    "end": 1526.68,
+    "start_hms": "00:25:26",
+    "text": "langsam"
+  },
+  {
+    "start": 1526.68,
+    "end": 1526.94,
+    "start_hms": "00:25:27",
+    "text": "an"
+  },
+  {
+    "start": 1526.94,
+    "end": 1527.12,
+    "start_hms": "00:25:27",
+    "text": "so"
+  },
+  {
+    "start": 1527.12,
+    "end": 1527.34,
+    "start_hms": "00:25:27",
+    "text": "einen"
+  },
+  {
+    "start": 1527.34,
+    "end": 1527.72,
+    "start_hms": "00:25:27",
+    "text": "Bereich,"
+  },
+  {
+    "start": 1527.86,
+    "end": 1528.02,
+    "start_hms": "00:25:28",
+    "text": "der"
+  },
+  {
+    "start": 1528.02,
+    "end": 1529.12,
+    "start_hms": "00:25:28",
+    "text": "dem"
+  },
+  {
+    "start": 1529.12,
+    "end": 1529.5,
+    "start_hms": "00:25:29",
+    "text": "entspricht,"
+  },
+  {
+    "start": 1529.62,
+    "end": 1529.86,
+    "start_hms": "00:25:30",
+    "text": "was"
+  },
+  {
+    "start": 1529.86,
+    "end": 1530.52,
+    "start_hms": "00:25:30",
+    "text": "eigentlich"
+  },
+  {
+    "start": 1530.52,
+    "end": 1530.82,
+    "start_hms": "00:25:31",
+    "text": "so"
+  },
+  {
+    "start": 1530.82,
+    "end": 1530.98,
+    "start_hms": "00:25:31",
+    "text": "mein"
+  },
+  {
+    "start": 1530.98,
+    "end": 1531.26,
+    "start_hms": "00:25:31",
+    "text": "Plan"
+  },
+  {
+    "start": 1531.26,
+    "end": 1531.5,
+    "start_hms": "00:25:31",
+    "text": "war."
+  },
+  {
+    "start": 1533.28,
+    "end": 1533.8,
+    "start_hms": "00:25:33",
+    "text": "Vielleicht"
+  },
+  {
+    "start": 1533.8,
+    "end": 1533.96,
+    "start_hms": "00:25:34",
+    "text": "ein"
+  },
+  {
+    "start": 1533.96,
+    "end": 1534.12,
+    "start_hms": "00:25:34",
+    "text": "bisschen"
+  },
+  {
+    "start": 1534.12,
+    "end": 1534.36,
+    "start_hms": "00:25:34",
+    "text": "zu"
+  },
+  {
+    "start": 1534.36,
+    "end": 1534.94,
+    "start_hms": "00:25:34",
+    "text": "viel,"
+  },
+  {
+    "start": 1541.52,
+    "end": 1541.8,
+    "start_hms": "00:25:42",
+    "text": "vielleicht"
+  },
+  {
+    "start": 1541.8,
+    "end": 1542.04,
+    "start_hms": "00:25:42",
+    "text": "eher"
+  },
+  {
+    "start": 1542.04,
+    "end": 1542.3,
+    "start_hms": "00:25:42",
+    "text": "so."
+  },
+  {
+    "start": 1544.0,
+    "end": 1544.32,
+    "start_hms": "00:25:44",
+    "text": "Und"
+  },
+  {
+    "start": 1544.32,
+    "end": 1544.48,
+    "start_hms": "00:25:44",
+    "text": "das"
+  },
+  {
+    "start": 1544.48,
+    "end": 1544.82,
+    "start_hms": "00:25:44",
+    "text": "Problem"
+  },
+  {
+    "start": 1544.82,
+    "end": 1545.02,
+    "start_hms": "00:25:45",
+    "text": "ist"
+  },
+  {
+    "start": 1568.23,
+    "end": 1570.47,
+    "start_hms": "00:26:08",
+    "text": "so"
+  },
+  {
+    "start": 1570.47,
+    "end": 1570.95,
+    "start_hms": "00:26:10",
+    "text": "vielleicht."
+  },
+  {
+    "start": 1577.29,
+    "end": 1577.93,
+    "start_hms": "00:26:17",
+    "text": "Das"
+  },
+  {
+    "start": 1577.93,
+    "end": 1578.13,
+    "start_hms": "00:26:18",
+    "text": "ist"
+  },
+  {
+    "start": 1578.13,
+    "end": 1578.31,
+    "start_hms": "00:26:18",
+    "text": "jetzt"
+  },
+  {
+    "start": 1578.31,
+    "end": 1578.57,
+    "start_hms": "00:26:18",
+    "text": "wieder"
+  },
+  {
+    "start": 1578.57,
+    "end": 1581.92,
+    "start_hms": "00:26:19",
+    "text": "woran"
+  },
+  {
+    "start": 1581.92,
+    "end": 1582.2,
+    "start_hms": "00:26:22",
+    "text": "lag,"
+  },
+  {
+    "start": 1582.32,
+    "end": 1582.44,
+    "start_hms": "00:26:22",
+    "text": "dass"
+  },
+  {
+    "start": 1582.44,
+    "end": 1582.68,
+    "start_hms": "00:26:22",
+    "text": "das"
+  },
+  {
+    "start": 1582.68,
+    "end": 1583.28,
+    "start_hms": "00:26:23",
+    "text": "sich"
+  },
+  {
+    "start": 1583.28,
+    "end": 1583.56,
+    "start_hms": "00:26:23",
+    "text": "in"
+  },
+  {
+    "start": 1583.56,
+    "end": 1583.76,
+    "start_hms": "00:26:24",
+    "text": "so"
+  },
+  {
+    "start": 1583.76,
+    "end": 1583.92,
+    "start_hms": "00:26:24",
+    "text": "eine"
+  },
+  {
+    "start": 1583.92,
+    "end": 1584.3,
+    "start_hms": "00:26:24",
+    "text": "Richtung"
+  },
+  {
+    "start": 1584.3,
+    "end": 1585.26,
+    "start_hms": "00:26:24",
+    "text": "bewegt."
+  },
+  {
+    "start": 1587.88,
+    "end": 1588.2,
+    "start_hms": "00:26:28",
+    "text": "Vielleicht"
+  },
+  {
+    "start": 1588.2,
+    "end": 1588.54,
+    "start_hms": "00:26:28",
+    "text": "ist es"
+  },
+  {
+    "start": 1588.54,
+    "end": 1588.74,
+    "start_hms": "00:26:29",
+    "text": "doch"
+  },
+  {
+    "start": 1588.74,
+    "end": 1588.92,
+    "start_hms": "00:26:29",
+    "text": "die"
+  },
+  {
+    "start": 1588.92,
+    "end": 1589.3,
+    "start_hms": "00:26:29",
+    "text": "falsche"
+  },
+  {
+    "start": 1589.3,
+    "end": 1589.72,
+    "start_hms": "00:26:29",
+    "text": "Note."
+  },
+  {
+    "start": 1591.36,
+    "end": 1591.86,
+    "start_hms": "00:26:31",
+    "text": "Add"
+  },
+  {
+    "start": 1591.86,
+    "end": 1593.0,
+    "start_hms": "00:26:32",
+    "text": "Displacement"
+  },
+  {
+    "start": 1593.0,
+    "end": 1594.72,
+    "start_hms": "00:26:33",
+    "text": "Displacement"
+  },
+  {
+    "start": 1594.72,
+    "end": 1614.37,
+    "start_hms": "00:26:35",
+    "text": "Normal"
+  },
+  {
+    "start": 1614.37,
+    "end": 1614.81,
+    "start_hms": "00:26:54",
+    "text": "Map"
+  },
+  {
+    "start": 1614.81,
+    "end": 1616.21,
+    "start_hms": "00:26:55",
+    "text": "bräuchte man"
+  },
+  {
+    "start": 1616.21,
+    "end": 1616.59,
+    "start_hms": "00:26:56",
+    "text": "sowieso"
+  },
+  {
+    "start": 1616.59,
+    "end": 1617.05,
+    "start_hms": "00:26:57",
+    "text": "irgendwann"
+  },
+  {
+    "start": 1617.05,
+    "end": 1617.27,
+    "start_hms": "00:26:57",
+    "text": "mal"
+  },
+  {
+    "start": 1617.27,
+    "end": 1617.59,
+    "start_hms": "00:26:57",
+    "text": "noch."
+  },
+  {
+    "start": 1620.29,
+    "end": 1620.57,
+    "start_hms": "00:27:00",
+    "text": "Die"
+  },
+  {
+    "start": 1620.57,
+    "end": 1620.93,
+    "start_hms": "00:27:01",
+    "text": "geht"
+  },
+  {
+    "start": 1620.93,
+    "end": 1621.39,
+    "start_hms": "00:27:01",
+    "text": "hier"
+  },
+  {
+    "start": 1621.39,
+    "end": 1621.83,
+    "start_hms": "00:27:01",
+    "text": "rein"
+  },
+  {
+    "start": 1621.83,
+    "end": 1622.53,
+    "start_hms": "00:27:02",
+    "text": "und"
+  },
+  {
+    "start": 1622.53,
+    "end": 1622.75,
+    "start_hms": "00:27:03",
+    "text": "dann"
+  },
+  {
+    "start": 1622.75,
+    "end": 1622.95,
+    "start_hms": "00:27:03",
+    "text": "geht"
+  },
+  {
+    "start": 1622.95,
+    "end": 1623.39,
+    "start_hms": "00:27:03",
+    "text": "das"
+  },
+  {
+    "start": 1623.39,
+    "end": 1623.57,
+    "start_hms": "00:27:03",
+    "text": "hier"
+  },
+  {
+    "start": 1623.57,
+    "end": 1623.81,
+    "start_hms": "00:27:04",
+    "text": "rein."
+  },
+  {
+    "start": 1624.21,
+    "end": 1626.81,
+    "start_hms": "00:27:04",
+    "text": "Hat"
+  },
+  {
+    "start": 1626.81,
+    "end": 1627.13,
+    "start_hms": "00:27:07",
+    "text": "sehr"
+  },
+  {
+    "start": 1627.13,
+    "end": 1627.35,
+    "start_hms": "00:27:07",
+    "text": "gut"
+  },
+  {
+    "start": 1627.35,
+    "end": 1628.01,
+    "start_hms": "00:27:07",
+    "text": "funktioniert."
+  },
+  {
+    "start": 1634.17,
+    "end": 1634.39,
+    "start_hms": "00:27:14",
+    "text": "Viel"
+  },
+  {
+    "start": 1634.39,
+    "end": 1634.65,
+    "start_hms": "00:27:14",
+    "text": "mehr."
+  },
+  {
+    "start": 1646.9,
+    "end": 1647.26,
+    "start_hms": "00:27:27",
+    "text": "Gehen wir"
+  },
+  {
+    "start": 1647.26,
+    "end": 1647.54,
+    "start_hms": "00:27:27",
+    "text": "zurück"
+  },
+  {
+    "start": 1647.54,
+    "end": 1647.78,
+    "start_hms": "00:27:28",
+    "text": "zur"
+  },
+  {
+    "start": 1647.78,
+    "end": 1648.18,
+    "start_hms": "00:27:28",
+    "text": "Vector"
+  },
+  {
+    "start": 1648.18,
+    "end": 1648.8,
+    "start_hms": "00:27:28",
+    "text": "Displacement."
+  },
+  {
+    "start": 1650.14,
+    "end": 1654.33,
+    "start_hms": "00:27:30",
+    "text": "Mir fällt"
+  },
+  {
+    "start": 1654.33,
+    "end": 1654.59,
+    "start_hms": "00:27:34",
+    "text": "es gerade"
+  },
+  {
+    "start": 1654.59,
+    "end": 1654.73,
+    "start_hms": "00:27:35",
+    "text": "nicht"
+  },
+  {
+    "start": 1654.73,
+    "end": 1654.87,
+    "start_hms": "00:27:35",
+    "text": "mehr"
+  },
+  {
+    "start": 1654.87,
+    "end": 1655.05,
+    "start_hms": "00:27:35",
+    "text": "ein,"
+  },
+  {
+    "start": 1655.09,
+    "end": 1655.27,
+    "start_hms": "00:27:35",
+    "text": "warum"
+  },
+  {
+    "start": 1655.27,
+    "end": 1655.53,
+    "start_hms": "00:27:35",
+    "text": "das"
+  },
+  {
+    "start": 1655.53,
+    "end": 1655.83,
+    "start_hms": "00:27:36",
+    "text": "sich"
+  },
+  {
+    "start": 1655.83,
+    "end": 1656.01,
+    "start_hms": "00:27:36",
+    "text": "jetzt"
+  },
+  {
+    "start": 1656.01,
+    "end": 1656.19,
+    "start_hms": "00:27:36",
+    "text": "in"
+  },
+  {
+    "start": 1656.19,
+    "end": 1656.41,
+    "start_hms": "00:27:36",
+    "text": "eine"
+  },
+  {
+    "start": 1656.41,
+    "end": 1656.85,
+    "start_hms": "00:27:36",
+    "text": "Richtung"
+  },
+  {
+    "start": 1656.85,
+    "end": 1660.89,
+    "start_hms": "00:27:37",
+    "text": "so"
+  },
+  {
+    "start": 1660.89,
+    "end": 1661.43,
+    "start_hms": "00:27:41",
+    "text": "verschiebt,"
+  },
+  {
+    "start": 1661.51,
+    "end": 1661.61,
+    "start_hms": "00:27:42",
+    "text": "aber"
+  },
+  {
+    "start": 1661.61,
+    "end": 1661.75,
+    "start_hms": "00:27:42",
+    "text": "ist"
+  },
+  {
+    "start": 1661.75,
+    "end": 1662.01,
+    "start_hms": "00:27:42",
+    "text": "egal."
+  },
+  {
+    "start": 1663.17,
+    "end": 1663.57,
+    "start_hms": "00:27:43",
+    "text": "Kriege"
+  },
+  {
+    "start": 1663.57,
+    "end": 1663.93,
+    "start_hms": "00:27:44",
+    "text": "ich raus,"
+  },
+  {
+    "start": 1664.03,
+    "end": 1664.15,
+    "start_hms": "00:27:44",
+    "text": "kann"
+  },
+  {
+    "start": 1664.15,
+    "end": 1664.27,
+    "start_hms": "00:27:44",
+    "text": "ich"
+  },
+  {
+    "start": 1664.27,
+    "end": 1664.41,
+    "start_hms": "00:27:44",
+    "text": "dann"
+  },
+  {
+    "start": 1664.41,
+    "end": 1664.55,
+    "start_hms": "00:27:44",
+    "text": "beim"
+  },
+  {
+    "start": 1664.55,
+    "end": 1664.75,
+    "start_hms": "00:27:45",
+    "text": "nächsten"
+  },
+  {
+    "start": 1664.75,
+    "end": 1664.95,
+    "start_hms": "00:27:45",
+    "text": "Mal"
+  },
+  {
+    "start": 1664.95,
+    "end": 1665.11,
+    "start_hms": "00:27:45",
+    "text": "was"
+  },
+  {
+    "start": 1665.11,
+    "end": 1665.39,
+    "start_hms": "00:27:45",
+    "text": "sagen."
+  },
+  {
+    "start": 1667.09,
+    "end": 1667.55,
+    "start_hms": "00:27:47",
+    "text": "Für"
+  },
+  {
+    "start": 1667.55,
+    "end": 1667.89,
+    "start_hms": "00:27:48",
+    "text": "jetzt"
+  },
+  {
+    "start": 1667.89,
+    "end": 1668.13,
+    "start_hms": "00:27:48",
+    "text": "ist"
+  },
+  {
+    "start": 1668.13,
+    "end": 1668.27,
+    "start_hms": "00:27:48",
+    "text": "es"
+  },
+  {
+    "start": 1668.27,
+    "end": 1669.33,
+    "start_hms": "00:27:48",
+    "text": "erst"
+  },
+  {
+    "start": 1669.33,
+    "end": 1669.69,
+    "start_hms": "00:27:49",
+    "text": "mal"
+  },
+  {
+    "start": 1669.69,
+    "end": 1670.29,
+    "start_hms": "00:27:50",
+    "text": "das"
+  },
+  {
+    "start": 1670.29,
+    "end": 1672.29,
+    "start_hms": "00:27:50",
+    "text": "Ergebnis,"
+  },
+  {
+    "start": 1672.51,
+    "end": 1672.55,
+    "start_hms": "00:27:53",
+    "text": "was"
+  },
+  {
+    "start": 1672.55,
+    "end": 1672.69,
+    "start_hms": "00:27:53",
+    "text": "man"
+  },
+  {
+    "start": 1672.69,
+    "end": 1672.91,
+    "start_hms": "00:27:53",
+    "text": "haben"
+  },
+  {
+    "start": 1672.91,
+    "end": 1673.09,
+    "start_hms": "00:27:53",
+    "text": "will."
+  },
+  {
+    "start": 1673.23,
+    "end": 1673.33,
+    "start_hms": "00:27:53",
+    "text": "Also"
+  },
+  {
+    "start": 1673.33,
+    "end": 1673.49,
+    "start_hms": "00:27:53",
+    "text": "hier"
+  },
+  {
+    "start": 1673.49,
+    "end": 1673.63,
+    "start_hms": "00:27:53",
+    "text": "wird"
+  },
+  {
+    "start": 1673.63,
+    "end": 1673.81,
+    "start_hms": "00:27:54",
+    "text": "jetzt"
+  },
+  {
+    "start": 1673.81,
+    "end": 1674.23,
+    "start_hms": "00:27:54",
+    "text": "wirklich"
+  },
+  {
+    "start": 1674.23,
+    "end": 1675.11,
+    "start_hms": "00:27:54",
+    "text": "auf"
+  },
+  {
+    "start": 1675.11,
+    "end": 1675.67,
+    "start_hms": "00:27:55",
+    "text": "Basis"
+  },
+  {
+    "start": 1675.67,
+    "end": 1675.95,
+    "start_hms": "00:27:56",
+    "text": "von"
+  },
+  {
+    "start": 1675.95,
+    "end": 1676.43,
+    "start_hms": "00:27:56",
+    "text": "diesem"
+  },
+  {
+    "start": 1676.43,
+    "end": 1677.51,
+    "start_hms": "00:27:56",
+    "text": "von"
+  },
+  {
+    "start": 1677.51,
+    "end": 1677.71,
+    "start_hms": "00:27:58",
+    "text": "dieser"
+  },
+  {
+    "start": 1677.71,
+    "end": 1678.43,
+    "start_hms": "00:27:58",
+    "text": "Textur"
+  },
+  {
+    "start": 1678.43,
+    "end": 1678.91,
+    "start_hms": "00:27:58",
+    "text": "neue"
+  },
+  {
+    "start": 1678.91,
+    "end": 1679.63,
+    "start_hms": "00:27:59",
+    "text": "Geometrie"
+  },
+  {
+    "start": 1679.63,
+    "end": 1681.41,
+    "start_hms": "00:28:00",
+    "text": "erzeugt,"
+  },
+  {
+    "start": 1681.41,
+    "end": 1682.51,
+    "start_hms": "00:28:01",
+    "text": "die"
+  },
+  {
+    "start": 1682.51,
+    "end": 1684.45,
+    "start_hms": "00:28:03",
+    "text": "dann"
+  },
+  {
+    "start": 1684.45,
+    "end": 1685.09,
+    "start_hms": "00:28:04",
+    "text": "eben"
+  },
+  {
+    "start": 1685.09,
+    "end": 1686.55,
+    "start_hms": "00:28:05",
+    "text": "auch"
+  },
+  {
+    "start": 1686.55,
+    "end": 1687.49,
+    "start_hms": "00:28:07",
+    "text": "ja"
+  },
+  {
+    "start": 1687.49,
+    "end": 1688.77,
+    "start_hms": "00:28:07",
+    "text": "auf"
+  },
+  {
+    "start": 1688.77,
+    "end": 1689.51,
+    "start_hms": "00:28:09",
+    "text": "hier"
+  },
+  {
+    "start": 1689.51,
+    "end": 1690.47,
+    "start_hms": "00:28:10",
+    "text": "alles so"
+  },
+  {
+    "start": 1690.47,
+    "end": 1691.01,
+    "start_hms": "00:28:10",
+    "text": "reagiert,"
+  },
+  {
+    "start": 1691.13,
+    "end": 1691.47,
+    "start_hms": "00:28:11",
+    "text": "wie sie"
+  },
+  {
+    "start": 1691.47,
+    "end": 1692.35,
+    "start_hms": "00:28:11",
+    "text": "normalerweise"
+  },
+  {
+    "start": 1692.35,
+    "end": 1693.25,
+    "start_hms": "00:28:12",
+    "text": "reagieren würde."
+  },
+  {
+    "start": 1694.25,
+    "end": 1695.19,
+    "start_hms": "00:28:14",
+    "text": "Wenn es"
+  },
+  {
+    "start": 1695.19,
+    "end": 1696.01,
+    "start_hms": "00:28:15",
+    "text": "gemodelt wäre,"
+  },
+  {
+    "start": 1696.01,
+    "end": 1696.87,
+    "start_hms": "00:28:16",
+    "text": "was wir"
+  },
+  {
+    "start": 1696.87,
+    "end": 1697.25,
+    "start_hms": "00:28:17",
+    "text": "noch machen"
+  },
+  {
+    "start": 1697.25,
+    "end": 1697.67,
+    "start_hms": "00:28:17",
+    "text": "können,"
+  },
+  {
+    "start": 1699.09,
+    "end": 1699.27,
+    "start_hms": "00:28:19",
+    "text": "was"
+  },
+  {
+    "start": 1699.27,
+    "end": 1699.49,
+    "start_hms": "00:28:19",
+    "text": "noch"
+  },
+  {
+    "start": 1699.49,
+    "end": 1699.81,
+    "start_hms": "00:28:19",
+    "text": "ganz"
+  },
+  {
+    "start": 1699.81,
+    "end": 1700.85,
+    "start_hms": "00:28:20",
+    "text": "gut"
+  },
+  {
+    "start": 1700.85,
+    "end": 1701.45,
+    "start_hms": "00:28:21",
+    "text": "aussehen"
+  },
+  {
+    "start": 1701.45,
+    "end": 1702.09,
+    "start_hms": "00:28:21",
+    "text": "könnte,"
+  },
+  {
+    "start": 1703.13,
+    "end": 1707.61,
+    "start_hms": "00:28:23",
+    "text": "gab es"
+  },
+  {
+    "start": 1707.61,
+    "end": 1707.91,
+    "start_hms": "00:28:28",
+    "text": "doch"
+  },
+  {
+    "start": 1707.91,
+    "end": 1708.29,
+    "start_hms": "00:28:28",
+    "text": "eine"
+  },
+  {
+    "start": 1708.29,
+    "end": 1709.01,
+    "start_hms": "00:28:28",
+    "text": "Möglichkeit"
+  },
+  {
+    "start": 1709.01,
+    "end": 1713.32,
+    "start_hms": "00:28:29",
+    "text": "oder"
+  },
+  {
+    "start": 1713.32,
+    "end": 1713.54,
+    "start_hms": "00:28:33",
+    "text": "auch"
+  },
+  {
+    "start": 1713.54,
+    "end": 1713.84,
+    "start_hms": "00:28:34",
+    "text": "nicht,"
+  },
+  {
+    "start": 1715.06,
+    "end": 1715.22,
+    "start_hms": "00:28:35",
+    "text": "weil"
+  },
+  {
+    "start": 1715.22,
+    "end": 1715.36,
+    "start_hms": "00:28:35",
+    "text": "wenn"
+  },
+  {
+    "start": 1715.36,
+    "end": 1715.52,
+    "start_hms": "00:28:35",
+    "text": "wir"
+  },
+  {
+    "start": 1715.52,
+    "end": 1716.18,
+    "start_hms": "00:28:36",
+    "text": "jetzt"
+  },
+  {
+    "start": 1716.18,
+    "end": 1716.46,
+    "start_hms": "00:28:36",
+    "text": "hier"
+  },
+  {
+    "start": 1716.46,
+    "end": 1717.3,
+    "start_hms": "00:28:36",
+    "text": "diese"
+  },
+  {
+    "start": 1717.3,
+    "end": 1721.8,
+    "start_hms": "00:28:37",
+    "text": "Textur"
+  },
+  {
+    "start": 1721.8,
+    "end": 1721.96,
+    "start_hms": "00:28:42",
+    "text": "wieder"
+  },
+  {
+    "start": 1721.96,
+    "end": 1722.26,
+    "start_hms": "00:28:42",
+    "text": "ein bisschen"
+  },
+  {
+    "start": 1722.26,
+    "end": 1722.74,
+    "start_hms": "00:28:42",
+    "text": "weicher"
+  },
+  {
+    "start": 1722.74,
+    "end": 1723.46,
+    "start_hms": "00:28:43",
+    "text": "bekämen,"
+  },
+  {
+    "start": 1727.03,
+    "end": 1727.43,
+    "start_hms": "00:28:47",
+    "text": "dann"
+  },
+  {
+    "start": 1727.43,
+    "end": 1729.76,
+    "start_hms": "00:28:47",
+    "text": "würde"
+  },
+  {
+    "start": 1729.76,
+    "end": 1730.56,
+    "start_hms": "00:28:50",
+    "text": "das"
+  },
+  {
+    "start": 1730.56,
+    "end": 1730.72,
+    "start_hms": "00:28:51",
+    "text": "jetzt"
+  },
+  {
+    "start": 1730.72,
+    "end": 1730.88,
+    "start_hms": "00:28:51",
+    "text": "hier"
+  },
+  {
+    "start": 1730.88,
+    "end": 1731.0,
+    "start_hms": "00:28:51",
+    "text": "nicht"
+  },
+  {
+    "start": 1731.0,
+    "end": 1731.2,
+    "start_hms": "00:28:51",
+    "text": "so"
+  },
+  {
+    "start": 1731.2,
+    "end": 1731.68,
+    "start_hms": "00:28:51",
+    "text": "fest,"
+  },
+  {
+    "start": 1731.9,
+    "end": 1732.36,
+    "start_hms": "00:28:52",
+    "text": "so"
+  },
+  {
+    "start": 1732.36,
+    "end": 1733.14,
+    "start_hms": "00:28:52",
+    "text": "steil"
+  },
+  {
+    "start": 1733.14,
+    "end": 1733.42,
+    "start_hms": "00:28:53",
+    "text": "sein,"
+  },
+  {
+    "start": 1733.58,
+    "end": 1733.66,
+    "start_hms": "00:28:54",
+    "text": "sondern"
+  },
+  {
+    "start": 1733.66,
+    "end": 1733.96,
+    "start_hms": "00:28:54",
+    "text": "so"
+  },
+  {
+    "start": 1733.96,
+    "end": 1734.84,
+    "start_hms": "00:28:54",
+    "text": "abgerundet."
+  },
+  {
+    "start": 1734.84,
+    "end": 1736.22,
+    "start_hms": "00:28:55",
+    "text": "Aber"
+  },
+  {
+    "start": 1736.22,
+    "end": 1736.84,
+    "start_hms": "00:28:56",
+    "text": "ich"
+  },
+  {
+    "start": 1736.84,
+    "end": 1737.22,
+    "start_hms": "00:28:57",
+    "text": "weiß"
+  },
+  {
+    "start": 1737.22,
+    "end": 1737.56,
+    "start_hms": "00:28:57",
+    "text": "nicht,"
+  },
+  {
+    "start": 1737.86,
+    "end": 1738.02,
+    "start_hms": "00:28:58",
+    "text": "ob"
+  },
+  {
+    "start": 1738.02,
+    "end": 1738.52,
+    "start_hms": "00:28:58",
+    "text": "das"
+  },
+  {
+    "start": 1738.52,
+    "end": 1741.95,
+    "start_hms": "00:28:59",
+    "text": "hiermit"
+  },
+  {
+    "start": 1741.95,
+    "end": 1742.27,
+    "start_hms": "00:29:02",
+    "text": "so"
+  },
+  {
+    "start": 1742.27,
+    "end": 1742.65,
+    "start_hms": "00:29:02",
+    "text": "einfach"
+  },
+  {
+    "start": 1742.65,
+    "end": 1743.49,
+    "start_hms": "00:29:03",
+    "text": "funktioniert."
+  },
+  {
+    "start": 1746.06,
+    "end": 1746.54,
+    "start_hms": "00:29:06",
+    "text": "Blur"
+  },
+  {
+    "start": 1746.54,
+    "end": 1746.86,
+    "start_hms": "00:29:07",
+    "text": "gibt es"
+  },
+  {
+    "start": 1746.86,
+    "end": 1747.24,
+    "start_hms": "00:29:07",
+    "text": "auf jeden Fall"
+  },
+  {
+    "start": 1747.24,
+    "end": 1747.58,
+    "start_hms": "00:29:07",
+    "text": "nicht."
+  },
+  {
+    "start": 1749.76,
+    "end": 1750.48,
+    "start_hms": "00:29:10",
+    "text": "Müsste"
+  },
+  {
+    "start": 1750.48,
+    "end": 1750.64,
+    "start_hms": "00:29:10",
+    "text": "man"
+  },
+  {
+    "start": 1750.64,
+    "end": 1751.1,
+    "start_hms": "00:29:11",
+    "text": "wahrscheinlich"
+  },
+  {
+    "start": 1751.1,
+    "end": 1751.92,
+    "start_hms": "00:29:11",
+    "text": "irgendwie"
+  },
+  {
+    "start": 1751.92,
+    "end": 1755.62,
+    "start_hms": "00:29:12",
+    "text": "selber"
+  },
+  {
+    "start": 1755.62,
+    "end": 1756.28,
+    "start_hms": "00:29:16",
+    "text": "zusammen"
+  },
+  {
+    "start": 1756.28,
+    "end": 1757.6,
+    "start_hms": "00:29:16",
+    "text": "zimmern."
+  },
+  {
+    "start": 1762.52,
+    "end": 1763.02,
+    "start_hms": "00:29:23",
+    "text": "Dieses"
+  },
+  {
+    "start": 1763.02,
+    "end": 1767.98,
+    "start_hms": "00:29:23",
+    "text": "Ne,"
+  },
+  {
+    "start": 1768.08,
+    "end": 1768.46,
+    "start_hms": "00:29:28",
+    "text": "jetzt lassen"
+  },
+  {
+    "start": 1768.46,
+    "end": 1768.62,
+    "start_hms": "00:29:28",
+    "text": "wir es"
+  },
+  {
+    "start": 1768.62,
+    "end": 1768.82,
+    "start_hms": "00:29:29",
+    "text": "einfach"
+  },
+  {
+    "start": 1768.82,
+    "end": 1769.16,
+    "start_hms": "00:29:29",
+    "text": "erst mal"
+  },
+  {
+    "start": 1769.16,
+    "end": 1769.38,
+    "start_hms": "00:29:29",
+    "text": "so,"
+  },
+  {
+    "start": 1770.26,
+    "end": 1771.2,
+    "start_hms": "00:29:30",
+    "text": "weil"
+  },
+  {
+    "start": 1771.2,
+    "end": 1774.41,
+    "start_hms": "00:29:31",
+    "text": "das"
+  },
+  {
+    "start": 1774.41,
+    "end": 1776.95,
+    "start_hms": "00:29:34",
+    "text": "an sich"
+  },
+  {
+    "start": 1776.95,
+    "end": 1777.35,
+    "start_hms": "00:29:37",
+    "text": "jetzt"
+  },
+  {
+    "start": 1777.35,
+    "end": 1777.97,
+    "start_hms": "00:29:37",
+    "text": "erst mal"
+  },
+  {
+    "start": 1777.97,
+    "end": 1778.63,
+    "start_hms": "00:29:38",
+    "text": "schon"
+  },
+  {
+    "start": 1778.63,
+    "end": 1779.73,
+    "start_hms": "00:29:39",
+    "text": "die"
+  },
+  {
+    "start": 1779.73,
+    "end": 1780.41,
+    "start_hms": "00:29:40",
+    "text": "richtige"
+  },
+  {
+    "start": 1780.41,
+    "end": 1780.77,
+    "start_hms": "00:29:40",
+    "text": "Richtung"
+  },
+  {
+    "start": 1780.77,
+    "end": 1781.11,
+    "start_hms": "00:29:41",
+    "text": "ist"
+  },
+  {
+    "start": 1781.11,
+    "end": 1781.51,
+    "start_hms": "00:29:41",
+    "text": "und"
+  },
+  {
+    "start": 1781.51,
+    "end": 1782.61,
+    "start_hms": "00:29:42",
+    "text": "ich"
+  },
+  {
+    "start": 1782.61,
+    "end": 1782.79,
+    "start_hms": "00:29:43",
+    "text": "jetzt"
+  },
+  {
+    "start": 1782.79,
+    "end": 1783.09,
+    "start_hms": "00:29:43",
+    "text": "gleich"
+  },
+  {
+    "start": 1783.09,
+    "end": 1783.27,
+    "start_hms": "00:29:43",
+    "text": "noch"
+  },
+  {
+    "start": 1783.27,
+    "end": 1783.43,
+    "start_hms": "00:29:43",
+    "text": "die"
+  },
+  {
+    "start": 1783.43,
+    "end": 1783.63,
+    "start_hms": "00:29:43",
+    "text": "Sachen"
+  },
+  {
+    "start": 1783.63,
+    "end": 1783.79,
+    "start_hms": "00:29:44",
+    "text": "in"
+  },
+  {
+    "start": 1783.79,
+    "end": 1784.25,
+    "start_hms": "00:29:44",
+    "text": "Milias"
+  },
+  {
+    "start": 1784.25,
+    "end": 1784.59,
+    "start_hms": "00:29:44",
+    "text": "mache"
+  },
+  {
+    "start": 1784.59,
+    "end": 1786.13,
+    "start_hms": "00:29:45",
+    "text": "und"
+  },
+  {
+    "start": 1786.13,
+    "end": 1786.53,
+    "start_hms": "00:29:46",
+    "text": "dann"
+  },
+  {
+    "start": 1786.53,
+    "end": 1787.19,
+    "start_hms": "00:29:47",
+    "text": "bis zum nächsten"
+  },
+  {
+    "start": 1787.19,
+    "end": 1787.35,
+    "start_hms": "00:29:47",
+    "text": "Mal"
+  },
+  {
+    "start": 1787.35,
+    "end": 1787.59,
+    "start_hms": "00:29:47",
+    "text": "noch mal"
+  },
+  {
+    "start": 1787.59,
+    "end": 1787.79,
+    "start_hms": "00:29:48",
+    "text": "schauen,"
+  },
+  {
+    "start": 1788.01,
+    "end": 1788.03,
+    "start_hms": "00:29:48",
+    "text": "warum"
+  },
+  {
+    "start": 1788.03,
+    "end": 1788.41,
+    "start_hms": "00:29:48",
+    "text": "sich das"
+  },
+  {
+    "start": 1788.41,
+    "end": 1788.59,
+    "start_hms": "00:29:48",
+    "text": "so"
+  },
+  {
+    "start": 1788.59,
+    "end": 1789.23,
+    "start_hms": "00:29:49",
+    "text": "verzieht"
+  },
+  {
+    "start": 1789.23,
+    "end": 1791.81,
+    "start_hms": "00:29:49",
+    "text": "und"
+  },
+  {
+    "start": 1791.81,
+    "end": 1792.11,
+    "start_hms": "00:29:52",
+    "text": "wie man"
+  },
+  {
+    "start": 1792.11,
+    "end": 1792.47,
+    "start_hms": "00:29:52",
+    "text": "vielleicht"
+  },
+  {
+    "start": 1792.47,
+    "end": 1792.87,
+    "start_hms": "00:29:52",
+    "text": "diese"
+  },
+  {
+    "start": 1792.87,
+    "end": 1793.67,
+    "start_hms": "00:29:53",
+    "text": "Textur"
+  },
+  {
+    "start": 1793.67,
+    "end": 1793.95,
+    "start_hms": "00:29:54",
+    "text": "noch ein"
+  },
+  {
+    "start": 1793.95,
+    "end": 1794.15,
+    "start_hms": "00:29:54",
+    "text": "bisschen"
+  },
+  {
+    "start": 1794.15,
+    "end": 1794.83,
+    "start_hms": "00:29:54",
+    "text": "weichzeichnen"
+  },
+  {
+    "start": 1794.83,
+    "end": 1795.21,
+    "start_hms": "00:29:55",
+    "text": "könnte."
+  },
+  {
+    "start": 1796.95,
+    "end": 1797.39,
+    "start_hms": "00:29:57",
+    "text": "Dann"
+  },
+  {
+    "start": 1797.39,
+    "end": 1797.55,
+    "start_hms": "00:29:57",
+    "text": "können"
+  },
+  {
+    "start": 1797.55,
+    "end": 1797.67,
+    "start_hms": "00:29:58",
+    "text": "wir"
+  },
+  {
+    "start": 1797.67,
+    "end": 1797.89,
+    "start_hms": "00:29:58",
+    "text": "dem"
+  },
+  {
+    "start": 1797.89,
+    "end": 1798.31,
+    "start_hms": "00:29:58",
+    "text": "einfach"
+  },
+  {
+    "start": 1798.31,
+    "end": 1798.51,
+    "start_hms": "00:29:58",
+    "text": "beim"
+  },
+  {
+    "start": 1798.51,
+    "end": 1798.71,
+    "start_hms": "00:29:59",
+    "text": "nächsten"
+  },
+  {
+    "start": 1798.71,
+    "end": 1798.87,
+    "start_hms": "00:29:59",
+    "text": "Mal"
+  },
+  {
+    "start": 1798.87,
+    "end": 1799.31,
+    "start_hms": "00:29:59",
+    "text": "weitermachen."
+  },
+  {
+    "start": 1801.23,
+    "end": 1801.53,
+    "start_hms": "00:30:01",
+    "text": "Aber"
+  },
+  {
+    "start": 1801.53,
+    "end": 1805.44,
+    "start_hms": "00:30:02",
+    "text": "keine Ahnung,"
+  },
+  {
+    "start": 1805.68,
+    "end": 1806.02,
+    "start_hms": "00:30:06",
+    "text": "ich finde"
+  },
+  {
+    "start": 1806.02,
+    "end": 1807.16,
+    "start_hms": "00:30:06",
+    "text": "nach wie vor"
+  },
+  {
+    "start": 1807.16,
+    "end": 1808.62,
+    "start_hms": "00:30:07",
+    "text": "irgendwie"
+  },
+  {
+    "start": 1808.62,
+    "end": 1809.28,
+    "start_hms": "00:30:09",
+    "text": "beeindruckend,"
+  },
+  {
+    "start": 1809.28,
+    "end": 1809.78,
+    "start_hms": "00:30:09",
+    "text": "was man da"
+  },
+  {
+    "start": 1809.78,
+    "end": 1810.14,
+    "start_hms": "00:30:10",
+    "text": "so mal"
+  },
+  {
+    "start": 1810.14,
+    "end": 1810.9,
+    "start_hms": "00:30:10",
+    "text": "mit"
+  },
+  {
+    "start": 1810.9,
+    "end": 1811.6,
+    "start_hms": "00:30:11",
+    "text": "so ein paar"
+  },
+  {
+    "start": 1811.6,
+    "end": 1811.94,
+    "start_hms": "00:30:12",
+    "text": "Notes"
+  },
+  {
+    "start": 1811.94,
+    "end": 1812.34,
+    "start_hms": "00:30:12",
+    "text": "zusammen"
+  },
+  {
+    "start": 1812.34,
+    "end": 1812.6,
+    "start_hms": "00:30:12",
+    "text": "machen"
+  },
+  {
+    "start": 1812.6,
+    "end": 1812.92,
+    "start_hms": "00:30:13",
+    "text": "kann."
+  },
+  {
+    "start": 1816.35,
+    "end": 1816.99,
+    "start_hms": "00:30:16",
+    "text": "Generell,"
+  },
+  {
+    "start": 1817.05,
+    "end": 1817.25,
+    "start_hms": "00:30:17",
+    "text": "was man"
+  },
+  {
+    "start": 1817.25,
+    "end": 1817.63,
+    "start_hms": "00:30:17",
+    "text": "mit den"
+  },
+  {
+    "start": 1817.63,
+    "end": 1818.65,
+    "start_hms": "00:30:18",
+    "text": "Materialien"
+  },
+  {
+    "start": 1818.65,
+    "end": 1818.85,
+    "start_hms": "00:30:19",
+    "text": "machen"
+  },
+  {
+    "start": 1818.85,
+    "end": 1819.11,
+    "start_hms": "00:30:19",
+    "text": "kann."
+  },
+  {
+    "start": 1822.85,
+    "end": 1823.11,
+    "start_hms": "00:30:23",
+    "text": "Und"
+  },
+  {
+    "start": 1823.11,
+    "end": 1824.07,
+    "start_hms": "00:30:23",
+    "text": "genau,"
+  },
+  {
+    "start": 1824.29,
+    "end": 1824.45,
+    "start_hms": "00:30:24",
+    "text": "also"
+  },
+  {
+    "start": 1824.45,
+    "end": 1825.77,
+    "start_hms": "00:30:24",
+    "text": "insofern,"
+  },
+  {
+    "start": 1827.25,
+    "end": 1827.73,
+    "start_hms": "00:30:27",
+    "text": "wenn es"
+  },
+  {
+    "start": 1827.73,
+    "end": 1827.95,
+    "start_hms": "00:30:28",
+    "text": "keine"
+  },
+  {
+    "start": 1827.95,
+    "end": 1828.55,
+    "start_hms": "00:30:28",
+    "text": "Fragen gibt,"
+  },
+  {
+    "start": 1829.75,
+    "end": 1830.05,
+    "start_hms": "00:30:30",
+    "text": "dann"
+  },
+  {
+    "start": 1830.05,
+    "end": 1831.23,
+    "start_hms": "00:30:30",
+    "text": "würde ich"
+  },
+  {
+    "start": 1831.23,
+    "end": 1832.55,
+    "start_hms": "00:30:31",
+    "text": "den"
+  },
+  {
+    "start": 1832.55,
+    "end": 1832.99,
+    "start_hms": "00:30:33",
+    "text": "Elias"
+  },
+  {
+    "start": 1832.99,
+    "end": 1833.65,
+    "start_hms": "00:30:33",
+    "text": "weitermachen"
+  },
+  {
+    "start": 1833.65,
+    "end": 1834.55,
+    "start_hms": "00:30:34",
+    "text": "und wir"
+  },
+  {
+    "start": 1834.55,
+    "end": 1835.73,
+    "start_hms": "00:30:35",
+    "text": "hören uns"
+  },
+  {
+    "start": 1835.73,
+    "end": 1836.09,
+    "start_hms": "00:30:36",
+    "text": "nächste"
+  },
+  {
+    "start": 1836.09,
+    "end": 1836.43,
+    "start_hms": "00:30:36",
+    "text": "Woche."
+  },
+  {
+    "start": 1845.52,
+    "end": 1845.94,
+    "start_hms": "00:30:46",
+    "text": "Tschüss!"
+  },
+  {
+    "start": 1845.94,
+    "end": 1847.0,
+    "start_hms": "00:30:46",
+    "text": "Tschüss!"
+  },
+  {
+    "start": 1847.0,
+    "end": 1848.0,
+    "start_hms": "00:30:47",
+    "text": "Tschüss!"
+  }
+]

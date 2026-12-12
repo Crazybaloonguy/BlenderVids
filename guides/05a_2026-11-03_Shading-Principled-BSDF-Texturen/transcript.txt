@@ -1,0 +1,6651 @@
+[00:09:06] So, hallo, genau, um direkt mal auf die Frage zu antworten, die, ich mache das im Anschluss, also wir hören halt ein bisschen früher auf und dann mache ich das in Ilias noch rein, ich wollte es die letzte Woche machen, beziehungsweise ich habe es angekündigt, das Problem war, dass ich vergessen habe, dass Ferien waren und mit zwei kleinen Kindern,
+[00:09:37] die dann den ganzen Tag da sind, ist es ein bisschen schwierig, dann irgendwas hinzubekommen. Ich mache das nachher gleich, schreibe dann auch alles rein bezüglich den Abgaben, mache auch die Abgabetermine dann in den Kalender schon mit in Ilias mit rein, dass das klar ist, wann da was gemacht werden muss oder bis wann dann was gemacht werden muss und dann sollte das eigentlich passen.
+[00:10:03] Gut, letzte Woche hatten wir nochmal das Thema Modeling mit so ein paar Spezialthemen.
+[00:10:24] Das war einmal hier mittig noch die, das Scouting, hier die Kurven und ganz links dieses SDF-Thema, also voxelbasiertes Modeling.
+[00:10:42] Und damit sind wir jetzt eigentlich so mit den
+[00:10:45] ja, grundlegenden Themen, was das Modeling angeht, auf jeden Fall mal durch.
+[00:10:53] Und würden dann jetzt weitermachen mit den
+[00:10:57] Materialien.
+[00:11:01] Also das, was jetzt hier
+[00:11:03] diese Körper so grün macht
+[00:11:06] und so leicht
+[00:11:08] spiegeln lässt.
+[00:11:12] Ganz gut ist, dass wir ja mittlerweile schon
+[00:11:19] über die
+[00:11:21] Geometry Nodes
+[00:11:23] diese
+[00:11:24] Node-basierte
+[00:11:26] Editor-Ansicht
+[00:11:29] hier in Blender kennen.
+[00:11:32] Und die
+[00:11:33] Materialien funktionieren
+[00:11:35] im Grunde über
+[00:11:37] den gleichen Editor.
+[00:11:39] Die hatten das als erstes.
+[00:11:41] Und das gibt es hier in dem Bereich Shading.
+[00:11:47] Das heißt, wenn ich hier mal auf Shading klicke, dann
+[00:11:51] macht er das da auf und zeigt es auch noch mal
+[00:11:53] erst wieder ganz klein an.
+[00:11:57] Der zeigt es in so einer
+[00:11:58] Material-Preview
+[00:12:00] Ansicht an.
+[00:12:06] Die funktioniert ganz okay, um das mal so grob beurteilen zu können.
+[00:12:11] Aber sinnvoller ist es eigentlich, das hier mit einem Random-Modus zu machen.
+[00:12:16] Erst mal grundsätzlich zu Materialien.
+[00:12:25] Die Optionen dafür gibt es hier rechts.
+[00:12:34] Ganz normal auch, wie wir wahrscheinlich schon das eine oder andere Mal gesehen haben.
+[00:12:39] Hier kann ich Materialien hinzufügen.
+[00:12:44] Da kann ich verschiedene
+[00:12:45] Einstellungen für diese Materialien
+[00:12:47] treffen.
+[00:12:49] Zum Beispiel
+[00:12:49] das Placement, das schauen wir uns mal noch an.
+[00:12:55] Volumes
+[00:12:55] schauen wir uns an.
+[00:12:56] Das heißt, alles was ich hier einstelle, gilt für das jeweilige Objekt.
+[00:13:11] Alles was ich dann hier in dem Editor einstelle, gilt für das Material.
+[00:13:22] Klick-Dingster.
+[00:13:46] Genau.
+[00:13:51] Die Materialien in Länder basieren auf der PBR-Technik.
+[00:14:01] PBR.
+[00:14:02] Physically Based Rendering.
+[00:14:05] Das hat sich irgendwann mal irgendjemand ausgedacht.
+[00:14:09] Dass man da ja eigentlich so das, was in der Realität irgendwelche Eigenschaften
+[00:14:16] von Materialien sind, dass man das ja sozusagen nachstellen könnte und damit dann vielleicht
+[00:14:22] realistischere Ergebnisse bekommen kann.
+[00:14:27] Hier nennt sich das BSDF.
+[00:14:28] BSDF steht für, habe ich vergessen.
+[00:14:32] Ist aber im Grunde genau das Gleiche.
+[00:14:34] Das heißt, wenn man jetzt auch irgendwelche Game Engines oder sowas schon mal gesehen hat,
+[00:14:38] da drin wird das gleiche Prinzip verwendet mittlerweile.
+[00:14:42] Ja, eigentlich wird mittlerweile das in fast allen Programmen in die Richtung so gemacht mit den
+[00:14:55] verschiedenen Channels, die wir uns noch anschauen.
+[00:14:58] Und deswegen ist es eigentlich auch ganz, ganz gut, weil man da dann zum einen eben Sachen in Blender
+[00:15:07] machen kann und dann problemlos zum Beispiel in eine Game Engine reinbekommt, inklusive den
+[00:15:12] Materialien oder da eben auch Zwischenschritte reinmachen kann.
+[00:15:19] Es gibt zum Beispiel verschiedene Software, die genau darauf spezialisiert ist, solche Materialien zu erstellen.
+[00:15:31] Und mit denen kann man dann halt mit Blender arbeiten, mit Cinema 4D arbeiten, mit einer Game Engine arbeiten und so weiter.
+[00:15:38] Genau.
+[00:15:42] Was macht jetzt aber dieses
+[00:15:45] BSDF oder PBR
+[00:15:47] aus?
+[00:15:51] Das, also
+[00:15:52] das Auffälligste und das, was man
+[00:15:54] immer direkt sieht,
+[00:15:56] sind eigentlich so diese
+[00:15:59] verschiedene
+[00:15:59] Kanäle, die wir hier haben.
+[00:16:02] Einmal dieses Metallic, Roughness,
+[00:16:05] Base Color und dann noch so ein paar andere.
+[00:16:07] Ähm, aber das sind so die, die, die typischen, die man so eigentlich immer dann irgendwie hat.
+[00:16:16] Und
+[00:16:16] der Gedanke dahinter ist einfach, dass hier die verschiedenen, ähm,
+[00:16:24] Kanäle im Grunde jeweils einen Aspekt von irgendwelchen Materialien, ähm,
+[00:16:33] nachstellen.
+[00:16:35] Zum Beispiel Base Color Boot, das ist relativ einfach.
+[00:16:38] Ach, das ist halt einfach nur die Farbe.
+[00:16:40] Ähm, Metallic ist, ähm,
+[00:16:46] steuert die
+[00:16:47] Metallicität des Materials, ähm, also ob das ein dielektrisches oder ein
+[00:16:56] ähm, leitendes Material ist.
+[00:17:00] Und
+[00:17:01] ich habe hier die Möglichkeit,
+[00:17:03] irgendwelche Werte einzutragen.
+[00:17:06] Wenn man es
+[00:17:09] streng nehmen würde, ist es falsch, weil
+[00:17:12] eigentlich
+[00:17:13] gibt es das nicht. Also
+[00:17:15] wenn, dann ist ein Material, ähm,
+[00:17:20] leitend oder halt dielektrisch.
+[00:17:23] Und dazwischen
+[00:17:24] gibt es eigentlich so nichts.
+[00:17:26] Hier ist es jetzt aber so, das ist jetzt
+[00:17:27] kein, kein,
+[00:17:29] keine
+[00:17:30] 100% genaue Repräsentation
+[00:17:33] der Realität, sondern es ist halt
+[00:17:35] am Ende auch immer noch ein Programm, wo
+[00:17:37] irgendwas dabei rauskommen soll,
+[00:17:39] was gut aussieht.
+[00:17:40] Und deswegen hat man dann
+[00:17:42] hier eben die
+[00:17:43] viel mehr Möglichkeiten, irgendwie
+[00:17:45] seine Materialien, ähm,
+[00:17:47] zu gestalten, wenn man das dann halt hier jetzt als
+[00:17:49] Slider macht, statt einfach nur
+[00:17:52] Null oder Eins.
+[00:17:53] Roughness
+[00:17:57] steuert die, ähm,
+[00:18:02] die, die, die, die
+[00:18:03] Mattigkeit, die Rauheit
+[00:18:06] der Oberfläche.
+[00:18:08] Das heißt, äh, je weiter ich das
+[00:18:10] runterdrehe, umso
+[00:18:13] mehr, also, so
+[00:18:15] deutlicher sind die
+[00:18:16] Spiegelungen in den Materialien.
+[00:18:19] Das ist so, es ist so
+[00:18:20] poliertes, ähm,
+[00:18:22] Metall.
+[00:18:27] Und, ähm,
+[00:18:29] so ist es halt ein sehr mattes Metall.
+[00:18:37] Genau.
+[00:18:38] Aber, was wir jetzt mal machen wollen, ähm,
+[00:18:40] ich stelle es mal wieder auf das Grün zurück,
+[00:18:42] das war jetzt ganz nett.
+[00:18:51] Der darf Grün behalten.
+[00:18:53] Wir geben jetzt den anderen, ähm,
+[00:18:55] Objekten einfach mal unterschiedliche
+[00:18:57] Materialien.
+[00:18:59] Einfach mal so, um zu sehen, was das so
+[00:19:01] geht und wie das so geht.
+[00:19:06] Dazu
+[00:19:06] wähle ich mir jetzt eben ein anderes
+[00:19:09] Objekt aus, zum Beispiel fange ich bei dem
+[00:19:11] hier drüben an.
+[00:19:13] Und, ähm, wenn ich das
+[00:19:15] anklick, dann sehe ich schon
+[00:19:17] hier bei Material, das hat gar
+[00:19:19] kein eigenes Material.
+[00:19:21] Dieses Material, was
+[00:19:23] das bekommt, ähm,
+[00:19:28] kommt wahrscheinlich
+[00:19:29] von den, von den
+[00:19:31] Geometry Nodes.
+[00:19:35] Wann ist das so?
+[00:19:38] Ja.
+[00:19:41] Er kriegt hier dieses Material
+[00:19:43] 001.
+[00:19:43] Das heißt, wenn ich das hier
+[00:19:45] rausnehme,
+[00:19:49] dann sollte es,
+[00:19:52] nein, jetzt komme ich hier nicht mehr
+[00:19:53] in mein Workspace.
+[00:20:01] Genau, das hat jetzt kein Material mehr.
+[00:20:03] Ähm,
+[00:20:05] ist jetzt
+[00:20:06] an sich nicht schlimm.
+[00:20:08] Ähm,
+[00:20:09] nur für das eine oder andere
+[00:20:11] müssen wir dann noch ein paar
+[00:20:12] Zusatzobjekte machen, aber das ist
+[00:20:13] jetzt erstmal egal.
+[00:20:15] Wir fangen jetzt mal hier mit an.
+[00:20:16] Also, wir machen
+[00:20:18] ein neues Material,
+[00:20:21] indem wir hier auf
+[00:20:21] New klicken.
+[00:20:25] Das wird dann diesem Objekt
+[00:20:26] auch zugewiesen.
+[00:20:29] Klingt aber nichts,
+[00:20:30] haben wir schon mal gesehen.
+[00:20:32] Ähm,
+[00:20:33] das heißt,
+[00:20:34] ich kann es hier theoretisch
+[00:20:34] auch wieder rausnehmen.
+[00:20:38] Das Material selbst
+[00:20:39] bleibt bestehen.
+[00:20:40] Ich habe jetzt hier
+[00:20:43] nur den Materialslot
+[00:20:44] von diesem Objekt
+[00:20:46] gelöscht.
+[00:20:47] Und das ist jetzt hier
+[00:20:48] wieder da,
+[00:20:49] aber warum,
+[00:20:50] weiß ich jetzt auch nicht.
+[00:20:52] Eigentlich sollte das
+[00:20:53] nicht so sein.
+[00:20:54] Ähm,
+[00:20:55] aber ist,
+[00:20:56] ist erstmal,
+[00:20:56] ist erstmal egal.
+[00:20:59] Weil,
+[00:21:00] ich überlege gerade,
+[00:21:01] wir machen am besten
+[00:21:02] für,
+[00:21:02] für die neuen Materialien
+[00:21:04] jeweils eigene
+[00:21:07] Objekte.
+[00:21:10] Das macht das Ganze
+[00:21:12] einfacher.
+[00:21:14] So.
+[00:21:16] Ähm,
+[00:21:16] wir können da trotzdem
+[00:21:17] ja die nehmen,
+[00:21:18] die wir hier jetzt haben.
+[00:21:20] Das heißt,
+[00:21:20] wir könnten
+[00:21:21] zum Beispiel
+[00:21:22] dieses hier
+[00:21:23] einmal
+[00:21:24] mit Shift-D
+[00:21:26] ähm,
+[00:21:29] duplizieren
+[00:21:29] und mit
+[00:21:31] X in dem Fall
+[00:21:34] verschieben
+[00:21:36] und
+[00:21:39] ich drehe es noch
+[00:21:40] ein bisschen.
+[00:21:45] Genau.
+[00:21:46] Bei diesem
+[00:21:47] muss ich jetzt hier
+[00:21:48] natürlich diese
+[00:21:49] Modifier anwenden.
+[00:21:51] Zum einen
+[00:21:52] diese
+[00:21:52] Geometry Nodes
+[00:21:54] und eben auch
+[00:21:56] die,
+[00:21:57] dieses
+[00:21:58] ähm,
+[00:22:00] Normal
+[00:22:01] Waiting.
+[00:22:02] Hier
+[00:22:03] bleibt alles gleich,
+[00:22:04] weil ich habe eine
+[00:22:05] richtige Kopie gemacht
+[00:22:06] oder ein Duplikat.
+[00:22:08] Das heißt,
+[00:22:08] das ist davon
+[00:22:10] unabhängig.
+[00:22:14] Genau.
+[00:22:15] Hier
+[00:22:16] habe ich dann
+[00:22:17] jetzt auch,
+[00:22:18] wie man sieht,
+[00:22:20] von den
+[00:22:20] Geometry Nodes
+[00:22:21] eben dieses
+[00:22:22] Material
+[00:22:22] ähm,
+[00:22:24] bekommen,
+[00:22:25] sozusagen,
+[00:22:26] in das Objekt rein.
+[00:22:28] aber wir wollen
+[00:22:30] das ja
+[00:22:30] mit einem
+[00:22:31] neuen machen.
+[00:22:33] Deswegen
+[00:22:33] kriege ich das
+[00:22:35] jetzt hier mal an
+[00:22:36] und drücke
+[00:22:37] hier auf
+[00:22:38] New
+[00:22:38] und habe jetzt
+[00:22:39] hier ein Material.
+[00:22:41] Dieses Material
+[00:22:41] ist hier in diesem
+[00:22:43] Slot
+[00:22:43] und damit
+[00:22:45] wirkt
+[00:22:46] dieses Material
+[00:22:46] jetzt eben auch
+[00:22:47] auf
+[00:22:47] dieses Objekt.
+[00:22:50] Und
+[00:22:53] damit können wir
+[00:22:58] starten,
+[00:22:58] unser eigenes
+[00:22:59] Material zu machen.
+[00:23:01] So eine Art
+[00:23:02] Metall habe ich hier ja schon.
+[00:23:03] Das können wir dann
+[00:23:04] nochmal kurz durchgehen,
+[00:23:05] was da jetzt
+[00:23:07] genau so
+[00:23:07] die
+[00:23:09] Besonderheiten
+[00:23:10] sind, aber im Grunde
+[00:23:11] ist es halt einfach
+[00:23:12] dieses Metallic
+[00:23:12] auf 1 drehen
+[00:23:13] und in dem Fall
+[00:23:15] jetzt die Roughness
+[00:23:16] auch ein bisschen hoch,
+[00:23:17] dass es halt diesen
+[00:23:17] matten Charakter
+[00:23:18] bekommt.
+[00:23:20] Wenn wir jetzt mal
+[00:23:21] eher in Richtung
+[00:23:22] Kunststoff
+[00:23:22] gehen wollen,
+[00:23:23] dann lassen wir
+[00:23:24] Metallic
+[00:23:25] auf 0,
+[00:23:26] geben dem
+[00:23:26] irgendeine
+[00:23:27] Base Color
+[00:23:28] und
+[00:23:30] überlegen uns
+[00:23:33] halt, ob der
+[00:23:34] matt sein soll
+[00:23:35] oder nicht matt
+[00:23:36] sein soll.
+[00:23:36] Dafür gibt es dann hier
+[00:23:37] wie gesagt eben
+[00:23:38] die Roughness.
+[00:23:40] Das heißt
+[00:23:40] auch hier
+[00:23:42] kann ich
+[00:23:44] dann
+[00:23:44] Spiegelung
+[00:23:45] sehen
+[00:23:46] beziehungsweise
+[00:23:49] dann halt so
+[00:23:50] Veränderungen
+[00:23:51] je nachdem
+[00:23:53] wie hell
+[00:23:53] die Umgebung
+[00:23:54] ist.
+[00:23:56] Ich mache es
+[00:23:57] jetzt mal hier
+[00:23:57] so ein bisschen
+[00:23:58] matt.
+[00:24:00] Vielleicht sogar noch
+[00:24:01] ein bisschen
+[00:24:08] und
+[00:24:09] genau
+[00:24:12] gehe dann hier
+[00:24:12] mal weiter
+[00:24:13] bei den
+[00:24:14] restlichen Dingen,
+[00:24:15] die wir hier noch haben.
+[00:24:16] Ganz oben
+[00:24:17] haben wir dann noch
+[00:24:18] diesen Wert
+[00:24:19] Index of
+[00:24:21] Refraction.
+[00:24:23] Das
+[00:24:23] ist
+[00:24:25] eben für
+[00:24:26] Refraktion
+[00:24:26] interessant.
+[00:24:29] Das heißt
+[00:24:30] alles
+[00:24:30] alle Materialien
+[00:24:33] bei denen
+[00:24:33] die
+[00:24:34] die
+[00:24:35] Photonen
+[00:24:37] also die
+[00:24:37] das Licht
+[00:24:38] durch
+[00:24:39] das Material
+[00:24:41] durchdringt
+[00:24:42] oder
+[00:24:42] da
+[00:24:43] eindringt
+[00:24:45] für alle
+[00:24:47] die
+[00:24:48] gibt es
+[00:24:49] eben so
+[00:24:49] eine
+[00:24:49] Refraktion
+[00:24:50] und
+[00:24:50] je nach
+[00:24:51] Material
+[00:24:52] ist der Index
+[00:24:53] davon eben
+[00:24:53] ein bisschen
+[00:24:54] anders
+[00:24:54] oder auch
+[00:24:56] sehr viel
+[00:24:56] anders.
+[00:24:57] Wasser
+[00:24:58] zum Beispiel
+[00:24:58] hat glaube ich
+[00:24:59] 1,5
+[00:25:00] oder so
+[00:25:01] was.
+[00:25:04] PTG hat
+[00:25:05] 1,3
+[00:25:06] Diamant
+[00:25:08] hat irgendwie
+[00:25:08] 2,7
+[00:25:09] oder so
+[00:25:10] was
+[00:25:10] und dadurch
+[00:25:12] wird halt
+[00:25:14] das Licht
+[00:25:15] mehr oder
+[00:25:15] weniger
+[00:25:16] abgelenkt,
+[00:25:17] wenn es
+[00:25:17] durch
+[00:25:18] dieses
+[00:25:18] Material
+[00:25:19] durch
+[00:25:20] scheint.
+[00:25:23] für das
+[00:25:26] was wir
+[00:25:26] jetzt
+[00:25:26] hier
+[00:25:26] machen
+[00:25:27] ist es
+[00:25:28] erstmal
+[00:25:28] irrelevant
+[00:25:29] weil
+[00:25:32] jetzt
+[00:25:32] schauen wir
+[00:25:33] uns
+[00:25:33] erstmal
+[00:25:33] ein ganz
+[00:25:33] normales
+[00:25:34] einfaches
+[00:25:34] Material
+[00:25:35] an.
+[00:25:37] So
+[00:25:37] also
+[00:25:38] Index
+[00:25:38] of Refraction
+[00:25:39] schauen wir
+[00:25:39] uns
+[00:25:39] noch
+[00:25:40] an.
+[00:25:40] Alpha
+[00:25:41] ist
+[00:25:42] einfach
+[00:25:42] nur
+[00:25:42] wie
+[00:25:43] transparent
+[00:25:44] das
+[00:25:44] ganze
+[00:25:44] Ding
+[00:25:45] ist.
+[00:25:47] Das heißt
+[00:25:47] das ist
+[00:25:49] jetzt
+[00:25:49] eine
+[00:25:49] reine
+[00:25:50] Transparenz
+[00:25:51] die
+[00:25:51] auf
+[00:25:52] ja
+[00:25:54] die
+[00:25:55] halt
+[00:25:56] an ist
+[00:25:57] oder halt
+[00:25:58] aus ist
+[00:25:58] oder halt
+[00:25:59] so halb
+[00:25:59] an ist.
+[00:26:00] Hier
+[00:26:00] gibt es
+[00:26:01] jetzt
+[00:26:01] keine
+[00:26:01] Refraktion
+[00:26:02] weil
+[00:26:03] das
+[00:26:04] einfach
+[00:26:05] so
+[00:26:05] wie
+[00:26:05] so
+[00:26:05] ein
+[00:26:05] Ein- und
+[00:26:06] Ausblenden
+[00:26:06] ist.
+[00:26:10] Das heißt
+[00:26:10] damit
+[00:26:11] bekommt
+[00:26:11] man
+[00:26:11] jetzt
+[00:26:11] auch
+[00:26:11] keine
+[00:26:11] realistischen
+[00:26:12] Materialien
+[00:26:16] hin
+[00:26:16] wie
+[00:26:16] jetzt
+[00:26:16] Glas
+[00:26:17] oder
+[00:26:17] sowas.
+[00:26:18] Das
+[00:26:18] ist
+[00:26:23] braucht
+[00:26:24] die
+[00:26:26] eben
+[00:26:27] nicht
+[00:26:27] vollflächig
+[00:26:28] sind.
+[00:26:30] Dafür
+[00:26:30] ist das
+[00:26:30] ganz
+[00:26:30] gut.
+[00:26:34] Genau.
+[00:26:36] Thinwall
+[00:26:37] ist
+[00:26:39] wenn
+[00:26:45] man
+[00:26:46] jetzt
+[00:26:46] ganz
+[00:26:46] dünne
+[00:26:49] Objekte
+[00:26:50] hat
+[00:26:50] wie
+[00:26:50] zum
+[00:26:50] Beispiel
+[00:26:51] so
+[00:26:55] eine
+[00:26:55] Karte
+[00:26:55] oder
+[00:26:56] Platt
+[00:26:56] Papier
+[00:26:57] oder
+[00:26:57] sowas
+[00:26:57] dann
+[00:26:58] wird
+[00:26:58] es
+[00:26:58] irgendwie
+[00:26:59] noch
+[00:26:59] anders
+[00:26:59] berechnet
+[00:27:00] als
+[00:27:00] normal.
+[00:27:03] Was
+[00:27:03] genau
+[00:27:04] weiß
+[00:27:04] ich
+[00:27:04] jetzt
+[00:27:04] nicht
+[00:27:04] aber
+[00:27:05] irgendwas
+[00:27:07] wird
+[00:27:07] dann
+[00:27:07] da
+[00:27:07] auf
+[00:27:07] jeden
+[00:27:08] Fall
+[00:27:08] ein
+[00:27:08] bisschen
+[00:27:08] anders
+[00:27:09] gemacht.
+[00:27:10] Was
+[00:27:10] ganz
+[00:27:10] gut
+[00:27:11] ist
+[00:27:11] da
+[00:27:11] sind
+[00:27:11] auch
+[00:27:11] immer
+[00:27:11] diese
+[00:27:12] kurzen
+[00:27:13] Beschreibungen
+[00:27:13] drauf
+[00:27:14] wenn man
+[00:27:14] darüber
+[00:27:15] hovert
+[00:27:15] viel
+[00:27:22] mehr
+[00:27:22] sagt
+[00:27:22] jetzt
+[00:27:22] auch nicht
+[00:27:23] als
+[00:27:23] das
+[00:27:23] was
+[00:27:23] ich
+[00:27:23] gerade
+[00:27:24] gesagt
+[00:27:25] hatte
+[00:27:25] genau
+[00:27:27] normal
+[00:27:28] schauen wir
+[00:27:29] uns mal
+[00:27:30] bei einem
+[00:27:31] späteren
+[00:27:32] Material
+[00:27:33] an
+[00:27:34] diffus
+[00:27:37] und jetzt
+[00:27:38] kommen so
+[00:27:39] die
+[00:27:39] spezielleren
+[00:27:41] Kategorien
+[00:27:43] wenn ich
+[00:27:46] jetzt
+[00:27:47] hier
+[00:27:47] das
+[00:27:48] verändere
+[00:27:48] dann
+[00:27:49] sieht man
+[00:27:50] eigentlich
+[00:27:51] nur
+[00:27:52] dass es
+[00:27:52] ein bisschen
+[00:27:53] dunkler wird
+[00:27:53] in dem
+[00:27:56] Beispiel
+[00:27:57] jetzt
+[00:27:57] wenn ich
+[00:27:58] hier die
+[00:27:58] Roughness
+[00:27:59] auf 0
+[00:28:00] mache
+[00:28:00] und
+[00:28:03] von oben
+[00:28:06] dass ich
+[00:28:06] dann mein
+[00:28:07] Licht
+[00:28:07] so ein bisschen
+[00:28:07] spiegelnd
+[00:28:08] sehe
+[00:28:09] dann die
+[00:28:11] Roughness
+[00:28:11] verändere
+[00:28:12] endet sich
+[00:28:14] jetzt
+[00:28:14] hier
+[00:28:14] nichts
+[00:28:14] diese
+[00:28:22] eigentlich
+[00:28:24] so
+[00:28:25] dieser
+[00:28:25] Basiskörper
+[00:28:28] sag ich
+[00:28:29] jetzt mal
+[00:28:29] auch wenn es
+[00:28:30] nicht ganz
+[00:28:30] das ist
+[00:28:31] was es ist
+[00:28:32] und
+[00:28:33] dieses
+[00:28:34] Roughness
+[00:28:34] hier oben
+[00:28:35] das ist
+[00:28:35] rein
+[00:28:35] für die
+[00:28:36] Oberfläche
+[00:28:37] wir
+[00:28:40] können
+[00:28:41] das
+[00:28:41] am besten
+[00:28:42] auch mal
+[00:28:43] ganz kurz
+[00:28:43] uns
+[00:28:45] anschauen
+[00:28:45] wenn wir
+[00:28:45] doch mal
+[00:28:46] die
+[00:28:46] Transmission
+[00:28:46] kurz
+[00:28:47] anmachen
+[00:28:47] Transmission
+[00:28:48] ist
+[00:28:49] einfach
+[00:28:50] die
+[00:28:50] Transparenz
+[00:28:51] von dem
+[00:28:51] Ganzen
+[00:28:52] wie
+[00:28:54] Licht
+[00:28:54] dadurch
+[00:28:55] kann
+[00:28:56] ich
+[00:29:00] mache
+[00:29:00] hier
+[00:29:00] die
+[00:29:00] Roughness
+[00:29:01] nochmal
+[00:29:01] aus
+[00:29:01] das heißt
+[00:29:05] ich sehe
+[00:29:06] jetzt hier
+[00:29:06] in der
+[00:29:07] Oberfläche
+[00:29:08] die
+[00:29:08] Spiegelung
+[00:29:09] und
+[00:29:11] wenn
+[00:29:12] ich
+[00:29:13] das
+[00:29:15] Ganze
+[00:29:15] ein bisschen
+[00:29:16] höher
+[00:29:17] mache
+[00:29:17] und
+[00:29:19] über
+[00:29:20] dieses
+[00:29:22] andere
+[00:29:22] Objekt
+[00:29:23] lege
+[00:29:24] dann sieht
+[00:29:25] man da
+[00:29:25] halt
+[00:29:25] einfach
+[00:29:26] durch
+[00:29:26] und
+[00:29:29] wenn
+[00:29:30] wir
+[00:29:30] jetzt
+[00:29:30] schon
+[00:29:30] dabei
+[00:29:30] sind
+[00:29:30] können
+[00:29:31] wir
+[00:29:31] uns
+[00:29:31] auch
+[00:29:31] diesen
+[00:29:31] Index
+[00:29:32] of
+[00:29:32] Refraction
+[00:29:32] kurz
+[00:29:33] anschauen
+[00:29:33] mit
+[00:29:35] 1
+[00:29:35] sehe
+[00:29:36] ich
+[00:29:36] jetzt
+[00:29:36] halt
+[00:29:37] hier
+[00:29:37] nicht
+[00:29:37] viel
+[00:29:37] von
+[00:29:38] dem
+[00:29:39] Objekt
+[00:29:39] selber
+[00:29:39] außer
+[00:29:40] die
+[00:29:40] Löcher
+[00:29:40] und
+[00:29:40] ein
+[00:29:40] bisschen
+[00:29:59] sichtbarer
+[00:30:01] werden
+[00:30:01] sichtbarer
+[00:30:02] werden
+[00:30:02] und
+[00:30:02] das
+[00:30:04] macht
+[00:30:06] eben
+[00:30:06] diese
+[00:30:06] Refraktion
+[00:30:09] wenn man
+[00:30:10] jetzt mal
+[00:30:10] einen
+[00:30:10] extremen
+[00:30:11] Wert
+[00:30:11] rein
+[00:30:12] macht
+[00:30:12] dann
+[00:30:13] sieht man
+[00:30:14] dass
+[00:30:31] dass
+[00:30:33] so aussieht
+[00:30:34] als wäre es
+[00:30:35] nicht mehr
+[00:30:35] transparent
+[00:30:36] ich
+[00:30:39] setze
+[00:30:39] mal
+[00:30:39] zurück
+[00:30:39] auf
+[00:30:39] 1,5
+[00:30:40] und
+[00:30:42] wenn ich
+[00:30:43] jetzt hier
+[00:30:43] die
+[00:30:43] Roughness
+[00:30:44] wieder
+[00:30:44] hochstelle
+[00:30:44] dann
+[00:30:47] wird das
+[00:30:49] Ganze
+[00:30:49] natürlich
+[00:30:49] so ein bisschen
+[00:30:50] unscharf
+[00:30:51] was
+[00:30:51] da drunter
+[00:30:52] liegt
+[00:30:52] und
+[00:30:54] auch
+[00:30:54] von oben
+[00:30:55] meine
+[00:30:55] Lampe
+[00:30:56] wird
+[00:30:56] wieder
+[00:30:56] weniger
+[00:30:58] gut
+[00:30:58] sichtbar
+[00:30:59] also
+[00:31:02] so
+[00:31:02] sieht
+[00:31:02] man
+[00:31:02] hier
+[00:31:04] direkt
+[00:31:04] auch
+[00:31:05] die
+[00:31:05] Kanten
+[00:31:06] davon
+[00:31:06] wenn ich
+[00:31:08] jetzt
+[00:31:08] bei
+[00:31:08] Diffuse
+[00:31:09] die
+[00:31:09] Roughness
+[00:31:09] verändere
+[00:31:11] hat das
+[00:31:13] hier
+[00:31:13] jetzt
+[00:31:14] gar
+[00:31:16] keinen
+[00:31:16] Einfluss
+[00:31:16] aber warum
+[00:31:17] nicht
+[00:31:17] weil es
+[00:31:20] gibt
+[00:31:21] eigentlich
+[00:31:22] eine
+[00:31:22] Unterscheidung
+[00:31:23] zwischen
+[00:31:24] der
+[00:31:25] Oberfläche
+[00:31:26] und dem
+[00:31:26] Volume
+[00:31:26] und
+[00:31:28] eigentlich
+[00:31:28] war
+[00:31:29] die
+[00:31:29] Roughness
+[00:31:29] hier
+[00:31:30] die
+[00:31:30] für
+[00:31:31] das
+[00:31:32] Volume
+[00:31:33] scheint
+[00:31:37] aber
+[00:31:37] irgendwie
+[00:31:38] doch
+[00:31:38] nicht
+[00:31:38] so
+[00:31:38] zu
+[00:31:38] sein
+[00:31:39] und
+[00:31:39] ich
+[00:31:39] habe
+[00:31:39] irgendwas
+[00:31:39] falsch
+[00:31:39] eingestellt
+[00:31:40] das ist
+[00:31:46] auch
+[00:31:46] so eine
+[00:31:47] Sache
+[00:31:47] diese
+[00:31:48] Materialien
+[00:31:49] die
+[00:31:49] Shader
+[00:31:49] die
+[00:31:49] haben
+[00:31:50] sich
+[00:31:50] ein
+[00:31:50] bisschen
+[00:31:50] verändert
+[00:31:51] in
+[00:31:52] den
+[00:31:53] letzten
+[00:31:53] Versionen
+[00:31:54] deswegen
+[00:31:55] kann es
+[00:31:58] auswählen
+[00:31:58] dass ich
+[00:32:08] genau
+[00:32:08] vielleicht
+[00:32:09] ist es
+[00:32:09] auch
+[00:32:09] einfach
+[00:32:10] falsch
+[00:32:13] was ich
+[00:32:13] jetzt
+[00:32:13] hier
+[00:32:14] gerade
+[00:32:14] denke
+[00:32:15] wie auch
+[00:32:17] immer
+[00:32:17] also
+[00:32:18] wir haben
+[00:32:20] jetzt
+[00:32:20] dann eben
+[00:32:20] uns mal
+[00:32:21] hier
+[00:32:21] diese
+[00:32:21] Transmission
+[00:32:22] schon mal
+[00:32:23] davor
+[00:32:23] angeschaut
+[00:32:24] wie man
+[00:32:25] sieht
+[00:32:25] kann man
+[00:32:26] jetzt
+[00:32:26] hiermit
+[00:32:26] dann
+[00:32:26] eben
+[00:32:27] wenn man
+[00:32:27] die
+[00:32:27] Roughness
+[00:32:27] verändert
+[00:32:28] so einen
+[00:32:28] schönen
+[00:32:29] Milchglaseffekt
+[00:32:30] machen
+[00:32:31] eigentlich
+[00:32:34] dachte ich
+[00:32:34] wenn ich
+[00:32:36] diese
+[00:32:36] Roughness
+[00:32:37] auf
+[00:32:39] Oberfläche
+[00:32:40] schön
+[00:32:41] spiegelnd
+[00:32:42] ist
+[00:32:42] wobei
+[00:32:43] Roughness
+[00:32:43] 0
+[00:32:43] ist
+[00:32:43] unrealistisch
+[00:32:44] weil es
+[00:32:45] keine
+[00:32:45] perfekte
+[00:32:46] Oberfläche
+[00:32:46] gibt
+[00:32:46] aber
+[00:32:47] keine Ahnung
+[00:32:48] 0,02
+[00:32:51] oder so
+[00:32:52] was
+[00:32:52] sieht
+[00:32:54] immer noch
+[00:32:55] sehr
+[00:32:55] gut
+[00:32:55] aus
+[00:32:56] aber
+[00:32:56] hat
+[00:32:56] dann
+[00:32:56] halt
+[00:32:57] hier
+[00:32:57] schon
+[00:32:57] so
+[00:32:57] leichte
+[00:32:57] Weichzeichnungseffekte
+[00:33:00] und
+[00:33:01] dann
+[00:33:02] hier
+[00:33:02] eben
+[00:33:02] die
+[00:33:02] Roughness
+[00:33:03] bei
+[00:33:03] dem
+[00:33:09] Milchglas
+[00:33:10] wird
+[00:33:10] und
+[00:33:11] eben
+[00:33:11] die
+[00:33:11] Oberfläche
+[00:33:11] aber
+[00:33:12] schön
+[00:33:12] spiegelnd
+[00:33:13] bleibt
+[00:33:13] aber
+[00:33:14] da
+[00:33:15] ist es wohl
+[00:33:18] nicht mehr
+[00:33:18] so
+[00:33:19] oder
+[00:33:19] ist
+[00:33:19] nicht
+[00:33:19] so
+[00:33:20] oder
+[00:33:20] war
+[00:33:20] noch
+[00:33:20] nicht
+[00:33:21] so
+[00:33:21] dann
+[00:33:22] muss
+[00:33:23] ich
+[00:33:23] da
+[00:33:23] nochmal
+[00:33:23] schauen
+[00:33:24] wofür
+[00:33:24] das
+[00:33:24] überhaupt
+[00:33:24] gut
+[00:33:25] ist
+[00:33:25] wenn
+[00:33:27] ich
+[00:33:27] jetzt
+[00:33:27] aber
+[00:33:27] so
+[00:33:27] einen
+[00:33:28] Effekt
+[00:33:28] machen
+[00:33:28] will
+[00:33:28] weil
+[00:33:28] wenn
+[00:33:29] wir
+[00:33:29] jetzt
+[00:33:29] schon
+[00:33:41] auf einen
+[00:33:41] Wert
+[00:33:41] zu stellen
+[00:33:42] dass
+[00:33:42] man
+[00:33:42] da
+[00:33:42] die
+[00:33:42] diese
+[00:33:46] Milchglas
+[00:33:46] Optik
+[00:33:47] bekommt
+[00:33:47] und
+[00:33:50] dann
+[00:33:51] zusätzlich
+[00:33:52] hier
+[00:33:53] bei
+[00:33:54] Code
+[00:33:54] einstellt
+[00:33:59] dass
+[00:34:00] der
+[00:34:00] Code
+[00:34:01] auf
+[00:34:02] 1
+[00:34:02] ist
+[00:34:03] und
+[00:34:05] in dem
+[00:34:06] Fall
+[00:34:06] den
+[00:34:07] gleichen
+[00:34:07] Index
+[00:34:08] of Refraction
+[00:34:09] bekommt
+[00:34:09] dann
+[00:34:11] kann man
+[00:34:12] sich das
+[00:34:13] so ein
+[00:34:13] bisschen
+[00:34:13] vorstellen
+[00:34:13] von
+[00:34:14] dem
+[00:34:15] wie es
+[00:34:15] gedacht
+[00:34:16] ist
+[00:34:16] wie
+[00:34:17] so
+[00:34:18] ein
+[00:34:18] Klarlack
+[00:34:18] also
+[00:34:20] das
+[00:34:22] Objekt
+[00:34:23] egal
+[00:34:24] was
+[00:34:25] das
+[00:34:25] jetzt
+[00:34:25] an sich
+[00:34:25] für
+[00:34:26] ein
+[00:34:27] Material
+[00:34:27] sein
+[00:34:28] soll
+[00:34:28] bekommt
+[00:34:29] dann
+[00:34:29] halt
+[00:34:29] einfach
+[00:34:30] nochmal
+[00:34:30] so
+[00:34:30] einen
+[00:34:30] Klarlack
+[00:34:31] oben
+[00:34:31] drüber
+[00:34:31] so
+[00:34:34] dass
+[00:34:34] die
+[00:34:35] Oberfläche
+[00:34:35] schön
+[00:34:36] spiegelt
+[00:34:36] und
+[00:34:38] damit
+[00:34:39] kann
+[00:34:39] man
+[00:34:39] dann
+[00:34:39] jetzt
+[00:34:40] hier
+[00:34:40] eben
+[00:34:40] zumindest
+[00:34:41] dessen
+[00:34:42] nach
+[00:34:42] stellen
+[00:34:43] dass
+[00:34:43] man
+[00:34:43] hier
+[00:34:44] so
+[00:34:44] Milchglas
+[00:34:44] hat
+[00:34:45] wo
+[00:34:47] aber
+[00:34:47] die
+[00:34:48] Milchglasigkeit
+[00:34:50] innen
+[00:34:51] drin
+[00:34:51] ist
+[00:34:52] und
+[00:34:52] die
+[00:34:52] Oberfläche
+[00:34:53] halt
+[00:34:53] wie
+[00:34:53] ein
+[00:34:53] normales
+[00:34:54] Glas
+[00:34:54] schön
+[00:34:55] weich
+[00:34:55] ist
+[00:34:55] schön
+[00:34:56] glatt
+[00:34:58] ist
+[00:34:58] genau
+[00:35:01] hier
+[00:35:02] habe ich
+[00:35:03] den Vorteil
+[00:35:03] dass
+[00:35:03] ich
+[00:35:04] eben
+[00:35:04] den
+[00:35:04] Index
+[00:35:04] of
+[00:35:04] Refraction
+[00:35:05] auch
+[00:35:05] gesondert
+[00:35:08] davon
+[00:35:08] einstellen
+[00:35:08] kann
+[00:35:09] weil
+[00:35:10] so ein
+[00:35:12] Lack
+[00:35:12] eigentlich
+[00:35:16] einen
+[00:35:16] anderen
+[00:35:17] Index
+[00:35:17] of
+[00:35:17] Refraction
+[00:35:18] hat
+[00:35:18] als
+[00:35:19] das
+[00:35:19] Material
+[00:35:20] wo es
+[00:35:20] drüber
+[00:35:20] liegt
+[00:35:21] gerade
+[00:35:21] wenn man
+[00:35:21] jetzt
+[00:35:21] von
+[00:35:22] Metall
+[00:35:22] oder
+[00:35:22] sowas
+[00:35:22] ausgeht
+[00:35:23] aber
+[00:35:24] auch
+[00:35:24] bei
+[00:35:24] Glas
+[00:35:25] kann
+[00:35:25] das
+[00:35:25] sein
+[00:35:25] weil
+[00:35:26] Glas
+[00:35:27] meistens
+[00:35:28] ein bisschen
+[00:35:28] mehr
+[00:35:29] hat
+[00:35:29] als
+[00:35:29] eben
+[00:35:31] irgendwelche
+[00:35:31] Kunststoffe
+[00:35:32] und der
+[00:35:33] Lack
+[00:35:33] im Grunde
+[00:35:33] ein Kunststoff
+[00:35:34] ist
+[00:35:34] also
+[00:35:34] könnte man
+[00:35:35] zum Beispiel
+[00:35:35] hier
+[00:35:36] auch
+[00:35:37] auf
+[00:35:37] 1,333
+[00:35:39] gehen
+[00:35:39] was
+[00:35:39] dann
+[00:35:39] in
+[00:35:40] Richtung
+[00:35:40] PTG
+[00:35:41] geht
+[00:35:41] sieht man
+[00:35:42] jetzt
+[00:35:42] keinen
+[00:35:43] Unterschied
+[00:35:43] aber
+[00:35:45] die
+[00:35:47] Möglichkeit
+[00:35:47] ist
+[00:35:48] da
+[00:35:48] dann
+[00:35:50] kann
+[00:35:50] ich
+[00:35:50] zusätzlich
+[00:35:51] noch
+[00:35:51] hier
+[00:35:51] einen
+[00:35:53] Tint
+[00:35:53] eingeben
+[00:35:55] also
+[00:35:56] eine
+[00:35:56] Färbung
+[00:35:57] von
+[00:35:58] diesem
+[00:35:58] Code
+[00:35:59] das heißt
+[00:36:01] das ist
+[00:36:01] dann nicht
+[00:36:01] nur
+[00:36:02] ein
+[00:36:02] Klarlack
+[00:36:02] sondern
+[00:36:02] halt
+[00:36:03] irgendwie
+[00:36:03] einer
+[00:36:03] mit
+[00:36:03] Farbe
+[00:36:04] und
+[00:36:07] je nachdem
+[00:36:09] man sieht
+[00:36:11] das
+[00:36:11] egal
+[00:36:11] wie
+[00:36:12] hoch
+[00:36:12] jetzt
+[00:36:13] die
+[00:36:13] Roughness
+[00:36:13] ist
+[00:36:14] also
+[00:36:14] die
+[00:36:16] wird
+[00:36:16] nie
+[00:36:16] deckend
+[00:36:17] jetzt
+[00:36:17] in dem
+[00:36:17] Fall
+[00:36:17] es sei denn
+[00:36:19] weil
+[00:36:19] man kann
+[00:36:20] die
+[00:36:20] Werte
+[00:36:20] auch
+[00:36:21] höher
+[00:36:21] stellen
+[00:36:22] als
+[00:36:22] dieser
+[00:36:23] Slider
+[00:36:23] das
+[00:36:25] machen
+[00:36:25] lässt
+[00:36:26] aber
+[00:36:27] selbst
+[00:36:28] dann
+[00:36:28] wird
+[00:36:30] nur
+[00:36:30] mehr
+[00:36:31] von
+[00:36:31] dieser
+[00:36:32] Tint
+[00:36:32] Farbe
+[00:36:33] mit
+[00:36:34] der
+[00:36:34] Farbe
+[00:36:34] von
+[00:36:34] dem
+[00:36:35] Objekt
+[00:36:35] vermischt
+[00:36:37] sage ich
+[00:36:37] jetzt mal
+[00:36:38] das heißt
+[00:36:40] da kann man
+[00:36:43] jetzt nicht
+[00:36:44] noch so was
+[00:36:44] wie eine
+[00:36:45] Lackschicht
+[00:36:45] oder so
+[00:36:45] was
+[00:36:46] drüber
+[00:36:46] machen
+[00:36:46] die
+[00:36:47] deckend
+[00:36:48] ist
+[00:36:49] genau
+[00:36:52] so
+[00:36:54] dann
+[00:36:57] haben
+[00:37:00] haben
+[00:37:00] wir
+[00:37:00] doch
+[00:37:01] diesen
+[00:37:01] Bereich
+[00:37:02] Specular
+[00:37:03] Specular
+[00:37:05] sind
+[00:37:05] genau
+[00:37:06] die
+[00:37:07] Effekte
+[00:37:07] wie
+[00:37:08] die
+[00:37:08] Spiegelung
+[00:37:09] von
+[00:37:09] diesem
+[00:37:09] Licht
+[00:37:10] und
+[00:37:11] dann
+[00:37:11] eben
+[00:37:11] auch
+[00:37:11] die
+[00:37:11] Spiegelung
+[00:37:12] von
+[00:37:12] diesem
+[00:37:12] Licht
+[00:37:13] hier
+[00:37:13] in
+[00:37:13] den
+[00:37:13] Kanten
+[00:37:14] weil
+[00:37:14] dafür
+[00:37:15] haben
+[00:37:16] wir
+[00:37:16] diesen
+[00:37:16] Bevel
+[00:37:18] auf
+[00:37:19] das
+[00:37:20] Ganze
+[00:37:20] drauf
+[00:37:20] gemacht
+[00:37:21] dass
+[00:37:22] man
+[00:37:27] bricht
+[00:37:29] oder
+[00:37:29] keine Ahnung
+[00:37:30] weil es
+[00:37:31] dann eben
+[00:37:32] realistischer
+[00:37:32] wirkt
+[00:37:32] als wenn
+[00:37:33] das
+[00:37:33] Ding
+[00:37:33] einfach
+[00:37:33] nur
+[00:37:34] so
+[00:37:35] aussieht
+[00:37:36] wie
+[00:37:36] dieses
+[00:37:36] hier
+[00:37:36] wo
+[00:37:38] eben
+[00:37:39] diese
+[00:37:39] Kanten
+[00:37:40] einfach
+[00:37:40] komplett
+[00:37:41] 90
+[00:37:41] Grad
+[00:37:41] scharf
+[00:37:42] sind
+[00:37:42] und
+[00:37:44] mit
+[00:37:45] diesem
+[00:37:46] Specular
+[00:37:46] kann ich
+[00:37:47] hier
+[00:37:47] eben
+[00:37:47] steuern
+[00:37:49] wie
+[00:37:49] das
+[00:37:49] Ganze
+[00:37:49] so
+[00:37:50] aussehen
+[00:37:51] soll
+[00:37:51] so ein
+[00:37:51] bisschen
+[00:37:52] und
+[00:37:54] da
+[00:37:55] gibt es
+[00:37:55] verschiedene
+[00:37:56] Distributionsmöglichkeiten
+[00:37:59] aber das
+[00:37:59] lassen wir
+[00:37:59] jetzt
+[00:38:00] einfach
+[00:38:00] auch
+[00:38:01] hier
+[00:38:01] kann
+[00:38:01] ich
+[00:38:02] wieder
+[00:38:02] einen
+[00:38:02] anderen
+[00:38:03] Index
+[00:38:03] of
+[00:38:03] Refraction
+[00:38:04] einstellen
+[00:38:05] das
+[00:38:07] heißt
+[00:38:08] beziehungsweise
+[00:38:11] das ist
+[00:38:12] kein
+[00:38:12] Wert
+[00:38:12] von
+[00:38:13] also
+[00:38:14] kein
+[00:38:14] Wert
+[00:38:15] für
+[00:38:15] die
+[00:38:16] Index
+[00:38:16] of
+[00:38:16] Refraction
+[00:38:17] sondern
+[00:38:17] nur
+[00:38:17] wie
+[00:38:17] Index
+[00:38:18] of
+[00:38:19] Refraction
+[00:38:19] wirkt
+[00:38:21] also
+[00:38:21] diese
+[00:38:22] Intensity
+[00:38:22] von
+[00:38:23] dem
+[00:38:23] das
+[00:38:24] heißt
+[00:38:24] wenn
+[00:38:25] ich
+[00:38:25] jetzt
+[00:38:25] hier
+[00:38:25] das
+[00:38:26] auf
+[00:38:27] 0
+[00:38:27] stelle
+[00:38:27] dann
+[00:38:28] dürfte
+[00:38:28] da
+[00:38:28] nicht
+[00:38:28] viel
+[00:38:29] von
+[00:38:29] sein
+[00:38:29] und
+[00:38:31] wenn
+[00:38:31] ich
+[00:38:31] es
+[00:38:31] höher
+[00:38:32] stelle
+[00:38:32] dann
+[00:38:32] müsste
+[00:38:32] man
+[00:38:33] ein
+[00:38:33] bisschen
+[00:38:33] mehr
+[00:38:33] sehen
+[00:38:34] aber
+[00:38:36] so
+[00:38:38] richtig
+[00:38:39] viel
+[00:38:39] Unterschied
+[00:38:40] jetzt
+[00:38:40] bei
+[00:38:40] dem
+[00:38:40] sehe
+[00:38:41] ich
+[00:38:41] gar
+[00:39:05] wenn
+[00:39:07] wenn
+[00:39:07] wenn
+[00:39:07] man
+[00:39:07] jetzt
+[00:39:07] wieder
+[00:39:08] physikalisch
+[00:39:09] korrekt
+[00:39:09] bleiben
+[00:39:09] wollen
+[00:39:09] würde
+[00:39:10] wäre
+[00:39:10] es
+[00:39:10] so
+[00:39:11] dass
+[00:39:11] diese
+[00:39:12] Tinteinstellung
+[00:39:13] falsch ist
+[00:39:14] für
+[00:39:14] jedes
+[00:39:14] Material
+[00:39:15] außer
+[00:39:15] für
+[00:39:16] Metall
+[00:39:17] und
+[00:39:18] Metall
+[00:39:18] macht es
+[00:39:18] von
+[00:39:18] alleine
+[00:39:19] weil
+[00:39:20] in der
+[00:39:21] Realität
+[00:39:21] gibt es
+[00:39:23] bei
+[00:39:23] diesen
+[00:39:24] Specular
+[00:39:26] Highlights
+[00:39:26] eben
+[00:39:27] keine
+[00:39:28] Färbung
+[00:39:29] sondern
+[00:39:30] nur
+[00:39:31] bei
+[00:39:31] die
+[00:39:31] elektrischen
+[00:39:32] Materialien
+[00:39:32] also
+[00:39:32] Metall
+[00:39:33] hier
+[00:39:35] kann
+[00:39:35] man
+[00:39:35] aber
+[00:39:36] auch
+[00:39:36] das
+[00:39:36] wieder
+[00:39:36] verwenden
+[00:39:37] um
+[00:39:37] sein
+[00:39:38] Bild
+[00:39:38] so
+[00:39:38] zu
+[00:39:38] machen
+[00:39:38] wie
+[00:39:39] man
+[00:39:39] es
+[00:39:39] gerne
+[00:39:39] hätte
+[00:39:39] unabhängig
+[00:39:42] davon
+[00:39:42] ob
+[00:39:43] es
+[00:39:43] besonders
+[00:39:43] realistisch
+[00:39:44] ist
+[00:39:44] oder
+[00:39:44] nicht
+[00:39:44] und
+[00:39:48] dann
+[00:39:48] haben
+[00:39:48] wir
+[00:40:04] Material
+[00:40:05] an
+[00:40:05] vielleicht
+[00:40:06] am
+[00:40:06] besten
+[00:40:07] ich
+[00:40:07] weiß
+[00:40:08] nicht
+[00:40:08] ob
+[00:40:08] das
+[00:40:08] dafür
+[00:40:08] gut
+[00:40:09] geeignet
+[00:40:09] ist
+[00:40:10] dieses
+[00:40:11] grüne
+[00:40:12] aber
+[00:40:15] wir
+[00:40:15] können es
+[00:40:15] mal
+[00:40:15] probieren
+[00:40:16] es
+[00:40:20] sind
+[00:40:21] teilweise
+[00:40:21] so
+[00:40:21] Settings
+[00:40:22] wo man
+[00:40:23] eben
+[00:40:23] auch
+[00:40:23] das
+[00:40:23] Licht
+[00:40:24] besonders
+[00:40:24] braucht
+[00:40:24] dass
+[00:40:25] es
+[00:40:25] überhaupt
+[00:40:25] funktioniert
+[00:40:26] dass
+[00:40:26] man
+[00:40:26] was
+[00:40:27] sieht
+[00:40:27] so
+[00:40:29] ich
+[00:40:29] stelle
+[00:40:29] das
+[00:40:30] mal
+[00:40:30] hoch
+[00:40:30] ja
+[00:40:31] so
+[00:40:32] ein
+[00:40:32] bisschen
+[00:40:32] sieht
+[00:40:32] man
+[00:40:32] schon
+[00:40:32] genau
+[00:40:36] gerade
+[00:40:37] jetzt
+[00:40:37] hier
+[00:40:37] bei
+[00:40:37] diesem
+[00:40:38] Objekt
+[00:40:38] zieht uns
+[00:40:38] ganz
+[00:40:39] gut
+[00:40:39] diesen
+[00:40:44] Effekt
+[00:40:44] den man
+[00:40:45] zum
+[00:40:45] Beispiel
+[00:40:45] unten
+[00:40:47] an
+[00:40:47] Töpfen
+[00:40:47] hat
+[00:40:47] oder
+[00:40:48] so
+[00:40:48] oder
+[00:40:49] halt
+[00:40:49] bei
+[00:40:49] gebürstetem
+[00:40:52] Metall
+[00:40:53] teilweise
+[00:40:53] dass
+[00:40:54] da
+[00:40:54] dann
+[00:40:55] eben
+[00:40:55] diese
+[00:40:57] Lichtreflexe
+[00:40:58] nicht alle
+[00:40:59] gleichmäßig
+[00:41:00] in die
+[00:41:00] gleiche
+[00:41:00] Richtung
+[00:41:00] gehen
+[00:41:01] sondern
+[00:41:01] dass
+[00:41:13] so
+[00:41:14] eine
+[00:41:14] Oberflächeneigenschaft
+[00:41:19] oder
+[00:41:19] Behandlung
+[00:41:20] oder
+[00:41:21] keine Ahnung
+[00:41:21] wahrscheinlich
+[00:41:22] ist es
+[00:41:22] irgendwie
+[00:41:22] vom
+[00:41:24] Schliff
+[00:41:24] und
+[00:41:27] das
+[00:41:28] ist
+[00:41:29] dann
+[00:41:29] natürlich
+[00:41:30] ganz praktisch
+[00:41:31] wenn man
+[00:41:31] hier
+[00:41:32] so ein
+[00:41:32] Metall
+[00:41:32] braucht
+[00:41:33] so kann man
+[00:41:33] das
+[00:41:33] aktivieren
+[00:41:34] und
+[00:41:35] dann
+[00:41:36] eben
+[00:41:37] diesen
+[00:41:38] Effekt
+[00:41:38] bekommen
+[00:41:39] macht
+[00:41:47] das auch
+[00:41:48] nicht viel
+[00:41:48] Unterschied
+[00:41:48] aber
+[00:41:51] ja
+[00:41:52] lassen wir
+[00:41:53] das an der
+[00:41:53] Stelle mal
+[00:41:54] ich
+[00:41:56] lasse das
+[00:41:57] jetzt einfach
+[00:41:57] mal an
+[00:41:57] ist egal
+[00:41:58] und gehe
+[00:41:59] nochmal
+[00:41:59] zurück
+[00:41:59] zu dem
+[00:42:00] Objekt
+[00:42:00] hier
+[00:42:01] mit
+[00:42:01] dem
+[00:42:02] transparenten
+[00:42:03] Material
+[00:42:05] genau
+[00:42:10] hier
+[00:42:10] bei dem
+[00:42:14] Spekular
+[00:42:14] gibt es
+[00:42:14] eigentlich
+[00:42:15] sonst
+[00:42:15] nicht
+[00:42:15] so
+[00:42:15] viel
+[00:42:16] einzustellen
+[00:42:17] das ist
+[00:42:18] eigentlich
+[00:42:19] auch
+[00:42:19] so
+[00:42:19] eine
+[00:42:19] Sache
+[00:42:20] die
+[00:42:20] sich
+[00:42:21] normalerweise
+[00:42:22] aus den
+[00:42:23] anderen
+[00:42:23] Werten
+[00:42:23] ergibt
+[00:42:24] aber
+[00:42:27] ja
+[00:42:28] man
+[00:42:29] halt
+[00:42:29] hier
+[00:42:29] die
+[00:42:30] Möglichkeit
+[00:42:30] hat
+[00:42:30] das
+[00:42:30] auch
+[00:42:31] zu
+[00:42:31] verändern
+[00:42:31] wenn man
+[00:42:32] gerne
+[00:42:32] will
+[00:42:33] genau
+[00:42:39] einfaches
+[00:42:40] transparentes
+[00:42:42] Material
+[00:42:42] ich
+[00:42:44] dupliziere
+[00:42:45] mir
+[00:42:45] dieses
+[00:42:45] Objekt
+[00:42:45] stapel
+[00:42:55] nehme
+[00:43:06] jetzt
+[00:43:06] hier
+[00:43:07] nicht
+[00:43:12] diesen
+[00:43:13] Slot
+[00:43:13] entferne
+[00:43:14] oder
+[00:43:16] das
+[00:43:16] Material
+[00:43:17] aus dem
+[00:43:17] Slot
+[00:43:18] entferne
+[00:43:18] entweder
+[00:43:23] so
+[00:43:23] dann
+[00:43:24] fehlt
+[00:43:24] der
+[00:43:24] komplette
+[00:43:25] Slot
+[00:43:25] für
+[00:43:25] dieses
+[00:43:25] Material
+[00:43:26] oder
+[00:43:27] ich
+[00:43:27] kann
+[00:43:27] hier
+[00:43:27] auf
+[00:43:27] dieses
+[00:43:27] X
+[00:43:28] klicken
+[00:43:30] dann
+[00:43:31] behalte
+[00:43:31] ich
+[00:43:31] meinen
+[00:43:32] Slot
+[00:43:32] und
+[00:43:34] da wird
+[00:43:35] nur
+[00:43:35] das
+[00:43:35] Material
+[00:43:46] hat
+[00:43:46] ansonsten
+[00:43:48] werden
+[00:43:48] die
+[00:43:48] gelöscht
+[00:43:49] beim
+[00:43:50] Start
+[00:43:51] von
+[00:43:51] Blender
+[00:43:51] das
+[00:43:53] ist
+[00:43:53] so
+[00:43:53] eine
+[00:43:53] Sache
+[00:43:53] wo
+[00:43:54] man
+[00:43:54] noch
+[00:43:54] so
+[00:43:54] ein
+[00:43:55] bisschen
+[00:43:55] aufpassen
+[00:43:56] muss
+[00:43:56] so
+[00:43:58] so
+[00:43:59] Dinge
+[00:43:59] die
+[00:44:00] nicht
+[00:44:01] in
+[00:44:01] Verwendung
+[00:44:01] sind
+[00:44:02] werden
+[00:44:02] in
+[00:44:03] Blender
+[00:44:03] relativ
+[00:44:04] häufig
+[00:44:04] dann
+[00:44:05] auch
+[00:44:05] aufgeräumt
+[00:44:07] sage ich
+[00:44:07] jetzt
+[00:44:07] mal
+[00:44:08] das
+[00:44:09] kann
+[00:44:09] man
+[00:44:09] verhindern
+[00:44:10] indem
+[00:44:10] man
+[00:44:11] das
+[00:44:16] dieses
+[00:44:17] Fake
+[00:44:17] User
+[00:44:18] Setting
+[00:44:21] für
+[00:44:21] dieses
+[00:44:22] Material
+[00:44:22] anmacht
+[00:44:23] das
+[00:44:24] heißt
+[00:44:24] auch
+[00:44:25] wenn
+[00:44:25] nirgends
+[00:44:26] dieses
+[00:44:27] Material
+[00:44:27] verwendet
+[00:44:28] wird
+[00:44:28] würde
+[00:44:29] es
+[00:44:29] dann
+[00:44:29] jetzt
+[00:44:29] nicht
+[00:44:29] gelöscht
+[00:44:30] werden
+[00:44:30] genau
+[00:44:35] so
+[00:44:36] nächstes
+[00:44:37] Material
+[00:44:37] also
+[00:44:38] wir
+[00:44:38] haben
+[00:44:39] eine
+[00:44:41] Art
+[00:44:42] Metall
+[00:44:42] eine Art
+[00:44:43] Glas
+[00:44:43] oder
+[00:44:43] sowas
+[00:44:44] was
+[00:44:45] können
+[00:44:46] wir hier
+[00:44:46] noch
+[00:44:46] machen
+[00:44:46] was
+[00:44:50] Subsurface
+[00:44:53] finde ich
+[00:44:53] ganz gut
+[00:44:53] weil es
+[00:44:56] ziemlich
+[00:44:56] interessant
+[00:44:56] ist
+[00:44:57] genau
+[00:45:00] deswegen
+[00:45:00] mache ich
+[00:45:01] da jetzt
+[00:45:02] hier
+[00:45:02] einfach
+[00:45:02] mal
+[00:45:02] das
+[00:45:02] auf
+[00:45:04] und
+[00:45:05] gebe
+[00:45:05] bei
+[00:45:06] Weight
+[00:45:06] einfach
+[00:45:06] mal
+[00:45:06] eins
+[00:45:07] ein
+[00:45:07] und
+[00:45:09] wenn ich
+[00:45:09] mein
+[00:45:10] Objekt
+[00:45:10] jetzt
+[00:45:10] hier
+[00:45:10] anschaue
+[00:45:11] dann
+[00:45:11] sieht
+[00:45:11] das
+[00:45:11] komisch
+[00:45:12] aus
+[00:45:12] es
+[00:45:13] hat
+[00:45:13] hier
+[00:45:13] so
+[00:45:13] eine
+[00:45:13] rosa
+[00:45:14] Färbung
+[00:45:15] ein
+[00:45:15] bisschen
+[00:45:16] hier
+[00:45:16] mehr
+[00:45:17] so
+[00:45:17] eine
+[00:45:17] grüne
+[00:45:18] Färbung
+[00:45:18] ein
+[00:45:18] bisschen
+[00:45:19] und
+[00:45:20] der
+[00:45:21] Grund
+[00:45:21] dafür
+[00:45:21] ist
+[00:45:22] dass
+[00:45:22] das
+[00:45:22] Subsurface
+[00:45:23] Scattering
+[00:45:24] eben
+[00:45:25] definiert
+[00:45:27] wie
+[00:45:28] Licht
+[00:45:28] das
+[00:45:29] auf
+[00:45:31] diesen
+[00:45:31] Körper
+[00:45:32] fällt
+[00:45:33] und
+[00:45:33] in
+[00:45:35] die
+[00:45:35] Oberfläche
+[00:45:36] eindringt
+[00:45:37] in dieses
+[00:45:38] Material
+[00:45:38] eindringt
+[00:45:39] wie sich
+[00:45:40] das
+[00:45:40] verhält
+[00:45:40] was
+[00:45:47] was
+[00:45:47] Beispiele
+[00:45:48] wird es
+[00:45:49] dafür
+[00:45:49] zum Beispiel
+[00:45:50] geben
+[00:45:50] Haut
+[00:45:51] also
+[00:45:53] Haut
+[00:45:54] ist
+[00:45:54] da
+[00:45:54] so
+[00:45:55] ein
+[00:45:55] sehr
+[00:45:58] einfaches
+[00:45:59] Beispiel
+[00:45:59] die
+[00:46:00] sieht
+[00:46:00] ja
+[00:46:00] jetzt
+[00:46:01] gar
+[00:46:01] nicht
+[00:46:01] so
+[00:46:02] transparent
+[00:46:02] aus
+[00:46:03] aber
+[00:46:03] wenn man
+[00:46:04] sich
+[00:46:04] irgendwie
+[00:46:04] eine
+[00:46:04] Taschenlampe
+[00:46:05] gegen
+[00:46:06] einen
+[00:46:09] Bereich
+[00:46:09] wo die
+[00:46:10] Haut
+[00:46:10] ein
+[00:46:10] bisschen
+[00:46:10] oder
+[00:46:11] wo
+[00:46:11] die
+[00:46:12] Körperteile
+[00:46:13] ein
+[00:46:13] bisschen
+[00:46:13] dünner
+[00:46:13] sind
+[00:46:14] hält
+[00:46:14] dann
+[00:46:15] sieht
+[00:46:15] man
+[00:46:15] das
+[00:46:16] rot
+[00:46:17] durchscheinen
+[00:46:18] und
+[00:46:19] das
+[00:46:19] ist
+[00:46:19] dann
+[00:46:19] eben
+[00:46:20] genau
+[00:46:21] das
+[00:46:22] wo
+[00:46:23] die
+[00:46:23] wo
+[00:46:26] das
+[00:46:27] Licht
+[00:46:27] in die
+[00:46:29] Haut
+[00:46:29] eindringt
+[00:46:29] sozusagen
+[00:46:30] und dann
+[00:46:31] entsprechend
+[00:46:32] von dem
+[00:46:33] was
+[00:46:33] darunter
+[00:46:34] sich
+[00:46:34] befindet
+[00:46:35] in
+[00:46:36] irgendeine
+[00:46:37] Form
+[00:46:37] ja
+[00:46:41] reflektiert
+[00:46:43] oder
+[00:46:43] keine Ahnung
+[00:46:44] was damit
+[00:46:46] genau
+[00:46:46] passiert
+[00:46:46] aber
+[00:46:47] auf jeden
+[00:46:48] Fall
+[00:46:48] sieht man
+[00:46:50] dann
+[00:46:50] eben
+[00:46:50] diese
+[00:46:50] Färbung
+[00:46:52] und
+[00:46:54] diesen
+[00:46:56] Effekt
+[00:46:56] kann man
+[00:46:57] hier
+[00:46:57] jetzt
+[00:46:57] eben
+[00:46:58] nachstellen
+[00:46:59] und
+[00:47:01] genau
+[00:47:06] das
+[00:47:07] machen
+[00:47:07] wir
+[00:47:07] jetzt
+[00:47:07] die
+[00:47:10] Voraussetzung
+[00:47:11] dafür
+[00:47:11] ist
+[00:47:12] eben
+[00:47:12] diese
+[00:47:13] Weight
+[00:47:15] dass man
+[00:47:15] die
+[00:47:15] auf
+[00:47:15] 1
+[00:47:16] stellt
+[00:47:16] natürlich
+[00:47:17] auch
+[00:47:18] dass
+[00:47:19] man
+[00:47:20] in
+[00:47:20] einer
+[00:47:20] gerenderten
+[00:47:21] Ansicht
+[00:47:21] sich
+[00:47:22] befindet
+[00:47:22] hier
+[00:47:26] diese
+[00:47:27] Material
+[00:47:28] Preview
+[00:47:28] das
+[00:47:35] nicht so
+[00:47:35] richtig
+[00:47:35] gut
+[00:47:35] anzeigt
+[00:47:36] genauso
+[00:47:36] wie
+[00:47:36] hier
+[00:47:36] die
+[00:47:37] die
+[00:47:37] Klassache
+[00:47:38] und die
+[00:47:42] Render
+[00:47:42] Engine
+[00:47:43] ich bin
+[00:47:43] auf
+[00:47:44] Cycles
+[00:47:44] Evi
+[00:47:45] kann das
+[00:47:46] mittlerweile
+[00:47:46] auch
+[00:47:46] aber
+[00:47:49] nicht
+[00:47:51] so
+[00:47:51] hübsch
+[00:47:54] deswegen
+[00:47:55] bleibe ich
+[00:47:56] da auf
+[00:47:56] jeden Fall
+[00:47:56] auf
+[00:47:57] Cycles
+[00:47:57] wenn man
+[00:47:57] es
+[00:47:57] da
+[00:47:57] besser
+[00:47:58] sieht
+[00:47:58] und
+[00:48:00] die
+[00:48:00] Einstellungen
+[00:48:01] die
+[00:48:01] ich
+[00:48:01] jetzt
+[00:48:01] hier
+[00:48:02] habe
+[00:48:02] die
+[00:48:03] betreffen
+[00:48:03] erstmal
+[00:48:04] hier
+[00:48:06] neben der
+[00:48:09] Intensität
+[00:48:10] und
+[00:48:11] der
+[00:48:12] Methode
+[00:48:13] wie das
+[00:48:13] berechnet
+[00:48:14] wird
+[00:48:14] hier gibt es
+[00:48:15] zum Beispiel
+[00:48:16] einen extra
+[00:48:16] Eintreib
+[00:48:17] für
+[00:48:17] Haut
+[00:48:18] habe
+[00:48:22] ich
+[00:48:22] hier
+[00:48:22] dann
+[00:48:23] die
+[00:48:23] den
+[00:48:25] Einfluss
+[00:48:25] von dem
+[00:48:26] Ganzen
+[00:48:26] auf
+[00:48:26] den
+[00:48:27] jeweiligen
+[00:48:28] Farbkanal
+[00:48:29] den ich
+[00:48:33] hier
+[00:48:33] definieren
+[00:48:34] kann
+[00:48:34] das heißt
+[00:48:35] hier ist
+[00:48:36] jetzt
+[00:48:36] Rot
+[00:48:37] auf
+[00:48:37] 1
+[00:48:37] Grün
+[00:48:38] auf
+[00:48:38] 0
+[00:48:38] 2
+[00:48:39] und
+[00:48:39] Blau
+[00:48:40] auf
+[00:48:40] 0
+[00:48:40] 1
+[00:48:40] dadurch
+[00:48:43] kommt
+[00:48:45] es
+[00:48:46] dann
+[00:48:46] eben
+[00:48:47] eher
+[00:48:47] eine
+[00:48:48] rötliche
+[00:48:49] Farbe
+[00:48:49] in
+[00:48:49] wenn
+[00:48:50] da
+[00:48:50] das
+[00:48:51] Licht
+[00:48:51] durch
+[00:48:52] scheint
+[00:48:52] das
+[00:48:54] wird
+[00:48:54] es
+[00:48:54] ein
+[00:48:54] bisschen
+[00:48:55] besser
+[00:48:55] sehen
+[00:48:55] können
+[00:48:56] mache
+[00:48:56] ich
+[00:48:56] mir
+[00:48:56] hier
+[00:48:56] mal
+[00:48:57] noch
+[00:48:57] ein
+[00:48:57] Zusatz
+[00:48:57] Licht
+[00:48:58] einfach
+[00:48:58] dazu
+[00:48:59] Licht
+[00:49:01] Point
+[00:49:02] das
+[00:49:04] ist
+[00:49:04] jetzt
+[00:49:05] hier
+[00:49:05] ist
+[00:49:11] so
+[00:49:11] hell
+[00:49:11] ok
+[00:49:37] bisschen
+[00:49:44] dunkler
+[00:49:46] und
+[00:49:47] den
+[00:49:49] Radius
+[00:49:50] stelle
+[00:49:52] auch
+[00:49:53] auch
+[00:49:53] ein
+[00:49:53] bisschen
+[00:49:53] niedriger
+[00:49:54] hoch
+[00:50:04] oder
+[00:50:08] noch
+[00:50:08] besser
+[00:50:08] ich
+[00:50:10] mache
+[00:50:10] hier
+[00:50:10] aus
+[00:50:11] ein
+[00:50:12] Spot
+[00:50:14] Licht
+[00:50:14] das
+[00:50:17] einmal
+[00:50:17] drehen
+[00:50:19] um
+[00:50:20] 180
+[00:50:22] grad
+[00:50:22] das
+[00:50:23] ist
+[00:50:23] nach
+[00:50:23] oben
+[00:50:24] zeigt
+[00:50:24] nach
+[00:50:32] unten
+[00:50:33] verschieben
+[00:50:35] das
+[00:50:39] ist
+[00:50:39] nicht so
+[00:50:39] viel
+[00:50:40] Einfluss
+[00:50:40] auf
+[00:50:40] die
+[00:50:41] anderen
+[00:50:42] und dann
+[00:50:43] kann ich
+[00:50:43] da
+[00:50:43] vielleicht
+[00:50:44] diese
+[00:50:44] diesen
+[00:50:45] Winkel
+[00:50:47] von
+[00:50:47] diesem
+[00:50:48] Ausschnitt
+[00:50:50] so ein
+[00:50:50] bisschen
+[00:50:50] verändern
+[00:50:51] und
+[00:50:52] auch
+[00:50:53] da
+[00:50:53] die
+[00:50:54] Stärke
+[00:50:56] ein
+[00:50:57] bisschen
+[00:50:57] ein
+[00:50:57] stellen
+[00:50:57] so
+[00:51:10] vielleicht
+[00:51:18] ja
+[00:51:20] also
+[00:51:20] ich habe
+[00:51:21] jetzt hier
+[00:51:21] einfach ein
+[00:51:21] Licht
+[00:51:22] was
+[00:51:22] dieses
+[00:51:23] Ding
+[00:51:23] hier
+[00:51:23] von
+[00:51:23] unten
+[00:51:23] an
+[00:51:24] strahlt
+[00:51:24] Spot
+[00:51:28] wie man
+[00:51:28] keine Ahnung
+[00:51:30] Theater
+[00:51:31] oder so
+[00:51:31] kennt
+[00:51:31] und obwohl
+[00:51:38] ja
+[00:51:39] jetzt
+[00:51:39] diese
+[00:51:39] Oberfläche
+[00:51:40] weiß ist
+[00:51:40] von dem
+[00:51:40] Objekt
+[00:51:41] hier
+[00:51:43] sieht man
+[00:51:46] hier
+[00:51:46] relativ
+[00:51:47] eindeutig
+[00:51:47] dass
+[00:51:48] eben
+[00:51:49] so
+[00:51:49] pinkfarbene
+[00:51:50] Bereiche
+[00:51:51] sichtbar
+[00:51:53] werden
+[00:51:53] und das
+[00:51:54] ist
+[00:51:54] dann
+[00:51:55] hier
+[00:51:55] in dem
+[00:51:55] Fall
+[00:51:56] eben
+[00:51:56] genau
+[00:51:56] das
+[00:51:56] was
+[00:51:57] passiert
+[00:51:58] die
+[00:51:58] das
+[00:51:59] Licht
+[00:51:59] geht
+[00:52:00] von
+[00:52:00] unten
+[00:52:00] da
+[00:52:00] rein
+[00:52:01] und
+[00:52:01] bleibt
+[00:52:03] in
+[00:52:03] diesem
+[00:52:03] Objekt
+[00:52:04] sozusagen
+[00:52:04] gefangen
+[00:52:05] und
+[00:52:05] bleibt
+[00:52:07] dann
+[00:52:07] da
+[00:52:07] drin
+[00:52:07] und
+[00:52:07] beleuchtet
+[00:52:09] da
+[00:52:09] irgendwelche
+[00:52:09] Teile
+[00:52:10] davon
+[00:52:10] und
+[00:52:11] die
+[00:52:11] haben
+[00:52:12] in uns
+[00:52:12] drin
+[00:52:12] meistens
+[00:52:13] irgendwie
+[00:52:13] eine
+[00:52:14] Farbe
+[00:52:15] in Richtung
+[00:52:15] Rot
+[00:52:15] und
+[00:52:16] deswegen
+[00:52:16] leuchtet
+[00:52:17] das
+[00:52:17] dann
+[00:52:17] halt
+[00:52:17] Rot
+[00:52:17] wenn
+[00:52:19] ich
+[00:52:19] hier
+[00:52:19] diesen
+[00:52:19] Radius
+[00:52:20] anpasse
+[00:52:21] auf
+[00:52:21] andere
+[00:52:22] Werte
+[00:52:22] zum
+[00:52:22] Beispiel
+[00:52:23] ich
+[00:52:23] tausche
+[00:52:24] Rot
+[00:52:26] mit
+[00:52:26] Blau
+[00:52:27] funktioniert
+[00:52:31] jetzt
+[00:52:32] genau
+[00:52:32] gleich
+[00:52:32] nur
+[00:52:33] dass
+[00:52:33] das
+[00:52:33] Ganze
+[00:52:33] hier
+[00:52:34] so
+[00:52:34] leicht
+[00:52:34] bläulich
+[00:52:35] wird
+[00:52:35] genau
+[00:52:43] damit
+[00:52:45] kann
+[00:52:45] man
+[00:52:45] dann
+[00:52:46] eben
+[00:52:47] so
+[00:52:48] Materialien
+[00:52:49] simulieren
+[00:52:51] die
+[00:52:51] diese
+[00:52:52] Eigenschaften
+[00:52:53] haben
+[00:52:53] neben
+[00:52:54] der
+[00:52:55] Haut
+[00:52:57] gibt es
+[00:52:59] da
+[00:52:59] dann
+[00:52:59] noch
+[00:53:00] einiges
+[00:53:00] anderes
+[00:53:01] also was
+[00:53:03] so
+[00:53:03] funktioniert
+[00:53:04] das
+[00:53:05] wäre zum
+[00:53:05] einen
+[00:53:05] zum Beispiel
+[00:53:06] Milch
+[00:53:06] und
+[00:53:09] zum
+[00:53:09] anderen
+[00:53:10] Wachs
+[00:53:11] zum
+[00:53:12] Beispiel
+[00:53:12] also
+[00:53:15] gibt
+[00:53:16] da
+[00:53:16] so
+[00:53:18] das
+[00:53:18] eine
+[00:53:18] oder
+[00:53:18] andere
+[00:53:19] Material
+[00:53:20] wo
+[00:53:20] eben
+[00:53:21] so
+[00:53:22] funktioniert
+[00:53:23] und
+[00:53:26] die
+[00:53:27] Einstellung
+[00:53:28] die wir
+[00:53:28] dafür
+[00:53:28] noch
+[00:53:29] haben
+[00:53:29] neben
+[00:53:31] der
+[00:53:31] Intensität
+[00:53:32] über
+[00:53:32] die
+[00:53:32] Weight
+[00:53:32] hier
+[00:53:37] diesen
+[00:53:38] Radius
+[00:53:38] über
+[00:53:38] die
+[00:53:39] verschiedenen
+[00:53:39] Farbkanäle
+[00:53:40] sind
+[00:53:54] dann
+[00:53:54] zum
+[00:53:54] Beispiel
+[00:53:55] hier
+[00:53:55] diese
+[00:53:55] Index
+[00:53:56] of
+[00:53:56] Refraction
+[00:53:56] das
+[00:53:56] heißt
+[00:53:57] ich
+[00:53:57] kann
+[00:53:57] auch
+[00:53:57] diesem
+[00:53:58] Bereich
+[00:53:58] einen
+[00:53:59] eigenen
+[00:53:59] Index
+[00:54:00] of
+[00:54:00] Refraction
+[00:54:01] Wert
+[00:54:01] geben
+[00:54:02] was
+[00:54:03] an sich
+[00:54:04] ganz
+[00:54:04] sinnvoll
+[00:54:04] ist
+[00:54:05] weil
+[00:54:05] auch
+[00:54:07] da
+[00:54:08] wahrscheinlich
+[00:54:09] oder
+[00:54:10] oftmals
+[00:54:11] das
+[00:54:11] so
+[00:54:11] ist
+[00:54:12] dass
+[00:54:12] die
+[00:54:13] Farbe
+[00:54:14] unterhalb
+[00:54:15] der
+[00:54:15] Oberfläche
+[00:54:16] oder
+[00:54:17] Oberfläche
+[00:54:18] sich
+[00:54:18] anders
+[00:54:18] verhält
+[00:54:19] als
+[00:54:20] die
+[00:54:22] Oberfläche
+[00:54:22] zum
+[00:54:23] Beispiel
+[00:54:23] und
+[00:54:26] also
+[00:54:28] was
+[00:54:29] dann
+[00:54:29] passiert
+[00:54:30] sieht man
+[00:54:30] jetzt
+[00:54:30] hier
+[00:54:31] zum
+[00:54:31] Beispiel
+[00:54:31] das
+[00:54:33] wird
+[00:54:33] jetzt
+[00:54:33] hier
+[00:54:34] irgendwie
+[00:54:34] intensiver
+[00:54:36] gegen
+[00:54:37] den
+[00:54:37] Rand
+[00:54:37] hin
+[00:54:38] gegenüber
+[00:54:39] so
+[00:54:41] wo
+[00:54:42] es
+[00:54:43] viel
+[00:54:43] weißer
+[00:54:44] wird
+[00:54:44] oder
+[00:54:44] viel
+[00:54:44] heller
+[00:54:45] wird
+[00:54:45] weil
+[00:54:45] eben
+[00:54:46] nicht
+[00:54:46] so
+[00:54:46] viel
+[00:54:46] abge
+[00:54:47] abgeleitet
+[00:54:50] wird
+[00:54:50] von der
+[00:54:51] Lichtenergie
+[00:54:51] ich bleibe
+[00:54:55] mal auf
+[00:54:55] 1,5
+[00:54:56] ganz guter
+[00:54:59] bereich
+[00:55:00] dazwischen
+[00:55:00] auch hier
+[00:55:01] gibt es
+[00:55:02] wieder
+[00:55:02] eine
+[00:55:02] Einstellung
+[00:55:03] für die
+[00:55:04] Anisotropie
+[00:55:04] das heißt
+[00:55:06] auch da
+[00:55:07] kann man
+[00:55:09] Effekte
+[00:55:10] mit rein
+[00:55:10] nehmen
+[00:55:11] wo diese
+[00:55:12] Verteilung
+[00:55:12] halt eben
+[00:55:12] nicht
+[00:55:13] gleichmäßig
+[00:55:14] ist
+[00:55:14] sondern
+[00:55:16] richtungsabhängig
+[00:55:19] was
+[00:55:20] hier
+[00:55:20] ein bisschen
+[00:55:21] schade
+[00:55:21] ist
+[00:55:21] weil ich
+[00:55:21] die
+[00:55:21] Richtung
+[00:55:22] hier
+[00:55:22] gar
+[00:55:22] nicht
+[00:55:22] einsteigen
+[00:55:22] kann
+[00:55:23] aber
+[00:55:23] egal
+[00:55:23] und
+[00:55:24] dann
+[00:55:24] gibt es
+[00:55:25] noch
+[00:55:25] die
+[00:55:25] Skalierung
+[00:55:25] Skalierung
+[00:55:26] ist
+[00:55:26] auch
+[00:55:26] noch
+[00:55:26] ein
+[00:55:27] wichtiges
+[00:55:27] Thema
+[00:55:27] weil
+[00:55:29] ich
+[00:55:29] dadurch
+[00:55:30] auch
+[00:55:30] so
+[00:55:30] ein
+[00:55:30] bisschen
+[00:55:30] die
+[00:55:30] Intensität
+[00:55:31] steuern
+[00:55:32] kann
+[00:55:32] das
+[00:55:34] heißt
+[00:55:35] wenn
+[00:55:35] ich
+[00:55:35] jetzt
+[00:55:36] zum
+[00:55:36] Beispiel
+[00:55:37] die
+[00:55:38] Skalierung
+[00:55:39] auf
+[00:55:45] ich bekomme
+[00:55:46] von der
+[00:55:46] Farbe
+[00:55:46] nichts
+[00:55:47] mehr
+[00:55:47] wenn
+[00:55:48] ich
+[00:55:49] das
+[00:55:49] eben
+[00:55:50] auf
+[00:55:50] einen
+[00:55:51] Wert
+[00:55:51] stelle
+[00:55:52] der
+[00:55:54] relativ
+[00:55:55] klein
+[00:55:55] ist
+[00:55:56] also
+[00:55:56] sogar
+[00:55:56] kleiner
+[00:55:57] als
+[00:55:57] diese
+[00:55:58] dann
+[00:56:02] passiert
+[00:56:03] erstmal
+[00:56:03] gar nicht
+[00:56:03] so
+[00:56:03] viel
+[00:56:04] weil
+[00:56:04] bei der
+[00:56:04] kleinen
+[00:56:05] Größe
+[00:56:05] zu
+[00:56:06] wenig
+[00:56:07] zu
+[00:56:07] wenig
+[00:56:08] passiert
+[00:56:08] fängt
+[00:56:20] jetzt
+[00:56:20] an
+[00:56:20] sieht man
+[00:56:23] so
+[00:56:23] langsam
+[00:56:23] jetzt
+[00:56:24] das
+[00:56:24] kommt
+[00:56:25] und
+[00:56:34] die
+[00:56:34] Einstellung
+[00:56:34] ist
+[00:56:34] wichtig
+[00:56:35] so
+[00:56:36] zu
+[00:56:37] wählen
+[00:56:37] dass
+[00:56:37] es
+[00:56:37] dem
+[00:56:39] entspricht
+[00:56:39] was
+[00:56:39] man
+[00:56:39] gerne
+[00:56:39] hätte
+[00:56:40] aber
+[00:56:41] nicht
+[00:56:41] so
+[00:56:41] kleines
+[00:56:42] weil
+[00:56:43] sonst
+[00:56:45] die
+[00:56:45] Renderzeiten
+[00:56:46] darf
+[00:56:46] ja
+[00:56:46] wieder
+[00:56:46] ziemlich
+[00:56:48] hoch
+[00:56:48] gehen
+[00:56:48] dass
+[00:56:48] das
+[00:56:49] überhaupt
+[00:56:49] sinnvoll
+[00:56:50] dargestellt
+[00:56:51] wird
+[00:56:51] genau
+[00:56:56] also
+[00:56:57] das
+[00:56:57] wäre
+[00:56:58] das
+[00:56:58] Thema
+[00:56:58] Subsurface
+[00:57:03] Scattering
+[00:57:04] wie gesagt
+[00:57:05] hier
+[00:57:15] sieht man
+[00:57:15] die
+[00:57:15] ist
+[00:57:15] ein
+[00:57:16] bisschen
+[00:57:16] schärfer
+[00:57:20] am
+[00:57:21] rand
+[00:57:22] hier
+[00:57:25] nicht
+[00:57:25] so
+[00:57:25] arg
+[00:57:26] die
+[00:57:27] standard
+[00:57:28] auch
+[00:57:29] nicht
+[00:57:30] also
+[00:57:31] da
+[00:57:32] kann man
+[00:57:32] sich
+[00:57:32] dann
+[00:57:32] auch
+[00:57:32] noch
+[00:57:33] ein
+[00:57:33] bisschen
+[00:57:33] anschauen
+[00:57:34] was
+[00:57:36] da
+[00:57:36] am
+[00:57:37] ehresten
+[00:57:37] dem
+[00:57:37] entspricht
+[00:57:38] was
+[00:57:38] man
+[00:57:39] da
+[00:57:39] gerne
+[00:57:39] rein
+[00:57:40] hätte
+[00:57:41] rein
+[00:57:41] machen
+[00:57:42] würde
+[00:57:42] und
+[00:57:45] auch
+[00:57:45] hier
+[00:57:45] wieder
+[00:57:46] gibt es
+[00:57:46] natürlich
+[00:57:47] die
+[00:57:47] möglichkeit
+[00:57:47] die
+[00:57:48] werte
+[00:57:50] zu
+[00:57:50] übertreiben
+[00:57:51] wenn ich
+[00:57:52] jetzt
+[00:57:52] hier
+[00:57:53] mit
+[00:57:54] 1
+[00:57:54] bei
+[00:57:54] rot
+[00:57:54] und
+[00:57:55] 7,9
+[00:57:56] bei
+[00:57:56] blau
+[00:57:56] mache
+[00:57:57] dann
+[00:57:57] komme ich
+[00:57:58] hier
+[00:57:58] so
+[00:57:58] von
+[00:58:00] weiß
+[00:58:00] über
+[00:58:01] rosa
+[00:58:01] zu
+[00:58:01] blau
+[00:58:02] verlaufeffekt
+[00:58:03] hin
+[00:58:03] aber
+[00:58:08] eigentlich
+[00:58:08] sind es
+[00:58:09] nicht so
+[00:58:09] die
+[00:58:09] Werte
+[00:58:09] die
+[00:58:10] man
+[00:58:10] dann
+[00:58:11] unbedingt
+[00:58:11] verwendet
+[00:58:12] weil es
+[00:58:12] relativ
+[00:58:13] schnell
+[00:58:14] auch
+[00:58:14] nicht mehr
+[00:58:16] so
+[00:58:16] realistisch
+[00:58:17] wird
+[00:58:17] und
+[00:58:19] wenn ich
+[00:58:19] jetzt
+[00:58:19] hier
+[00:58:19] noch
+[00:58:19] ein
+[00:58:19] bisschen
+[00:58:19] blau
+[00:58:20] rein
+[00:58:20] mische
+[00:58:21] wird es
+[00:58:22] halt
+[00:58:22] mir
+[00:58:22] rosa
+[00:58:23] wenn ich
+[00:58:24] das
+[00:58:24] wieder
+[00:58:25] raus
+[00:58:25] nehme
+[00:58:25] und
+[00:58:25] ein
+[00:58:26] bisschen
+[00:58:26] mehr
+[00:58:26] grün
+[00:58:26] rein
+[00:58:27] mache
+[00:58:27] das
+[00:58:31] gelbe
+[00:58:32] und
+[00:58:34] so
+[00:58:34] kann
+[00:58:34] man
+[00:58:34] hier
+[00:58:35] dann
+[00:58:35] eben
+[00:58:35] steuern
+[00:58:36] in
+[00:58:36] welche
+[00:58:36] Richtung
+[00:58:37] sich
+[00:59:05] jetzt
+[00:59:05] jetzt
+[00:59:05] jetzt
+[00:59:05] einfach
+[00:59:09] nochmal
+[00:59:09] duplizieren
+[00:59:10] und
+[00:59:19] auch
+[00:59:20] hier
+[00:59:20] in
+[00:59:21] den
+[00:59:21] Materialeinstellungen
+[00:59:22] mache
+[00:59:25] ich mir
+[00:59:26] einfach
+[00:59:27] ein neues
+[00:59:29] Material
+[00:59:29] ich lösche
+[00:59:30] das hier raus
+[00:59:30] ein neues
+[00:59:32] rein
+[00:59:38] und
+[00:59:38] schauen
+[00:59:39] was wir
+[00:59:39] jetzt noch
+[00:59:39] nicht
+[00:59:40] haben
+[00:59:40] einmal
+[00:59:42] machine
+[00:59:43] emission
+[00:59:44] gut
+[00:59:44] emission
+[00:59:45] ist
+[00:59:45] relativ
+[00:59:45] einfach
+[00:59:46] und
+[00:59:46] relativ
+[00:59:47] schnell
+[00:59:47] erklärt
+[00:59:48] dafür
+[00:59:50] nehme
+[00:59:50] mich
+[00:59:50] auch
+[00:59:50] nicht
+[00:59:50] dieses
+[00:59:51] Objekt
+[00:59:51] sondern
+[00:59:52] was
+[00:59:53] Neues
+[00:59:53] stellen
+[01:00:35] wir mal
+[01:00:35] da hin
+[01:00:36] genau
+[01:00:38] das ist
+[01:00:42] eigentlich
+[01:00:42] auch
+[01:00:42] noch
+[01:00:43] ein
+[01:00:43] cooles
+[01:00:43] Beispiel
+[01:00:44] für
+[01:00:45] der
+[01:00:46] Subsurface
+[01:00:48] Scattering
+[01:00:48] weil
+[01:00:48] durch
+[01:00:49] die
+[01:00:50] dünne
+[01:00:50] Spitze
+[01:00:51] da
+[01:00:51] dann
+[01:00:51] halt
+[01:00:51] mehr
+[01:00:52] Licht
+[01:00:53] reinkommen
+[01:00:54] kann
+[01:00:54] als
+[01:00:55] also
+[01:00:56] nicht
+[01:00:56] mehr
+[01:00:57] jetzt
+[01:00:57] absolut
+[01:00:58] gesehen
+[01:00:58] sondern
+[01:00:59] im
+[01:01:00] Vergleich
+[01:01:00] zu
+[01:01:01] dem
+[01:01:01] Volumen
+[01:01:01] an der
+[01:01:02] Stelle
+[01:01:02] deswegen
+[01:01:03] sieht man es
+[01:01:03] hier
+[01:01:03] dann halt
+[01:01:04] auch
+[01:01:04] besser
+[01:01:04] als
+[01:01:04] weiter
+[01:01:04] unten
+[01:01:05] aber
+[01:01:06] wir machen
+[01:01:08] dafür
+[01:01:08] jetzt
+[01:01:08] ein neues
+[01:01:09] Material
+[01:01:09] ohne
+[01:01:09] Subsurface
+[01:01:10] Scattering
+[01:01:11] weil
+[01:01:12] wir wollten
+[01:01:13] uns
+[01:01:13] hier
+[01:01:14] jetzt
+[01:01:14] Emission
+[01:01:16] anschauen
+[01:01:16] und
+[01:01:17] Emission
+[01:01:18] ist
+[01:01:20] relativ
+[01:01:21] einfach
+[01:01:22] da gibt es
+[01:01:22] eine Farbe
+[01:01:22] und eine
+[01:01:23] Stärke
+[01:01:24] Farbe
+[01:01:25] grün
+[01:01:28] gelb
+[01:01:28] machen
+[01:01:29] irgendwie
+[01:01:29] so
+[01:01:29] cyan
+[01:01:30] oder so
+[01:01:30] eher
+[01:01:33] grün
+[01:01:33] ist
+[01:01:33] cyan
+[01:01:34] und
+[01:01:36] wenn ich
+[01:01:36] jetzt
+[01:01:36] die
+[01:01:36] Strength
+[01:01:38] verändere
+[01:01:39] dann sehe ich
+[01:01:42] dass dieses
+[01:01:42] Objekt
+[01:01:43] eben
+[01:01:44] leuchtet
+[01:01:45] und
+[01:01:46] hier
+[01:01:47] jetzt
+[01:01:48] in alle
+[01:01:49] möglichen
+[01:01:49] Richtungen
+[01:01:49] seine
+[01:01:50] Protonen
+[01:01:52] rausschickt
+[01:01:53] und
+[01:01:55] ich habe
+[01:01:57] dann eine
+[01:01:57] Form
+[01:01:57] von
+[01:01:58] so einem
+[01:01:58] Kegel
+[01:01:59] als
+[01:01:59] mein
+[01:02:00] Licht
+[01:02:00] Objekt
+[01:02:00] sozusagen
+[01:02:01] ist
+[01:02:06] an sich
+[01:02:07] eigentlich
+[01:02:08] ganz cool
+[01:02:09] weil
+[01:02:11] man
+[01:02:11] dann
+[01:02:12] eben
+[01:02:12] alle
+[01:02:13] möglichen
+[01:02:14] Dinge
+[01:02:14] als
+[01:02:14] Licht
+[01:02:14] Quelle
+[01:02:15] definieren
+[01:02:16] kann
+[01:02:16] und
+[01:02:17] sich
+[01:02:18] nicht
+[01:02:18] darauf
+[01:02:18] beschränken
+[01:02:19] muss
+[01:02:19] was
+[01:02:19] von
+[01:02:19] Blender
+[01:02:20] direkt
+[01:02:21] mitkommt
+[01:02:21] aber
+[01:02:26] so
+[01:02:26] jetzt
+[01:02:26] was
+[01:02:27] jetzt
+[01:02:27] die
+[01:02:27] Steuerung
+[01:02:28] gegenüber
+[01:02:29] anderen
+[01:02:30] Materialien
+[01:02:31] angeht
+[01:02:32] oder
+[01:02:35] vielmehr
+[01:02:36] nicht
+[01:02:36] andere
+[01:02:37] Materialien
+[01:02:37] sondern
+[01:02:37] andere
+[01:02:38] Licht
+[01:02:39] Quellen
+[01:02:39] ist
+[01:02:40] diese
+[01:02:40] Mission
+[01:02:41] jetzt
+[01:02:41] nicht
+[01:02:42] so
+[01:02:42] richtig
+[01:02:43] gut
+[01:02:44] also
+[01:02:45] Licht
+[01:02:45] Quellen
+[01:02:46] würde ich
+[01:02:46] trotzdem
+[01:02:47] noch
+[01:02:47] als
+[01:02:48] Licht
+[01:02:49] machen
+[01:02:49] wofür
+[01:02:50] das
+[01:02:50] ganz
+[01:02:50] cool
+[01:02:51] ist
+[01:02:51] eben
+[01:02:52] für
+[01:02:54] so
+[01:02:56] Dinge
+[01:02:57] wie
+[01:02:58] irgendwelche
+[01:03:01] selbst
+[01:03:01] leuchtenden
+[01:03:02] Teile
+[01:03:03] also
+[01:03:03] zum Beispiel
+[01:03:04] so ein
+[01:03:06] Handy
+[01:03:06] Display
+[01:03:06] wenn man
+[01:03:07] ein Rendering
+[01:03:08] von einem
+[01:03:08] Handy
+[01:03:08] machen will
+[01:03:09] kann man
+[01:03:11] sich
+[01:03:11] so ein
+[01:03:13] Material
+[01:03:13] machen
+[01:03:13] für das
+[01:03:14] Display
+[01:03:14] und
+[01:03:16] da dann
+[01:03:17] einfach
+[01:03:17] hier
+[01:03:18] in
+[01:03:18] das
+[01:03:19] Material
+[01:03:21] ein
+[01:03:22] Screenshot
+[01:03:22] reinlegen
+[01:03:23] von dem
+[01:03:23] Handy
+[01:03:24] und
+[01:03:25] dann
+[01:03:26] strahlt
+[01:03:27] eben
+[01:03:27] dieses
+[01:03:28] Handy
+[01:03:29] in den
+[01:03:31] Farben
+[01:03:31] des
+[01:03:31] Screenshots
+[01:03:32] das
+[01:03:33] Licht
+[01:03:33] ab
+[01:03:33] weil
+[01:03:35] eben
+[01:03:35] die
+[01:03:36] Lichtquelle
+[01:03:36] der
+[01:03:36] Screenshot
+[01:03:37] ist
+[01:03:37] und
+[01:03:38] das
+[01:03:39] dann
+[01:03:39] auf
+[01:03:40] die
+[01:03:40] Szene
+[01:03:42] hochrechnet
+[01:03:43] das
+[01:03:44] dann
+[01:03:44] eben
+[01:03:45] ausleuchtet
+[01:03:48] oder beleuchtet
+[01:03:49] und
+[01:03:50] damit
+[01:03:50] halt
+[01:03:51] so
+[01:03:51] ein
+[01:03:51] bisschen
+[01:03:52] gerade
+[01:03:55] jetzt
+[01:03:55] was
+[01:03:55] die
+[01:03:56] die
+[01:03:56] Form
+[01:03:57] angeht
+[01:03:58] so ein
+[01:03:58] bisschen
+[01:03:58] flexibler
+[01:03:59] ist
+[01:03:59] als
+[01:03:59] mit
+[01:04:00] Licht
+[01:04:00] Quellen
+[01:04:00] die
+[01:04:02] Licht
+[01:04:02] Quelle
+[01:04:02] an sich
+[01:04:03] das
+[01:04:04] wird man
+[01:04:04] uns noch
+[01:04:05] anschauen
+[01:04:05] wenn wir
+[01:04:06] zu
+[01:04:06] denen
+[01:04:06] kommen
+[01:04:07] aber
+[01:04:07] bei der
+[01:04:08] ist
+[01:04:08] es
+[01:04:08] so
+[01:04:08] dass
+[01:04:09] man
+[01:04:09] die
+[01:04:10] Farbe
+[01:04:11] beziehungsweise
+[01:04:11] das
+[01:04:12] Licht
+[01:04:12] was
+[01:04:12] daraus
+[01:04:13] kommt
+[01:04:13] mittlerweile
+[01:04:13] auch
+[01:04:14] über
+[01:04:14] Schäler
+[01:04:15] einstellen
+[01:04:15] kann
+[01:04:16] also
+[01:04:17] gleich
+[01:04:18] Ablauf
+[01:04:19] wie
+[01:04:19] wir
+[01:04:19] jetzt
+[01:04:19] gerade
+[01:04:19] hier
+[01:04:20] haben
+[01:04:20] wenn
+[01:04:24] man
+[01:04:24] so
+[01:04:24] ein
+[01:04:25] leuchtendes
+[01:04:26] Objekt
+[01:04:26] hat
+[01:04:26] dann
+[01:04:27] kann
+[01:04:27] man
+[01:04:27] meistens
+[01:04:28] nicht
+[01:04:29] viel
+[01:04:29] mehr
+[01:04:29] damit
+[01:04:30] anfangen
+[01:04:30] weil
+[01:04:31] ob
+[01:04:32] das
+[01:04:33] weiß
+[01:04:33] rough
+[01:04:34] 0
+[01:04:34] ist
+[01:04:35] oder
+[01:04:35] weiß
+[01:04:35] rough
+[01:04:36] 1
+[01:04:36] das
+[01:04:37] sehe
+[01:04:37] ich
+[01:04:37] nicht
+[01:04:38] und
+[01:04:38] bringt
+[01:04:39] mir
+[01:04:40] dann
+[01:04:40] auch
+[01:04:40] keinen
+[01:04:40] großen
+[01:04:41] Vorteil
+[01:04:42] was
+[01:04:42] wir
+[01:04:43] aber
+[01:04:43] machen
+[01:04:43] können
+[01:04:44] und
+[01:04:45] das
+[01:04:45] ist
+[01:04:45] erst
+[01:04:48] wenn
+[01:04:49] wir
+[01:04:50] uns
+[01:04:50] jetzt
+[01:04:50] hier
+[01:04:50] um
+[01:04:50] diese
+[01:04:51] Emission
+[01:04:51] kümmern
+[01:04:52] wollen
+[01:04:53] zum
+[01:04:54] einen
+[01:04:55] gibt
+[01:04:58] es
+[01:04:58] einen
+[01:04:59] speziellen
+[01:05:00] Emission
+[01:05:01] Shader
+[01:05:01] es
+[01:05:02] gibt
+[01:05:02] von
+[01:05:03] den
+[01:05:03] ganzen
+[01:05:03] hier
+[01:05:04] auch
+[01:05:04] so
+[01:05:04] andere
+[01:05:05] Spezial
+[01:05:06] BSDF
+[01:05:07] Filter
+[01:05:08] die
+[01:05:08] sind
+[01:05:08] hier oben
+[01:05:09] da
+[01:05:10] gibt es
+[01:05:11] zum
+[01:05:11] Beispiel
+[01:05:11] einen
+[01:05:12] der
+[01:05:12] extra
+[01:05:12] Metallic
+[01:05:13] BSDF
+[01:05:14] ist
+[01:05:14] Glossy
+[01:05:15] Glass
+[01:05:16] Refraction
+[01:05:17] Ray
+[01:05:17] Portal
+[01:05:18] und so
+[01:05:18] weiter
+[01:05:18] die
+[01:05:20] sind
+[01:05:20] von
+[01:05:21] den
+[01:05:21] Optionen
+[01:05:22] her
+[01:05:22] eben
+[01:05:22] so
+[01:05:22] dass
+[01:05:23] die
+[01:05:23] für
+[01:05:24] diese
+[01:05:24] Spezial
+[01:05:25] Materialien
+[01:05:28] vordefiniert
+[01:05:32] sind
+[01:05:32] oder
+[01:05:33] beziehungsweise
+[01:05:33] halt
+[01:05:34] besser
+[01:05:34] geeignet
+[01:05:35] sind
+[01:05:35] weil
+[01:05:36] in denen
+[01:05:37] teilweise
+[01:05:38] auch
+[01:05:38] noch
+[01:05:39] jetzt
+[01:05:42] Optionen
+[01:05:44] oder
+[01:05:44] Einstellungen
+[01:05:45] sind
+[01:05:45] die man
+[01:05:46] sonst
+[01:05:46] nicht
+[01:05:48] und
+[01:05:49] deswegen
+[01:05:51] macht
+[01:05:51] teilweise
+[01:05:53] Sinn
+[01:05:53] sich
+[01:05:53] hier
+[01:05:53] dann
+[01:05:54] eben
+[01:05:54] nur
+[01:05:55] diesen
+[01:05:56] Spezial
+[01:05:58] Schädel
+[01:05:59] zu
+[01:05:59] nehmen
+[01:05:59] noch
+[01:06:04] auf
+[01:06:04] eins
+[01:06:04] aber
+[01:06:07] sobald
+[01:06:07] ich
+[01:06:07] hoch
+[01:06:08] gehe
+[01:06:08] sieht man
+[01:06:09] dass es
+[01:06:09] auch
+[01:06:09] hier
+[01:06:09] funktioniert
+[01:06:10] übersichtlicher
+[01:06:13] ist es
+[01:06:14] sowieso
+[01:06:14] also
+[01:06:17] insofern
+[01:06:17] gar nicht
+[01:06:20] schlecht
+[01:06:20] und
+[01:06:21] es hängt
+[01:06:23] jetzt nicht
+[01:06:24] nur mit
+[01:06:24] diesem
+[01:06:24] Emission
+[01:06:25] Shader
+[01:06:26] zusammen
+[01:06:26] sondern
+[01:06:27] generell
+[01:06:27] über
+[01:06:28] die
+[01:06:28] Geometry
+[01:06:28] Nodes
+[01:06:29] beziehungsweise
+[01:06:30] den
+[01:06:31] Materialeditor
+[01:06:32] der so
+[01:06:32] funktioniert
+[01:06:32] wie die
+[01:06:33] Geometry
+[01:06:33] Nodes
+[01:06:34] habe ich
+[01:06:34] hier
+[01:06:34] jetzt
+[01:06:35] eben
+[01:06:35] mehr
+[01:06:35] Möglichkeiten
+[01:06:36] diese
+[01:06:38] ja
+[01:06:39] diese
+[01:06:40] Beleuchtung
+[01:06:40] zu steuern
+[01:06:41] standardmäßig
+[01:06:43] habe ich
+[01:06:43] hier
+[01:06:43] halt
+[01:06:43] einfach
+[01:06:44] so ein
+[01:06:44] Farbauswahl
+[01:06:45] Feld
+[01:06:46] wo ich
+[01:06:48] dann eben
+[01:06:49] sagen kann
+[01:06:50] ich will
+[01:06:50] rot
+[01:06:50] das Licht
+[01:06:51] dann wird
+[01:06:51] das eben
+[01:06:52] rot
+[01:06:52] aber ich
+[01:06:54] habe
+[01:06:54] hier
+[01:06:54] auch
+[01:06:54] einen
+[01:06:54] Input
+[01:06:55] und
+[01:06:55] wie wir
+[01:06:55] gesehen
+[01:06:55] haben
+[01:06:56] ist es
+[01:06:57] so
+[01:06:58] dass
+[01:06:58] wir
+[01:06:59] mit
+[01:07:00] so
+[01:07:00] Inputs
+[01:07:01] dann
+[01:07:01] teilweise
+[01:07:02] ganz
+[01:07:02] interessante
+[01:07:02] Sachen
+[01:07:03] machen
+[01:07:03] können
+[01:07:03] sowohl
+[01:07:07] bei Farbe
+[01:07:07] als auch
+[01:07:08] bei der
+[01:07:08] Strength
+[01:07:08] und
+[01:07:18] hier so
+[01:07:18] eine
+[01:07:18] Noise
+[01:07:19] Texture
+[01:07:19] hinzufügen
+[01:07:20] und
+[01:07:23] hier
+[01:07:23] der
+[01:07:23] Color
+[01:07:24] Ausgang
+[01:07:24] einfach mal
+[01:07:25] ohne
+[01:07:26] irgendwas
+[01:07:27] umzustellen
+[01:07:28] hier mit
+[01:07:28] reinkommt
+[01:07:29] dann sehe ich
+[01:07:34] vielleicht
+[01:07:35] wenn es gut
+[01:07:36] funktioniert
+[01:07:37] hier
+[01:07:38] so
+[01:07:40] leicht
+[01:07:41] unterschiedliche
+[01:07:41] Farben
+[01:07:42] in diesem
+[01:07:43] Kegel
+[01:07:44] die eben
+[01:07:46] von diesem
+[01:07:47] ähm
+[01:07:49] Noise
+[01:07:50] Texture
+[01:07:50] dot com
+[01:07:51] ist immer noch
+[01:07:56] nicht
+[01:07:59] und das gleiche
+[01:08:00] kann ich zum Beispiel
+[01:08:00] jetzt hier auch
+[01:08:01] mit diesem
+[01:08:01] Faktor
+[01:08:02] und der
+[01:08:02] Stärke
+[01:08:03] machen
+[01:08:03] und
+[01:08:05] dann ist
+[01:08:06] jetzt hier
+[01:08:06] eben
+[01:08:06] diese
+[01:08:08] Noise
+[01:08:08] Textur
+[01:08:09] dafür
+[01:08:09] verantwortlich
+[01:08:10] wie stark
+[01:08:10] dieses Ding
+[01:08:11] an welcher
+[01:08:12] Stelle
+[01:08:12] leuchtet
+[01:08:13] und
+[01:08:16] dass es
+[01:08:16] richtig
+[01:08:17] funktioniert
+[01:08:18] wie man
+[01:08:18] sieht
+[01:08:19] braucht man
+[01:08:19] noch
+[01:08:20] so ein paar
+[01:08:20] zusätzlichen
+[01:08:21] Werte
+[01:08:22] ähm
+[01:08:23] das würde ich
+[01:08:25] anlassen
+[01:08:25] Multifractal
+[01:08:31] ist schon
+[01:08:32] besser
+[01:08:32] was
+[01:08:34] jetzt
+[01:08:34] die
+[01:08:35] Beleuchtung
+[01:08:38] angeht
+[01:08:38] es war
+[01:08:46] glaube ich
+[01:08:47] auf
+[01:08:47] FBM
+[01:08:48] Multifractal
+[01:08:50] ist zu dem
+[01:08:50] Fall
+[01:08:51] für mich
+[01:08:51] besser
+[01:08:51] genau
+[01:08:55] hier
+[01:08:57] kann man
+[01:08:57] dann eben
+[01:08:58] noch
+[01:08:58] einstellen
+[01:08:59] wie
+[01:08:59] definiert
+[01:09:01] hier
+[01:09:02] diese
+[01:09:02] Noise
+[01:09:03] sein soll
+[01:09:04] Teilgrad
+[01:09:07] einstellen
+[01:09:07] die
+[01:09:09] Skalierung
+[01:09:10] einstellen
+[01:09:11] let
+[01:09:16] sonarity
+[01:09:17] okay
+[01:09:25] und eine
+[01:09:26] Distortion
+[01:09:27] die
+[01:09:28] die
+[01:09:28] sieht es
+[01:09:30] hier so
+[01:09:31] verzerrt
+[01:09:34] das ganze
+[01:09:35] halt so
+[01:09:35] ein bisschen
+[01:09:35] ähm
+[01:09:38] genau
+[01:09:40] das
+[01:09:41] wäre
+[01:09:42] jetzt hier
+[01:09:43] eben
+[01:09:43] diese
+[01:09:43] Noise
+[01:09:44] Textur
+[01:09:44] und die
+[01:09:46] wirkt
+[01:09:47] jetzt
+[01:09:47] wie gesagt
+[01:09:49] eben
+[01:09:50] darauf
+[01:09:50] ähm
+[01:09:52] nur
+[01:09:53] bringt es
+[01:09:54] noch nicht
+[01:09:54] so viel
+[01:09:55] weil es
+[01:09:55] hier eben
+[01:09:56] das ganze
+[01:09:56] trotzdem
+[01:09:57] relativ
+[01:09:58] nah
+[01:09:58] beieinander
+[01:09:59] ist
+[01:09:59] was jetzt
+[01:09:59] die
+[01:10:01] ähm
+[01:10:01] Werte
+[01:10:02] angeht
+[01:10:03] ich kann
+[01:10:05] das aber
+[01:10:06] ähm
+[01:10:07] noch
+[01:10:08] verändern
+[01:10:08] indem
+[01:10:10] ich
+[01:10:10] zum
+[01:10:10] Beispiel
+[01:10:11] wieder
+[01:10:14] auch
+[01:10:14] hier
+[01:10:14] mit
+[01:10:15] einem
+[01:10:15] Math
+[01:10:16] Note
+[01:10:16] arbeite
+[01:10:17] also
+[01:10:18] hier sieht
+[01:10:19] man schon
+[01:10:19] bei der
+[01:10:22] Strength
+[01:10:24] habe ich
+[01:10:25] jetzt 0,5
+[01:10:25] hinzugefügt
+[01:10:26] dann wird
+[01:10:27] es direkt
+[01:10:28] schon
+[01:10:28] heller
+[01:10:28] und ich
+[01:10:29] kann
+[01:10:30] da auch
+[01:10:30] mal
+[01:10:31] diese
+[01:10:32] Lichtquelle
+[01:10:33] dafür
+[01:10:34] ausschalten
+[01:10:35] so
+[01:10:36] dass
+[01:10:37] jetzt
+[01:10:39] nur
+[01:10:40] genau
+[01:10:43] nur
+[01:10:43] dieses
+[01:10:43] Objekt
+[01:10:44] dafür
+[01:10:44] verantwortlich
+[01:10:45] ist
+[01:10:45] wie
+[01:10:46] hier
+[01:10:48] die
+[01:10:48] Beleuchtung
+[01:10:48] entsteht
+[01:10:49] beziehungsweise
+[01:10:50] und diese
+[01:10:51] eine Lampe
+[01:10:51] die wir
+[01:10:52] da haben
+[01:10:52] für
+[01:10:53] für
+[01:10:54] das
+[01:10:55] Subsurface
+[01:10:55] Scattering
+[01:10:56] ähm
+[01:10:58] und
+[01:10:59] hier
+[01:11:00] habe ich
+[01:11:00] dann
+[01:11:00] jetzt
+[01:11:01] die
+[01:11:01] Möglichkeit
+[01:11:01] über
+[01:11:01] diesen
+[01:11:02] Value
+[01:11:02] eben
+[01:11:02] die
+[01:11:04] Stärke
+[01:11:05] davon
+[01:11:05] einzustellen
+[01:11:06] und
+[01:11:10] ich meine
+[01:11:11] diese
+[01:11:14] nicht so
+[01:11:15] viel
+[01:11:15] oder
+[01:11:16] hat
+[01:11:17] hier
+[01:11:17] nicht so
+[01:11:17] viel
+[01:11:18] Einfluss
+[01:11:18] deswegen
+[01:11:20] schauen wir
+[01:11:22] jetzt mal
+[01:11:22] was passiert
+[01:11:22] wenn eben
+[01:11:23] nicht das
+[01:11:23] ganze
+[01:11:24] Objekt
+[01:11:24] leuchtet
+[01:11:25] sondern
+[01:11:26] nur
+[01:11:27] der
+[01:11:27] untere
+[01:11:28] Teil
+[01:11:28] dazu
+[01:11:31] wechsle ich
+[01:11:35] in den
+[01:11:35] bearbeiten
+[01:11:36] Modus
+[01:11:36] und wähle
+[01:11:39] das
+[01:11:39] untere
+[01:11:40] Face
+[01:11:43] aus
+[01:11:44] das
+[01:11:46] ding
+[01:11:47] jetzt
+[01:11:47] doch
+[01:11:47] im
+[01:11:47] weg
+[01:11:48] ist
+[01:11:48] das
+[01:11:50] aus
+[01:11:53] das
+[01:11:56] untere
+[01:11:56] Face
+[01:11:57] auswählen
+[01:11:57] was ich
+[01:11:59] dann
+[01:11:59] mache
+[01:11:59] ich
+[01:12:01] mache
+[01:12:02] mir
+[01:12:02] hier
+[01:12:02] einen
+[01:12:03] neuen
+[01:12:03] Materialslot
+[01:12:04] und
+[01:12:06] diesen
+[01:12:08] neuen
+[01:12:08] Materialslot
+[01:12:09] kann ich
+[01:12:10] hier
+[01:12:10] direkt
+[01:12:10] mal
+[01:12:10] was
+[01:12:12] sichtbar
+[01:12:12] ist
+[01:12:12] wenn
+[01:12:13] ich
+[01:12:13] im
+[01:12:13] Meditier
+[01:12:13] Modus
+[01:12:14] bin
+[01:12:14] auf
+[01:12:15] Assign
+[01:12:16] klicken
+[01:12:17] und
+[01:12:20] dann
+[01:12:21] hat
+[01:12:22] sich
+[01:12:22] jetzt
+[01:12:22] hier
+[01:12:22] eben
+[01:12:23] irgendwas
+[01:12:23] verändert
+[01:12:24] an der
+[01:12:26] Unterseite
+[01:12:27] bleibt
+[01:12:32] gleich
+[01:12:32] also
+[01:12:34] das
+[01:12:34] ist
+[01:12:35] jetzt
+[01:12:35] hier
+[01:12:35] das
+[01:12:36] untere
+[01:12:37] einfach
+[01:12:37] das
+[01:12:38] heißt
+[01:12:38] wenn
+[01:12:39] ich
+[01:12:39] das
+[01:12:39] invertiere
+[01:12:40] und
+[01:12:44] hier
+[01:12:44] auf
+[01:12:44] Assign
+[01:12:45] klicke
+[01:12:45] für
+[01:12:46] den
+[01:12:51] ich
+[01:12:51] hier
+[01:12:52] verschiedenen
+[01:12:53] Oberflächen
+[01:12:54] Elementen
+[01:12:56] eben
+[01:12:56] verschiedenen
+[01:12:59] Materialien
+[01:13:00] zuweisen
+[01:13:00] hier
+[01:13:02] unten
+[01:13:02] habe
+[01:13:02] ich
+[01:13:02] jetzt
+[01:13:02] ein
+[01:13:02] anderes
+[01:13:03] Material
+[01:13:03] als
+[01:13:04] hier
+[01:13:04] an der
+[01:13:04] Seite
+[01:13:04] und
+[01:13:07] dadurch
+[01:13:07] kann
+[01:13:08] ich
+[01:13:08] natürlich
+[01:13:08] auch
+[01:13:08] ganz
+[01:13:09] interessante
+[01:13:09] Sachen
+[01:13:09] machen
+[01:13:10] wenn
+[01:13:10] ich
+[01:13:10] jetzt
+[01:13:10] zum
+[01:13:10] Beispiel
+[01:13:11] dieses
+[01:13:12] Material
+[01:13:12] 4
+[01:13:13] also
+[01:13:15] das
+[01:13:15] ist
+[01:13:15] das
+[01:13:15] Ding
+[01:13:15] drüben
+[01:13:16] genau
+[01:13:41] also
+[01:13:42] wenn
+[01:13:42] ich
+[01:13:42] jetzt
+[01:13:42] dieses
+[01:13:42] Material
+[01:13:43] 4
+[01:13:44] nicht
+[01:13:45] dem
+[01:13:47] oberen
+[01:13:48] Bereich
+[01:13:48] zuweise
+[01:13:49] sondern
+[01:13:51] eben
+[01:13:51] dem
+[01:13:52] unteren
+[01:13:53] zuweise
+[01:13:53] mit
+[01:13:54] Assign
+[01:13:54] und
+[01:13:57] da
+[01:13:57] vielleicht
+[01:13:57] in den
+[01:13:57] Slot
+[01:13:58] noch
+[01:13:58] irgendein
+[01:13:58] Material
+[01:13:59] rein
+[01:13:59] tue
+[01:13:59] am
+[01:14:00] besten
+[01:14:00] als
+[01:14:00] das
+[01:14:00] leuchtet
+[01:14:01] dann
+[01:14:02] habe
+[01:14:03] ich
+[01:14:05] durch
+[01:14:06] diese
+[01:14:07] Auswahl
+[01:14:07] in
+[01:14:10] dem
+[01:14:10] gleichen
+[01:14:10] 3D
+[01:14:11] Objekt
+[01:14:12] also
+[01:14:12] in
+[01:14:12] dem
+[01:14:12] gleichen
+[01:14:12] Mesh
+[01:14:13] alles
+[01:14:14] zusammen
+[01:14:14] gefügtes
+[01:14:15] Mesh
+[01:14:16] ohne
+[01:14:16] Löcher
+[01:14:17] ohne
+[01:14:17] irgendwelche
+[01:14:20] anderen
+[01:14:24] keine Ahnung
+[01:14:29] auf jeden Fall
+[01:14:30] habe ich
+[01:14:30] jetzt halt
+[01:14:30] hier oben
+[01:14:31] erstmal
+[01:14:33] aktuell
+[01:14:33] kein
+[01:14:33] Material
+[01:14:34] und
+[01:14:35] hier
+[01:14:35] unten
+[01:14:35] eben
+[01:14:36] dieses
+[01:14:36] Licht
+[01:14:37] Material
+[01:14:37] und
+[01:14:37] dadurch
+[01:14:38] kann
+[01:14:39] ich
+[01:14:39] mir
+[01:14:40] einfach
+[01:14:41] eben
+[01:14:41] solche
+[01:14:43] Objekte
+[01:14:44] wie
+[01:14:44] dieses
+[01:14:44] hier
+[01:14:45] machen
+[01:14:45] und
+[01:14:46] kann
+[01:14:46] auch
+[01:14:46] da
+[01:14:46] oben
+[01:14:47] dann
+[01:14:47] zum
+[01:14:48] Beispiel
+[01:14:48] dem
+[01:14:50] dieses
+[01:14:51] grüne
+[01:14:52] Metall
+[01:14:52] Material
+[01:14:53] geben
+[01:14:53] und wenn
+[01:14:56] ich
+[01:14:56] jetzt
+[01:14:56] meine
+[01:14:57] Lampe
+[01:14:59] doch
+[01:14:59] wieder
+[01:14:59] einschalte
+[01:15:00] dann
+[01:15:01] sehe
+[01:15:01] ich
+[01:15:02] dass
+[01:15:02] ich
+[01:15:02] hier
+[01:15:02] dieses
+[01:15:03] grüne
+[01:15:04] Metall
+[01:15:04] Material
+[01:15:05] habe
+[01:15:05] und
+[01:15:06] hier
+[01:15:07] unten
+[01:15:07] trotzdem
+[01:15:08] mein
+[01:15:09] helles
+[01:15:10] weißes
+[01:15:13] Material
+[01:15:13] mit
+[01:15:14] dem
+[01:15:15] Neues
+[01:15:15] genau
+[01:15:24] so
+[01:15:24] sieht
+[01:15:24] ganz
+[01:15:24] gut
+[01:15:25] speichere
+[01:15:31] ich mal
+[01:15:31] zwischendrin
+[01:15:32] wieder
+[01:15:32] genau
+[01:15:45] also
+[01:15:45] wie gesagt
+[01:15:48] dafür
+[01:15:48] Material
+[01:15:49] Slots
+[01:15:50] ich kann
+[01:15:50] dem
+[01:15:52] gleichen
+[01:15:52] Objekt
+[01:15:53] mehrere
+[01:15:53] Materialien
+[01:15:54] zuweisen
+[01:15:54] und
+[01:15:55] über
+[01:15:55] die
+[01:15:56] Auswahl
+[01:15:58] die ich
+[01:15:59] da setzen
+[01:15:59] kann
+[01:16:00] steuern
+[01:16:00] wo
+[01:16:01] welches
+[01:16:02] Material
+[01:16:02] sich
+[01:16:06] für
+[01:16:06] einfachere
+[01:16:07] Dinge
+[01:16:07] ist
+[01:16:07] das
+[01:16:08] ganz
+[01:16:08] gut
+[01:16:08] und
+[01:16:08] ganz
+[01:16:09] praktisch
+[01:16:09] für
+[01:16:10] komplexere
+[01:16:12] funktioniert
+[01:16:13] es dann
+[01:16:13] irgendwann mal
+[01:16:14] nicht mehr
+[01:16:14] so gut
+[01:16:14] dafür
+[01:16:15] gibt es
+[01:16:15] aber noch
+[01:16:16] andere
+[01:16:16] Möglichkeiten
+[01:16:17] die
+[01:16:17] wir uns
+[01:16:17] dann
+[01:16:18] auch
+[01:16:18] noch
+[01:16:18] anschauen
+[01:16:19] als
+[01:16:24] nächstes
+[01:16:25] mache
+[01:16:27] ich mir
+[01:16:27] jetzt
+[01:16:27] aber
+[01:16:28] doch
+[01:16:28] nochmal
+[01:16:29] wobei
+[01:16:32] wir haben
+[01:16:32] ja schon
+[01:16:32] so ein
+[01:16:33] Duplikat
+[01:16:33] davon
+[01:16:34] mit
+[01:16:36] neuem
+[01:16:37] Material
+[01:16:40] genau
+[01:16:44] weil wir
+[01:16:45] haben
+[01:16:45] hier
+[01:16:45] noch
+[01:16:45] so ein
+[01:16:45] paar
+[01:16:46] Channels
+[01:16:50] wo wir
+[01:16:51] noch
+[01:16:51] nicht
+[01:16:51] angeschaut
+[01:16:52] haben
+[01:16:52] Emission
+[01:16:54] war
+[01:16:54] jetzt
+[01:16:54] das
+[01:16:55] was
+[01:16:55] wir
+[01:16:55] gerade
+[01:16:55] gemacht
+[01:16:55] haben
+[01:16:56] Finfilm
+[01:16:58] ist
+[01:16:59] ganz
+[01:17:00] interessant
+[01:17:00] das ist
+[01:17:01] aber
+[01:17:01] hier
+[01:17:01] das
+[01:17:01] falsche
+[01:17:02] Objekt
+[01:17:03] und
+[01:17:04] Schien
+[01:17:05] ist
+[01:17:07] ein
+[01:17:09] bisschen
+[01:17:09] schwierig
+[01:17:10] weil
+[01:17:11] ich
+[01:17:11] da
+[01:17:12] nie
+[01:17:12] so
+[01:17:12] richtig
+[01:17:12] weiß
+[01:17:13] wie
+[01:17:13] genau
+[01:17:13] das
+[01:17:13] funktioniert
+[01:17:14] rein
+[01:17:19] von der
+[01:17:19] Sache
+[01:17:19] her
+[01:17:20] soll
+[01:17:20] das
+[01:17:21] ein
+[01:17:21] Material
+[01:17:22] sein
+[01:17:23] was
+[01:17:24] die
+[01:17:25] Oberfläche
+[01:17:26] von
+[01:17:27] sowas
+[01:17:28] wie
+[01:17:28] Samt
+[01:17:28] oder
+[01:17:28] sowas
+[01:17:29] oder
+[01:17:29] auch
+[01:17:29] Seide
+[01:17:30] glaube
+[01:17:30] ich
+[01:17:30] irgendwie
+[01:17:32] besser
+[01:17:32] nachstellt
+[01:17:34] als
+[01:17:34] ein
+[01:17:35] normales
+[01:17:35] Material
+[01:17:36] keine Ahnung
+[01:17:39] was man
+[01:17:39] dafür
+[01:17:40] verwenden
+[01:17:40] könnte
+[01:17:40] dass
+[01:17:41] man
+[01:17:41] das
+[01:17:41] irgendwie
+[01:17:41] sieht
+[01:17:42] wie
+[01:17:42] das
+[01:17:42] wird
+[01:17:43] vielleicht
+[01:17:44] wäre
+[01:17:44] das
+[01:17:45] für
+[01:17:46] ich
+[01:17:51] dupliziere
+[01:17:52] den
+[01:17:52] auch
+[01:17:52] mal
+[01:17:52] ganz
+[01:17:52] kurz
+[01:17:53] hat
+[01:18:03] keine
+[01:18:05] modif
+[01:18:05] also
+[01:18:06] keine
+[01:18:06] solche
+[01:18:07] modif
+[01:18:07] sondern
+[01:18:07] wie
+[01:18:08] direkt
+[01:18:08] ist
+[01:18:08] dann
+[01:18:09] kann
+[01:18:09] ich
+[01:18:09] ihm
+[01:18:10] dieses
+[01:18:10] Material
+[01:18:11] 3
+[01:18:12] zuweisen
+[01:18:12] genau
+[01:18:21] also
+[01:18:22] dies
+[01:18:24] das
+[01:18:25] ist
+[01:18:25] ein
+[01:18:25] sehr
+[01:18:26] ja
+[01:18:28] nicht
+[01:18:28] so
+[01:18:28] deutlicher
+[01:18:29] Effekt
+[01:18:29] was
+[01:18:30] auf jeden Fall
+[01:18:30] passiert
+[01:18:31] ist
+[01:18:31] was
+[01:18:32] man
+[01:18:32] hier
+[01:18:32] an
+[01:18:32] der
+[01:18:32] Seite
+[01:18:32] sieht
+[01:18:33] da
+[01:18:33] wird
+[01:18:33] das
+[01:18:34] Ganze
+[01:18:34] so
+[01:18:34] heller
+[01:18:34] das
+[01:18:35] kommt
+[01:18:36] von
+[01:18:36] dieser
+[01:18:36] roughness
+[01:18:37] je
+[01:18:40] höher
+[01:18:41] die
+[01:18:41] ist
+[01:18:41] umso
+[01:18:41] mehr
+[01:18:42] wird
+[01:18:42] heller
+[01:18:42] das
+[01:18:43] ist
+[01:18:43] dann
+[01:18:44] wieder
+[01:18:44] dieses
+[01:18:44] tint
+[01:18:44] das
+[01:18:45] heißt
+[01:18:45] auch
+[01:18:45] hier
+[01:18:45] kann
+[01:18:45] ich
+[01:18:46] die
+[01:18:47] Farbe
+[01:18:49] einstellen
+[01:18:50] in
+[01:18:50] welche
+[01:18:52] diese
+[01:18:53] diese
+[01:18:53] specular
+[01:18:55] highlights
+[01:18:56] kommen
+[01:18:56] sollen
+[01:18:56] und
+[01:19:00] das
+[01:19:00] ist
+[01:19:00] eben
+[01:19:01] der
+[01:19:03] Effekt
+[01:19:03] das ist
+[01:19:05] jetzt
+[01:19:05] hier
+[01:19:05] nicht
+[01:19:05] hundertprozentig
+[01:19:06] gut
+[01:19:06] oder
+[01:19:06] so
+[01:19:07] aber
+[01:19:07] man
+[01:19:08] kann
+[01:19:08] so
+[01:19:08] ein
+[01:19:12] dass
+[01:19:12] sie
+[01:19:13] dann
+[01:19:13] irgendwie
+[01:19:14] an der
+[01:19:15] seite
+[01:19:15] irgendwie
+[01:19:16] sich
+[01:19:17] dann
+[01:19:17] so
+[01:19:17] ein
+[01:19:17] bisschen
+[01:19:17] wie
+[01:19:18] schimmernd
+[01:19:20] so
+[01:19:21] aussehen
+[01:19:22] ich weiß
+[01:19:24] nicht was
+[01:19:24] man dafür
+[01:19:25] genau
+[01:19:25] einstellen
+[01:19:26] muss
+[01:19:26] dass
+[01:19:26] es
+[01:19:26] besser
+[01:19:27] aussieht
+[01:19:27] ist aber
+[01:19:29] jetzt
+[01:19:29] auch
+[01:19:44] die
+[01:19:44] möglichkeit
+[01:19:46] hätte
+[01:19:47] damit
+[01:19:47] was
+[01:19:47] sinnvolles
+[01:19:48] zu
+[01:19:48] machen
+[01:19:48] aber
+[01:19:49] es
+[01:19:50] ist
+[01:19:50] da
+[01:19:50] man
+[01:19:50] kann
+[01:19:50] das
+[01:19:51] verwenden
+[01:19:51] ist
+[01:19:53] keine Ahnung
+[01:19:56] praktisch
+[01:19:57] wenn man
+[01:19:57] eben
+[01:19:58] irgendwelche
+[01:20:03] Stoffe
+[01:20:04] oder so
+[01:20:05] was
+[01:20:05] machen
+[01:20:05] will
+[01:20:05] und auch
+[01:20:08] hier
+[01:20:08] ist es
+[01:20:08] wieder
+[01:20:08] so
+[01:20:08] man
+[01:20:09] kann
+[01:20:09] das
+[01:20:09] natürlich
+[01:20:09] auch
+[01:20:10] alles
+[01:20:10] irgendwie
+[01:20:11] übereinander
+[01:20:11] lagern
+[01:20:12] oder
+[01:20:13] übereinander
+[01:20:15] anwenden
+[01:20:16] zum
+[01:20:18] Beispiel
+[01:20:18] kann
+[01:20:18] ich
+[01:20:19] auch
+[01:20:19] über
+[01:20:20] dem
+[01:20:20] jetzt
+[01:20:20] hier
+[01:20:21] noch
+[01:20:21] so
+[01:20:21] ein
+[01:20:21] Clear
+[01:20:22] Code
+[01:20:22] machen
+[01:20:23] und
+[01:20:33] so
+[01:20:34] werden
+[01:20:36] auch
+[01:20:37] viele
+[01:20:38] also
+[01:20:39] viele
+[01:20:40] Oberflächen
+[01:20:41] in der
+[01:20:41] Wirklichkeit
+[01:20:42] behandelt
+[01:20:42] also
+[01:20:42] da
+[01:20:43] hat
+[01:20:43] man
+[01:20:43] verschiedene
+[01:20:44] Layer
+[01:20:45] bei
+[01:20:46] einem
+[01:20:46] Aufbau
+[01:20:47] und
+[01:20:48] dadurch
+[01:20:50] kommt
+[01:20:52] man
+[01:20:52] erst
+[01:20:53] manche
+[01:20:53] Effekte
+[01:20:54] hin
+[01:20:54] von
+[01:20:55] Materialien
+[01:20:57] genau
+[01:21:02] und
+[01:21:03] weil wir
+[01:21:03] jetzt
+[01:21:04] so
+[01:21:04] die
+[01:21:05] grundlegenden
+[01:21:06] Channels
+[01:21:07] die wir
+[01:21:07] jetzt hier
+[01:21:08] haben
+[01:21:08] eigentlich
+[01:21:08] durch
+[01:21:09] haben
+[01:21:09] würde
+[01:21:11] ich
+[01:21:11] dann
+[01:21:11] ach ne
+[01:21:12] Thinfilm
+[01:21:12] habe ich
+[01:21:13] noch
+[01:21:13] vergessen
+[01:21:13] das
+[01:21:13] da
+[01:21:15] kopiere
+[01:21:15] ich mir
+[01:21:15] auch mal
+[01:21:16] das Ding
+[01:21:16] hier
+[01:21:16] noch
+[01:21:16] kurz
+[01:21:17] das
+[01:21:20] könnte
+[01:21:21] dafür
+[01:21:21] ganz
+[01:21:21] gut
+[01:21:21] funktionieren
+[01:21:22] mache
+[01:21:25] hier
+[01:21:25] das
+[01:21:25] Material
+[01:21:26] raus
+[01:21:26] mache
+[01:21:27] auch
+[01:21:27] hier
+[01:21:28] ein
+[01:21:28] neues
+[01:21:28] rein
+[01:21:29] dieses
+[01:21:30] bekommt
+[01:21:32] Filmfilm
+[01:21:34] die
+[01:21:37] Dicke
+[01:21:37] davon
+[01:21:38] muss ich
+[01:21:39] angeben
+[01:21:39] und
+[01:21:41] zusätzlich
+[01:21:42] ist es
+[01:21:42] was
+[01:21:43] was
+[01:21:43] mit
+[01:21:44] Transmission
+[01:21:44] zusammen
+[01:21:46] gut
+[01:21:46] funktioniert
+[01:21:47] und
+[01:21:49] dann
+[01:21:50] nehme
+[01:21:50] ich
+[01:21:51] die
+[01:21:51] Roughness
+[01:21:52] raus
+[01:21:53] und
+[01:21:55] den
+[01:21:56] IOR
+[01:21:56] machen wir
+[01:21:57] mal
+[01:21:57] auf
+[01:21:58] 1,1
+[01:22:01] 05
+[01:22:08] einfach
+[01:22:09] so
+[01:22:10] dass
+[01:22:10] so eine
+[01:22:10] leichte
+[01:22:11] Verzerrung
+[01:22:11] an der
+[01:22:12] Seite
+[01:22:12] entsteht
+[01:22:14] weil es
+[01:22:16] fast schon
+[01:22:17] zu viel
+[01:22:17] ist
+[01:22:18] und
+[01:22:24] was
+[01:22:28] macht
+[01:22:29] jetzt
+[01:22:29] diese
+[01:22:30] Thinfilm
+[01:22:30] Einstellung
+[01:22:34] Effekt
+[01:22:35] der
+[01:22:35] sehr
+[01:22:36] subtil
+[01:22:37] ist
+[01:22:38] und
+[01:22:40] genau
+[01:22:44] hier
+[01:22:44] mache
+[01:22:45] ich
+[01:22:45] dafür
+[01:22:45] mal
+[01:22:45] den
+[01:22:46] IOR
+[01:22:47] ein bisschen
+[01:22:48] höher
+[01:22:48] auch
+[01:22:49] wenn
+[01:22:49] es
+[01:22:49] jetzt
+[01:22:49] nicht
+[01:22:49] so
+[01:22:50] realistisch
+[01:22:50] ist
+[01:22:51] weil
+[01:22:51] dann
+[01:22:51] sieht
+[01:22:51] man
+[01:22:52] so
+[01:22:52] langsam
+[01:22:52] was
+[01:22:52] da
+[01:22:52] passiert
+[01:22:53] Siphon
+[01:22:58] Blasen
+[01:22:58] zum
+[01:22:59] Beispiel
+[01:22:59] haben
+[01:23:01] auf
+[01:23:02] ihrer
+[01:23:02] Oberfläche
+[01:23:02] diesen
+[01:23:03] Effekt
+[01:23:04] oder
+[01:23:05] so
+[01:23:05] Öl
+[01:23:06] was
+[01:23:07] im Wasser
+[01:23:07] an der
+[01:23:07] Oberfläche
+[01:23:08] schwimmt
+[01:23:09] hat
+[01:23:10] auch
+[01:23:11] so einen
+[01:23:11] Effekt
+[01:23:12] dass
+[01:23:12] da
+[01:23:12] dann
+[01:23:12] eben
+[01:23:12] so
+[01:23:13] ein
+[01:23:13] ganz
+[01:23:13] dünner
+[01:23:13] Film
+[01:23:14] drauf
+[01:23:14] liegt
+[01:23:14] mit
+[01:23:14] diesem
+[01:23:15] Material
+[01:23:16] und
+[01:23:16] das
+[01:23:16] dann
+[01:23:17] halt
+[01:23:17] irgendwie
+[01:23:17] die
+[01:23:17] Farben
+[01:23:19] komisch
+[01:23:19] verändert
+[01:23:21] und
+[01:23:23] genau
+[01:23:23] das
+[01:23:23] kann
+[01:23:24] wir
+[01:23:24] jetzt
+[01:23:24] hier
+[01:23:24] eben
+[01:23:25] auch
+[01:23:25] machen
+[01:23:25] indem
+[01:23:27] man
+[01:23:27] so
+[01:23:33] sieht
+[01:23:33] es
+[01:23:33] ganz
+[01:23:34] vielleicht
+[01:23:34] ein
+[01:23:35] bisschen
+[01:23:35] indem
+[01:23:36] man
+[01:23:36] ein
+[01:23:37] bisschen
+[01:23:37] schaut
+[01:23:38] wie
+[01:23:38] die
+[01:23:38] wie
+[01:23:39] die
+[01:23:39] werte
+[01:23:39] dann
+[01:23:39] eben
+[01:23:40] sinnvoll
+[01:23:41] sind
+[01:23:41] dass
+[01:23:41] es
+[01:23:41] nicht
+[01:23:41] zu
+[01:23:42] hart
+[01:23:42] aussieht
+[01:23:43] genau
+[01:23:46] so
+[01:23:46] in die
+[01:23:46] Richtung
+[01:23:47] die
+[01:23:48] thickness
+[01:23:48] mit
+[01:23:49] ihren
+[01:23:50] nanometern
+[01:23:51] also
+[01:23:56] so
+[01:23:56] ein
+[01:23:56] dass
+[01:23:57] es
+[01:23:58] die
+[01:23:58] Farben
+[01:23:59] gibt
+[01:23:59] die
+[01:23:59] ich
+[01:23:59] gerne
+[01:23:59] hätte
+[01:24:00] und
+[01:24:00] weniger
+[01:24:01] jetzt
+[01:24:01] ob
+[01:24:01] das
+[01:24:01] richtige
+[01:24:03] dicke
+[01:24:03] hat
+[01:24:03] aber
+[01:24:06] sieht
+[01:24:11] schon
+[01:24:11] gut
+[01:24:11] aus
+[01:24:11] und
+[01:24:12] man
+[01:24:12] kann
+[01:24:13] damit
+[01:24:13] auf jeden Fall
+[01:24:13] sowas
+[01:24:14] wie
+[01:24:14] Seifen
+[01:24:15] glasen
+[01:24:16] und so
+[01:24:17] weiter
+[01:24:17] machen
+[01:24:17] genau
+[01:24:20] damit
+[01:24:21] haben
+[01:24:21] wir
+[01:24:31] noch
+[01:24:31] ein
+[01:24:32] bisschen
+[01:24:32] komplexere
+[01:24:33] shader
+[01:24:34] anschauen
+[01:24:35] genau
+[01:24:38] dann
+[01:24:39] machen wir
+[01:24:40] das
+[01:24:41] um
+[01:24:41] halb
+[01:24:42] dann
+[01:24:42] weiter
+[01:24:42] dann
+[01:47:38] würde ich
+[01:47:40] sagen
+[01:47:40] machen
+[01:47:41] wir mal
+[01:47:42] weiter
+[01:47:42] wie
+[01:47:44] gesagt
+[01:47:45] das
+[01:47:47] waren
+[01:47:47] jetzt
+[01:47:47] mal
+[01:47:47] so
+[01:47:48] die
+[01:47:48] grundlagen
+[01:47:49] von
+[01:47:49] so
+[01:47:49] materialien
+[01:47:50] und
+[01:47:50] relativ
+[01:47:52] einfach
+[01:47:52] was
+[01:47:55] jetzt
+[01:47:55] als
+[01:47:56] nächstes
+[01:47:57] kommen
+[01:47:58] soll
+[01:47:59] ist
+[01:47:59] was
+[01:47:59] was
+[01:48:00] eben
+[01:48:00] so
+[01:48:00] ein
+[01:48:00] bisschen
+[01:48:00] komplexer
+[01:48:03] ist
+[01:48:03] weil
+[01:48:04] wie wir
+[01:48:05] bei den
+[01:48:05] Tymetry
+[01:48:06] Nodes
+[01:48:06] gesehen
+[01:48:06] haben
+[01:48:07] gibt es
+[01:48:08] da
+[01:48:08] schon
+[01:48:08] auch
+[01:48:09] einige
+[01:48:11] Möglichkeiten
+[01:48:11] und
+[01:48:13] das
+[01:48:13] gleiche
+[01:48:13] gilt
+[01:48:14] eben
+[01:48:15] auch
+[01:48:15] für
+[01:48:35] nehme
+[01:48:36] ich
+[01:48:36] vielleicht
+[01:48:46] nachdenken
+[01:48:50] was
+[01:48:50] sich da
+[01:48:50] am besten
+[01:48:51] eignet
+[01:48:52] eigentlich
+[01:48:53] ist es
+[01:48:54] relativ
+[01:48:54] egal
+[01:48:54] ich
+[01:48:57] nehme
+[01:48:57] mir
+[01:48:57] erstmal
+[01:48:58] einen
+[01:48:58] Cube
+[01:48:58] und
+[01:49:00] diesen
+[01:49:00] Cube
+[01:49:00] muss ich
+[01:49:01] natürlich
+[01:49:01] wieder
+[01:49:02] verkleinern
+[01:49:02] auf
+[01:49:05] 5
+[01:49:08] vielleicht
+[01:49:09] ein bisschen
+[01:49:11] groß
+[01:49:11] noch
+[01:49:12] gibt
+[01:49:22] hier
+[01:49:22] ein bisschen
+[01:49:23] hier
+[01:49:28] vorne
+[01:49:29] sitzt
+[01:49:29] mehr
+[01:49:29] dass
+[01:49:30] man
+[01:49:30] besser
+[01:49:30] sieht
+[01:49:30] und
+[01:49:32] wir
+[01:49:35] hatten
+[01:49:35] ja
+[01:49:35] das
+[01:49:35] Thema
+[01:49:35] schon
+[01:49:36] mal
+[01:49:36] bei
+[01:49:36] den
+[01:49:36] Zylindern
+[01:49:38] und
+[01:49:38] auch
+[01:49:38] bei
+[01:49:39] den
+[01:49:39] Kugeln
+[01:49:39] glaube
+[01:49:40] ich
+[01:49:40] muss
+[01:49:41] jetzt
+[01:49:41] auch
+[01:49:42] hier
+[01:49:42] bei
+[01:49:42] dem
+[01:49:42] Kegel
+[01:49:43] dadurch
+[01:49:45] dass
+[01:49:46] hier
+[01:49:46] oben
+[01:49:46] diese
+[01:49:46] dreiecke
+[01:49:50] so
+[01:49:50] spitz
+[01:49:51] zusammenlaufen
+[01:49:51] gibt es
+[01:49:52] hier
+[01:49:52] immer
+[01:49:57] sowas
+[01:49:57] kann
+[01:49:57] man
+[01:49:57] vermeiden
+[01:49:58] wenn
+[01:49:58] man
+[01:49:58] keine
+[01:49:59] Sphere
+[01:50:02] nimmt
+[01:50:02] als
+[01:50:03] Ausgangsbasis
+[01:50:05] für eine
+[01:50:06] Kugel
+[01:50:06] sondern
+[01:50:07] einen
+[01:50:07] Cube
+[01:50:08] und
+[01:50:08] dem
+[01:50:08] Subdivision
+[01:50:09] Surface
+[01:50:10] Modifier
+[01:50:11] hinzufügt
+[01:50:12] und den
+[01:50:15] ein bisschen
+[01:50:16] höher
+[01:50:16] stellt
+[01:50:16] nicht so
+[01:50:20] dann
+[01:50:23] kann man
+[01:50:25] sehen
+[01:50:26] dass
+[01:50:33] aus Vierecken
+[01:50:34] besteht
+[01:50:34] und dadurch
+[01:50:35] hat man
+[01:50:35] dann eben
+[01:50:35] eine bessere
+[01:50:36] Oberfläche
+[01:50:37] gerade zu
+[01:50:38] oben
+[01:50:38] und unten
+[01:50:38] an den
+[01:50:38] Polen
+[01:50:39] und
+[01:50:41] das
+[01:50:42] Einzige
+[01:50:42] wo man
+[01:50:43] ein bisschen
+[01:50:43] aufpassen
+[01:50:44] muss
+[01:50:44] ist
+[01:50:46] dass
+[01:50:48] der
+[01:50:48] standardmäßig
+[01:50:50] gar nicht
+[01:50:50] so
+[01:50:51] hundertprozentig
+[01:50:53] eine Kugel
+[01:50:54] wird
+[01:50:54] sondern
+[01:50:55] so ein
+[01:50:55] bisschen
+[01:50:55] ja
+[01:50:58] keine Ahnung
+[01:51:02] wie man
+[01:51:02] die Form
+[01:51:03] nennen
+[01:51:04] soll
+[01:51:04] und
+[01:51:06] dann
+[01:51:06] kann man
+[01:51:07] aber
+[01:51:07] hier
+[01:51:07] mit
+[01:51:07] dem
+[01:51:08] Die Form
+[01:51:09] welchen
+[01:51:11] nehmen wir
+[01:51:12] am besten
+[01:51:13] vielleicht
+[01:51:15] Mesh
+[01:51:18] Die Form
+[01:51:18] genau
+[01:51:24] vielleicht
+[01:51:25] funktioniert
+[01:51:25] das sogar
+[01:51:26] auch so
+[01:51:26] dafür
+[01:51:29] bräuchte
+[01:51:29] ich
+[01:51:42] die
+[01:51:47] gleichen
+[01:51:47] Koordinaten
+[01:51:48] eben
+[01:51:49] wie
+[01:51:50] dieses
+[01:51:51] Ding
+[01:51:51] das
+[01:51:56] sind
+[01:51:56] irgendwas
+[01:52:03] 2,9
+[01:52:04] irgendwas
+[01:52:05] 2,0
+[01:52:16] irgendwas
+[01:52:16] so
+[01:52:21] jetzt haben wir
+[01:52:22] genau die
+[01:52:22] gleiche
+[01:52:23] Position
+[01:52:23] die
+[01:52:25] die
+[01:52:25] können
+[01:52:25] ich
+[01:52:25] auch
+[01:52:25] so
+[01:52:26] lang
+[01:52:26] kurz
+[01:52:26] ausblenden
+[01:52:27] und
+[01:52:29] wenn
+[01:52:29] ich
+[01:52:29] die
+[01:52:29] jetzt
+[01:52:30] aber
+[01:52:30] hier
+[01:52:30] verwende
+[01:52:31] theoretisch
+[01:52:33] als
+[01:52:35] die
+[01:52:35] Form
+[01:52:36] Blende
+[01:52:51] weil es
+[01:52:58] so viele
+[01:52:58] Unterteilungen
+[01:52:59] hat
+[01:52:59] und
+[01:53:05] eigentlich
+[01:53:07] bin mir
+[01:53:08] jetzt
+[01:53:08] unsicher
+[01:53:09] das hat
+[01:53:10] nicht
+[01:53:10] verbracht
+[01:53:10] schade
+[01:53:11] was
+[01:53:13] man auf
+[01:53:13] jeden Fall
+[01:53:13] machen
+[01:53:13] kann
+[01:53:14] ist
+[01:53:17] im
+[01:53:23] Prinzip
+[01:53:41] für das
+[01:53:42] was wir
+[01:53:42] jetzt
+[01:53:42] machen
+[01:53:42] ist es
+[01:53:42] auch
+[01:53:43] relativ
+[01:53:43] irrelevant
+[01:53:43] aber
+[01:53:44] für
+[01:53:45] eben
+[01:53:46] die
+[01:53:47] besseren
+[01:53:48] Kugeln
+[01:53:51] sage ich
+[01:53:52] jetzt mal
+[01:53:52] gibt es
+[01:53:54] eigentlich
+[01:53:54] die
+[01:53:57] wo noch
+[01:53:58] so
+[01:54:00] zu
+[01:54:01] ver
+[01:54:03] formen
+[01:54:06] dass
+[01:54:07] eben
+[01:54:07] das dann doch
+[01:54:10] wieder
+[01:54:10] eine Kugel
+[01:54:11] ergibt
+[01:54:11] aber eben
+[01:54:12] mit der
+[01:54:12] mit der
+[01:54:12] besseren
+[01:54:13] Topologie
+[01:54:13] irgendwie
+[01:54:20] sind das
+[01:54:21] alles die
+[01:54:21] falschen
+[01:54:22] und
+[01:54:24] ich weiß
+[01:54:24] gar nicht
+[01:54:24] welcher
+[01:54:25] der
+[01:54:25] richtige
+[01:54:25] ist
+[01:54:26] will
+[01:54:30] ja
+[01:54:30] auch
+[01:54:30] gar
+[01:54:30] nicht
+[01:54:31] das
+[01:54:31] machen
+[01:54:31] also
+[01:54:32] will
+[01:54:32] ja
+[01:54:42] was
+[01:54:43] ja
+[01:54:46] jetzt
+[01:54:46] ich glaube
+[01:54:48] ich glaube
+[01:54:50] das ist
+[01:54:51] der
+[01:54:52] der
+[01:54:53] der
+[01:54:53] richtige
+[01:54:53] deformer
+[01:54:54] ja genau
+[01:54:59] also
+[01:54:59] man sieht es
+[01:55:00] ein bisschen
+[01:55:00] ich brauche
+[01:55:01] nämlich
+[01:55:02] gar keine
+[01:55:02] eigenes
+[01:55:03] 4
+[01:55:04] dafür
+[01:55:04] das
+[01:55:05] reicht
+[01:55:06] diese
+[01:55:07] cast
+[01:55:08] deformer
+[01:55:09] und
+[01:55:10] da kann
+[01:55:11] ich
+[01:55:18] wie stark
+[01:55:19] das
+[01:55:19] funktioniert
+[01:55:19] oder
+[01:55:20] wie stark
+[01:55:20] das
+[01:55:21] sein soll
+[01:55:21] diese
+[01:55:23] diese
+[01:55:24] deformation
+[01:55:24] vielleicht
+[01:55:26] ein bisschen
+[01:55:27] mehr
+[01:55:27] Radius
+[01:55:32] dadurch
+[01:55:32] kann man
+[01:55:33] dann eben
+[01:55:33] auch
+[01:55:33] diese
+[01:55:34] diese
+[01:55:35] Verkleinerungsfaktor
+[01:55:37] verändern
+[01:55:38] das heißt
+[01:55:39] wenn ich
+[01:55:39] dann wirklich
+[01:55:40] auf diese
+[01:55:40] zwei
+[01:55:41] Zentimeter
+[01:55:43] kommen
+[01:55:44] will
+[01:55:44] kann
+[01:55:45] ich
+[01:55:50] ungefähr
+[01:55:53] erreichen
+[01:55:56] also hier
+[01:55:57] ist es
+[01:55:57] seit 2,0017
+[01:55:59] aber
+[01:55:59] close enough
+[01:56:03] und
+[01:56:04] size
+[01:56:05] keine Ahnung
+[01:56:07] das weiß ich
+[01:56:08] gerade jetzt
+[01:56:09] nicht
+[01:56:09] ach so
+[01:56:09] hier ist
+[01:56:10] size
+[01:56:10] vom
+[01:56:10] Radius
+[01:56:11] genau
+[01:56:12] da hängt es
+[01:56:13] dann davon
+[01:56:14] ab
+[01:56:14] was
+[01:56:18] der
+[01:56:18] für
+[01:56:22] eine
+[01:56:22] Dimensions
+[01:56:24] Scale
+[01:56:24] hat
+[01:56:29] wobei die
+[01:56:29] eigentlich
+[01:56:30] richtig
+[01:56:32] ist
+[01:56:32] aber egal
+[01:56:32] also
+[01:56:33] so kann man
+[01:56:34] auf jeden Fall
+[01:56:35] eine
+[01:56:35] bessere Kugel
+[01:56:37] erstellen
+[01:56:38] indem man einfach
+[01:56:39] nur zwei
+[01:56:39] Modifier
+[01:56:40] auf einen
+[01:56:40] Cube
+[01:56:40] drauf macht
+[01:56:41] und
+[01:56:43] genau
+[01:56:48] hat auch
+[01:56:49] immer noch
+[01:56:49] den Vorteil
+[01:56:50] dann halt
+[01:56:50] dass ich
+[01:56:51] wie immer
+[01:56:53] bei diesen
+[01:56:53] Modifier
+[01:56:54] auch
+[01:56:55] dann
+[01:56:56] je nachdem
+[01:56:57] wie es
+[01:56:58] nötig ist
+[01:56:59] die
+[01:56:59] Unterteilung
+[01:57:00] einstellen
+[01:57:02] kann
+[01:57:03] und wenn
+[01:57:04] ich das
+[01:57:05] dann noch
+[01:57:05] auf
+[01:57:05] Auto
+[01:57:06] Smooth
+[01:57:06] mache
+[01:57:06] dann
+[01:57:07] sieht es
+[01:57:07] auch
+[01:57:07] noch
+[01:57:07] rund
+[01:57:07] aus
+[01:57:08] gut
+[01:57:17] dann
+[01:57:18] bekommt
+[01:57:18] dieses
+[01:57:19] Objekt
+[01:57:20] ein
+[01:57:20] eigenes
+[01:57:23] Material
+[01:57:23] dieses
+[01:57:33] Material
+[01:57:34] will ich
+[01:57:35] jetzt
+[01:57:35] so
+[01:57:35] ja
+[01:57:37] will ich
+[01:57:38] jetzt
+[01:57:38] ein bisschen
+[01:57:38] so das
+[01:57:38] ausnutzen
+[01:57:39] was
+[01:57:39] was
+[01:57:40] was hier
+[01:57:41] möglich
+[01:57:41] ist
+[01:57:42] dazu
+[01:57:45] brauche ich
+[01:57:48] als erstes
+[01:57:49] mal
+[01:57:50] eine
+[01:57:55] Texture
+[01:57:57] Texture
+[01:58:00] können Bilder
+[01:58:01] sein
+[01:58:01] die ich
+[01:58:02] von extern
+[01:58:03] irgendwie
+[01:58:03] habe
+[01:58:03] oder selber
+[01:58:04] mache
+[01:58:04] es können
+[01:58:05] aber auch
+[01:58:06] irgendwelche
+[01:58:06] generierten
+[01:58:07] Neustexturen
+[01:58:10] oder sowas
+[01:58:11] sein
+[01:58:11] oder ganz
+[01:58:12] einfach
+[01:58:12] gibt es hier
+[01:58:13] auch so
+[01:58:13] eine
+[01:58:14] Schachbrett
+[01:58:15] Textur
+[01:58:20] die dann
+[01:58:21] so aussieht
+[01:58:22] und
+[01:58:26] Textur
+[01:58:34] so hier
+[01:58:34] genau
+[01:58:35] es gibt dann aber auch
+[01:58:37] verschiedene andere
+[01:58:38] wie jetzt zum Beispiel
+[01:58:39] hier so
+[01:58:39] so Sachen wie
+[01:58:40] die Magic
+[01:58:41] die Noise
+[01:58:42] die Voronei
+[01:58:43] Wave
+[01:58:45] und White Noise
+[01:58:46] das sind alles
+[01:58:47] auch die Sky
+[01:58:48] das sind alles
+[01:58:50] so
+[01:58:50] prozeduale
+[01:58:52] meistens
+[01:58:59] Noise
+[01:59:00] Generatoren
+[01:59:01] kann man
+[01:59:03] sagen
+[01:59:03] die da
+[01:59:04] dann
+[01:59:05] eben
+[01:59:06] verschiedene
+[01:59:09] Oberflächentexturen
+[01:59:12] erstellen
+[01:59:13] können
+[01:59:13] die Sky
+[01:59:14] Texture
+[01:59:14] ist jetzt nicht
+[01:59:15] das Richtige
+[01:59:16] für das
+[01:59:16] was ich
+[01:59:16] vorhabe
+[01:59:17] aber
+[01:59:18] zum Beispiel
+[01:59:20] Voronei
+[01:59:22] ist gar nicht so
+[01:59:22] schlecht
+[01:59:23] standardmäßig
+[01:59:26] farbig
+[01:59:27] und
+[01:59:29] dann
+[01:59:31] könnte man
+[01:59:33] die
+[01:59:40] Dimensionen
+[01:59:41] sagen halt
+[01:59:42] in welche
+[01:59:44] Dimensionen
+[01:59:45] das
+[01:59:45] reichen soll
+[01:59:46] 3D
+[01:59:46] ist Standard
+[01:59:47] das ist auch
+[01:59:47] für das
+[01:59:48] das Richtige
+[01:59:48] 4D
+[01:59:49] damit wird es
+[01:59:50] dann einfach
+[01:59:50] noch
+[01:59:51] über die
+[01:59:52] Zeit
+[01:59:53] animiert
+[01:59:53] sozusagen
+[01:59:54] dann gibt es
+[01:59:56] hier
+[01:59:56] verschiedene
+[01:59:57] Outputs
+[01:59:58] das ist nicht
+[02:00:07] gut
+[02:00:07] das Standard
+[02:00:09] Ding ist am
+[02:00:10] besten
+[02:00:10] und
+[02:00:13] ach so
+[02:00:14] das
+[02:00:14] fehlt
+[02:00:15] den
+[02:00:15] Color
+[02:00:15] Output
+[02:00:16] dann gibt es
+[02:00:18] hier die
+[02:00:19] die Distanz
+[02:00:20] Metriken
+[02:00:21] die da
+[02:00:22] eben
+[02:00:23] berechnen
+[02:00:25] wie hier
+[02:00:26] zwischen den
+[02:00:26] einzelnen
+[02:00:27] Teilen
+[02:00:27] die
+[02:00:27] Distanzen
+[02:00:28] sein sollen
+[02:00:29] Euclidisch
+[02:00:31] ist diese
+[02:00:32] Standard
+[02:00:33] die man
+[02:00:33] eigentlich kennt
+[02:00:34] wenn man
+[02:00:34] Voronei
+[02:00:36] kennt
+[02:00:36] ich finde
+[02:00:38] Manhattan
+[02:00:39] gar nicht
+[02:00:39] schlecht
+[02:00:40] weil es
+[02:00:40] noch so
+[02:00:40] ein bisschen
+[02:00:41] Rundungen
+[02:00:42] mitbringt
+[02:00:42] dann gibt es
+[02:00:46] hier eben
+[02:00:46] die Möglichkeit
+[02:00:47] dies zu
+[02:00:48] skalieren
+[02:00:48] diese
+[02:00:50] Einzelflächen
+[02:00:52] Details
+[02:00:56] einzufügen
+[02:00:56] was jetzt aber
+[02:00:58] die Größe
+[02:00:59] nicht verändert
+[02:01:00] sondern eben
+[02:01:00] nur die
+[02:01:01] Farbflächen
+[02:01:01] selber
+[02:01:02] Roughness
+[02:01:07] weiß ich nicht
+[02:01:08] Randomness
+[02:01:09] sieht man
+[02:01:11] kann man
+[02:01:13] einstellen
+[02:01:17] dass eben
+[02:01:18] die geordnet
+[02:01:20] sind
+[02:01:20] oder nicht
+[02:01:20] geordnet
+[02:01:21] sind
+[02:01:21] und das
+[02:01:23] hier
+[02:01:24] war
+[02:01:25] irgendwas
+[02:01:26] wo ich
+[02:01:27] eh nicht
+[02:01:27] weiß
+[02:01:27] genau
+[02:01:31] es
+[02:01:35] wäre
+[02:01:35] dieses
+[02:01:36] was ich
+[02:01:38] jetzt
+[02:01:38] noch
+[02:01:38] ganz kurz
+[02:01:39] machen
+[02:01:39] will
+[02:01:40] weil
+[02:01:43] der
+[02:01:44] größte
+[02:01:46] Nachteil
+[02:01:47] an diesem
+[02:01:47] Cube
+[02:01:49] der
+[02:01:49] jetzt
+[02:01:50] aussieht
+[02:01:50] wie eine
+[02:01:51] Kugel
+[02:01:51] ist
+[02:01:51] was wir
+[02:01:52] sehen
+[02:01:53] wenn wir
+[02:01:53] zum Beispiel
+[02:01:54] diese
+[02:01:54] Randomness
+[02:01:54] Runde
+[02:01:55] machen
+[02:01:55] dann haben
+[02:01:56] wir
+[02:01:56] jetzt
+[02:01:56] hier
+[02:01:56] so
+[02:01:57] komische
+[02:01:58] Kreise
+[02:02:00] die man
+[02:02:01] da sieht
+[02:02:01] und die
+[02:02:02] Textur
+[02:02:03] passt
+[02:02:03] nicht so
+[02:02:03] richtig
+[02:02:03] das liegt
+[02:02:04] daran
+[02:02:05] dass
+[02:02:05] das
+[02:02:05] Ding
+[02:02:05] halt
+[02:02:06] immer noch
+[02:02:06] denkt
+[02:02:06] zu
+[02:02:06] einem
+[02:02:06] Würfel
+[02:02:08] und
+[02:02:08] entsprechend
+[02:02:09] wird
+[02:02:10] das
+[02:02:11] wie
+[02:02:11] ein
+[02:02:11] Würfel
+[02:02:12] gemappt
+[02:02:14] diese
+[02:02:15] Textur
+[02:02:16] auf die
+[02:02:16] Oberfläche
+[02:02:17] deswegen
+[02:02:19] kann ich
+[02:02:19] jetzt
+[02:02:20] hier
+[02:02:20] mit
+[02:02:21] einem
+[02:02:22] wie ist
+[02:02:26] das Ding
+[02:02:26] hier
+[02:02:48] gibt es
+[02:02:51] zum
+[02:02:51] einen
+[02:02:52] eben
+[02:02:53] diesen
+[02:02:53] Mapping
+[02:02:54] Node
+[02:02:54] der
+[02:02:57] mir
+[02:03:00] erlaubt
+[02:03:01] verschiedene
+[02:03:02] Werte
+[02:03:03] in
+[02:03:04] einen Vektor
+[02:03:05] umzuwandeln
+[02:03:06] was
+[02:03:07] hiervon
+[02:03:07] verstanden
+[02:03:08] wird
+[02:03:08] und
+[02:03:09] dann
+[02:03:09] gibt es
+[02:03:10] zusätzlich
+[02:03:11] noch
+[02:03:11] den
+[02:03:14] hier
+[02:03:21] nicht
+[02:03:21] Textur
+[02:03:24] Coordinate
+[02:03:25] so heißt
+[02:03:27] der
+[02:03:27] und
+[02:03:30] der
+[02:03:31] bekommt
+[02:03:32] jetzt
+[02:03:32] von dem
+[02:03:33] Objekt
+[02:03:34] eben
+[02:03:35] verschiedene
+[02:03:36] Werte
+[02:03:37] und kann
+[02:03:38] daraus
+[02:03:39] dann
+[02:03:39] eben
+[02:03:40] die
+[02:03:41] die
+[02:03:42] Vektoren
+[02:03:43] ausgeben
+[02:03:44] wenn ich
+[02:03:45] das jetzt
+[02:03:46] mal hier
+[02:03:46] so rein
+[02:03:46] mache
+[02:03:47] das
+[02:03:49] dann
+[02:03:49] hier
+[02:03:49] rüber
+[02:03:49] pipe
+[02:03:50] sehe
+[02:03:52] das
+[02:03:52] mit
+[02:03:52] gar
+[02:03:52] nichts
+[02:03:53] weil
+[02:03:53] generated
+[02:03:55] ist das
+[02:03:55] was wir
+[02:03:56] sowieso
+[02:03:56] schon
+[02:03:56] hatten
+[02:03:57] bei
+[02:03:58] normal
+[02:03:58] sehe
+[02:03:59] ich
+[02:03:59] schon
+[02:04:00] einen
+[02:04:00] großen
+[02:04:01] Unterschied
+[02:04:01] und
+[02:04:03] ein
+[02:04:05] ganz
+[02:04:05] guter
+[02:04:05] Test
+[02:04:05] ist
+[02:04:05] hier
+[02:04:06] eben
+[02:04:06] diese
+[02:04:06] randomness
+[02:04:07] rauszunehmen
+[02:04:07] und
+[02:04:09] dann
+[02:04:09] sehe
+[02:04:09] ich
+[02:04:09] dass
+[02:04:09] ich
+[02:04:09] immer
+[02:04:09] noch
+[02:04:10] irgendwie
+[02:04:10] so
+[02:04:11] in
+[02:04:12] dem
+[02:04:12] Fall
+[02:04:12] jetzt
+[02:04:12] Ringe
+[02:04:13] und
+[02:04:13] Kreise
+[02:04:13] habe
+[02:04:13] wenn
+[02:04:15] ich
+[02:04:15] auf
+[02:04:16] UV
+[02:04:16] wechsel
+[02:04:17] sieht
+[02:04:21] das
+[02:04:22] auch
+[02:04:24] wieder
+[02:04:24] ganz
+[02:04:25] anders
+[02:04:25] aus
+[02:04:25] und
+[02:04:28] Object
+[02:04:29] kann
+[02:04:32] ich
+[02:04:32] komplett
+[02:04:32] vergessen
+[02:04:33] das
+[02:04:35] Problem
+[02:04:35] ist
+[02:04:36] einfach
+[02:04:36] wie gesagt
+[02:04:37] dieses
+[02:04:37] Ding
+[02:04:37] denkt
+[02:04:38] weiterhin
+[02:04:39] es
+[02:04:39] wäre
+[02:04:40] ein
+[02:04:40] Würfel
+[02:04:41] deswegen
+[02:04:41] machen
+[02:04:43] wir
+[02:05:13] auf
+[02:05:14] UV
+[02:05:15] Editing
+[02:05:16] und
+[02:05:19] was
+[02:05:20] wir
+[02:05:20] dann
+[02:05:20] sehen
+[02:05:21] ist
+[02:05:22] View
+[02:05:24] Frame
+[02:05:24] Selected
+[02:05:25] ist
+[02:05:30] eben
+[02:05:31] die
+[02:05:31] UV
+[02:05:32] Map
+[02:05:32] von
+[02:05:33] diesem
+[02:05:34] Würfel
+[02:05:34] was ist
+[02:05:35] eine
+[02:05:35] UV
+[02:05:35] Map
+[02:05:36] ist
+[02:05:36] einfach
+[02:05:37] nur
+[02:05:37] eine
+[02:05:40] zweidimensionale
+[02:05:41] Ebene
+[02:05:42] mit
+[02:05:43] U
+[02:05:44] und
+[02:05:45] V
+[02:05:45] Richtung
+[02:05:46] statt
+[02:05:47] X
+[02:05:48] und Y
+[02:05:48] weil
+[02:05:50] die
+[02:05:50] sind
+[02:05:51] ja
+[02:05:51] schon
+[02:05:51] von
+[02:05:51] den
+[02:05:51] 3D
+[02:05:52] Koordinaten
+[02:05:52] belegt
+[02:05:53] die
+[02:05:55] die
+[02:05:56] Faces
+[02:05:57] von
+[02:05:57] diesem
+[02:05:58] Objekt
+[02:05:58] beinhaltet
+[02:06:00] und
+[02:06:00] entsprechend
+[02:06:01] diese
+[02:06:03] UV
+[02:06:04] Koordinaten
+[02:06:05] dann
+[02:06:05] eben
+[02:06:06] Bereiche
+[02:06:07] definieren
+[02:06:08] kann
+[02:06:09] und
+[02:06:10] so
+[02:06:11] es
+[02:06:11] ermöglicht
+[02:06:12] irgendwelche
+[02:06:14] Texturen
+[02:06:15] an bestimmte
+[02:06:16] Stellen
+[02:06:16] auf
+[02:06:17] irgendwelchen
+[02:06:17] 3D
+[02:06:17] Objekten
+[02:06:18] zu
+[02:06:18] mappen
+[02:06:18] und
+[02:06:21] wie wir
+[02:06:22] jetzt hier
+[02:06:22] sehen
+[02:06:22] ist das
+[02:06:25] jetzt hier
+[02:06:25] ein Kreuz
+[02:06:26] das heißt
+[02:06:26] ein Würfel
+[02:06:27] der
+[02:06:27] auf
+[02:06:27] gefaltet
+[02:06:30] wurde
+[02:06:31] sodass
+[02:06:31] eben
+[02:06:32] jede
+[02:06:32] Oberfläche
+[02:06:33] jedes
+[02:06:33] Face
+[02:06:34] hier
+[02:06:34] auf
+[02:06:34] dieser
+[02:06:35] UV
+[02:06:35] Map
+[02:06:36] liegt
+[02:06:36] und
+[02:06:38] und
+[02:06:38] das
+[02:06:38] ist
+[02:06:38] jetzt
+[02:06:39] in
+[02:06:40] dem
+[02:06:40] Fall
+[02:06:40] natürlich
+[02:06:41] nicht
+[02:06:41] ganz
+[02:06:41] das
+[02:06:42] was
+[02:06:42] wir
+[02:06:42] wollen
+[02:06:42] ich
+[02:06:44] muss
+[02:06:44] das
+[02:06:44] jetzt
+[02:06:44] mal
+[02:06:44] kurz
+[02:06:45] kleiner
+[02:06:45] weil ich
+[02:06:45] hier oben
+[02:06:45] ins
+[02:06:46] Menü
+[02:06:46] muss
+[02:06:47] deswegen
+[02:06:50] kann ich
+[02:06:50] jetzt hier mal
+[02:06:51] diese
+[02:06:51] UV
+[02:06:52] Map
+[02:06:52] Reset
+[02:06:54] wenn ich
+[02:06:58] hier
+[02:06:58] auch
+[02:07:00] den
+[02:07:00] Render
+[02:07:00] Modus
+[02:07:01] anschalte
+[02:07:02] dann sieht man
+[02:07:04] vielleicht auch
+[02:07:04] eher was da
+[02:07:05] passiert
+[02:07:05] genau
+[02:07:08] also so war
+[02:07:09] jetzt hier
+[02:07:09] diese
+[02:07:10] aufgefaltete
+[02:07:11] Version
+[02:07:11] wenn ich
+[02:07:13] das
+[02:07:13] mit
+[02:07:15] Reset
+[02:07:15] resette
+[02:07:16] dann habe
+[02:07:16] ich eben
+[02:07:17] die
+[02:07:17] alle
+[02:07:17] übereinander
+[02:07:18] und dann
+[02:07:19] sieht es
+[02:07:20] so aus
+[02:07:20] und wenn
+[02:07:21] ich
+[02:07:21] jetzt hier
+[02:07:22] bei
+[02:07:22] Unwrap
+[02:07:23] mal
+[02:07:23] schaue
+[02:07:24] dann
+[02:07:25] gibt es
+[02:07:27] hier
+[02:07:27] verschiedene
+[02:07:28] Dinge
+[02:07:28] die
+[02:07:28] jetzt
+[02:07:29] erstmal
+[02:07:29] irrelevant
+[02:07:30] sind
+[02:07:30] aber
+[02:07:31] ganz unten
+[02:07:31] diese
+[02:07:32] Sphere
+[02:07:33] Projection
+[02:07:33] und wenn
+[02:07:36] ich
+[02:07:47] einstellen
+[02:07:48] die
+[02:07:49] ich
+[02:07:49] gerne
+[02:07:49] hätte
+[02:07:49] Aligned
+[02:07:54] Object
+[02:07:55] weiß nicht
+[02:07:56] ob das
+[02:07:56] dadurch
+[02:07:57] besser
+[02:07:57] wird
+[02:07:58] zurück
+[02:08:02] hier
+[02:08:04] wird
+[02:08:05] definiert
+[02:08:05] wo eben
+[02:08:06] die
+[02:08:06] Polare
+[02:08:07] sind
+[02:08:07] und
+[02:08:10] was
+[02:08:10] da
+[02:08:10] passiert
+[02:08:11] in
+[02:08:15] unserem
+[02:08:15] Fall
+[02:08:15] nichts
+[02:08:16] weil
+[02:08:16] es
+[02:08:16] hier
+[02:08:16] keine
+[02:08:20] solche
+[02:08:22] Bereiche
+[02:08:23] gibt
+[02:08:23] man
+[02:08:26] kann
+[02:08:26] es
+[02:08:26] so
+[02:08:27] skalieren
+[02:08:27] dass
+[02:08:27] es
+[02:08:27] eben
+[02:08:28] die
+[02:08:28] komplette
+[02:08:28] Map
+[02:08:29] also
+[02:08:32] ausreizt
+[02:08:34] was
+[02:08:35] jetzt
+[02:08:35] natürlich
+[02:08:35] hier
+[02:08:36] nicht
+[02:08:36] so
+[02:08:36] sinnvoll
+[02:08:37] ist
+[02:08:37] weil es
+[02:08:37] dann
+[02:08:37] verzerrt
+[02:08:38] ich
+[02:08:41] mache es
+[02:08:41] noch mal
+[02:08:41] ganz kurz
+[02:08:42] neu
+[02:08:42] so
+[02:08:50] und
+[02:08:52] natürlich
+[02:08:53] wäre es
+[02:08:53] ganz praktisch
+[02:08:54] wenn es
+[02:08:54] alles
+[02:08:55] innerhalb
+[02:08:55] von
+[02:08:56] der
+[02:08:56] Map
+[02:08:56] wäre
+[02:08:57] dafür
+[02:08:58] mache ich das
+[02:08:59] ein bisschen
+[02:09:00] kleiner
+[02:09:00] dass es
+[02:09:00] auf jeden Fall
+[02:09:01] drin ist
+[02:09:02] und
+[02:09:06] optimal
+[02:09:06] ist es
+[02:09:07] jetzt
+[02:09:07] trotzdem
+[02:09:08] nicht
+[02:09:09] es ist
+[02:09:09] halt
+[02:09:10] einfach
+[02:09:11] falsch
+[02:09:12] eigentlich
+[02:09:12] manchmal
+[02:09:14] hilft es
+[02:09:15] wenn man
+[02:09:15] das auch
+[02:09:15] so ein
+[02:09:16] bisschen
+[02:09:16] mit
+[02:09:17] anderen
+[02:09:18] mit
+[02:09:21] anderen
+[02:09:22] Aufwicklungs
+[02:09:27] oder
+[02:09:27] Entfaltungs
+[02:09:28] Arten
+[02:09:30] sich
+[02:09:31] ausprobiert
+[02:09:31] manchmal
+[02:09:34] sind die
+[02:09:35] dann besser
+[02:09:35] in dem Fall
+[02:09:41] jetzt auch
+[02:09:41] nicht unbedingt
+[02:09:42] meistens
+[02:09:46] ist es
+[02:09:47] auch so
+[02:09:48] dass
+[02:09:48] man
+[02:09:48] so ein
+[02:09:49] Objekt
+[02:09:49] schwierig
+[02:09:51] schwierig
+[02:09:52] komplett
+[02:09:52] hinbekommt
+[02:09:53] da ist es
+[02:09:55] dann
+[02:09:55] eigentlich
+[02:09:57] sinnvoller
+[02:09:57] wenn man
+[02:09:58] wenn man
+[02:10:01] den
+[02:10:01] Subdivision
+[02:10:04] Surface
+[02:10:05] Modifier
+[02:10:05] in einer
+[02:10:07] kleineren
+[02:10:07] Einstellung
+[02:10:09] mal
+[02:10:09] einmal
+[02:10:10] anwendet
+[02:10:10] und
+[02:10:12] daraus
+[02:10:12] dann
+[02:10:13] diese
+[02:10:13] UV-Map
+[02:10:14] generiert
+[02:10:14] für uns
+[02:10:16] ist es
+[02:10:16] aber
+[02:10:16] jetzt
+[02:10:16] eigentlich
+[02:10:16] relativ
+[02:10:17] egal
+[02:10:18] wir
+[02:10:23] sollte ich
+[02:10:23] doch
+[02:10:24] nochmal
+[02:10:24] ganz
+[02:10:24] kurz
+[02:10:24] zu
+[02:10:24] der
+[02:10:25] UV
+[02:10:25] wir
+[02:10:28] haben
+[02:10:28] jetzt
+[02:10:28] gerade
+[02:10:29] die
+[02:10:30] da
+[02:10:30] die
+[02:10:30] mag
+[02:10:30] ich
+[02:10:31] nicht
+[02:10:31] ist
+[02:10:40] nämlich
+[02:10:40] angle
+[02:10:46] based
+[02:10:47] macht
+[02:10:48] halt
+[02:10:48] das
+[02:10:48] gleiche
+[02:10:49] geht
+[02:10:50] halt
+[02:10:50] bei
+[02:10:50] dieser
+[02:10:50] UV-Map
+[02:10:51] einfach
+[02:10:51] von
+[02:10:52] den
+[02:10:52] Quadraten
+[02:10:53] aus
+[02:10:54] die
+[02:10:54] das
+[02:10:54] Ding
+[02:10:54] hat
+[02:10:54] mit
+[02:11:11] der
+[02:11:12] UV-Map
+[02:11:12] werden wir uns
+[02:11:12] auf jeden Fall
+[02:11:13] beim nächsten
+[02:11:14] Mal
+[02:11:14] noch ein
+[02:11:14] bisschen
+[02:11:14] intensiver
+[02:11:15] beschäftigen
+[02:11:16] weil wir
+[02:11:19] bestimmte stellen
+[02:11:20] machen wollen
+[02:11:21] ich mache
+[02:11:30] jetzt einfach mal
+[02:11:30] dieses
+[02:11:31] 4
+[02:11:31] projection
+[02:11:33] schauen
+[02:11:36] dass das
+[02:11:36] da alles
+[02:11:37] drin
+[02:11:37] liegt
+[02:11:38] nicht optimal
+[02:11:52] aber immerhin
+[02:11:52] irgendwas
+[02:11:53] und
+[02:11:54] geht zurück
+[02:11:55] zum
+[02:11:55] shading
+[02:11:56] modus
+[02:11:56] ist
+[02:12:03] auch
+[02:12:03] egal
+[02:12:03] gut
+[02:12:05] also
+[02:12:06] jetzt
+[02:12:07] hier
+[02:12:07] bekommt
+[02:12:08] er eben
+[02:12:09] von
+[02:12:09] diesem
+[02:12:09] Objekt
+[02:12:10] diese
+[02:12:10] UV-Map
+[02:12:11] für
+[02:12:14] die
+[02:12:15] Textur
+[02:12:16] Koordinaten
+[02:12:17] so
+[02:12:18] nochmal
+[02:12:19] der
+[02:12:20] Vergleich
+[02:12:21] das
+[02:12:23] ist
+[02:12:23] das
+[02:12:23] was
+[02:12:23] sich
+[02:12:23] selber
+[02:12:24] ausdenkt
+[02:12:25] und
+[02:12:26] das
+[02:12:26] ist
+[02:12:26] das
+[02:12:27] was
+[02:12:27] wir
+[02:12:27] ihm
+[02:12:27] geben
+[02:12:28] Unterschied
+[02:12:33] gut
+[02:12:38] dann
+[02:12:39] zurück
+[02:12:39] zu
+[02:12:40] der
+[02:12:40] Textur
+[02:12:40] und
+[02:12:44] was
+[02:12:44] wir
+[02:12:44] jetzt
+[02:12:44] mit
+[02:12:45] der
+[02:12:45] machen
+[02:12:45] wollen
+[02:12:45] ist
+[02:12:46] von
+[02:12:47] den
+[02:12:47] Einstellungen
+[02:12:48] her
+[02:12:48] lasse
+[02:12:48] ich
+[02:12:52] das
+[02:12:53] wieder
+[02:12:53] hoch
+[02:12:54] drehen
+[02:12:54] was
+[02:12:58] das
+[02:12:58] ganze
+[02:12:58] auch
+[02:12:59] nochmal
+[02:12:59] ein
+[02:12:59] bisschen
+[02:13:00] interessanter
+[02:13:00] macht
+[02:13:01] ich
+[02:13:06] mache
+[02:13:06] aber
+[02:13:06] jetzt
+[02:13:07] mal
+[02:13:07] trotzdem
+[02:13:08] noch
+[02:13:09] testweise
+[02:13:10] einen
+[02:13:11] anderen
+[02:13:11] neues
+[02:13:15] dazu
+[02:13:18] die
+[02:13:41] neues
+[02:13:42] die
+[02:13:42] ist
+[02:13:42] auch
+[02:13:42] ein
+[02:13:42] bisschen
+[02:13:43] nervig
+[02:13:44] gabur
+[02:13:44] war
+[02:13:45] glaube ich
+[02:13:45] noch
+[02:13:45] ganz
+[02:13:46] interessant
+[02:13:46] weil
+[02:13:48] ja
+[02:13:48] das
+[02:13:48] macht
+[02:13:48] so
+[02:13:49] streifen
+[02:13:51] sachen
+[02:13:52] vielleicht
+[02:14:05] geht
+[02:14:05] damit
+[02:14:05] ein
+[02:14:05] bisschen
+[02:14:06] was
+[02:14:06] genau
+[02:14:09] wenn man
+[02:14:09] diese
+[02:14:09] anisotropie
+[02:14:10] nämlich
+[02:14:10] runter
+[02:14:10] nimmt
+[02:14:11] dann
+[02:14:12] bekommt
+[02:14:12] man
+[02:14:12] hier
+[02:14:12] sowas
+[02:14:13] wie
+[02:14:13] ein
+[02:14:13] normales
+[02:14:14] neues
+[02:14:14] kann
+[02:14:17] hier
+[02:14:17] auch
+[02:14:17] die
+[02:14:17] skalierung
+[02:14:18] verändern
+[02:14:18] bei
+[02:14:23] 0
+[02:14:23] ist
+[02:14:24] am
+[02:14:24] größten
+[02:14:25] und
+[02:14:26] in
+[02:14:26] die
+[02:14:26] eine
+[02:14:28] oder
+[02:14:28] andere
+[02:14:28] Richtung
+[02:14:29] wird
+[02:14:29] es
+[02:14:29] kleiner
+[02:14:30] ich
+[02:14:31] mache
+[02:14:32] es
+[02:14:34] und
+[02:14:35] die
+[02:14:36] frequenz
+[02:14:37] leicht
+[02:14:42] auf
+[02:14:42] 3
+[02:14:43] ungefähr
+[02:14:44] und
+[02:14:47] die
+[02:14:47] anisotropie
+[02:14:48] so ein
+[02:14:51] bisschen
+[02:14:51] vielleicht
+[02:14:52] so
+[02:14:54] genau
+[02:14:57] damit
+[02:14:58] bekomme
+[02:14:58] ich
+[02:14:58] jetzt
+[02:14:58] hier
+[02:14:59] einen
+[02:14:59] Output
+[02:14:59] der
+[02:15:01] hier
+[02:15:06] zur
+[02:15:06] Base
+[02:15:07] Color
+[02:15:07] rein
+[02:15:07] kann
+[02:15:08] aber
+[02:15:09] hier
+[02:15:09] nicht
+[02:15:10] unbedingt
+[02:15:10] optimal
+[02:15:11] ist
+[02:15:11] sieht man
+[02:15:12] in
+[02:15:12] verschiedenen
+[02:15:13] Farben
+[02:15:13] was
+[02:15:18] ich
+[02:15:18] jetzt
+[02:15:19] aber
+[02:15:19] machen
+[02:15:20] kann
+[02:15:20] ich
+[02:15:20] kann
+[02:15:21] mir
+[02:15:21] jetzt
+[02:15:21] die
+[02:15:21] anderen
+[02:15:21] drei
+[02:15:22] Outputs
+[02:15:22] auch
+[02:15:22] mal
+[02:15:22] anschauen
+[02:15:23] so
+[02:15:24] das
+[02:15:25] wäre
+[02:15:25] jetzt
+[02:15:25] Intensity
+[02:15:26] das
+[02:15:28] hier
+[02:15:28] wäre
+[02:15:29] die
+[02:15:29] Phase
+[02:15:30] und
+[02:15:30] das
+[02:15:30] ist
+[02:15:30] eigentlich
+[02:15:30] das
+[02:15:31] was
+[02:15:31] ich
+[02:15:50] auch
+[02:15:50] noch
+[02:15:50] mal
+[02:15:50] jetzt
+[02:15:51] hier
+[02:15:51] die
+[02:15:51] Werte
+[02:15:51] verändern
+[02:15:52] wenn
+[02:15:52] ich
+[02:15:53] will
+[02:15:54] aber
+[02:15:56] ich
+[02:15:56] finde
+[02:15:56] es
+[02:15:57] jetzt
+[02:15:57] gerade
+[02:15:57] hier
+[02:15:58] eigentlich
+[02:15:59] ganz
+[02:15:59] gut
+[02:15:59] so
+[02:16:18] ungefähr
+[02:16:19] und
+[02:16:21] was
+[02:16:23] ich
+[02:16:23] als nächstes
+[02:16:24] mache
+[02:16:25] ist
+[02:16:25] ich
+[02:16:38] diesen
+[02:16:38] Phase
+[02:16:38] rauskommen
+[02:16:39] das
+[02:16:40] sind
+[02:16:40] natürlich
+[02:16:41] irgendwelche
+[02:16:42] keine Ahnung
+[02:16:43] numerischen
+[02:16:43] Werte
+[02:16:44] oder
+[02:16:44] sowas
+[02:16:44] kann ich
+[02:16:46] jetzt
+[02:16:46] hiermit
+[02:16:47] verändern
+[02:16:48] indem
+[02:16:51] ich eben
+[02:16:51] Kontrast
+[02:16:52] und
+[02:16:52] Helligkeit
+[02:16:54] anpassen
+[02:16:56] kann
+[02:16:57] sodass
+[02:17:03] dann
+[02:17:03] das
+[02:17:04] Ganze
+[02:17:04] so
+[02:17:05] aussieht
+[02:17:05] hier
+[02:17:10] mache
+[02:17:10] ich
+[02:17:10] kurz
+[02:17:10] weg
+[02:17:11] ohne
+[02:17:23] ist es
+[02:17:24] sogar
+[02:17:24] besser
+[02:17:25] mache
+[02:17:25] ich
+[02:17:25] die
+[02:17:25] auch
+[02:17:25] wieder
+[02:17:26] weg
+[02:17:26] genau
+[02:17:29] jetzt
+[02:17:30] habe
+[02:17:30] ich
+[02:17:30] hier
+[02:17:30] eben
+[02:17:31] so
+[02:17:31] ein
+[02:17:31] schwarz
+[02:17:32] weiß
+[02:17:32] Bild
+[02:17:32] was
+[02:17:36] jetzt
+[02:17:36] nicht
+[02:17:36] unbedingt
+[02:17:37] mehr
+[02:17:37] viel
+[02:17:37] damit
+[02:17:38] zu
+[02:17:38] tun
+[02:17:38] hat
+[02:17:38] was
+[02:17:38] dieses
+[02:17:39] Ding
+[02:17:39] ausgegeben
+[02:17:39] hat
+[02:17:40] was
+[02:17:41] so
+[02:17:43] aussieht
+[02:17:43] wie
+[02:17:44] Sanddünen
+[02:17:44] oder
+[02:17:44] keine Ahnung
+[02:17:45] aber
+[02:17:47] ich
+[02:17:48] brauche
+[02:17:48] da
+[02:17:48] so
+[02:17:49] ein
+[02:17:49] bisschen
+[02:17:49] mehr
+[02:17:50] Fläche
+[02:17:51] weil
+[02:17:53] was
+[02:17:54] ich
+[02:17:54] machen
+[02:17:55] kann
+[02:17:55] und
+[02:17:59] machen
+[02:18:00] werde
+[02:18:00] ist
+[02:18:01] ich
+[02:18:01] würde
+[02:18:02] gern
+[02:18:03] dieses
+[02:18:04] Objekt
+[02:18:04] eben
+[02:18:06] mit
+[02:18:06] zwei
+[02:18:06] verschiedenen
+[02:18:07] Materialien
+[02:18:09] ausstatten
+[02:18:11] einmal
+[02:18:12] eins
+[02:18:13] wo
+[02:18:13] hier so
+[02:18:13] weiß
+[02:18:14] ist
+[02:18:14] und
+[02:18:14] eins
+[02:18:14] wo
+[02:18:14] es
+[02:18:14] schwarz
+[02:18:15] ist
+[02:18:15] und
+[02:18:17] diese
+[02:18:17] Textur
+[02:18:18] hier
+[02:18:18] die
+[02:18:19] ist
+[02:18:19] da
+[02:18:20] jetzt
+[02:18:20] eben
+[02:18:20] für
+[02:18:20] mich
+[02:18:21] sozusagen
+[02:18:21] diese
+[02:18:22] ja
+[02:18:23] dieses
+[02:18:24] schnitt
+[02:18:25] schnithilfsmittel
+[02:18:27] und
+[02:18:28] es
+[02:18:29] gibt
+[02:18:29] einen
+[02:18:30] shader
+[02:18:30] der
+[02:18:31] sich
+[02:18:32] ähm
+[02:18:33] das ist
+[02:18:37] ein shader
+[02:18:37] ist der
+[02:18:38] da oben
+[02:18:38] drunter
+[02:18:39] ähm
+[02:18:41] add
+[02:18:42] shader
+[02:18:44] oder
+[02:18:46] mix
+[02:18:47] shader
+[02:18:48] gibt es
+[02:18:49] beides
+[02:18:50] ich mache
+[02:18:52] mal beide
+[02:18:52] kurz dahin
+[02:18:53] weil ich
+[02:18:53] gerade
+[02:18:54] nicht mehr
+[02:18:54] genau
+[02:18:54] weiß
+[02:18:55] welcher
+[02:18:55] der
+[02:18:55] richtige
+[02:18:55] dafür
+[02:18:56] ist
+[02:18:56] okay
+[02:19:00] das ist
+[02:19:00] der
+[02:19:01] mix
+[02:19:01] shader
+[02:19:01] damit
+[02:19:04] kann ich
+[02:19:04] einfach
+[02:19:04] zwei
+[02:19:05] shader
+[02:19:05] kombinieren
+[02:19:06] und bei
+[02:19:06] dem
+[02:19:07] mix
+[02:19:07] shader
+[02:19:07] kann ich
+[02:19:08] die
+[02:19:08] eben
+[02:19:09] mit
+[02:19:09] einem
+[02:19:09] faktor
+[02:19:10] kombinieren
+[02:19:11] der
+[02:19:11] faktor
+[02:19:11] ist
+[02:19:12] standardmäßig
+[02:19:13] eben
+[02:19:13] numerisch
+[02:19:14] kann
+[02:19:16] aber auch
+[02:19:17] zum beispiel
+[02:19:19] der output
+[02:19:19] von diesem
+[02:19:20] hier
+[02:19:20] sein
+[02:19:20] und wenn
+[02:19:24] ich
+[02:19:24] jetzt
+[02:19:24] mir
+[02:19:26] den
+[02:19:27] hier mal
+[02:19:27] weg
+[02:19:28] mache
+[02:19:28] den
+[02:19:30] output
+[02:19:30] von dem
+[02:19:31] mix
+[02:19:31] shader
+[02:19:32] hier
+[02:19:33] zur
+[02:19:34] surface
+[02:19:34] bringe
+[02:19:35] und
+[02:19:37] kurz
+[02:19:39] zwei
+[02:19:40] verschiedene
+[02:19:41] shader
+[02:19:41] machen
+[02:19:42] die
+[02:19:43] sich
+[02:19:44] unterscheiden
+[02:19:45] ein
+[02:19:46] emission
+[02:19:47] ein
+[02:19:53] metallic
+[02:19:57] das sieht
+[02:19:58] anders
+[02:19:58] aus
+[02:19:58] dann
+[02:20:04] kann ich
+[02:20:07] jetzt
+[02:20:07] hier
+[02:20:07] eben
+[02:20:08] sehen
+[02:20:08] der
+[02:20:09] schwarze
+[02:20:10] bereich
+[02:20:10] bekommt
+[02:20:11] jetzt
+[02:20:11] diesen
+[02:20:11] metallic
+[02:20:12] shader
+[02:20:13] und
+[02:20:15] der
+[02:20:16] weiße
+[02:20:17] bereich
+[02:20:18] bekommt
+[02:20:18] den
+[02:20:19] emission
+[02:20:19] shader
+[02:20:20] das ist
+[02:20:28] natürlich
+[02:20:29] eine
+[02:20:30] ganz
+[02:20:30] coole
+[02:20:31] sache
+[02:20:31] die
+[02:20:31] vor
+[02:20:33] allem
+[02:20:33] ja
+[02:20:35] viele
+[02:20:37] die
+[02:20:38] normalerweise
+[02:20:39] nicht so
+[02:20:39] einfach
+[02:20:40] möglich
+[02:20:43] sind
+[02:20:44] wenn man
+[02:20:44] wenn man
+[02:20:44] nicht so
+[02:20:45] ein
+[02:20:45] system
+[02:20:45] hat
+[02:20:46] aber
+[02:20:48] emission
+[02:20:49] ist
+[02:20:50] jetzt hier
+[02:20:50] nicht so
+[02:20:50] das was
+[02:20:51] was
+[02:20:51] besonders
+[02:20:52] gut
+[02:20:52] ist
+[02:20:52] deswegen
+[02:20:54] mache
+[02:20:54] ich
+[02:20:54] den
+[02:20:54] erstmal
+[02:20:55] wieder
+[02:20:55] weg
+[02:20:55] und
+[02:20:57] kümmere
+[02:20:58] mich
+[02:20:59] mal
+[02:21:00] um
+[02:21:00] den
+[02:21:01] hier
+[02:21:02] ich weiß
+[02:21:02] nicht
+[02:21:02] ob
+[02:21:02] ich
+[02:21:02] einen
+[02:21:03] metallic
+[02:21:04] da
+[02:21:04] haben
+[02:21:05] will
+[02:21:05] das
+[02:21:06] ist
+[02:21:07] das
+[02:21:08] ist
+[02:21:08] das
+[02:21:10] ist
+[02:21:11] das
+[02:21:12] ist
+[02:21:13] das
+[02:21:14] ist
+[02:21:15] das

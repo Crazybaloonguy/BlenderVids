@@ -1,0 +1,112 @@
+[
+  {
+    "time": "00:00:10",
+    "filename": "01_workspace_uebersicht.jpg",
+    "caption": "Blender-Arbeitsbereich zu Beginn mit Screencast-Keys unten links"
+  },
+  {
+    "time": "00:02:15",
+    "filename": "02_add_cube_2cm.jpg",
+    "caption": "Neuer Würfel (Shift + A) mit 2 cm Ausgangsgröße"
+  },
+  {
+    "time": "00:04:05",
+    "filename": "03_n_panel_dimensions_scale.jpg",
+    "caption": "N-Panel (Item): Dimensions angepasst und noch nicht angewendete Scale-Werte"
+  },
+  {
+    "time": "00:08:35",
+    "filename": "04_bevel_ohne_apply_scale.jpg",
+    "caption": "Bevel (Strg + B) vor Apply Scale: ungleichmäßige Abfasung"
+  },
+  {
+    "time": "00:10:15",
+    "filename": "05_bevel_nach_apply_scale.jpg",
+    "caption": "Nach Object -> Apply -> Scale (1/1/1): sauberer Bevel"
+  },
+  {
+    "time": "00:13:40",
+    "filename": "06_origin_und_3d_cursor.jpg",
+    "caption": "Edit Mode: Objekt-Origin (oranger Punkt) und 3D-Cursor im Zentrum"
+  },
+  {
+    "time": "00:15:55",
+    "filename": "07_cursor_to_selected.jpg",
+    "caption": "Unteres Face gewählt und 3D-Cursor via Shift + S -> Cursor to Selected platziert"
+  },
+  {
+    "time": "00:18:55",
+    "filename": "08_viewport_clip_start.jpg",
+    "caption": "N-Panel (View): Clip Start demonstriert und auf 0,1 cm eingestellt"
+  },
+  {
+    "time": "00:21:35",
+    "filename": "09_set_origin_to_3d_cursor.jpg",
+    "caption": "Origin auf 3D-Cursor gesetzt und Z-Position auf 0 gestellt"
+  },
+  {
+    "time": "00:27:30",
+    "filename": "10_speichern_blend_datei.jpg",
+    "caption": "Speichern als Übung-01.blend (mit automatischer .blend1-Versionierung)"
+  },
+  {
+    "time": "00:30:50",
+    "filename": "11_referenzbild_lochstrebe.jpg",
+    "caption": "Referenzbild des Metallbaukastens (Lochstrebe mit 5 Löchern)"
+  },
+  {
+    "time": "00:33:45",
+    "filename": "12_bevel_rundung_16_segmente.jpg",
+    "caption": "Manueller Bevel (Strg + B) mit 0,5 cm Breite und 16 Segmenten"
+  },
+  {
+    "time": "00:34:55",
+    "filename": "13_shade_auto_smooth_mit_fehler.jpg",
+    "caption": "Shade Auto Smooth aktiviert: sichtbare Naht in der Mitte durch doppelte Vertices"
+  },
+  {
+    "time": "00:37:05",
+    "filename": "14_smooth_by_angle_modifier.jpg",
+    "caption": "Smooth by Angle-Modifier: Winkel-Schwellwert erklärt"
+  },
+  {
+    "time": "00:42:15",
+    "filename": "15_merge_by_distance.jpg",
+    "caption": "Merge by Distance: Entfernen der 2 überlappenden Vertices"
+  },
+  {
+    "time": "00:48:25",
+    "filename": "16_mirror_modifier_erste_achse.jpg",
+    "caption": "Mirror-Modifier: Erste Tests mit X-/Y-Spiegelung am ungeteilten Objekt"
+  },
+  {
+    "time": "00:52:45",
+    "filename": "17_loop_cut_und_connect_j.jpg",
+    "caption": "Loop Cut und Vertex-Verbindung mit J zum sauberen Teilen der Fläche"
+  },
+  {
+    "time": "00:57:40",
+    "filename": "18_mirror_x_halbierte_geometrie.jpg",
+    "caption": "Halbierte Geometrie mit Mirror-Modifier (Naht durch zu großen Merge-Threshold)"
+  },
+  {
+    "time": "01:07:40",
+    "filename": "19_mirror_merge_distance_001.jpg",
+    "caption": "Mirror-Modifier mit Merge Distance 0,01 cm: sauberes Mesh ohne Artefakte"
+  },
+  {
+    "time": "01:12:20",
+    "filename": "20_knife_tool_k_a_c.jpg",
+    "caption": "Vierteln des Meshes mit Knife-Tool (K, Winkelrastung A, Durchschneiden C)"
+  },
+  {
+    "time": "01:15:30",
+    "filename": "21_bevel_modifier_limit_method.jpg",
+    "caption": "Parametrischer Bevel-Modifier im Stack unter dem Mirror-Modifier"
+  },
+  {
+    "time": "01:18:55",
+    "filename": "22_bevel_weight_ergebnis.jpg",
+    "caption": "Endergebnis: Viertel-Modell mit Mirror (X+Y) und Bevel-Modifier via Edge Weight"
+  }
+]

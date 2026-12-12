@@ -1,0 +1,257 @@
+[00:00:00] Vorhalb von 0 gelegt, das heißt, ich kann hier einfach das Minus rausnehmen.
+[00:00:05] Und dann passt das.
+[00:00:08] Und die Vertices, die Unterteilung, die nehme ich jetzt mal auf 16.
+[00:00:23] Oder? So nehme ich hier mal 16.
+[00:00:25] Ich lasse mal bei 16.
+[00:00:28] 16 ist gut.
+[00:00:29] So, damit wäre jetzt hier dieser Zylinder fertig erstmal.
+[00:00:34] Das wäre jetzt hier ein Loch.
+[00:00:37] Was jetzt natürlich erstmal kein Loch ist.
+[00:00:39] Und ich mache jetzt hier auch mal wieder diese Edge-Length aus, dass das nicht so stört.
+[00:00:47] Was ich jetzt als erstes mache, ich wechsle in den Face-Modus.
+[00:00:52] Das ging mit 1, 2, 3 eigentlich.
+[00:00:55] Aber ich glaube, ich hatte dann wieder irgendwas umgestellt.
+[00:01:01] Deswegen mache ich jetzt hier mit den Buttons.
+[00:01:03] Ich mache erstmal das Face hier oben mit XF weg.
+[00:01:07] Und das Face unten mit XF weg.
+[00:01:10] Und wenn ich dann schon dabei bin, kann ich auch die, die jetzt halt außerhalb von diesem Viertel liegen, entfernen.
+[00:01:19] Weil ich den nicht brauche.
+[00:01:20] Und dann sieht das an sich schon gar nicht so schlecht aus.
+[00:01:29] Der Nachteil ist bis jetzt nur, dass die beiden Mashes nicht miteinander verbunden sind.
+[00:01:36] Also wir haben einmal dieses hier, dieses Viereck-Ding und jetzt eben diese Rundung.
+[00:01:44] Aber dann ist es eigentlich gar kein großes Problem, weil wir haben ja beim letzten Mal schon mit den Schnitt-Tools gearbeitet.
+[00:01:57] Und das kann man jetzt einfach wieder machen.
+[00:02:00] Es gibt hier einmal den Loop-Cut, der hier einmal so, wie ich eben das ausrichte, das komplette Objekt einmal schneidet.
+[00:02:13] Oder dann halt auch öfter, wenn ich das einstelle.
+[00:02:15] Einmal reicht mir jetzt.
+[00:02:19] Ich frage mich, warum die Dings kleiner wie das sind.
+[00:02:28] Ich hatte die doch größer gestellt.
+[00:02:30] Die Vertices.
+[00:02:32] Das mache ich nochmal kurz.
+[00:02:36] So, wahrscheinlich habe ich sie vorher rumgestellt, wegen den References.
+[00:02:41] Und so sieht man es besser.
+[00:02:47] Genau.
+[00:02:47] Ich habe jetzt hier diese neuen Edges hinzugefügt, oder Schnitte.
+[00:02:51] Und mit STRG-V, glaube ich, SHIFT-V, SHIFT-V, genau, SHIFT-V kann ich hier diesen Edge-Slide-Mode aktivieren.
+[00:03:11] Beziehungsweise in dem Fall ist es jetzt der Vertex-Slide-Mode, welcher im Vertex-Modus bin.
+[00:03:18] Das heißt, dieser Modus bewegt diese Vertices nur ausschließlich auf den Edges, wo die mit verbunden sind.
+[00:03:30] Nicht darüber hinaus, wie man sieht.
+[00:03:32] Und eben auch jetzt hier an der Stelle nur entlang der Y-Achse, hier nur entlang der X-Achse, weil da eben der Schnitt ist, den ich gerade gemacht habe.
+[00:03:45] Das ist ganz praktisch, weil man da dann eben die Position von Vertices verändern kann, die aber dann nicht irgendwie die Form ändern von dem Ganzen.
+[00:03:57] Hier ist es jetzt kein Problem, weil das Objekt so liegt, dass ich das einfach entlang der Y-Achse verschieben könnte.
+[00:04:05] Wenn das Objekt aber anders liegt, dann ist es manchmal ein bisschen schwieriger.
+[00:04:10] Und dann ist es ganz praktisch, wenn man hier das eben entlang der Kante verschieben kann, weil dann eben das Problem nicht entsteht, dass sich das verformt.
+[00:04:22] Und da gehe ich jetzt einfach mal hier in diese Richtung von dem Objekt, was wir hier hinzugefügt haben, also diese Viertelzylinder.
+[00:04:32] Und dann kann ich auch wieder zum Face-Modus wechseln und jetzt die beiden Faces, die jetzt hier oben und unten entstanden sind, durch diesen Schnitt entfernen.
+[00:04:45] Und als nächstes nehme ich mir wieder den Vertex-Modus, mache hier mein Snapping an, also hier auf der rechten Seite kann ich auswählen, wohin meine Elemente hin snappen sollen.
+[00:05:09] Da gehe ich jetzt mal auf Vertex und wähle die vier hier aus und dann kann ich mit G CREP-Modus, also den Verschiebemodus starten und mit Y das Ganze dann auf die Y-Achse beschränken.
+[00:05:30] Das ist jetzt das, was ich gerade gemeint habe, weil ich jetzt hier eben den Slide-Modus von den Vertices nicht verwenden kann, weil hier halt keine Kante existiert.
+[00:05:44] Das heißt, hier habe ich nur die Möglichkeit zu verschieben.
+[00:05:46] Und wenn ich dann noch Shift-Tab drücke, weil ich das vergessen habe, kann ich den Snap-Modus auch aktivieren und dann sieht man, dass ich dann hier halt an die verschiedenen Vertices hin snappen kann und dann in dem Fall jetzt diese vier ausgewählten Vertices die Y-Koordinate bekommen würden, wie halt eben der Punkt, den ich hier ansnappen würde.
+[00:06:13] In dem Fall ist es der da, den ich da haben will und jetzt haben wir so eine schöne Situation, wo wir zwei Vertices zu viel haben, weil ich habe jetzt hier oben und hier unten jeweils einen Vertex dahin verschoben, wo aber ja schon zwei Vertices waren, sonst hätte ich da nicht hin snappen können.
+[00:06:38] Das heißt, die beiden befinden sich jetzt auf so ziemlich genau der gleichen Position und das sind so Sachen, wo dann halt ja Renderfehler oder sowas auftreten können, weil hier halt hier die verschiedenen Teile des Meshes nicht miteinander verbunden sind.
+[00:07:00] Dafür gibt es zum Glück irgendwelche Lösungen und
+[00:07:09] Und die eine Lösung ist eben, ich wähle alles aus und drücke dann Steuerung, ähm, ne nicht Steuerung, ja jetzt habe ich den Befehl vergessen.
+[00:07:27] Aber ich kann hier, ähm, mit Space habe ich das so eingestellt, dass ich hier die Suche bekomme, kann ich Merge by Distance machen.
+[00:07:37] Ist das Shift-M? Ne, keine Ahnung.
+[00:07:45] Ich weiß es gerade nicht mehr.
+[00:07:48] Ähm, genau.
+[00:07:52] Mache ich das nochmal ganz kurz.
+[00:07:53] Ich wollte jetzt nur sicher gehen, dass ich jetzt mit meinem Key-Testing da jetzt nicht irgendwas falsch oder kaputt gemacht habe, aber jetzt ist es wieder die gleiche Situation.
+[00:08:06] Ähm, und jetzt wähle ich einfach hier Merge by Distance aus in diesem Suchfenster oder alternativ hier oben bei Mesh Cleanup.
+[00:08:15] Gibt es das gleiche auch nochmal.
+[00:08:19] Und dann habe ich auch hier wieder so ein kleines, ähm, Einstellungsfensterchen.
+[00:08:25] Hier unten kam auch schon die Meldung, removed to vertices.
+[00:08:29] Ähm, hier ist eigentlich hauptsächlich wichtig die Merge Distance.
+[00:08:34] Das heißt, wie nah aneinander müssen die verschiedenen Vertices sein, dass die zu einem Vertex zusammengemerged werden.
+[00:08:41] In dem Fall ist es 0,01 Zentimeter.
+[00:08:45] Die beiden hier wurden jetzt entfernt, einfach weil die auf der gleichen Koordinate liegen oder lagen.
+[00:08:52] Ähm, deswegen sind die unterhalb von dieser Merge Distance und deswegen wurden die zusammengeführt.
+[00:08:58] Kann ich kontrollieren, indem ich dieses eine Vertex eben auswähle und verschiebe.
+[00:09:05] Ähm, wenn ich das vor dem Merge by Distance mache,
+[00:09:09] habe ich halt hier nach wie vor zwei getrennte Teile.
+[00:09:16] Und, ähm, deswegen, ähm, sind die halt nicht verbunden.
+[00:09:22] Beim Brennen kann Licht sozusagen durchkommen.
+[00:09:27] Ähm, deswegen ist es wichtig, dass man die miteinander verbindet.
+[00:09:32] Das gibt dabei, ach, ich weiß jetzt gerade gar nicht bei was genau, aber es ist, wenn es jetzt darum geht, eben irgendwelche, ähm, druckbaren Dateien oder sowas zu machen, da ist es eben auch wichtig.
+[00:09:51] Da gibt es dann diesen, diesen Wasserdichtigkeitstest, in Anführungszeichen, wo eben genau solche Sachen geprüft werden, ob da dann eben, ähm, dieses Ding irgendwelche Öffnungen hat, die man nicht haben will.
+[00:10:02] So wie jetzt hier eben, das wäre eine Öffnung gewesen, die man nicht haben will.
+[00:10:07] Und als nächstes kann ich jetzt einfach die Vertices auswählen, die es hier gibt, auf der Oberseite und dem Ring, beziehungsweise Zylinderstück.
+[00:10:17] So, dann drücke ich F.
+[00:10:22] Damit erstelle ich ein neues Face.
+[00:10:26] Auf der Unterseite mache ich genau dasselbe.
+[00:10:36] So, wunderbar.
+[00:10:41] Damit habe ich jetzt eigentlich schon mein Objekt fertig, wie man sieht.
+[00:10:45] Also, ich habe jetzt hier in der Mitte ein schönes Loch, ein kreisrundes Loch, das jetzt nicht so schön abgerundet ist wie das hier, aber es ist immerhin rund.
+[00:11:01] Was ich jetzt hier aber, ähm, gemacht habe, hat mindestens ein Problem, eher zwei oder drei Probleme.
+[00:11:08] Das eine Problem ist, dass ich hier auf der Fläche oben, ähm, die falsche normalen Richtung habe.
+[00:11:21] Wenn man jetzt diese, diese Madcap Shading Geschichte im Viewport anhat, dann sieht man das relativ einfach.
+[00:11:26] Also, man sieht den Unterschied zwischen den beiden Faces, das heißt, irgendwas stimmt nicht, ähm, auch hier sieht man das, irgendwas stimmt nicht, muss man danach schauen.
+[00:11:40] Wenn das eben sowas hier ist, dann ist es relativ einfach, das zu, zu beheben, weil, ähm, wenn man Glück hat, weiß man, dass das jetzt hier eben die normalen Richtung ist, die da nicht stimmt.
+[00:11:51] Und, ähm, dann kann man das einfach, ja, einfach, einfach beheben.
+[00:12:04] Es ist sowieso kein Fehler, das öfter mal zu machen, gerade wenn man halt manuell im Meshroom arbeitet.
+[00:12:09] Oder auch nicht nur manuell im Meshroom arbeitet, sondern manchmal ist es auch dadurch, dass halt irgendwelche, ähm, ja, Skripte oder keine Ahnung was,
+[00:12:20] diese, ähm, auch die Chairman Renauds, die wir uns noch anschauen, die normalen Richtung nicht richtig setzen, dann hat man eben so ein Problem.
+[00:12:30] Hier ist es einfach, ich kann einfach, ähm, entweder dieses Recalculate Outside nehmen, von den Mesh Normals oder eben das Flip.
+[00:12:41] Ich mache mal dieses Recalculate Outside, Outside.
+[00:12:45] Hier sieht man, diese dunkle Färbung geht weg, ähm, und jetzt ist die normalen Richtung von diesem Face eben wieder richtig rum angelegt.
+[00:12:57] Und, normalen Richtung nochmal zum, oder zur Erinnerung von letzter Woche, das ist dieses kleine Lichtchen,
+[00:13:07] ne, Pfeilchen, was hier nach oben oder nach unten zeigt, ähm,
+[00:13:15] wenn, wenn das hier aktiv ist, und
+[00:13:23] da sieht man jetzt eben, dass man nicht besonders
+[00:13:27] viel sieht, also die Striche, wenn die nach innen gehen,
+[00:13:34] im 3D-Modell,
+[00:13:35] oder eben die Optik ein bisschen komisch aussieht,
+[00:13:38] dann, dann stimmt es oft die normalen Richtung nicht, und dann muss man eben
+[00:13:41] schauen, dass man das, äh, beheben kann.
+[00:13:44] Und,
+[00:13:45] ansonsten,
+[00:13:47] wäre das jetzt mal,
+[00:13:49] erst mal, das erste Loch.
+[00:13:53] Ähm,
+[00:13:53] was man jetzt noch machen kann, ist,
+[00:13:55] eben noch ein bisschen aufräumen,
+[00:13:57] und es wäre jetzt hier,
+[00:13:59] die beiden Faces miteinander zu
+[00:14:01] verbinden mit F,
+[00:14:03] und hier unten genau das gleiche,
+[00:14:07] und dann noch die überflüssigen Punkte
+[00:14:08] an der Stelle, dazu geht es nochmal wieder
+[00:14:10] zum Vertex-Modus.
+[00:14:11] Und das Einfachste mit denen ist, äh,
+[00:14:19] dass man sie mit denen hier verschmilzt,
+[00:14:21] weil,
+[00:14:23] wenn ich die jetzt einfach lösche,
+[00:14:25] mit X und dann, äh,
+[00:14:27] Vertices,
+[00:14:28] dann ist da alles zusammenhängende auch mit weg,
+[00:14:31] wenn ich die, ähm,
+[00:14:33] die solve,
+[00:14:35] dann sieht es ein bisschen besser aus,
+[00:14:37] aber es ist trotzdem noch kaputt,
+[00:14:38] hinterher,
+[00:14:39] und, ähm,
+[00:14:42] alles andere bringt mir jetzt hier in dem Fall
+[00:14:44] nicht so viel,
+[00:14:46] und es liegt einfach daran,
+[00:14:48] wie, wie Blender diese,
+[00:14:50] ja, diese Objekte,
+[00:14:51] diese
+[00:14:52] Hierarchie gerade jetzt auch,
+[00:14:54] was die,
+[00:14:56] ähm,
+[00:14:57] Punkte und so weiter angeht,
+[00:14:59] aufbaut.
+[00:14:59] In dem Fall ist es aber sehr einfach,
+[00:15:03] äh,
+[00:15:03] ich nehme mir einfach
+[00:15:04] einen von den beiden Punkten hier,
+[00:15:06] und, ähm,
+[00:15:08] schreibe, äh,
+[00:15:09] werde als nächstes 10 hier vorne aus,
+[00:15:11] auf der gleichen Bahn,
+[00:15:12] und wenn ich dann, ähm,
+[00:15:16] M drücke,
+[00:15:18] kann ich mit L,
+[00:15:24] das mit diesem zuletzt ausgewählten, ähm,
+[00:15:27] Vertex verbinden,
+[00:15:28] oder verschmelzen,
+[00:15:30] ähm,
+[00:15:30] bedeutet eben,
+[00:15:32] das zuletzt ausgewählte Vertex ist immer dieses Weiße,
+[00:15:38] und
+[00:15:38] auch hier kann ich dann M L machen,
+[00:15:43] dann wird das Vertex,
+[00:15:44] das sich hier befunden hat,
+[00:15:46] auf
+[00:15:46] diese
+[00:15:47] Stelle, ähm,
+[00:15:50] verlegt,
+[00:15:50] und, äh,
+[00:15:52] die Verbindungen
+[00:15:52] von
+[00:15:53] diesem
+[00:15:54] werden,
+[00:15:55] wenn noch nicht vorhanden,
+[00:15:57] dann eben mit dem,
+[00:15:58] ähm,
+[00:16:03] mit dem
+[00:16:04] Verschmolzen.
+[00:16:09] Genau.
+[00:16:10] Ähm,
+[00:16:11] bevor wir jetzt weitermachen mit dem nächsten,
+[00:16:14] ähm,
+[00:16:14] gehe ich jetzt hier mal aus dem Editiermodus kurz raus,
+[00:16:17] und schaue mir das an,
+[00:16:19] weil, wie gesagt,
+[00:16:20] es gibt jetzt hier schon,
+[00:16:21] einen relativ eindeutigen Unterschied zu dem
+[00:16:23] Teil,
+[00:16:25] den wir hier mit diesem Modifier gemacht haben,
+[00:16:33] und ich kann auch bei dem mal die,
+[00:16:36] ähm,
+[00:16:40] die, die Anzahl der Segnete
+[00:16:42] runternehmen,
+[00:16:44] vielleicht ist es dann 16,
+[00:16:48] dann sind das 8,
+[00:16:48] die Hälfte,
+[00:16:49] ja,
+[00:16:49] müsste passen,
+[00:16:50] und auch das Ganze wieder auf das Flat Shading einstellen,
+[00:16:54] weil,
+[00:16:55] ich,
+[00:16:56] das hier bei diesem Zylinder jetzt nicht hatte,
+[00:17:00] und der das dann nicht automatisch übernimmt,
+[00:17:02] von dem Parent-Modell,
+[00:17:04] weiß ich nicht warum,
+[00:17:05] aber es ist gerade zumindest so,
+[00:17:09] ähm,
+[00:17:10] genau,
+[00:17:12] genau,
+[00:17:13] habe ich jetzt hier eben,
+[00:17:15] die,
+[00:17:16] die,
+[00:17:16] die gleiche,
+[00:17:17] gleiche Abrundung ungefähr,
+[00:17:20] oder auch nicht ungefähr,
+[00:17:22] und hier sind es nur 4,
+[00:17:35] und den Grund sehe ich jetzt gerade nicht,
+[00:17:39] beziehungsweise kenne ich gerade nicht,
+[00:17:42] ist aber auch egal,
+[00:17:44] was wir aber sehen ist,
+[00:17:45] dass hier das natürlich jetzt schon relativ eckig ist,
+[00:17:48] wenn das ein Objekt ist,
+[00:17:49] was relativ weit,
+[00:17:51] hinten im Raum ist,
+[00:17:54] dann ist es nicht so schlimm,
+[00:17:55] dann kann man sich das sparen,
+[00:17:57] wenn man aber jetzt ein Objekt machen will,
+[00:17:58] welches,
+[00:18:00] ähm,
+[00:18:01] das Hauptobjekt von der Szene ist,
+[00:18:07] oder sein soll,
+[00:18:08] dann ist es halt,
+[00:18:10] vielleicht nicht so optimal,
+[00:18:11] wenn es dann nicht so schön rund ist.
+[00:18:17] Deswegen,
+[00:18:17] ähm,
+[00:18:19] können wir als nächstes
+[00:18:22] uns mal anschauen,
+[00:18:24] wie man das jetzt hier abgerundet bekommen,
+[00:18:27] weil wenn ich so ein Model,
+[00:18:28] wie ich es jetzt hier gerade gemacht habe,
+[00:18:30] werde ich natürlich so,
+[00:18:31] so wenig wie möglich,
+[00:18:32] machen müssen,
+[00:18:33] weil es halt anstrengend ist
+[00:18:36] und fehleranfällig
+[00:18:39] und so weiter.
+[00:18:42] Den Subdivision Surface Modifier
+[00:18:43] haben wir auch schon mal kurz gesehen,
+[00:18:45] ähm,
+[00:18:46] da geht es eben darum,
+[00:18:48] die Geometrie
+[00:18:49] zu glätten,
+[00:18:52] ähm,
+[00:18:52] auf Basis von Catmull und Clark,
+[00:18:57] die das da irgendwie,

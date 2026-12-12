@@ -1,0 +1,5604 @@
+[00:06:25] So, ich kontrolliere, ob das Mikro was anzeigt. Ja, es zeigt was an. Deswegen hoffe ich mal, dass es funktioniert. Hören sollte ich eigentlich auch was. So, gut.
+[00:06:52] Eine Frage. So, jetzt wieder. Wenn man nicht an allen Übungen teilnehmen konnte. Im Grunde kommt es halt darauf an, an welchen Übungen man nicht da war. Es gibt halt so ein paar, die schon wichtig sind. Gerade jetzt die Geometry Notes Geschichten zum Beispiel.
+[00:07:15] Oder auch so die ersten Materialdinge. Dass man halt einfach so ein bisschen weiß, worum es geht. Weil es auch was ist, was für die Abgabe dann wichtig ist.
+[00:07:34] Letzte und gut, die allererste war nicht so wirklich wichtig. Und letzte Woche haben wir halt die Materialien soweit fertig gemacht. Das heißt, da wir das ja schon mal angefangen haben, gehe ich mir jetzt mal davon aus, dass da nicht so arg viel fehlt.
+[00:08:02] Und für die, also für dieses Märklin-Abgabeding sowieso nicht so komplex, denn wie jetzt das, was wir letzte Woche zum Beispiel gemacht haben.
+[00:08:30] Genau, also insofern, ja, also wenn jetzt halt irgendwas Wichtiges nicht drin ist, dann ist es halt ein bisschen schwierig.
+[00:08:39] Vor allem, wenn es dann am Ende darum geht, die Abgabe zu machen und man dann halt deswegen das dann nicht richtig hinbekommt.
+[00:08:49] Und da geht es dann jetzt auch gar nicht so um die Abgabe an sich, sondern eher dann darum, was man halt dann bei der richtigen, bei dem richtigen Projekt dann hinkriegt oder nicht hinkriegt.
+[00:09:00] Insofern ist es schwierig, das pauschal zu sagen.
+[00:09:06] Aber gern in die Übungsabgabe dann, also jetzt bei allen, bei denen das Thema war, dazuschreiben, dass da eben der Termin Materialien 2 dann verpasst wurde wegen Krankheit.
+[00:09:26] Oder es gibt ja auch irgendwelche Vorstellungsgespräche oder ähnliches.
+[00:09:34] Gut, ansonsten wäre jetzt heute noch so ein paar Sachen dran, die für unser Projekt wichtig sind.
+[00:09:47] Und dann haben wir es im Grunde eigentlich auch schon.
+[00:09:57] Aber bevor wir das machen, habe ich noch eine Sache, die noch zu den Materialien gehört.
+[00:10:06] Und zwar mache ich dazu, mache ich mir dazu kurz ein neues Objekt und in dem Fall einfach so eine Plane.
+[00:10:23] Die mache ich einfach mal nur 10 Zentimeter.
+[00:10:35] Ja, genau.
+[00:10:39] Entlang Y verschiebe ich das ein bisschen und ein bisschen nach oben.
+[00:10:43] Und das, was wir jetzt hier uns noch anschauen, ist eben noch so ein bisschen das, was wir da mit diesen UV-Maps und der Textur schon angefangen haben.
+[00:11:03] Und da geht es jetzt darum, dass wir eben Bildtexturen verwenden können hier für unsere Materialien.
+[00:11:16] Und da gibt es verschiedene Möglichkeiten, an sowas ranzukommen.
+[00:11:30] Man kann sowas selber machen, man kann es aber auch runterladen.
+[00:11:34] Da gibt es teilweise irgendwelche Seiten, wo man sowas auch kaufen kann.
+[00:11:38] Es gibt aber eine Seite, die nennt sich polyhaven.com.
+[00:11:43] Und da müssen wir heute zweimal hin sogar.
+[00:11:44] Und die machen das auf Spendenbasis sozusagen.
+[00:11:55] Das heißt, man kann hier alles runterladen, bis auf so ein paar Sachen.
+[00:11:59] Die bekommt man nur, wenn man bei Patreon unterstützt.
+[00:12:02] Und alles andere ist frei zum Rundeladen und sogar frei zum Verwenden, weil es eine CC0-Lizenz hat.
+[00:12:12] Also gerade jetzt im Hochschulumfeld ganz praktisch.
+[00:12:17] Und die haben jetzt eben verschiedene Arten von Assets.
+[00:12:20] Die haben bei der Ys, wo wir nachher nochmal drauf eingehen, Models und Texturen.
+[00:12:26] Und heute wollen wir uns als erstes mal diese Texturen anschauen.
+[00:12:31] Da gibt es verschiedene Kategorien.
+[00:12:35] Und ich nehme da mal jetzt hier so eine Organic.
+[00:12:43] Und dann gibt es hier schöne Vorschau von den ganzen Sachen.
+[00:12:47] Das sind aber nicht viel.
+[00:12:49] Dann vielleicht Stone.
+[00:12:54] Und da ist es jetzt so, dass man sich diese Texturen eben wie gesagt runterladen kann.
+[00:13:05] Ich schaue gerade nur, ob ich irgendwo was finde, was interessant sein könnte.
+[00:13:21] Äh, keine Ahnung.
+[00:13:24] Ich nehme dieses.
+[00:13:30] Wenn man da draufklickt, gibt es hier eben diese Ansicht.
+[00:13:34] Und die Vorschau in 3D kann ich auch anschalten.
+[00:13:41] Ähm, und ich kann die einzelnen Texturen eben mir auch anschauen, wie die aussehen.
+[00:13:57] Und ich kann es eben runderladen.
+[00:13:58] Und das werde ich jetzt hier einfach mal machen.
+[00:14:00] Ich werde mir hier einfach mal die 2K-Version runderladen.
+[00:14:06] Als ZIP mit, also ohne Blend-File und ohne GLTF-File.
+[00:14:13] Einfach nur als EXR.
+[00:14:19] Und ich nehme jetzt einfach mal alles mit.
+[00:14:23] Und dann kann ich das hier runderladen.
+[00:14:27] Lädt kurz runder, weil es halt irgendwie 60 Megabytes sind.
+[00:14:29] Und wenn das dann soweit ist, dann kann man das auch aufmachen und extrahieren.
+[00:14:50] Und dann hat man hier eben diese Texturen.
+[00:14:54] Ich kopiere die jetzt einfach mal zu dem Projekt.
+[00:15:05] Sorry.
+[00:15:06] Dann sind die da.
+[00:15:29] Und diese Seite hier lasse ich mal aufmachen, aber mache ich das auf das andere Display.
+[00:15:41] So.
+[00:15:41] Bevor ich jetzt hiermit weitermache, eine Sache, was jetzt der Rechner hier gemacht hat.
+[00:15:51] Und ich habe irgendwie gar nicht auf dem Schirm gehabt, dass der so eingestellt ist.
+[00:15:58] Aber der hat auf jeden Fall die Blender-Version abgedatet.
+[00:16:01] Das heißt, ich bin jetzt hier auf 5.3.
+[00:16:06] Das, was ich am Anfang gesagt habe, was man vielleicht nicht machen sollte, habe ich selber gemacht.
+[00:16:13] Oder wurde gemacht.
+[00:16:14] Ist aber, glaube ich, nicht so schlimm.
+[00:16:19] Genau.
+[00:16:20] Ich habe hier diese Ebene, die ich auswähle.
+[00:16:30] Ach so, jetzt habe ich das Volume erwischt.
+[00:16:33] Genau.
+[00:16:34] Das bekommt ein neues Material.
+[00:16:39] Und ich habe hier ein ganz normales Principled BSTF.
+[00:16:49] Und was ich jetzt als nächstes mache,
+[00:16:51] ich mache mir eine Textur.
+[00:16:57] Und zwar eine Image Texture.
+[00:17:02] Und in diese Image Texture
+[00:17:04] lade ich jetzt eben als allererstes mal von diesen Files.
+[00:17:12] Ich tue mal das Fenster kurz hier rüber.
+[00:17:14] Ah, jetzt hat er doch die JPEGs und PNGs mit rein.
+[00:17:20] Keine Ahnung, egal.
+[00:17:21] Ich nehme die Diff-Datei für Diffuse.
+[00:17:28] Diffuse ist der Part,
+[00:17:31] der die Farbe definiert.
+[00:17:44] Und deswegen habe ich den jetzt hier auch in Base Color rein.
+[00:17:49] Reingezogen.
+[00:17:51] Die Einstellungen, die hier drin sind,
+[00:17:55] die sind soweit in Ordnung.
+[00:17:56] Für die Farbe.
+[00:18:01] Und der Image Texture Note hat einen Eingang für einen Vektor.
+[00:18:07] Das heißt, wir brauchen noch einen Texture Coordinate,
+[00:18:18] um die Koordinaten von einem Objekt zu bekommen.
+[00:18:21] Und wenn wir das wollen,
+[00:18:25] dann noch einen Mapping Note.
+[00:18:34] Weil wir dann,
+[00:18:36] falls wir das wollen,
+[00:18:38] eben hier
+[00:18:38] die Textur auch verändern können.
+[00:18:43] Sodass er halt nicht so ist,
+[00:18:45] wie es er halt ist.
+[00:18:46] Zum Beispiel
+[00:18:47] kann man die
+[00:18:48] grösser machen oder kleiner machen.
+[00:18:56] Je nachdem.
+[00:18:58] Dafür ist das dann eben da.
+[00:19:02] Und
+[00:19:02] jetzt hat das Ding,
+[00:19:04] wie man hier sieht,
+[00:19:05] immerhin schon mal eine Farbe.
+[00:19:07] Aber es ist halt nicht so viel,
+[00:19:08] weil eben noch die Standardeinstellungen
+[00:19:10] von diesem
+[00:19:12] Principled BSDF gelten.
+[00:19:16] Wenn ich mit dem hier jetzt mal dupliziere,
+[00:19:21] den hier einklappe,
+[00:19:24] dann kann ich jetzt mal schauen.
+[00:19:26] Der nächste Bereich wäre
+[00:19:27] Metallic oder Roughness.
+[00:19:29] Gehe ich noch mal hier rein
+[00:19:35] in meinen Detail-Ding.
+[00:19:38] Was haben wir hier?
+[00:19:40] Disp,
+[00:19:41] Nor,
+[00:19:42] AO,
+[00:19:43] Arm,
+[00:19:44] Rough,
+[00:19:45] Roughness,
+[00:19:46] Roughness.
+[00:19:47] Roughness nehmen wir mal als nächstes,
+[00:19:49] weil das wissen wir gleich,
+[00:19:50] was es ist.
+[00:19:51] Da kann ich jetzt wiederum
+[00:19:53] das einfach hier reinziehen.
+[00:19:54] und bekommen dann hier jetzt
+[00:19:58] auf Basis von dem,
+[00:20:01] was diese
+[00:20:01] Textur mitbringt,
+[00:20:04] eben die Roughness.
+[00:20:06] Das ist jetzt hier so ein
+[00:20:07] Fall,
+[00:20:10] wo da nicht viel Unterschied besteht.
+[00:20:13] Das ist so das,
+[00:20:14] was ich vorhin kurz
+[00:20:15] geschaut habe,
+[00:20:16] ob es da was gibt.
+[00:20:16] wenn man sich die Map mal
+[00:20:18] anschaut,
+[00:20:19] ja,
+[00:20:19] die ist halt sehr,
+[00:20:20] sehr gleichförmig,
+[00:20:23] was jetzt die Farben und so weiter,
+[00:20:24] oder halt die Kontraste angeht.
+[00:20:26] Das heißt,
+[00:20:28] ähm,
+[00:20:31] was wir machen können,
+[00:20:33] wieder,
+[00:20:34] wir können auch den Kontrast verändern,
+[00:20:40] die Brightness ein bisschen,
+[00:20:41] also das
+[00:20:42] können wir problemlos auch bei,
+[00:20:46] ähm,
+[00:20:49] bei so Texturen machen,
+[00:20:50] die wir von irgendwoher beziehen.
+[00:20:54] Und wenn ich jetzt hier den Ausgang
+[00:20:56] von dem Brightness und Contrast
+[00:20:58] nehme,
+[00:20:59] als Roughness,
+[00:21:02] und
+[00:21:03] die Farbe als Base Color,
+[00:21:08] dann sieht man schon,
+[00:21:10] dass ich,
+[00:21:11] dass ich hier da was jetzt,
+[00:21:12] äh,
+[00:21:13] eben tut.
+[00:21:16] Das heißt,
+[00:21:16] diese Steine
+[00:21:17] haben
+[00:21:19] dann doch irgendwie so,
+[00:21:21] so Stellen,
+[00:21:21] die ein bisschen glänzender sind.
+[00:21:26] Und das ist
+[00:21:26] eigentlich auch
+[00:21:27] so eine ganz coole Sache,
+[00:21:29] ähm,
+[00:21:30] wenn man mit so Texturen arbeitet,
+[00:21:31] weil man da dann
+[00:21:32] eben genauso wie,
+[00:21:35] wenn man es mit Neues macht,
+[00:21:36] oder sowas,
+[00:21:37] eben auch Bereiche dann
+[00:21:38] irgendwie ein bisschen anpassen
+[00:21:39] oder verändern können.
+[00:21:43] Ähm,
+[00:21:44] genau,
+[00:21:44] das wäre die
+[00:21:45] Roughness.
+[00:21:47] Das sehen wir so.
+[00:21:50] und nehmen,
+[00:21:51] ach,
+[00:21:51] eins habe ich vergessen
+[00:21:52] bei Roughness,
+[00:21:53] was wir hier noch einstellen müssen,
+[00:21:56] was wir bei allen Image Maps
+[00:21:57] außer bei dem Diffuse-Kanal
+[00:22:00] machen müssen,
+[00:22:00] ist hier den Color Space
+[00:22:02] auf
+[00:22:03] Non-Color stellen.
+[00:22:05] Meistens macht es
+[00:22:06] nicht so einen großen Unterschied,
+[00:22:08] aber je nachdem
+[00:22:09] kann es eben sein,
+[00:22:10] dass dann die,
+[00:22:10] die Werte verfälscht sind
+[00:22:12] und es nicht so funktioniert,
+[00:22:13] wie man das gerne hätte,
+[00:22:15] weil er das halt in
+[00:22:16] SRGB oder sowas
+[00:22:17] umrechnet.
+[00:22:21] Ich
+[00:22:21] nehme jetzt noch mal hier
+[00:22:23] eine
+[00:22:24] Kopie von dem
+[00:22:26] und schaue noch mal,
+[00:22:27] was es jetzt hier noch
+[00:22:29] an Maps gibt,
+[00:22:30] die vielleicht cool sind.
+[00:22:32] Ähm,
+[00:22:34] wir haben
+[00:22:34] eine
+[00:22:35] nor-gl
+[00:22:36] und eine
+[00:22:37] nor-dx.
+[00:22:40] Das sind die
+[00:22:40] Normal Maps.
+[00:22:42] Gibt es in beiden
+[00:22:42] Formaten.
+[00:22:44] Ähm,
+[00:22:44] ich nehme mal die
+[00:22:45] von mit gl
+[00:22:46] und da
+[00:22:49] eben auch immer
+[00:22:50] den Vektor
+[00:22:50] reinmachen,
+[00:22:52] weil sonst
+[00:22:52] kann das sein,
+[00:22:53] dass man halt
+[00:22:54] einen Teil vergrößert
+[00:22:56] und einen anderen Teil
+[00:22:56] nicht.
+[00:22:57] und wenn ich
+[00:23:00] jetzt,
+[00:23:02] also ich kann
+[00:23:03] jetzt hier nicht
+[00:23:03] direkt in die
+[00:23:04] Normal Input
+[00:23:06] gehen,
+[00:23:07] sondern
+[00:23:07] brauche da wieder
+[00:23:08] diesen Zwischennode.
+[00:23:10] Auch das stelle ich
+[00:23:11] auf
+[00:23:11] Non-Color,
+[00:23:14] ähm,
+[00:23:15] bei dem ich
+[00:23:16] wie immer halt nicht
+[00:23:17] weiß, welcher
+[00:23:17] welcher ist.
+[00:23:18] Das ist es auf jeden Fall
+[00:23:19] nicht.
+[00:23:24] Ist es auch nicht.
+[00:23:28] Dann ist es der da.
+[00:23:31] Genau.
+[00:23:31] Da kann ich
+[00:23:32] Farbe reinmachen
+[00:23:32] und bekomme
+[00:23:35] eine Normal Map
+[00:23:36] raus.
+[00:23:37] Das geht dann hier
+[00:23:37] einfach in diesen
+[00:23:38] Eingang da rein.
+[00:23:41] Und
+[00:23:41] wenn ich das
+[00:23:42] mache,
+[00:23:45] das hier mal
+[00:23:45] ein bisschen kleiner,
+[00:23:48] sieht man schon,
+[00:23:49] dass das
+[00:23:49] einiges bringt.
+[00:23:50] Also bei so einer
+[00:23:51] Textur ist es
+[00:23:52] deutlich
+[00:23:53] sichtbarer,
+[00:23:55] was die
+[00:23:55] Normal Map
+[00:23:55] macht,
+[00:23:56] ähm,
+[00:23:57] im Gegensatz zu
+[00:23:58] dem
+[00:23:58] Neues letzte
+[00:23:59] Woche.
+[00:24:00] Also so
+[00:24:01] sehr flach,
+[00:24:02] sieht man überhaupt
+[00:24:02] nichts.
+[00:24:04] So hat es
+[00:24:05] schon so ein
+[00:24:05] bisschen so eine
+[00:24:06] räumliche
+[00:24:06] Wirkung,
+[00:24:07] weil eben
+[00:24:08] hier das
+[00:24:09] Licht
+[00:24:09] in Abhängigkeit
+[00:24:11] von dem,
+[00:24:11] wie diese Map
+[00:24:12] eben die,
+[00:24:13] die,
+[00:24:13] ja,
+[00:24:14] Richtung von
+[00:24:15] dem,
+[00:24:16] von dem
+[00:24:17] Teil hier
+[00:24:18] auf dem Boden
+[00:24:19] dann eben
+[00:24:20] definiert.
+[00:24:22] Und der
+[00:24:23] Unterschied,
+[00:24:23] das hatten wir
+[00:24:24] letzte Woche auch
+[00:24:24] kurz,
+[00:24:25] ähm,
+[00:24:26] die X
+[00:24:27] und GL
+[00:24:27] ist,
+[00:24:28] es gibt eben
+[00:24:29] dieses
+[00:24:30] OpenGL
+[00:24:31] Normal Map
+[00:24:32] Format
+[00:24:32] und es gibt
+[00:24:32] das Direct
+[00:24:33] X
+[00:24:33] Normal
+[00:24:34] Map
+[00:24:35] Format.
+[00:24:36] Die
+[00:24:36] unterscheiden
+[00:24:36] sich einfach
+[00:24:37] nur,
+[00:24:37] wie die
+[00:24:38] Achsen
+[00:24:38] ausgerichtet
+[00:24:39] sind und
+[00:24:39] deswegen
+[00:24:40] sieht es
+[00:24:40] komisch
+[00:24:41] und falsch
+[00:24:41] aus,
+[00:24:41] wenn man
+[00:24:42] das
+[00:24:42] falsche
+[00:24:43] nimmt.
+[00:24:44] Also hier
+[00:24:44] sieht es so aus,
+[00:24:44] als würde
+[00:24:45] das nach
+[00:24:45] unten
+[00:24:46] zeigen.
+[00:24:49] Ähm,
+[00:24:49] deswegen hier
+[00:24:50] zurück auf
+[00:24:50] OpenGL
+[00:24:51] und auch wenn es
+[00:24:55] jetzt hier
+[00:24:55] keinen großen
+[00:24:56] Unterschied
+[00:24:56] macht,
+[00:24:57] ähm,
+[00:24:58] mache ich das
+[00:24:58] auf jeden Fall
+[00:24:58] wieder auf
+[00:24:59] Object Space
+[00:25:00] und die
+[00:25:02] Stärke
+[00:25:02] kann man sich
+[00:25:04] überlegen.
+[00:25:06] Also man kann
+[00:25:06] das auch extrem
+[00:25:07] machen,
+[00:25:07] aber das
+[00:25:08] sieht nicht
+[00:25:08] ganz so gut
+[00:25:09] aus.
+[00:25:12] Zwei
+[00:25:12] finde ich
+[00:25:12] schon auch
+[00:25:13] zu arg.
+[00:25:14] Ich lasse es
+[00:25:14] mal auf
+[00:25:15] eins.
+[00:25:21] So,
+[00:25:22] das wäre
+[00:25:23] dieses.
+[00:25:26] Jetzt haben
+[00:25:26] wir noch
+[00:25:27] zwei
+[00:25:29] Maparten
+[00:25:30] übrig.
+[00:25:32] Die eine
+[00:25:33] kennen wir
+[00:25:33] von letzter
+[00:25:34] Woche
+[00:25:34] eigentlich schon.
+[00:25:36] Mache ich
+[00:25:37] mal hier
+[00:25:37] runter.
+[00:25:38] Mach das
+[00:25:39] hier mal
+[00:25:39] größer.
+[00:25:43] Und zwar
+[00:25:44] ist es
+[00:25:45] die
+[00:25:45] Disp
+[00:25:48] Map.
+[00:25:51] Das steht
+[00:25:51] für
+[00:25:52] Displacement.
+[00:25:54] Displacement
+[00:25:54] hatten wir
+[00:25:54] letzte Woche
+[00:25:55] uns
+[00:25:55] angeschaut
+[00:25:56] und das
+[00:25:57] kann man
+[00:25:57] mit solchen
+[00:25:58] Maps
+[00:25:58] natürlich
+[00:25:58] genauso
+[00:25:59] machen.
+[00:26:00] Dafür
+[00:26:01] brauche ich
+[00:26:02] eben
+[00:26:03] dann
+[00:26:03] eine
+[00:26:04] Displacement
+[00:26:06] Node
+[00:26:06] und
+[00:26:08] da
+[00:26:09] nehme ich
+[00:26:10] natürlich
+[00:26:10] dieses
+[00:26:10] Mal
+[00:26:11] den
+[00:26:11] richtigen,
+[00:26:11] weil
+[00:26:11] bei dem
+[00:26:13] habe ich
+[00:26:13] mir seit
+[00:26:13] letztem
+[00:26:14] Mal
+[00:26:14] immerhin
+[00:26:15] merken können,
+[00:26:15] welcher
+[00:26:15] der
+[00:26:15] richtige
+[00:26:16] ist.
+[00:26:19] Nicht
+[00:26:19] der
+[00:26:19] Vector
+[00:26:19] Displacement,
+[00:26:20] sondern
+[00:26:20] der
+[00:26:21] normale
+[00:26:21] Displacement
+[00:26:22] Node.
+[00:26:22] aber
+[00:26:24] vorher
+[00:26:24] erstmal
+[00:26:25] hier
+[00:26:26] noch
+[00:26:26] den
+[00:26:28] Vector
+[00:26:28] rein
+[00:26:29] machen
+[00:26:29] und
+[00:26:31] auf
+[00:26:32] Nun
+[00:26:33] Color
+[00:26:33] umstellen
+[00:26:34] und
+[00:26:38] dann
+[00:26:39] kann ich
+[00:26:40] diese
+[00:26:40] Farbe,
+[00:26:42] den
+[00:26:42] Farbkanal
+[00:26:43] von dem
+[00:26:43] Displacement
+[00:26:44] kann man
+[00:26:46] kurz mal
+[00:26:46] anschauen.
+[00:26:48] Das ist auch
+[00:26:48] nur ein
+[00:26:49] Schwarz-Weiß
+[00:26:49] Map,
+[00:26:52] die eben
+[00:26:53] durch
+[00:26:56] die
+[00:26:58] Spanne
+[00:26:59] zwischen
+[00:27:00] Weiß
+[00:27:00] und
+[00:27:00] Schwarz
+[00:27:01] definiert,
+[00:27:01] wie hoch
+[00:27:02] eben
+[00:27:02] dieses
+[00:27:03] Modell
+[00:27:04] an der
+[00:27:04] jeweiligen
+[00:27:05] Stelle
+[00:27:06] sein soll.
+[00:27:09] Deswegen
+[00:27:10] mache ich
+[00:27:10] jetzt
+[00:27:11] hier das
+[00:27:11] Mal
+[00:27:11] in die
+[00:27:12] Hide
+[00:27:13] rein,
+[00:27:13] Object
+[00:27:14] Space
+[00:27:14] passt,
+[00:27:16] Base
+[00:27:16] Color
+[00:27:17] stellen wir
+[00:27:17] wieder um
+[00:27:17] auf
+[00:27:18] die
+[00:27:18] Diffuse
+[00:27:19] Channel
+[00:27:20] und
+[00:27:23] den
+[00:27:33] Displacement
+[00:27:34] rein
+[00:27:35] und
+[00:27:37] es
+[00:27:39] sieht anders
+[00:27:40] aus,
+[00:27:40] aber
+[00:27:40] wir
+[00:27:41] sehen
+[00:27:42] kein
+[00:27:42] Displacement.
+[00:27:43] Das liegt
+[00:27:43] daran,
+[00:27:45] dass
+[00:27:45] eben
+[00:27:46] die
+[00:27:46] neuen
+[00:27:46] Materialien
+[00:27:47] standardmäßig
+[00:27:48] auf
+[00:27:48] Bump
+[00:27:49] Only
+[00:27:49] eingestellt
+[00:27:50] sind
+[00:27:50] und
+[00:27:51] nicht
+[00:27:51] auf
+[00:27:52] Displacement.
+[00:27:59] Was
+[00:28:00] jetzt
+[00:28:00] hier
+[00:28:00] passiert,
+[00:28:02] dadurch
+[00:28:02] dass
+[00:28:03] wir
+[00:28:03] jetzt
+[00:28:03] hier
+[00:28:03] einfach
+[00:28:03] nur
+[00:28:04] diese
+[00:28:04] Ebene
+[00:28:04] haben,
+[00:28:04] die
+[00:28:05] aus
+[00:28:05] einem
+[00:28:05] einzigen
+[00:28:06] Phase
+[00:28:06] besteht,
+[00:28:07] passiert
+[00:28:08] jetzt
+[00:28:08] halt
+[00:28:08] erstmal
+[00:28:09] nicht
+[00:28:09] so
+[00:28:09] viel.
+[00:28:10] Deswegen
+[00:28:12] geben wir
+[00:28:12] unserer
+[00:28:13] Ebene
+[00:28:13] jetzt
+[00:28:14] mal
+[00:28:14] noch
+[00:28:14] einen
+[00:28:15] Subdivision
+[00:28:17] Surface
+[00:28:18] Modifier
+[00:28:18] und
+[00:28:24] für
+[00:28:29] dieses
+[00:28:32] hier
+[00:28:32] müsste
+[00:28:33] eigentlich
+[00:28:33] der
+[00:28:34] Simple
+[00:28:35] reichen.
+[00:28:39] Ja,
+[00:28:42] Simple
+[00:28:42] wenn man
+[00:28:45] sich den
+[00:28:45] Wireframe
+[00:28:45] mal
+[00:28:46] anzeigen
+[00:28:46] lässt,
+[00:28:47] das
+[00:28:48] gibt
+[00:28:48] es
+[00:28:49] hier,
+[00:28:55] okay,
+[00:28:56] wird
+[00:28:56] gar nicht,
+[00:28:56] wird
+[00:28:58] gar nicht
+[00:28:58] angezeigt.
+[00:29:00] Ich
+[00:29:04] mache
+[00:29:04] den
+[00:29:04] ein
+[00:29:04] bisschen
+[00:29:05] kleiner
+[00:29:05] und
+[00:29:07] wende
+[00:29:07] den
+[00:29:08] einfach
+[00:29:08] kurz
+[00:29:08] an
+[00:29:09] und
+[00:29:10] dann
+[00:29:10] kann
+[00:29:11] man
+[00:29:11] hier
+[00:29:11] in
+[00:29:11] orange
+[00:29:12] sehen,
+[00:29:13] dass
+[00:29:13] hier
+[00:29:13] eben
+[00:29:14] die
+[00:29:15] vorhandene
+[00:29:16] Geometrie
+[00:29:17] einfach
+[00:29:18] nur
+[00:29:18] unterteilt
+[00:29:19] wird,
+[00:29:20] unabhängig
+[00:29:20] jetzt davon,
+[00:29:22] wie weit
+[00:29:22] irgendwas
+[00:29:23] voneinander
+[00:29:23] entfernt
+[00:29:24] ist,
+[00:29:24] wie es
+[00:29:24] ja der
+[00:29:25] Captain
+[00:29:26] Mull
+[00:29:27] und
+[00:29:27] Clark
+[00:29:28] macht.
+[00:29:31] Das
+[00:29:32] heißt,
+[00:29:33] jetzt
+[00:29:35] in dem
+[00:29:35] Fall
+[00:29:35] ist der
+[00:29:36] Vorteil
+[00:29:36] für uns,
+[00:29:37] dass es
+[00:29:37] halt
+[00:29:37] ein
+[00:29:37] bisschen
+[00:29:37] schneller
+[00:29:38] rechnet.
+[00:29:41] Jetzt
+[00:29:41] mal
+[00:29:41] auf
+[00:29:42] 8
+[00:29:42] sieht man
+[00:29:45] schon
+[00:29:45] so
+[00:29:45] langsam
+[00:29:45] wie
+[00:29:47] das
+[00:29:48] wirkt.
+[00:29:51] Adaptive
+[00:29:51] Subdivision
+[00:29:52] kann man
+[00:29:54] anschalten.
+[00:29:56] Das
+[00:29:56] ist
+[00:29:56] so
+[00:29:57] eine
+[00:30:01] Funktion
+[00:30:01] wie es
+[00:30:02] in
+[00:30:03] Game
+[00:30:03] Engines
+[00:30:03] auch
+[00:30:04] schon
+[00:30:04] ewig
+[00:30:04] gibt,
+[00:30:05] dass
+[00:30:05] eben
+[00:30:05] je nach
+[00:30:06] Abstand
+[00:30:07] zur
+[00:30:08] Kamera
+[00:30:08] mehr
+[00:30:10] oder
+[00:30:10] weniger
+[00:30:10] Subdivisions
+[00:30:11] gezeichnet
+[00:30:12] werden.
+[00:30:17] Das ist
+[00:30:17] jetzt hier
+[00:30:17] eigentlich
+[00:30:17] nicht so
+[00:30:18] wichtig,
+[00:30:18] aber ich
+[00:30:19] lasse
+[00:30:19] es mal
+[00:30:19] an
+[00:30:20] und gehe
+[00:30:20] jetzt
+[00:30:21] hier
+[00:30:21] mal
+[00:30:21] noch
+[00:30:21] ein
+[00:30:21] bisschen
+[00:30:21] höher
+[00:30:22] und
+[00:30:24] dann
+[00:30:26] sieht
+[00:30:26] es
+[00:30:26] schon
+[00:30:27] mal
+[00:30:27] gar
+[00:30:27] nicht
+[00:30:27] so
+[00:30:27] schlecht
+[00:30:27] aus.
+[00:30:28] Es
+[00:30:28] ist
+[00:30:28] noch
+[00:30:29] ein
+[00:30:29] bisschen
+[00:30:29] arg
+[00:30:29] das
+[00:30:30] heißt
+[00:30:30] ich
+[00:30:31] sollte
+[00:30:31] vielleicht
+[00:30:32] meine
+[00:30:33] Skalierung
+[00:30:34] auf
+[00:30:34] 0,001
+[00:30:36] stellen
+[00:30:37] dann
+[00:30:39] ist es
+[00:30:39] vielleicht
+[00:30:39] schon
+[00:30:39] wieder
+[00:30:40] zu
+[00:30:40] wenig
+[00:30:40] ja
+[00:30:42] dann
+[00:30:44] vielleicht
+[00:30:45] 4
+[00:30:45] 0,004
+[00:30:47] sieht
+[00:30:52] es
+[00:30:52] schon
+[00:30:52] ein
+[00:30:52] bisschen
+[00:30:53] besser
+[00:30:53] aus
+[00:30:53] was
+[00:30:53] jetzt
+[00:30:54] hier
+[00:30:54] noch
+[00:30:54] ist
+[00:30:54] dass
+[00:30:55] es
+[00:30:55] nicht
+[00:30:55] smooth
+[00:30:57] geschädet
+[00:30:57] ist
+[00:30:58] ich
+[00:30:59] mache
+[00:30:59] ein
+[00:31:00] autosmooth
+[00:31:00] drauf
+[00:31:01] wird
+[00:31:04] es
+[00:31:05] auch
+[00:31:05] ein
+[00:31:05] bisschen
+[00:31:05] hübscher
+[00:31:06] und
+[00:31:09] vielleicht
+[00:31:10] ist es
+[00:31:10] auch
+[00:31:11] immer
+[00:31:11] noch
+[00:31:11] ein
+[00:31:11] bisschen
+[00:31:11] zu
+[00:31:11] viel
+[00:31:12] keine Ahnung
+[00:31:18] vielleicht
+[00:31:18] so
+[00:31:18] in die
+[00:31:20] Richtung
+[00:31:20] ungefähr
+[00:31:21] und
+[00:31:25] ich
+[00:31:27] habe
+[00:31:27] jetzt
+[00:31:27] hier
+[00:31:27] auch
+[00:31:28] noch
+[00:31:28] die
+[00:31:28] Möglichkeit
+[00:31:28] das hat
+[00:31:29] man
+[00:31:30] beim
+[00:31:30] letzten
+[00:31:30] Mal
+[00:31:30] auch
+[00:31:30] schon
+[00:31:31] angeschaut
+[00:31:31] da hat
+[00:31:31] es
+[00:31:31] aber
+[00:31:32] auch
+[00:31:32] nicht
+[00:31:32] so
+[00:31:32] viel
+[00:31:32] Wirkung
+[00:31:32] gehabt
+[00:31:33] aber
+[00:31:34] wenn
+[00:31:34] ich
+[00:31:47] und
+[00:31:47] die
+[00:31:47] vor allem
+[00:31:48] in
+[00:31:48] Form
+[00:31:49] von
+[00:31:49] diesen
+[00:31:49] kleinen
+[00:31:50] Steinen
+[00:31:50] dann
+[00:31:50] halt
+[00:31:50] eben
+[00:31:51] damit
+[00:31:52] mit
+[00:31:53] reinkommt
+[00:31:53] genau
+[00:32:07] und
+[00:32:08] ja
+[00:32:11] so
+[00:32:12] so
+[00:32:12] bekommt
+[00:32:12] man
+[00:32:13] jetzt
+[00:32:13] hier
+[00:32:13] eigentlich
+[00:32:13] eine
+[00:32:14] ganz
+[00:32:15] realistisch
+[00:32:15] wirkende
+[00:32:16] Oberfläche
+[00:32:16] hin
+[00:32:18] die
+[00:32:18] also
+[00:32:20] zum
+[00:32:20] Modeln
+[00:32:21] sinnlos
+[00:32:21] ist
+[00:32:22] und
+[00:32:22] gar
+[00:32:24] keinen
+[00:32:24] Spaß
+[00:32:24] macht
+[00:32:25] was
+[00:32:26] ich
+[00:32:27] jetzt
+[00:32:27] hier
+[00:32:27] noch
+[00:32:27] mache
+[00:32:27] ist
+[00:32:28] diese
+[00:32:28] ein bisschen
+[00:32:29] runter
+[00:32:29] stellen
+[00:32:30] ja
+[00:32:36] so ist
+[00:32:37] besser
+[00:32:37] und
+[00:32:40] zwischendrin
+[00:32:42] speichern
+[00:32:43] vor allem
+[00:32:43] wenn
+[00:32:43] irgendwas
+[00:32:44] gpu
+[00:32:45] intensives
+[00:32:46] läuft
+[00:32:46] so
+[00:32:48] damit
+[00:32:48] haben wir
+[00:32:49] jetzt
+[00:32:49] mal
+[00:32:49] so
+[00:32:49] die
+[00:32:49] einfachen
+[00:32:51] maps
+[00:32:51] haben
+[00:32:53] wir
+[00:32:53] jetzt
+[00:32:53] erledigt
+[00:32:55] jetzt
+[00:32:57] gibt es
+[00:32:57] noch
+[00:32:58] eine
+[00:32:58] beziehungsweise
+[00:33:00] zwei
+[00:33:00] aber
+[00:33:01] da
+[00:33:02] reicht
+[00:33:03] uns
+[00:33:03] eine
+[00:33:03] von
+[00:33:03] und
+[00:33:06] zwar
+[00:33:06] ist
+[00:33:07] da
+[00:33:08] noch
+[00:33:08] diese
+[00:33:09] wo
+[00:33:11] ist
+[00:33:11] es
+[00:33:11] habe ich
+[00:33:15] mal
+[00:33:15] mit
+[00:33:15] rein
+[00:33:16] und
+[00:33:18] lege
+[00:33:18] auch
+[00:33:19] die
+[00:33:19] mal
+[00:33:19] hier
+[00:33:19] drauf
+[00:33:20] und
+[00:33:25] die
+[00:33:25] sieht
+[00:33:25] so
+[00:33:26] aus
+[00:33:26] und
+[00:33:30] diese
+[00:33:31] ist
+[00:33:31] einfach
+[00:33:32] eine
+[00:33:33] Kombination
+[00:33:34] aus
+[00:33:37] verschiedenen
+[00:33:37] Kanälen
+[00:33:38] in einem
+[00:33:38] Bild
+[00:33:39] weil
+[00:33:39] so ein
+[00:33:39] Bild
+[00:33:40] hat
+[00:33:40] mit
+[00:33:41] rot
+[00:33:41] grün
+[00:33:41] blau
+[00:33:42] drei
+[00:33:44] Kanäle
+[00:33:44] und
+[00:33:46] jeder
+[00:33:47] Kanal
+[00:33:48] hat
+[00:34:18] das
+[00:34:19] ist
+[00:34:19] der
+[00:34:19] für
+[00:34:19] die
+[00:34:19] Vektoren
+[00:34:20] das
+[00:34:27] ja
+[00:34:28] separate
+[00:34:30] color
+[00:34:30] da
+[00:34:32] mache
+[00:34:33] ich
+[00:34:33] das
+[00:34:33] einfach
+[00:34:33] mit
+[00:34:33] rein
+[00:34:34] der
+[00:34:35] Modus
+[00:34:35] RGB
+[00:34:36] passt
+[00:34:37] und
+[00:34:37] jetzt
+[00:34:37] bekomme
+[00:34:38] ich
+[00:34:38] hier
+[00:34:38] halt
+[00:34:38] jeweils
+[00:34:39] ein
+[00:34:43] grau
+[00:34:43] Stufen
+[00:34:44] Bild
+[00:34:44] raus
+[00:34:45] mit
+[00:34:45] dem
+[00:34:45] jeweiligen
+[00:34:46] Farbkanal
+[00:34:47] also
+[00:34:47] das
+[00:34:47] wäre der
+[00:34:48] rot
+[00:34:48] Kanal
+[00:34:48] das
+[00:34:51] wäre
+[00:34:52] der
+[00:34:52] grün
+[00:34:52] Kanal
+[00:34:53] und
+[00:34:55] das
+[00:34:55] hier
+[00:34:55] wäre
+[00:34:55] der
+[00:34:55] blau
+[00:34:56] Kanal
+[00:34:56] und
+[00:34:59] dieses
+[00:35:00] Ding
+[00:35:00] heißt
+[00:35:01] ARM
+[00:35:01] steht für
+[00:35:04] Ambient
+[00:35:04] Occlusion
+[00:35:05] Roughness
+[00:35:06] und
+[00:35:06] Metallic
+[00:35:07] in der
+[00:35:09] gleichen
+[00:35:09] Reihenfolge
+[00:35:11] wie
+[00:35:11] RGB
+[00:35:12] das heißt
+[00:35:13] das was wir
+[00:35:14] jetzt hier
+[00:35:14] gerade sehen
+[00:35:15] das ist
+[00:35:15] der
+[00:35:15] Metallic
+[00:35:17] Kanal
+[00:35:17] und
+[00:35:21] der
+[00:35:22] grün
+[00:35:23] ist der
+[00:35:23] Roughness
+[00:35:24] Kanal
+[00:35:27] der
+[00:35:28] sieht schon
+[00:35:29] so ein
+[00:35:29] bisschen
+[00:35:29] aus
+[00:35:29] wie den
+[00:35:30] den
+[00:35:30] wir hier
+[00:35:30] haben
+[00:35:30] und
+[00:35:31] das
+[00:35:31] andere
+[00:35:32] ist
+[00:35:32] eben
+[00:35:32] der
+[00:35:32] Ambient
+[00:35:32] Occlusion
+[00:35:33] auf
+[00:35:33] den
+[00:35:33] ich
+[00:35:33] gleich
+[00:35:34] eingehe
+[00:35:34] als
+[00:35:38] erstes
+[00:35:39] weil
+[00:35:39] einfach
+[00:35:40] mache ich
+[00:35:41] Metallic
+[00:35:41] rein
+[00:35:42] und
+[00:35:43] meine
+[00:35:43] Farbe
+[00:35:44] wieder
+[00:35:44] auf
+[00:35:44] den
+[00:35:44] normalen
+[00:35:46] Wert
+[00:35:46] zurück
+[00:35:47] dieser
+[00:35:50] Metallic
+[00:35:51] macht
+[00:35:51] jetzt hier
+[00:35:52] auch
+[00:35:52] nicht
+[00:35:52] so
+[00:35:52] viel
+[00:35:53] weil
+[00:35:54] ja
+[00:35:56] man hat
+[00:35:58] es ja
+[00:35:58] auch
+[00:35:58] gesehen
+[00:35:59] als nur
+[00:35:59] der
+[00:36:00] Kanal
+[00:36:00] zu sehen
+[00:36:01] war
+[00:36:01] es war
+[00:36:01] sehr dunkel
+[00:36:02] und sehr
+[00:36:03] dunkel
+[00:36:03] heißt
+[00:36:03] dann
+[00:36:03] in dem
+[00:36:04] Fall
+[00:36:04] es
+[00:36:05] wird
+[00:36:06] da
+[00:36:06] nicht
+[00:36:06] viel
+[00:36:06] passieren
+[00:36:06] aber
+[00:36:07] wenn man
+[00:36:09] jetzt
+[00:36:09] davon
+[00:36:10] ausgeht
+[00:36:10] dass
+[00:36:10] da
+[00:36:11] jetzt
+[00:36:11] hier
+[00:36:11] halt
+[00:36:11] ein
+[00:36:12] Material
+[00:36:14] drauf
+[00:36:14] wäre
+[00:36:15] was
+[00:36:15] irgendwelche
+[00:36:15] Metalle
+[00:36:16] als
+[00:36:16] Element
+[00:36:17] hat
+[00:36:17] dann
+[00:36:17] hätte man
+[00:36:18] die Map
+[00:36:18] dafür
+[00:36:19] und dann
+[00:36:19] würde das
+[00:36:20] an der
+[00:36:20] Stelle
+[00:36:20] eben
+[00:36:21] diesen
+[00:36:21] Metallic
+[00:36:21] hochdrehen
+[00:36:22] die
+[00:36:25] Roughness
+[00:36:25] können wir
+[00:36:26] uns
+[00:36:26] prinzipiell
+[00:36:27] auch
+[00:36:27] einfach
+[00:36:28] aus
+[00:36:28] diesem
+[00:36:29] ARM
+[00:36:32] Dings
+[00:36:34] ziehen
+[00:36:34] dann brauchen wir
+[00:36:35] keine
+[00:36:35] separate
+[00:36:36] Roughness
+[00:36:38] Map
+[00:36:38] kann ich
+[00:36:40] dann
+[00:36:40] wieder
+[00:36:40] weg
+[00:36:41] machen
+[00:36:41] und
+[00:36:44] Ambient
+[00:36:52] Occlusion
+[00:36:52] ist der
+[00:36:53] der noch
+[00:36:53] fehlt
+[00:36:54] und
+[00:36:56] den
+[00:37:00] um zu sehen
+[00:37:01] was der
+[00:37:01] macht
+[00:37:02] können wir
+[00:37:02] mal
+[00:37:03] ganz kurz
+[00:37:04] hier
+[00:37:04] uns
+[00:37:05] einen
+[00:37:05] Mixed
+[00:37:08] Color
+[00:37:08] Color
+[00:37:11] Note
+[00:37:12] machen
+[00:37:13] mache ich mir
+[00:37:14] mal hier oben
+[00:37:14] hin
+[00:37:14] und
+[00:37:17] der
+[00:37:17] geht
+[00:37:18] dann
+[00:37:19] eben
+[00:37:19] hier
+[00:37:20] als
+[00:37:20] Base
+[00:37:21] Color
+[00:37:21] mit rein
+[00:37:22] und
+[00:37:24] da
+[00:37:25] geht
+[00:37:26] als
+[00:37:26] A
+[00:37:27] der
+[00:37:27] Diffuse
+[00:37:28] rein
+[00:37:30] und
+[00:37:34] als
+[00:37:35] B
+[00:37:36] B
+[00:37:39] lasse ich
+[00:37:40] einfach mal
+[00:37:40] die Farbe
+[00:37:41] hier
+[00:37:41] und
+[00:37:46] so
+[00:37:48] grün
+[00:37:50] ja
+[00:37:54] so
+[00:37:54] so
+[00:37:55] vielleicht
+[00:37:56] das sieht
+[00:37:59] gut aus
+[00:37:59] so
+[00:38:01] jetzt
+[00:38:03] ist mein ganzes
+[00:38:04] Ding grün
+[00:38:05] weil hier der
+[00:38:05] Faktor eben
+[00:38:06] auf 1,0
+[00:38:06] steht
+[00:38:07] wenn ich
+[00:38:08] auf 0
+[00:38:08] stelle
+[00:38:09] ist es halt
+[00:38:09] so wie
+[00:38:10] diese
+[00:38:11] Diffuse
+[00:38:11] Map
+[00:38:12] eben
+[00:38:12] das definiert
+[00:38:13] und
+[00:38:14] die
+[00:38:15] Ambient
+[00:38:16] Occlusion
+[00:38:16] ist
+[00:38:19] eigentlich
+[00:38:21] gedacht
+[00:38:22] oder war
+[00:38:23] dafür
+[00:38:23] gedacht
+[00:38:26] so
+[00:38:27] so
+[00:38:28] Kontaktschatten
+[00:38:29] in irgendwelchen
+[00:38:30] Ritzen
+[00:38:31] oder sowas
+[00:38:31] zu simulieren
+[00:38:32] weil
+[00:38:34] als es
+[00:38:35] diese
+[00:38:36] Render Engines
+[00:38:38] wie heute
+[00:38:38] noch nicht
+[00:38:38] gab
+[00:38:39] waren
+[00:38:42] Schatten
+[00:38:43] immer so ein
+[00:38:44] bisschen
+[00:38:44] ein schwieriges
+[00:38:45] Thema
+[00:38:45] die
+[00:38:46] normalen
+[00:38:47] Schatten
+[00:38:48] haben zwar
+[00:38:48] funktioniert
+[00:38:49] aber
+[00:38:50] die
+[00:38:51] bei denen
+[00:38:52] sah es immer
+[00:38:53] so aus
+[00:38:53] als hätte
+[00:38:53] man
+[00:38:54] ein
+[00:38:54] Objekt
+[00:38:55] was
+[00:38:55] so ein
+[00:38:55] bisschen
+[00:38:55] schwebt
+[00:38:56] weil die
+[00:38:56] eben
+[00:38:56] nicht
+[00:38:57] direkt
+[00:38:57] an dem
+[00:38:57] Objekt
+[00:38:58] angefangen
+[00:38:58] haben
+[00:38:58] und die
+[00:38:59] Ambient
+[00:39:00] Occlusion
+[00:39:00] war dann
+[00:39:02] zu dem
+[00:39:02] Zeitpunkt
+[00:39:03] so ein
+[00:39:03] bisschen
+[00:39:03] der
+[00:39:04] Retter
+[00:39:07] davon
+[00:39:07] weil
+[00:39:09] dadurch
+[00:39:10] eben
+[00:39:10] diese
+[00:39:12] Objekte
+[00:39:12] an der
+[00:39:13] Stelle
+[00:39:13] wo sie
+[00:39:14] Kontakt
+[00:39:16] oder sehr
+[00:39:16] nah an
+[00:39:16] anderen
+[00:39:17] Objekten
+[00:39:19] Syn
+[00:39:19] eben
+[00:39:21] so
+[00:39:21] einen
+[00:39:21] Schatten
+[00:39:21] gebildet
+[00:39:22] hat
+[00:39:22] und
+[00:39:24] das
+[00:39:24] braucht
+[00:39:24] man
+[00:39:25] mit
+[00:39:25] Render
+[00:39:27] Engine
+[00:39:27] Recycles
+[00:39:27] eigentlich
+[00:39:28] nicht
+[00:39:28] mehr
+[00:39:28] aber
+[00:39:29] man
+[00:39:29] kann
+[00:39:29] sich
+[00:39:29] das
+[00:39:29] zunutze
+[00:39:30] machen
+[00:39:30] weil
+[00:39:30] diese
+[00:39:31] Map
+[00:39:31] diese
+[00:39:34] Ambient
+[00:39:34] Occlusion
+[00:39:35] Map
+[00:39:35] die
+[00:39:40] macht
+[00:39:41] überall
+[00:39:42] hier
+[00:39:42] jetzt
+[00:39:42] so
+[00:39:43] dunkle
+[00:39:44] Stellen
+[00:39:44] wo
+[00:39:45] irgendwie
+[00:39:45] so
+[00:39:46] ja
+[00:39:47] so
+[00:39:47] Kontaktschatten
+[00:39:48] eben
+[00:39:48] wären
+[00:39:51] oder
+[00:39:51] sind
+[00:39:51] und
+[00:39:53] deshalb
+[00:39:54] können wir
+[00:39:55] die
+[00:39:55] ganz
+[00:39:55] gut
+[00:39:55] dafür
+[00:39:55] verwenden
+[00:39:56] hier
+[00:39:56] diesen
+[00:39:57] Faktor
+[00:39:57] zwischen
+[00:39:58] den
+[00:39:58] beiden
+[00:39:58] zu
+[00:40:01] definieren
+[00:40:02] und
+[00:40:09] auch
+[00:40:09] hier
+[00:40:10] ist es
+[00:40:10] natürlich
+[00:40:10] wichtig
+[00:40:11] dass
+[00:40:11] wir
+[00:40:11] uns
+[00:40:12] um
+[00:40:12] die
+[00:40:12] Brightness
+[00:40:13] und
+[00:40:13] den
+[00:40:13] Contrast
+[00:40:14] kümmern
+[00:40:15] weil
+[00:40:16] die
+[00:40:17] standardmäßig
+[00:40:18] einfach
+[00:40:18] viel zu
+[00:40:19] weiß
+[00:40:19] ist
+[00:40:20] deutet
+[00:40:22] achso
+[00:40:24] ne
+[00:40:24] wir
+[00:40:24] könnten
+[00:40:25] es auch
+[00:40:25] anders
+[00:40:25] machen
+[00:40:25] wir
+[00:40:29] könnten
+[00:40:30] Invert
+[00:40:34] Color
+[00:40:34] drauflegen
+[00:40:35] und schauen
+[00:40:35] was
+[00:40:35] passiert
+[00:40:36] weil
+[00:40:38] wir
+[00:40:39] wollen
+[00:40:39] dieses
+[00:40:39] grün
+[00:40:40] nur
+[00:40:40] an
+[00:40:41] den
+[00:40:41] Stellen
+[00:40:41] haben
+[00:40:42] wo
+[00:40:43] die
+[00:40:44] Ambient
+[00:40:45] Occlusion
+[00:40:45] Map
+[00:40:45] eben
+[00:40:46] Schatten
+[00:40:47] hin
+[00:40:48] machen
+[00:40:48] würde
+[00:40:48] als
+[00:40:49] hätte
+[00:40:49] man
+[00:40:50] jetzt
+[00:40:50] irgendwie
+[00:40:50] so
+[00:40:50] Fugen
+[00:40:51] mit
+[00:40:51] Moos
+[00:40:52] auf den
+[00:40:54] ersten
+[00:40:54] Blick
+[00:40:54] sieht man
+[00:40:55] gar
+[00:40:55] nichts
+[00:40:55] wenn man
+[00:40:56] näher
+[00:40:56] hingeht
+[00:40:57] sieht man
+[00:40:59] auch
+[00:40:59] nicht
+[00:40:59] viel
+[00:41:00] aber
+[00:41:05] deswegen
+[00:41:05] haben
+[00:41:05] wir
+[00:41:05] ja
+[00:41:05] trotzdem
+[00:41:06] noch
+[00:41:06] unseren
+[00:41:06] Brightness
+[00:41:12] and
+[00:41:13] Contrast
+[00:41:13] hier
+[00:41:13] weil
+[00:41:15] auch
+[00:41:15] das
+[00:41:16] können
+[00:41:16] wir
+[00:41:16] da
+[00:41:16] natürlich
+[00:41:16] dazwischen
+[00:41:17] machen
+[00:41:17] um
+[00:41:19] hier
+[00:41:19] den
+[00:41:20] richtigen
+[00:41:21] Faktor
+[00:41:21] zu
+[00:41:22] bekommen
+[00:41:23] genau
+[00:41:41] also
+[00:41:42] wenn
+[00:41:42] man es
+[00:41:42] dann
+[00:41:42] wieder
+[00:41:42] zu
+[00:41:42] hell
+[00:41:43] macht
+[00:41:43] dann
+[00:41:43] wird
+[00:41:43] es
+[00:41:43] wieder
+[00:41:50] erstmal
+[00:41:51] beides
+[00:41:52] auf
+[00:41:52] 0
+[00:41:53] um
+[00:41:53] einen
+[00:41:53] sinnvollen
+[00:41:54] Ausgangswert
+[00:41:55] zu
+[00:41:55] haben
+[00:41:55] und
+[00:41:57] natürlich
+[00:41:59] kann ich
+[00:41:59] auch
+[00:41:59] das
+[00:41:59] immer
+[00:42:00] hier
+[00:42:00] mit
+[00:42:00] rein
+[00:42:00] nehmen
+[00:42:01] um
+[00:42:02] zu
+[00:42:03] schauen
+[00:42:03] was
+[00:42:03] da
+[00:42:03] passiert
+[00:42:04] das
+[00:42:08] sieht
+[00:42:08] jetzt
+[00:42:08] so
+[00:42:09] aus
+[00:42:09] weil
+[00:42:09] wir
+[00:42:09] es
+[00:42:09] invertiert
+[00:42:10] haben
+[00:42:10] hier
+[00:42:10] bei
+[00:42:10] Invert
+[00:42:11] Color
+[00:42:11] ursprünglich
+[00:42:14] war
+[00:42:14] der
+[00:42:14] Kanal
+[00:42:15] so
+[00:42:17] und
+[00:42:19] was ich
+[00:42:27] auf jeden Fall
+[00:42:28] brauche
+[00:42:28] ist einfach
+[00:42:28] ein bisschen
+[00:42:29] mehr
+[00:42:29] Kontrast
+[00:42:30] dass
+[00:42:33] das
+[00:42:33] nicht
+[00:42:33] alles
+[00:42:33] so
+[00:42:34] verschwimmt
+[00:42:34] und
+[00:42:37] was
+[00:42:37] auch
+[00:42:38] manchmal
+[00:42:38] ganz
+[00:42:38] praktisch
+[00:42:39] ist
+[00:42:39] weil
+[00:42:39] jetzt
+[00:42:39] hier
+[00:42:40] halt
+[00:42:40] über
+[00:42:40] das
+[00:42:40] Roughness
+[00:42:41] und
+[00:42:42] Metallic
+[00:42:42] das
+[00:42:43] Ganze
+[00:42:43] ein
+[00:42:44] bisschen
+[00:42:44] verfälscht
+[00:42:46] wird
+[00:42:46] mache
+[00:42:46] ich
+[00:42:57] indem
+[00:42:57] ich
+[00:42:57] das
+[00:42:57] als
+[00:42:58] Farbe
+[00:42:58] mit
+[00:42:59] gebe
+[00:42:59] und
+[00:43:00] packe
+[00:43:00] den
+[00:43:01] dann
+[00:43:01] so
+[00:43:01] lang
+[00:43:01] hier
+[00:43:01] rein
+[00:43:02] so
+[00:43:07] genau
+[00:43:08] damit
+[00:43:10] kann
+[00:43:10] ich
+[00:43:10] das
+[00:43:11] ein
+[00:43:11] bisschen
+[00:43:11] besser
+[00:43:12] beurteilen
+[00:43:13] nochmal
+[00:43:14] den
+[00:43:14] Ursprungszustand
+[00:43:15] das
+[00:43:15] heißt
+[00:43:17] überall
+[00:43:17] wo
+[00:43:18] jetzt
+[00:43:18] hier
+[00:43:18] weiß
+[00:43:20] oder
+[00:43:20] heller
+[00:43:21] ist
+[00:43:21] würde
+[00:43:21] ein
+[00:43:22] bisschen
+[00:43:23] Moos
+[00:43:23] sein
+[00:43:24] oder
+[00:43:25] grün
+[00:43:25] und
+[00:43:26] überall
+[00:43:27] sonst
+[00:43:27] ist
+[00:43:31] eben
+[00:43:31] nicht
+[00:43:32] so
+[00:43:32] hoch
+[00:43:32] sind
+[00:43:32] ist
+[00:43:35] es
+[00:43:35] nicht
+[00:43:35] viel
+[00:43:35] deswegen
+[00:43:36] gehe
+[00:43:36] ich
+[00:43:36] jetzt
+[00:43:36] hier
+[00:43:36] mal
+[00:43:36] auf
+[00:43:37] 1
+[00:43:37] was
+[00:43:40] schon
+[00:43:40] zu
+[00:43:40] viel
+[00:43:40] ist
+[00:43:41] also
+[00:43:41] ich
+[00:43:41] will
+[00:43:42] ich
+[00:43:44] will
+[00:43:44] das
+[00:43:45] hier
+[00:43:45] zwischen
+[00:43:46] will
+[00:43:47] ich
+[00:43:47] auf jeden Fall
+[00:43:48] raus
+[00:43:48] haben
+[00:43:48] da
+[00:43:48] will
+[00:43:49] ich
+[00:43:49] kein
+[00:43:49] grün
+[00:43:49] haben
+[00:43:49] aber
+[00:43:51] ich
+[00:43:51] will
+[00:43:51] von
+[00:43:51] den
+[00:43:51] um
+[00:43:52] die
+[00:43:52] Steine
+[00:43:53] rum
+[00:43:53] schon
+[00:43:53] ein
+[00:43:53] bisschen
+[00:43:53] mehr
+[00:43:54] also
+[00:43:54] mal
+[00:43:55] hier
+[00:43:55] 0,5
+[00:43:56] dann geht
+[00:43:58] es
+[00:43:58] schon
+[00:43:59] mal
+[00:43:59] in
+[00:43:59] eine
+[00:43:59] bessere
+[00:44:00] Richtung
+[00:44:00] das
+[00:44:05] war
+[00:44:05] nicht
+[00:44:05] so
+[00:44:05] gut
+[00:44:06] das
+[00:44:11] geht
+[00:44:11] jetzt
+[00:44:11] zum
+[00:44:11] Beispiel
+[00:44:12] schon
+[00:44:12] eher
+[00:44:14] in
+[00:44:15] den
+[00:44:15] Bereich
+[00:44:16] hier
+[00:44:17] mache
+[00:44:17] ich
+[00:44:17] mal
+[00:44:17] den
+[00:44:17] Kontrast
+[00:44:18] noch
+[00:44:18] ein
+[00:44:18] bisschen
+[00:44:18] kleiner
+[00:44:19] eher
+[00:44:20] höher
+[00:44:21] 0,6
+[00:44:22] ja
+[00:44:24] so
+[00:44:25] es ist
+[00:44:28] auch
+[00:44:34] Wert
+[00:44:35] gibt
+[00:44:35] Ende
+[00:44:37] muss es
+[00:44:37] halt
+[00:44:37] einigermaßen
+[00:44:38] aussehen
+[00:44:38] und
+[00:44:41] wie wir
+[00:44:41] sehen
+[00:44:41] sehen wir
+[00:44:42] trotz
+[00:44:43] allem
+[00:44:43] auch
+[00:44:44] hier
+[00:44:44] wieder
+[00:44:44] nicht
+[00:44:45] so
+[00:44:45] viel
+[00:44:45] man
+[00:44:46] sieht
+[00:44:46] hier
+[00:44:47] so
+[00:44:47] einen
+[00:44:47] kleinen
+[00:44:48] grünen
+[00:44:48] Schimmer
+[00:44:49] aber
+[00:44:53] sonst
+[00:44:53] nicht
+[00:44:54] viel
+[00:44:55] das heißt
+[00:44:56] da kann man
+[00:44:57] auf jeden Fall
+[00:44:57] doch noch
+[00:44:57] ein bisschen
+[00:44:58] mehr
+[00:44:58] rein
+[00:44:58] machen
+[00:44:59] gerade
+[00:45:04] was
+[00:45:04] den
+[00:45:20] mit der
+[00:45:20] Helligkeit
+[00:45:21] mal
+[00:45:21] 0,5
+[00:45:22] und
+[00:45:24] macht
+[00:45:25] dann
+[00:45:25] hier
+[00:45:25] den
+[00:45:25] Kontrast
+[00:45:26] auf
+[00:45:26] 1
+[00:45:26] oder
+[00:45:30] sogar
+[00:45:30] noch
+[00:45:30] höher
+[00:45:31] ja
+[00:45:36] also
+[00:45:37] hier
+[00:45:37] sollte man
+[00:45:38] jetzt
+[00:45:38] ein bisschen
+[00:45:39] mehr
+[00:45:39] sehen
+[00:45:39] von dem
+[00:45:40] grünen
+[00:45:40] wenn
+[00:45:42] ich
+[00:45:42] diesen
+[00:45:43] Schäler
+[00:45:43] hier
+[00:45:44] wieder
+[00:45:44] verwende
+[00:45:44] ja
+[00:45:47] also
+[00:45:47] hier
+[00:45:48] sieht man
+[00:45:49] jetzt schon
+[00:45:49] deutlich
+[00:45:50] dass es
+[00:45:50] grün
+[00:45:50] ist
+[00:45:51] aber
+[00:45:51] sonst
+[00:45:53] noch
+[00:45:53] nicht
+[00:45:54] so
+[00:45:54] viel
+[00:45:54] und
+[00:45:56] da
+[00:45:56] muss
+[00:45:56] man
+[00:45:56] halt
+[00:45:57] einfach
+[00:45:57] ein bisschen
+[00:45:57] schauen
+[00:45:57] welche
+[00:45:58] Werte
+[00:45:58] das
+[00:45:59] sinnvoll
+[00:45:59] sind
+[00:46:00] und
+[00:46:00] welche
+[00:46:00] weniger
+[00:46:00] und
+[00:46:11] hier
+[00:46:11] braucht
+[00:46:12] man
+[00:46:12] auf jeden
+[00:46:13] Fall
+[00:46:13] höhere
+[00:46:13] als
+[00:46:13] ich
+[00:46:14] erwartet
+[00:46:14] diese
+[00:46:17] Map
+[00:46:18] eine
+[00:46:24] extreme
+[00:46:24] Werte
+[00:46:25] nur
+[00:46:25] um
+[00:46:25] zu
+[00:46:25] schauen
+[00:46:25] was
+[00:46:26] passiert
+[00:46:26] viel
+[00:46:38] 13
+[00:46:40] ja
+[00:46:42] vielleicht
+[00:46:43] mal
+[00:46:43] so
+[00:46:43] könnte
+[00:46:46] vielleicht
+[00:46:46] ganz
+[00:46:46] gut
+[00:46:47] aussehen
+[00:46:47] weil
+[00:46:50] man
+[00:46:50] dann
+[00:46:50] ein
+[00:46:50] bisschen
+[00:46:50] mehr
+[00:46:50] sieht
+[00:46:51] ja
+[00:46:51] so
+[00:46:51] in
+[00:46:51] die
+[00:46:51] Richtung
+[00:46:52] dachte
+[00:46:52] ich
+[00:46:52] eigentlich
+[00:46:52] es
+[00:46:56] muss
+[00:46:56] jetzt
+[00:46:56] natürlich
+[00:46:57] nicht
+[00:46:57] überall
+[00:46:57] irgendwie
+[00:46:58] komplett
+[00:46:58] grün
+[00:46:58] sein
+[00:46:59] aber
+[00:47:00] so
+[00:47:00] ein bisschen
+[00:47:01] so
+[00:47:01] in die
+[00:47:01] Richtung
+[00:47:01] dass
+[00:47:01] man
+[00:47:02] da
+[00:47:02] halt
+[00:47:02] so
+[00:47:02] einzelne
+[00:47:03] an den
+[00:47:04] spalten
+[00:47:04] hat
+[00:47:05] das ist
+[00:47:05] jetzt
+[00:47:05] auch
+[00:47:06] nicht
+[00:47:06] optimal
+[00:47:06] weil
+[00:47:06] das
+[00:47:06] sehr
+[00:47:07] hart
+[00:47:08] ist
+[00:47:08] das heißt
+[00:47:08] es wäre
+[00:47:09] schöner
+[00:47:10] wenn es
+[00:47:10] ein bisschen
+[00:47:11] weicher
+[00:47:12] wäre
+[00:47:12] also
+[00:47:14] mit
+[00:47:14] hart
+[00:47:14] meine
+[00:47:15] ich
+[00:47:15] auch
+[00:47:15] hier
+[00:47:16] diese
+[00:47:17] diese
+[00:47:18] Kanten
+[00:47:18] und
+[00:47:18] alles
+[00:47:19] können
+[00:47:24] vielleicht
+[00:47:24] diesen
+[00:47:25] Kontrast
+[00:47:26] doch
+[00:47:26] noch
+[00:47:26] ein bisschen
+[00:47:28] runter
+[00:47:29] machen
+[00:47:29] aber das
+[00:47:31] ist glaube ich
+[00:47:31] zu arg
+[00:47:32] ja
+[00:47:37] jetzt wird
+[00:47:37] halt
+[00:47:38] alles
+[00:47:38] ziemlich
+[00:47:39] grün
+[00:47:39] das ist
+[00:47:41] halt
+[00:47:41] so richtig
+[00:47:41] vom
+[00:47:42] Moster
+[00:47:42] Weg
+[00:47:43] vielleicht
+[00:47:44] vielleicht
+[00:47:45] gehen wir
+[00:47:46] auf
+[00:47:46] 12
+[00:47:47] in der
+[00:47:49] Kontrast
+[00:47:50] Kontrast
+[00:47:51] 11
+[00:47:53] ja so
+[00:47:56] und dann
+[00:47:57] die Breitness
+[00:47:57] auf
+[00:47:58] 4,5
+[00:47:59] vielleicht
+[00:47:59] oder auch
+[00:48:03] nicht
+[00:48:03] ich lasse es auf
+[00:48:06] 5
+[00:48:07] 11
+[00:48:08] und 5
+[00:48:09] so
+[00:48:10] haben wir
+[00:48:11] jetzt
+[00:48:12] schön
+[00:48:12] schön
+[00:48:13] grün
+[00:48:14] grün
+[00:48:15] ist
+[00:48:15] fugen
+[00:48:19] grüne
+[00:48:19] fugen
+[00:48:19] und so
+[00:48:20] weiter
+[00:48:20] und
+[00:48:21] das
+[00:48:24] alles
+[00:48:24] jetzt
+[00:48:24] hier
+[00:48:25] erst mal
+[00:48:26] mit
+[00:48:26] dieser
+[00:48:26] mit
+[00:48:27] diesem
+[00:48:27] einen
+[00:48:29] Pack
+[00:48:29] von
+[00:48:30] von
+[00:48:31] ähm
+[00:48:32] Bilddateien
+[00:48:34] im Grunde
+[00:48:35] von
+[00:48:37] wirklicher
+[00:48:39] Geometrie
+[00:48:40] über das
+[00:48:40] Displacement
+[00:48:41] bis jetzt
+[00:48:42] hin zu
+[00:48:43] äh
+[00:48:44] fugen
+[00:48:45] moos
+[00:48:46] und natürlich
+[00:48:47] ist das auch
+[00:48:48] sowas
+[00:48:48] da kann man
+[00:48:49] auch
+[00:48:49] noch alles
+[00:48:50] mögliche
+[00:48:51] weiterhin
+[00:48:51] machen
+[00:48:52] also
+[00:48:52] man kann
+[00:48:53] es über
+[00:48:54] verschiedene
+[00:48:54] layer
+[00:48:55] dann noch
+[00:48:55] äh
+[00:48:56] zusammen
+[00:48:57] fügen
+[00:48:57] wo man
+[00:48:58] dann
+[00:48:59] vielleicht
+[00:48:59] noch
+[00:49:00] eine
+[00:49:00] version
+[00:49:00] macht
+[00:49:01] wo
+[00:49:01] eben
+[00:49:03] ein bisschen
+[00:49:03] mehr
+[00:49:04] überall
+[00:49:05] vorhanden
+[00:49:05] ist
+[00:49:05] um das
+[00:49:06] noch so
+[00:49:06] ein bisschen
+[00:49:06] zu
+[00:49:07] überblenden
+[00:49:08] will ich
+[00:49:10] jetzt aber
+[00:49:11] an der
+[00:49:11] stelle
+[00:49:11] nicht
+[00:49:11] machen
+[00:49:12] das
+[00:49:13] würde
+[00:49:14] zwar
+[00:49:14] zeigen
+[00:49:14] wie man
+[00:49:15] das
+[00:49:15] eben
+[00:49:16] noch
+[00:49:16] ein
+[00:49:16] bisschen
+[00:49:16] realistischer
+[00:49:18] machen
+[00:49:18] kann
+[00:49:18] vielleicht
+[00:49:19] aber
+[00:49:19] das
+[00:49:20] ist
+[00:49:20] jetzt
+[00:49:20] nicht
+[00:49:20] unbedingt
+[00:49:21] das
+[00:49:21] was
+[00:49:21] wir
+[00:49:21] brauchen
+[00:49:24] und
+[00:49:25] wollen
+[00:49:25] bei
+[00:49:29] der
+[00:49:31] roughness
+[00:49:32] die hat
+[00:49:33] man
+[00:49:33] ja
+[00:49:33] schon
+[00:49:34] hier
+[00:49:34] bearbeitet
+[00:49:35] da ist es
+[00:49:37] so
+[00:49:37] dass
+[00:49:37] die
+[00:49:37] roughness
+[00:49:38] gerade
+[00:49:38] jetzt
+[00:49:39] bei
+[00:49:39] solchen
+[00:49:39] outdoor
+[00:49:41] szenerien
+[00:49:42] natürlich
+[00:49:42] auch
+[00:49:43] eine
+[00:49:43] große
+[00:49:43] Rolle
+[00:49:45] spielt
+[00:49:46] wenn
+[00:49:47] man
+[00:49:48] irgendwas
+[00:49:49] nass
+[00:49:49] oder halt
+[00:49:50] trocken
+[00:49:50] haben will
+[00:49:52] so
+[00:49:53] ist die
+[00:49:54] oberfläche
+[00:49:54] einfach
+[00:49:54] trocken
+[00:49:55] aber es
+[00:49:55] spiegelt
+[00:49:55] sich
+[00:49:56] halt
+[00:49:56] nichts
+[00:49:56] wenn ich
+[00:49:57] jetzt
+[00:49:57] aber
+[00:49:57] diese
+[00:49:58] roughness
+[00:49:58] die
+[00:49:58] ich
+[00:49:59] hier
+[00:50:02] hab
+[00:50:02] wo mache
+[00:50:05] ich das
+[00:50:06] eigentlich
+[00:50:06] die ich
+[00:50:08] auch
+[00:50:09] mir
+[00:50:11] so
+[00:50:12] anschauen
+[00:50:12] kann
+[00:50:12] das
+[00:50:17] ist
+[00:50:17] die
+[00:50:17] roughness
+[00:50:18] äh
+[00:50:19] so
+[00:50:19] ja
+[00:50:19] das
+[00:50:20] Placement
+[00:50:20] natürlich
+[00:50:20] trotzdem
+[00:50:21] logisch
+[00:50:21] ähm
+[00:50:22] und
+[00:50:24] wir
+[00:50:26] haben
+[00:50:26] hier
+[00:50:26] jetzt
+[00:50:26] schon
+[00:50:26] was
+[00:50:26] an der
+[00:50:27] Helligkeit
+[00:50:29] und an dem
+[00:50:29] Kontrast
+[00:50:30] gemacht
+[00:50:30] wie wir
+[00:50:31] sehen
+[00:50:31] aber
+[00:50:34] wenn ich
+[00:50:35] das
+[00:50:36] jetzt
+[00:50:36] noch
+[00:50:36] ein
+[00:50:36] bisschen
+[00:50:36] höher
+[00:50:37] stelle
+[00:50:37] dass
+[00:50:40] eben
+[00:50:40] diese
+[00:50:41] Steine
+[00:50:41] möglichst
+[00:50:43] ähm
+[00:50:48] hell
+[00:50:51] oder dunkel
+[00:50:51] eins
+[00:50:52] von beidem
+[00:50:52] sind
+[00:50:52] dann
+[00:50:55] hat
+[00:50:57] das
+[00:50:57] den
+[00:50:58] effekt
+[00:50:58] das
+[00:51:04] ist
+[00:51:05] jetzt
+[00:51:05] hier
+[00:51:05] dadurch
+[00:51:06] dass
+[00:51:06] das
+[00:51:07] eben
+[00:51:07] nicht
+[00:51:07] mehr
+[00:51:07] so
+[00:51:08] rough
+[00:51:08] ist
+[00:51:08] eben
+[00:51:08] so
+[00:51:09] aussieht
+[00:51:09] als
+[00:51:09] würde
+[00:51:09] ich
+[00:51:10] hier
+[00:51:10] so
+[00:51:13] alles
+[00:51:14] nass
+[00:51:14] sein
+[00:51:14] und
+[00:51:15] die
+[00:51:16] teile
+[00:51:16] sind
+[00:51:16] im
+[00:51:17] verhältnis
+[00:51:17] nässer
+[00:51:18] als
+[00:51:18] das
+[00:51:19] dazwischen
+[00:51:20] weil
+[00:51:21] da
+[00:51:21] vielleicht
+[00:51:21] das
+[00:51:21] wasser
+[00:51:22] eher
+[00:51:22] versickert
+[00:51:23] ist
+[00:51:23] oder so
+[00:51:23] alternativ
+[00:51:25] kann
+[00:51:25] man
+[00:51:26] das
+[00:51:26] auch
+[00:51:26] so
+[00:51:26] machen
+[00:51:27] was
+[00:51:27] in
+[00:51:28] vielen
+[00:51:29] fällen
+[00:51:29] eigentlich
+[00:51:30] die
+[00:51:30] bessere
+[00:51:30] lösung
+[00:51:31] ist
+[00:51:32] weil
+[00:51:34] man
+[00:51:34] da mehr
+[00:51:35] kontrolle
+[00:51:35] drüber
+[00:51:35] hat
+[00:51:36] ich lasse
+[00:51:38] das
+[00:51:38] jetzt
+[00:51:38] hier
+[00:51:38] so
+[00:51:38] als
+[00:51:39] standard
+[00:51:39] so
+[00:51:40] wie
+[00:51:40] es
+[00:51:40] trocken
+[00:51:40] wäre
+[00:51:41] und
+[00:51:42] es
+[00:51:42] gibt
+[00:51:43] ja
+[00:51:43] noch
+[00:51:43] diesen
+[00:51:43] code
+[00:51:44] der
+[00:51:49] hier
+[00:51:50] sowas
+[00:51:50] wie
+[00:51:50] so
+[00:51:50] ein
+[00:51:50] klar
+[00:51:51] lack
+[00:51:51] drüber
+[00:51:51] macht
+[00:51:51] was
+[00:51:52] dann
+[00:51:53] natürlich
+[00:51:53] auch
+[00:51:53] so
+[00:51:53] die
+[00:51:54] gleiche
+[00:51:54] optik
+[00:51:54] hat
+[00:51:55] als
+[00:52:01] die
+[00:52:02] roughness
+[00:52:02] steuern
+[00:52:03] über
+[00:52:05] eine
+[00:52:05] map
+[00:52:05] und
+[00:52:06] da
+[00:52:07] kann
+[00:52:07] ich
+[00:52:07] dann
+[00:52:08] zum
+[00:52:08] beispiel
+[00:52:09] ganz
+[00:52:09] genau
+[00:52:09] sowas
+[00:52:10] machen
+[00:52:10] ich
+[00:52:11] nehme
+[00:52:11] hier
+[00:52:11] eine
+[00:52:11] eigene
+[00:52:12] brightness
+[00:52:12] und
+[00:52:13] contrast
+[00:52:14] gehe
+[00:52:15] mit
+[00:52:15] der
+[00:52:15] roughness
+[00:52:16] map
+[00:52:16] da rein
+[00:52:17] und
+[00:52:19] gehe
+[00:52:20] mit
+[00:52:20] dem
+[00:52:21] output
+[00:52:23] hier
+[00:52:23] in
+[00:52:24] roughness
+[00:52:24] und
+[00:52:28] gleichzeitig
+[00:52:28] hier
+[00:52:29] oben
+[00:52:29] dass
+[00:52:30] ich
+[00:52:30] sehen
+[00:52:30] kann
+[00:52:31] was
+[00:52:31] ich
+[00:52:39] zu
+[00:52:45] viel
+[00:52:45] einfacher
+[00:53:05] ist
+[00:53:06] da
+[00:53:06] wahrscheinlich
+[00:53:06] diese
+[00:53:08] curves
+[00:53:08] zu
+[00:53:09] nehmen
+[00:53:09] beim
+[00:53:12] letzten
+[00:53:13] mal
+[00:53:13] auch
+[00:53:13] schon
+[00:53:13] kurz
+[00:53:14] und
+[00:53:16] hier
+[00:53:18] jetzt
+[00:53:18] eine
+[00:53:28] sehr
+[00:53:28] S-förmige
+[00:53:29] Kurve
+[00:53:29] rein
+[00:53:30] zu
+[00:53:30] zeichnen
+[00:53:30] was
+[00:53:33] irgendwie
+[00:53:34] gar
+[00:53:34] keinen
+[00:53:35] Einfluss
+[00:53:36] hat
+[00:53:37] aus
+[00:53:40] irgendwelchen
+[00:53:41] Gründen
+[00:53:42] warum
+[00:53:44] nicht
+[00:53:45] achso
+[00:53:47] weil ich
+[00:53:47] nur hier
+[00:53:48] reingehe
+[00:53:48] in
+[00:53:48] die
+[00:53:48] roughness
+[00:53:49] und nicht
+[00:53:49] in
+[00:53:49] die
+[00:53:49] da
+[00:53:49] oben
+[00:53:50] sinnvoll
+[00:53:53] irgendwie
+[00:53:53] eigentlich
+[00:54:00] wollte ich
+[00:54:00] in
+[00:54:01] color
+[00:54:01] wenn ich
+[00:54:09] auch mal
+[00:54:09] kurz
+[00:54:10] das
+[00:54:10] displacement
+[00:54:11] deaktiviere
+[00:54:12] soll
+[00:54:15] dass
+[00:54:15] wir
+[00:54:16] jetzt
+[00:54:16] eigentlich
+[00:54:16] wieder
+[00:54:16] eine
+[00:54:17] normale
+[00:54:17] ebene
+[00:54:17] haben
+[00:54:18] solltet
+[00:54:21] ihr
+[00:54:21] jetzt
+[00:54:21] hier
+[00:54:22] wenn
+[00:54:24] ich
+[00:54:24] nicht
+[00:54:24] schon
+[00:54:25] wieder
+[00:54:25] ins
+[00:54:26] falsche
+[00:54:26] rein
+[00:54:26] reingemacht
+[00:54:29] hätte
+[00:54:30] eben
+[00:54:31] diese
+[00:54:31] roughness
+[00:54:32] map
+[00:54:32] anzeigen
+[00:54:32] von der
+[00:54:37] ich
+[00:54:37] jetzt aber
+[00:54:37] hier
+[00:54:38] erstmal
+[00:54:38] gar
+[00:54:40] nichts
+[00:54:40] sehe
+[00:54:40] irgendwas
+[00:55:02] habe ich
+[00:55:02] jetzt
+[00:55:02] falsch
+[00:55:03] das ding
+[00:55:06] ist
+[00:55:06] jetzt
+[00:55:06] transparent
+[00:55:07] aus
+[00:55:07] irgendwelchen
+[00:55:08] gründen
+[00:55:09] ich
+[00:55:16] mache
+[00:55:17] den
+[00:55:17] einfach
+[00:55:17] mal
+[00:55:17] weg
+[00:55:18] surface
+[00:55:37] volume
+[00:55:38] ist
+[00:55:38] falsch
+[00:55:38] und
+[00:55:41] wieder
+[00:55:42] roughness
+[00:55:43] vielleicht
+[00:55:49] hat
+[00:55:49] auch
+[00:55:50] der
+[00:55:51] renderer
+[00:55:52] zwischendrin
+[00:55:54] aufgehört
+[00:55:55] zu rechnen
+[00:55:56] nö
+[00:55:57] immer noch
+[00:55:58] transparent
+[00:55:59] ich
+[00:56:01] verstehe
+[00:56:01] nicht ganz
+[00:56:01] warum
+[00:56:02] ist
+[00:56:02] es
+[00:56:02] von
+[00:56:02] dem
+[00:56:03] des
+[00:56:10] place
+[00:56:11] muss
+[00:56:12] sein
+[00:56:12] ja
+[00:56:14] scheint
+[00:56:15] so
+[00:56:15] ok
+[00:56:19] wir
+[00:56:20] wollten
+[00:56:20] uns
+[00:56:21] eigentlich
+[00:56:21] hier
+[00:56:21] die
+[00:56:22] farbe
+[00:56:23] von
+[00:56:24] diesem
+[00:56:24] curves
+[00:56:26] node
+[00:56:27] ausgeben
+[00:56:27] lassen
+[00:56:28] ich mache
+[00:56:31] jetzt hier
+[00:56:31] dieses
+[00:56:31] placement
+[00:56:32] einfach mal
+[00:56:32] kurz
+[00:56:32] weg
+[00:56:33] das
+[00:56:36] ist
+[00:56:36] jetzt
+[00:56:37] die
+[00:56:37] farbe
+[00:56:37] von
+[00:56:37] dem
+[00:56:38] was
+[00:56:41] aus
+[00:56:41] den
+[00:56:41] rgb
+[00:56:41] curves
+[00:56:42] rauskommt
+[00:56:42] und
+[00:56:44] da
+[00:56:48] muss man
+[00:56:49] dann halt
+[00:56:49] schauen
+[00:56:49] was man
+[00:56:51] tun
+[00:56:51] kann
+[00:56:51] um
+[00:56:52] in dem
+[00:56:57] fall
+[00:56:57] da wo es
+[00:56:58] nass
+[00:56:58] aussehen
+[00:56:59] soll
+[00:56:59] zu
+[00:57:00] verteilen
+[00:57:01] oder
+[00:57:01] realistisch
+[00:57:02] realistisch
+[00:57:05] darzustellen
+[00:57:06] ich lasse
+[00:57:26] es jetzt
+[00:57:27] einfach mal
+[00:57:27] so
+[00:57:28] roughness
+[00:57:30] geht hier
+[00:57:31] rein
+[00:57:31] das
+[00:57:31] passt
+[00:57:32] und
+[00:57:35] dann
+[00:57:35] dieser
+[00:57:36] bstf
+[00:57:37] in
+[00:57:38] den
+[00:57:38] surface
+[00:57:38] genau
+[00:57:54] das geht
+[00:57:54] jetzt
+[00:57:54] in die
+[00:57:54] roughness
+[00:57:55] von
+[00:57:55] diesem
+[00:57:56] code
+[00:57:57] und
+[00:57:57] wie man
+[00:57:57] sieht
+[00:57:58] hat es
+[00:57:58] jetzt
+[00:57:58] gar
+[00:57:58] nicht
+[00:57:59] so
+[00:57:59] viel
+[00:57:59] gebracht
+[00:57:59] immer
+[00:58:30] das
+[00:58:30] wenn man
+[00:58:31] keine
+[00:58:31] ahnung
+[00:58:31] hat
+[00:58:32] also
+[00:58:33] das
+[00:58:33] verstehe
+[00:58:34] ich
+[00:58:34] noch
+[00:58:34] nicht
+[00:58:34] dass
+[00:58:34] es
+[00:58:34] hier
+[00:58:34] noch
+[00:58:35] kein
+[00:58:35] view
+[00:58:35] gibt
+[00:58:35] weil
+[00:58:36] wir
+[00:59:11] jetzt
+[00:59:14] habe
+[00:59:15] ich
+[00:59:16] noch
+[00:59:16] mal
+[00:59:16] die
+[00:59:17] roughness
+[00:59:20] map
+[00:59:20] glaube
+[00:59:21] ich
+[00:59:22] ja
+[00:59:22] hier
+[00:59:23] drauf
+[00:59:24] und
+[00:59:25] auch
+[00:59:25] das
+[00:59:25] bringt
+[00:59:26] für unsere
+[00:59:26] kurven
+[00:59:27] nicht
+[00:59:27] viel
+[00:59:27] wie wir
+[00:59:28] sehen
+[00:59:28] noch
+[00:59:32] so
+[00:59:32] keine
+[00:59:33] ahnung
+[00:59:33] also
+[00:59:53] auch
+[00:59:53] da
+[00:59:53] kann
+[00:59:54] man
+[00:59:54] kann
+[00:59:55] man
+[00:59:55] ein
+[00:59:55] bisschen
+[00:59:56] oder
+[00:59:57] auch
+[00:59:57] weniger
+[00:59:58] als
+[00:59:58] ein
+[00:59:58] bisschen
+[00:59:59] schauen
+[01:00:01] in
+[01:00:03] welche
+[01:00:04] richtung
+[01:00:04] sowas
+[01:00:04] gehen
+[01:00:05] könnte
+[01:00:05] vielleicht
+[01:00:14] ich
+[01:00:16] lasse
+[01:00:16] jetzt
+[01:00:16] einfach
+[01:00:17] mal
+[01:00:17] so
+[01:00:17] das
+[01:00:17] geht
+[01:00:18] hier
+[01:00:18] in
+[01:00:18] die
+[01:00:18] roughness
+[01:00:18] von
+[01:00:19] dem
+[01:00:19] code
+[01:00:20] ich
+[01:00:22] muss
+[01:00:22] dieses
+[01:00:24] hier
+[01:00:32] es
+[01:00:32] ist
+[01:00:32] jetzt
+[01:00:32] nicht
+[01:00:33] optimal
+[01:00:34] was
+[01:00:35] dabei
+[01:00:35] rauskommt
+[01:00:36] leider
+[01:00:38] aber
+[01:00:40] ein bisschen
+[01:00:42] mehr
+[01:00:43] Zeit
+[01:00:43] und
+[01:00:43] ein bisschen
+[01:00:44] mehr
+[01:00:44] Geduld
+[01:00:49] vielleicht
+[01:00:49] könnte man
+[01:00:51] das dann
+[01:00:52] schon so
+[01:00:52] hinbekommen
+[01:00:53] dass das
+[01:00:53] ganze
+[01:00:53] dann auch
+[01:00:54] funktioniert
+[01:00:55] vielleicht
+[01:00:57] reicht
+[01:00:57] aktuell
+[01:00:58] so
+[01:00:58] ein
+[01:00:59] Curves
+[01:00:59] Note
+[01:01:00] einfach
+[01:01:00] nicht
+[01:01:00] das
+[01:01:35] Placement
+[01:01:36] fehlt
+[01:01:36] auch
+[01:01:36] noch
+[01:01:36] das
+[01:01:38] war
+[01:01:38] ja
+[01:01:38] noch
+[01:01:38] ausgestellt
+[01:01:39] nämlich
+[01:01:45] schon
+[01:01:46] wieder
+[01:01:46] anders
+[01:01:46] aus
+[01:01:47] genau
+[01:01:48] also
+[01:01:48] die
+[01:01:48] sehen
+[01:01:49] jetzt
+[01:01:49] so
+[01:01:49] ein bisschen
+[01:01:49] aus
+[01:01:49] als
+[01:01:49] feucht
+[01:01:50] das ist
+[01:01:51] gut
+[01:01:51] ansonsten
+[01:01:55] ist es
+[01:01:56] hier
+[01:01:56] jetzt
+[01:01:56] natürlich
+[01:01:57] schon
+[01:01:57] auch
+[01:01:57] so
+[01:01:57] wie
+[01:01:57] bei
+[01:01:58] dem
+[01:01:59] was
+[01:01:59] wir
+[01:01:59] letzte
+[01:01:59] Woche
+[01:01:59] gemacht
+[01:02:00] hatten
+[01:02:00] dadurch
+[01:02:01] dass
+[01:02:02] es
+[01:02:02] einfach
+[01:02:02] noch
+[01:02:02] Bilddateien
+[01:02:03] sind
+[01:02:03] hat
+[01:02:03] Blender
+[01:02:03] dafür
+[01:02:04] auch
+[01:02:04] alle
+[01:02:04] möglichen
+[01:02:05] Tools
+[01:02:05] um
+[01:02:06] die
+[01:02:06] zu
+[01:02:06] bearbeiten
+[01:02:07] neben
+[01:02:10] Brightness
+[01:02:10] und Contrast
+[01:02:11] und RGB
+[01:02:12] Curves
+[01:02:12] eben
+[01:02:13] noch
+[01:02:14] so
+[01:02:19] Sachen
+[01:02:19] wie
+[01:02:20] Invert
+[01:02:22] Color
+[01:02:22] das hat
+[01:02:23] man ja
+[01:02:23] schon
+[01:02:23] New
+[01:02:24] Saturation
+[01:02:24] Value
+[01:02:25] Mixed
+[01:02:27] Color
+[01:02:28] Light
+[01:02:28] Fall
+[01:02:28] of
+[01:02:29] Curve
+[01:02:30] was
+[01:02:32] eben
+[01:02:33] das
+[01:02:33] Ganze
+[01:02:33] hier
+[01:02:34] so
+[01:02:35] ein
+[01:02:35] bisschen
+[01:02:35] einfach
+[01:02:37] macht
+[01:02:37] um
+[01:02:37] irgendwelche
+[01:02:38] Anpassungen
+[01:02:39] an
+[01:02:39] seinen
+[01:02:39] keine Ahnung
+[01:02:54] ich muss
+[01:02:55] immer mal
+[01:02:56] wieder kurz
+[01:02:57] muten
+[01:03:00] weil
+[01:03:01] ich
+[01:03:01] husten
+[01:03:02] muss
+[01:03:02] und
+[01:03:03] jetzt habe ich
+[01:03:04] dabei vergessen
+[01:03:04] wo ich war
+[01:03:05] ist egal
+[01:03:06] also so
+[01:03:07] funktioniert
+[01:03:07] das jetzt
+[01:03:07] hier
+[01:03:08] mit
+[01:03:08] diesen
+[01:03:09] mit
+[01:03:09] diesen
+[01:03:09] Texturen
+[01:03:10] der Vorteil
+[01:03:11] von den
+[01:03:11] Texturen
+[01:03:12] ist
+[01:03:12] dadurch
+[01:03:13] dass
+[01:03:13] die
+[01:03:13] eben
+[01:03:13] diese
+[01:03:15] genormten
+[01:03:16] Kanäle
+[01:03:17] bedienen
+[01:03:18] die wir
+[01:03:19] jetzt hier
+[01:03:19] in diesem
+[01:03:20] Principled
+[01:03:20] BSDF
+[01:03:21] haben
+[01:03:21] die wir
+[01:03:22] aber auch
+[01:03:22] in
+[01:03:23] anderen
+[01:03:23] 3D
+[01:03:23] Programmen
+[01:03:24] oder
+[01:03:24] eben
+[01:03:25] auch
+[01:03:25] in
+[01:03:25] Game
+[01:03:26] Engines
+[01:03:26] haben
+[01:03:27] sind
+[01:03:28] die
+[01:03:28] eben
+[01:03:28] relativ
+[01:03:29] universell
+[01:03:30] einsetzbar
+[01:03:31] und
+[01:03:33] dadurch
+[01:03:38] kann ich
+[01:03:40] die
+[01:03:41] jetzt
+[01:03:41] eben
+[01:03:41] hier
+[01:03:41] verwenden
+[01:03:42] oder
+[01:03:43] in
+[01:03:43] einem
+[01:03:43] Spiel
+[01:03:43] verwenden
+[01:03:44] oder
+[01:03:44] in
+[01:03:44] beinem
+[01:03:44] verwenden
+[01:03:45] aber ich
+[01:03:47] habe
+[01:03:47] hier
+[01:03:48] eben
+[01:03:48] auch
+[01:03:48] die
+[01:03:48] Möglichkeit
+[01:03:49] sehr
+[01:03:50] realistische
+[01:03:51] Ergebnisse
+[01:03:54] zu bekommen
+[01:03:55] dadurch
+[01:03:55] was
+[01:03:56] ja
+[01:03:59] was
+[01:03:59] jetzt
+[01:03:59] so
+[01:04:00] von
+[01:04:02] hand
+[01:04:02] schwierig
+[01:04:03] ist
+[01:04:03] die
+[01:04:04] Texturen
+[01:04:04] sind
+[01:04:04] halt
+[01:04:05] alle
+[01:04:05] fotografiert
+[01:04:06] und
+[01:04:07] so
+[01:04:08] aufbereitet
+[01:04:09] dass die
+[01:04:10] möglichst
+[01:04:13] flach
+[01:04:13] beleuchtet
+[01:04:14] sind
+[01:04:14] weil
+[01:04:18] ich will
+[01:04:19] natürlich
+[01:04:19] jetzt hier
+[01:04:21] keine
+[01:04:21] harten Schatten
+[01:04:22] oder sowas
+[01:04:22] drin haben
+[01:04:23] weil die
+[01:04:24] habe ich
+[01:04:24] ja dann
+[01:04:24] in meinem
+[01:04:25] Rendering
+[01:04:25] genauso
+[01:04:26] drin
+[01:04:26] und
+[01:04:28] wenn ich
+[01:04:29] das
+[01:04:30] daneben
+[01:04:31] so flach
+[01:04:32] habe
+[01:04:32] wie wir
+[01:04:32] gesehen
+[01:04:33] haben
+[01:04:33] am
+[01:04:33] Anfang
+[01:04:33] dann
+[01:04:34] kann
+[01:04:34] ich
+[01:04:34] die
+[01:04:35] eben
+[01:04:37] hinzufügen
+[01:04:38] diese
+[01:04:39] Schatten
+[01:04:39] durch
+[01:04:39] das
+[01:04:40] Licht
+[01:04:40] was
+[01:04:43] auch
+[01:04:44] direkt
+[01:04:44] unser
+[01:04:45] nächstes
+[01:04:45] Thema
+[01:05:04] mit
+[01:05:04] ich habe
+[01:05:08] das
+[01:05:08] da
+[01:05:09] gar
+[01:05:09] nicht
+[01:05:09] reingemacht
+[01:05:10] jetzt
+[01:05:22] sieht es
+[01:05:23] sogar
+[01:05:23] ein
+[01:05:23] bisschen
+[01:05:23] besser
+[01:05:24] aus
+[01:05:24] das
+[01:05:24] was
+[01:05:24] ich
+[01:05:24] wollte
+[01:05:25] die
+[01:05:25] Steine
+[01:05:26] sind
+[01:05:26] halt
+[01:05:26] nass
+[01:05:26] und
+[01:05:26] der
+[01:05:26] Rest
+[01:05:27] ist
+[01:05:27] nicht
+[01:05:27] so
+[01:05:27] arg
+[01:05:28] nass
+[01:05:28] ich
+[01:05:29] habe
+[01:05:29] vergessen
+[01:05:30] dass
+[01:05:30] ich
+[01:05:30] da
+[01:05:31] hier
+[01:05:35] noch
+[01:05:35] rein
+[01:05:35] muss
+[01:05:35] in
+[01:05:35] den
+[01:05:35] Code
+[01:05:36] naja
+[01:05:37] genau
+[01:05:39] was
+[01:05:43] ich
+[01:05:43] sagen
+[01:05:43] wollte
+[01:05:44] habe
+[01:05:44] ich
+[01:05:44] vergessen
+[01:05:45] deswegen
+[01:05:47] Licht
+[01:05:51] dass
+[01:05:53] es
+[01:05:54] hier
+[01:05:54] so
+[01:05:54] aussieht
+[01:05:55] wie es
+[01:05:56] aussieht
+[01:05:56] brauchen wir
+[01:05:56] Licht
+[01:05:57] wir
+[01:05:59] haben
+[01:06:00] hier
+[01:06:01] in
+[01:06:02] dieser
+[01:06:02] Szene
+[01:06:02] ich
+[01:06:02] wechsle
+[01:06:03] hier
+[01:06:03] mal
+[01:06:03] in
+[01:06:09] die
+[01:06:10] Ansicht
+[01:06:10] und
+[01:06:12] mache
+[01:06:12] auch
+[01:06:13] hier
+[01:06:13] das
+[01:06:13] Rendering
+[01:06:14] wieder
+[01:06:14] an
+[01:06:14] weil
+[01:06:16] es
+[01:06:16] einfach
+[01:06:16] ein
+[01:06:16] bisschen
+[01:06:17] besser
+[01:06:17] aussieht
+[01:06:17] vor allem
+[01:06:19] wenn es
+[01:06:19] jetzt
+[01:06:19] um
+[01:06:19] Licht
+[01:06:20] geht
+[01:06:20] wir
+[01:06:21] haben
+[01:06:21] hier
+[01:06:21] in
+[01:06:21] der
+[01:06:21] Szene
+[01:06:22] glaube
+[01:06:22] ich
+[01:06:22] zwei
+[01:06:24] auf
+[01:06:25] jeden
+[01:06:25] Fall
+[01:06:25] Licht
+[01:06:26] Quellen
+[01:06:29] das
+[01:06:30] ist
+[01:06:30] einmal
+[01:06:30] hier
+[01:06:30] dieses
+[01:06:31] oben
+[01:06:32] drüber
+[01:06:32] das
+[01:06:34] deaktiviere
+[01:06:35] ich
+[01:06:35] einfach
+[01:06:35] mal
+[01:06:36] so
+[01:06:38] dann
+[01:06:40] haben
+[01:06:40] wir
+[01:06:40] hier
+[01:06:41] noch
+[01:06:41] diese
+[01:06:41] Licht
+[01:06:41] Quelle
+[01:06:42] für
+[01:06:42] dieses
+[01:06:43] für
+[01:06:44] diese
+[01:06:46] Subdivision
+[01:06:47] Surface
+[01:06:47] das
+[01:06:51] ist
+[01:06:51] eins
+[01:06:52] von
+[01:06:52] den
+[01:06:52] beiden
+[01:06:52] Punkt
+[01:06:52] Licht
+[01:06:53] und
+[01:06:54] hier
+[01:06:55] haben
+[01:06:55] wir
+[01:06:55] noch
+[01:06:55] ein
+[01:06:55] zweites
+[01:06:56] Punkt
+[01:06:56] Licht
+[01:06:56] unter
+[01:06:56] diesem
+[01:06:57] keine Ahnung
+[01:06:59] wo
+[01:06:59] achso
+[01:07:00] das ist
+[01:07:01] der
+[01:07:01] in
+[01:07:01] dieser
+[01:07:01] Kugel
+[01:07:02] das
+[01:07:03] licht
+[01:07:04] in
+[01:07:04] dieser
+[01:07:04] Kugel
+[01:07:04] das
+[01:07:11] hier
+[01:07:12] was
+[01:07:12] hier
+[01:07:12] leuchtet
+[01:07:13] ist
+[01:07:14] dann
+[01:07:15] wahrscheinlich
+[01:07:16] also
+[01:07:16] ich
+[01:07:17] übersehe
+[01:07:17] was
+[01:07:17] ein
+[01:07:21] Material
+[01:07:25] mit
+[01:07:26] Emission
+[01:07:27] genau
+[01:07:29] die
+[01:07:29] mache
+[01:07:30] ich
+[01:07:30] jetzt
+[01:07:30] hier
+[01:07:30] wieder
+[01:07:30] an
+[01:07:30] also
+[01:07:31] ich
+[01:07:31] schalte
+[01:07:31] jetzt
+[01:07:31] erst
+[01:07:32] also
+[01:07:32] jetzt
+[01:07:32] nur
+[01:07:33] dieses
+[01:07:34] hier
+[01:07:34] oben
+[01:07:34] ab
+[01:07:34] das
+[01:07:35] heißt
+[01:07:35] alles
+[01:07:36] was
+[01:07:36] ich
+[01:07:37] jetzt
+[01:07:37] hier
+[01:07:37] sehe
+[01:07:37] ist
+[01:07:38] nur
+[01:07:40] das
+[01:07:40] licht
+[01:07:41] was
+[01:07:41] jetzt
+[01:07:42] hier
+[01:07:42] von
+[01:07:43] den
+[01:07:43] objekten
+[01:07:45] sozusagen
+[01:07:45] kommt
+[01:07:46] und
+[01:07:48] wenn ich
+[01:07:48] das
+[01:07:48] jetzt
+[01:07:49] hier
+[01:07:49] schön
+[01:07:49] einleuchten
+[01:07:51] will
+[01:07:51] habe
+[01:07:51] ich
+[01:07:51] erst
+[01:07:53] mal
+[01:07:53] um es
+[01:07:54] einfach
+[01:07:54] zu
+[01:07:54] halten
+[01:07:55] zwei
+[01:07:55] verschiedene
+[01:07:55] möglichkeiten
+[01:07:57] genau
+[01:07:58] das
+[01:07:58] zu
+[01:07:58] machen
+[01:07:58] die
+[01:08:00] eine
+[01:08:00] möglichkeit
+[01:08:00] ist
+[01:08:01] ich
+[01:08:01] mache
+[01:08:02] das
+[01:08:02] mit
+[01:08:02] lichtobjekten
+[01:08:03] das
+[01:08:03] werden
+[01:08:04] wir
+[01:08:05] andere
+[01:08:06] ist
+[01:08:06] das
+[01:08:07] mit
+[01:08:07] sogenannten
+[01:08:08] hdris
+[01:08:09] zu
+[01:08:09] machen
+[01:08:10] das
+[01:08:12] machen
+[01:08:13] wir
+[01:08:13] als
+[01:08:13] zweites
+[01:08:13] lichtobjekt
+[01:08:17] die haben wir uns schon mal ein bisschen angeschaut
+[01:08:18] gerade jetzt hier für
+[01:08:21] diese kugel und auch hier
+[01:08:24] die sind relativ einfach
+[01:08:27] dafür
+[01:08:29] mache ich mir jetzt mal hier
+[01:08:31] gibt es auch hier oben bei light
+[01:08:33] ein area light
+[01:08:37] und
+[01:08:40] das
+[01:08:42] sollte
+[01:08:43] ich
+[01:08:43] dann eben auch
+[01:08:44] sehen können
+[01:08:45] was ich
+[01:08:54] aber
+[01:08:54] leider nicht
+[01:08:55] ach doch da
+[01:08:56] da war es
+[01:08:58] genau
+[01:09:01] area light
+[01:09:02] ist eine
+[01:09:03] lichtquelle
+[01:09:04] die
+[01:09:04] eben
+[01:09:05] eine fläche ist
+[01:09:06] also ein
+[01:09:07] flächenlicht
+[01:09:08] das kann
+[01:09:12] durchaus auch
+[01:09:13] ein bisschen
+[01:09:13] größe sein
+[01:09:14] das ist jetzt ein bisschen
+[01:09:18] aggroß
+[01:09:19] vielleicht
+[01:09:20] 15
+[01:09:21] wir haben noch andere
+[01:09:25] lichtquellen
+[01:09:27] punktlicht hat man schon
+[01:09:29] das ist eben so ein licht was in alle
+[01:09:31] richtungen gleich abstrahlt
+[01:09:34] sonnenlicht ist eigentlich ein punktlicht
+[01:09:36] welches aber parallele strahlen hat
+[01:09:40] das heißt es leuchtet nicht in alle richtungen sondern eben gerichtet
+[01:09:45] und dadurch dass die sonne normalerweise so weit weg ist dass die sonnenstrahlen die uns erreichen sowieso so wenig
+[01:09:58] ja so wenig winkel zueinander haben
+[01:10:03] dass das vernachlässigbar ist kann man sagen dass das eben ein parallel
+[01:10:09] gerichtetes licht ist und das macht dann eben so diesen schatten den man so kennt
+[01:10:17] und ein spotlight kennt man vielleicht von konzerten oder von irgendwelchen theatern
+[01:10:27] für das was wir jetzt hier machen und auch die abgabe am ende was ja mehr so eine
+[01:10:33] produktvisualisierung ist macht man eigentlich eher das ganze mit einem flächenlicht beziehungsweise
+[01:10:40] mehreren flächenlichtern und ich habe hier die möglichkeit
+[01:10:47] verschiedene formen zu definieren zum beispiel ein rechteck und dadurch dann eben auch so ein
+[01:11:01] bisschen dieses licht zu formen was ich jetzt mache ist einfach mal ein ganz einfaches klassisches
+[01:11:07] porträt licht es geht meistens auch ganz gut für produkt und es besteht aus drei lichtern deswegen heißt es auch
+[01:11:17] deutsch weiß ich nicht aber es ist halt ein drei punkt licht setup und da hat man einmal und das mache ich jetzt mal von oben
+[01:11:32] hier dieses licht das würde ich ganz gern erst mal um die y-achse um 90 grad drehen und dann schiebe ich das
+[01:11:47] einfach mal mit shift z dass ich auf jeden fall nur die x und y ebene verschiebe oder das auf dieser verschiebe
+[01:11:59] schiebe ich das jetzt mal hier vorne so ein bisschen vorne links hin und drehe das um z dass ich ja so diagonal darauf strahlen kann dann dupliziere ich mir das und bewegt das
+[01:12:17] nach oben und drehe das auch wieder z dass es von der anderen seite das zeug anleuchtet da wo diese diese lange strich rauskommt bei diesen lichtquellen wenn man die so sehr anschaut das ist da wo es hin leuchtet
+[01:12:46] sonst kann es sein dass man die manchmal falsch rumdreht sieht dann jetzt erstmal so aus viel zu hell das heißt ich mache jetzt hier einfach mal die power bei beiden vielleicht auf fünf
+[01:13:00] auf fünf
+[01:13:02] ja noch zu arg
+[01:13:10] drei
+[01:13:11] zwei
+[01:13:12] keine ahnung
+[01:13:15] ähm
+[01:13:16] zweites licht
+[01:13:18] hier
+[01:13:19] aber
+[01:13:25] gibt es da noch
+[01:13:27] ne
+[01:13:28] ok
+[01:13:29] sind nur die beiden
+[01:13:30] mache ich trotzdem jetzt mal auf 1 keine ahnung
+[01:13:37] ähm
+[01:13:38] warum das so hell ist gerade
+[01:13:41] wir sind natürlich sehr nah dran
+[01:13:43] ähm
+[01:13:45] genau
+[01:13:46] so
+[01:13:47] jetzt
+[01:13:48] sind die noch ein bisschen hoch
+[01:13:50] das heißt ich gehe da in z-richtung ein bisschen runter und ich kann es auch ähm
+[01:13:55] ähm
+[01:13:57] entlang
+[01:13:58] nicht global sondern local
+[01:14:01] das ist x
+[01:14:04] nö
+[01:14:05] y
+[01:14:06] y
+[01:14:07] ein bisschen neigen
+[01:14:08] diese eine
+[01:14:12] leuchte
+[01:14:14] die andere
+[01:14:15] kommt
+[01:14:16] eben
+[01:14:17] auch nach unten
+[01:14:19] die bewege ich sogar noch ein bisschen mehr
+[01:14:24] ähm
+[01:14:27] hier rüber
+[01:14:30] und auch die
+[01:14:41] drehe ich entlang ähm
+[01:14:45] y
+[01:14:46] so ein bisschen nach unten
+[01:14:49] dass die
+[01:14:51] nicht da drüber hinweg leuchtet
+[01:14:55] jetzt haben wir zwei lichtquellen
+[01:14:58] eine links
+[01:14:59] eine rechts
+[01:15:00] ähm
+[01:15:01] müssen gerade noch
+[01:15:02] oder gleich noch überlegen welche wir als hauptlicht sozusagen nehmen aber
+[01:15:06] erst machen wir mal noch das dritte licht für eine
+[01:15:09] drei punkt
+[01:15:10] für ein drei punkt setup
+[01:15:12] ähm
+[01:15:14] ich dupliziere einfach das hier nochmal
+[01:15:17] und mache da kurz diese äh
+[01:15:21] zumindest neigungsänderungen
+[01:15:26] ok das war falsch
+[01:15:30] ähm
+[01:15:31] rückgängig
+[01:15:32] nicht
+[01:15:36] das war das hier bei 90
+[01:15:38] und das hier waren bei 0
+[01:15:42] ähm
+[01:15:43] ja
+[01:15:44] nö
+[01:15:45] kann auch 90 machen
+[01:15:46] genau
+[01:15:48] und
+[01:15:50] hier
+[01:15:51] auch
+[01:15:52] nö
+[01:15:53] doch nicht
+[01:15:54] egal
+[01:15:55] genau
+[01:15:56] also ich hab das jetzt wieder
+[01:15:57] gerade gerückt
+[01:15:58] und ähm
+[01:16:00] mache jetzt wieder auf global
+[01:16:02] und mit G
+[01:16:04] und Shift Z
+[01:16:05] kann ich das dann eben
+[01:16:07] nach hinten verschieben
+[01:16:09] dieses licht
+[01:16:12] und ähm
+[01:16:15] dieses will ich ein bisschen größer machen
+[01:16:17] das mache ich vielleicht
+[01:16:20] quadratisch
+[01:16:22] das darf
+[01:16:25] auf jeden Fall ein bisschen höher sein
+[01:16:29] es darf auf jeden Fall
+[01:16:33] hier rüber
+[01:16:35] leuchten
+[01:16:37] und bei dem
+[01:16:39] ne
+[01:16:40] ich mache es eigentlich sogar niedriger
+[01:16:45] und lass es dann nach oben leuchten
+[01:16:51] brauche ich wieder diese lokale
+[01:16:53] r
+[01:16:54] y
+[01:16:58] nicht g
+[01:16:59] y
+[01:17:00] so vielleicht
+[01:17:04] so
+[01:17:05] und
+[01:17:22] jetzt haben wir diese drei lichtquellen
+[01:17:25] die sind jetzt alle
+[01:17:27] äh
+[01:17:28] gleich hell
+[01:17:29] haben die gleiche lichtfarbe
+[01:17:30] unterscheiden sich erstmal nur in der position
+[01:17:32] und wenn ich mir jetzt hier aber dieses ganze mal anschaue
+[01:17:38] dann
+[01:17:39] sehe ich
+[01:17:40] schon
+[01:17:41] die wirkung von den verschiedenen äh
+[01:17:43] lichtern
+[01:17:44] das hier hinten
+[01:17:46] macht hier diese spiegelung auf diesen äh
+[01:17:49] auf diesen steinen von vorhin
+[01:17:51] und ähm
+[01:17:54] ähm
+[01:17:55] je nachdem wie die kamera steht
+[01:17:56] würde es
+[01:17:57] eben
+[01:17:58] auch
+[01:17:59] so
+[01:18:00] ja so eine lichtkante dann
+[01:18:03] hinten an den objekten machen
+[01:18:06] wie man es jetzt bei diesen würfel so ein bisschen sieht
+[01:18:09] was
+[01:18:11] auch immer ganz äh gut wirkt weil das dann auch so ein bisschen
+[01:18:16] die ähm
+[01:18:19] ja die tiefen staffelung erhöht weil
+[01:18:23] das
+[01:18:24] diese diese lichtkante die einzelnen objekte so ein bisschen besser separiert
+[01:18:29] nach hinten hin
+[01:18:31] ähm
+[01:18:33] ähm
+[01:18:34] wenn ich es einmal
+[01:18:37] ach
+[01:18:38] jetzt ist das wieder auf dem
+[01:18:40] ich probiere jetzt gerade das doch nochmal ein bisschen
+[01:18:42] andersrum zu machen dass das eben eher
+[01:18:46] von oben leuchtet
+[01:18:49] weil dann hat es
+[01:18:56] hat es
+[01:19:03] hat es ein bisschen mehr einfluss
+[01:19:05] gerade auch auf die anderen objekte
+[01:19:07] zum beispiel auch hier dieses
+[01:19:10] ähm
+[01:19:12] bekommt das jetzt so ein bisschen ab
+[01:19:14] und das ist sowas das kann man auch ein bisschen höher stellen
+[01:19:17] je nachdem
+[01:19:22] aber
+[01:19:23] vielleicht nicht drei aber zwei
+[01:19:27] und dadurch
+[01:19:31] wie gesagt gibt es das kann
+[01:19:34] gibt es dem ganzen ein bisschen tiefe
+[01:19:37] wenn ich das jetzt mal deaktiviere
+[01:19:39] ähm
+[01:19:40] ja
+[01:19:41] verschwimmt hier der mittelbereich ziemlich äh zu einem
+[01:19:45] und auch dieser kegel und auch diese kugel und auch dieser würfel das ding da sowieso verlieren einfach ein ja auch an plastizität weil eben dieses licht fehlt so wir haben aber noch zwei andere wir haben das auf der linken seite und wir haben das auf der rechten seite und eins davon ist die
+[01:20:05] eins davon ist eigentlich eher so die
+[01:20:12] ja das haupt licht und da entscheidet man sich einfach irgendwie für eine seite ich nehme jetzt mal die linke die hat dann auch ein bisschen mehr licht als die andere seite und die andere seite verwendet man sich einfach irgendwie für eine seite
+[01:20:29] einfach irgendwie für eine seite ich nehme jetzt mal die linke die hat dann auch ein bisschen mehr licht als die andere seite und die andere seite verwendet man dann hauptsächlich dafür um
+[01:20:48] eben die andere seite ja einfach so ein bisschen so ein bisschen aufzuhellen dass die nicht komplett dunkel werden die die elemente auf der seite
+[01:21:00] also hier so wie es aus das heißt wir haben hier relativ dunkel hier relativ dunkel die schatten hier sind relativ dunkel und das licht hier macht da einfach überall ein bisschen heller also die sollen jetzt nicht irgendwie
+[01:21:17] oder das licht soll jetzt hier nicht alles extrem hell machen sondern es geht da erstmal nur darum das ein bisschen ja weniger weniger schattig zu haben ohne die schatten komplett weg zu leuchten
+[01:21:33] so was man auch machen kann ist mit der lichtfarbe ein bisschen variieren das heißt ich könnte zum beispiel hier ein eher kühles licht hin machen
+[01:21:48] dann das haupt licht vielleicht so kommt man hier zum kühlen eindruck
+[01:21:59] und dieses licht das glaubt key light silhouette und so zeug das könnte dann vielleicht mehr einen warmen touch bekommen oder eine warme farbe bekommen und das hintere licht
+[01:22:24] könnte zum beispiel dann auch so farbe effekt haben mit einer farbe die jetzt halt vielleicht nicht üblich ist
+[01:22:33] irgendwas in die richtung vielleicht weil das dann natürlich auch so ein bisschen einfluss auf die schatten hat was dann das ganze auch noch mal ein bisschen interessanter macht
+[01:22:51] und dann würde das zum beispiel so aussehen
+[01:22:56] ist jetzt erstmal nichts besonderes aber wir haben hier auch keine vorlesung über licht setzen und licht setups und licht keine ahnung was und deswegen
+[01:23:15] ist es sowas was halt ausweicht für das rendering am ende es soll halt es soll halt einigermaßen nach was aussehen es muss alles erkennen können
+[01:23:26] ja und wenn es noch ein bisschen hübsch ist es ja ist ja auch nicht so schlecht
+[01:23:32] genau und den rest machen wir dann einfach nach der pause kurz nach halb
+[01:45:03] dann machen wir mal weiter
+[01:45:07] bildschirm noch kurz also licht setup haben wir jetzt hier mal eins gemacht ein ganz einfaches für die abgabe wäre das auf jeden fall ausreichend
+[01:45:40] natürlich kann man da auch andere dinge machen mehr dinge machen das ist auch so was
+[01:45:52] wenn das interessiert wer da lust hat kann da auf jeden fall auch für die abgabe ein bisschen mehr machen aber das ist jetzt nicht der ausschlaggebende
+[01:46:08] teile also es geht schon primär ums modeling wenn man damit nicht so richtig klar kommt
+[01:46:18] und nicht so richtig weiß was man da machen soll
+[01:46:22] gibt es noch eine andere möglichkeit aber bevor wir die anschauen noch ganz kurz hier mit dem hintergrund
+[01:46:31] das sieht jetzt hier aktuell nicht so besonders gut aus deswegen kann man da auf jeden fall noch ein bisschen was machen
+[01:46:41] dafür nehme ich mal hier diese
+[01:46:47] ebene
+[01:46:49] das ist die bodenebene
+[01:46:51] und
+[01:46:53] mach die einfach mal
+[01:46:55] die ist wieder dass ich was sehe
+[01:47:01] ach so die ist in diesem ding wo man es nicht bearbeiten kann
+[01:47:08] oder auswählt viel mehr
+[01:47:10] ich mache die einfach mal größer
+[01:47:12] so ich drehe die in z ein bisschen
+[01:47:21] und was ich dann mache
+[01:47:24] ich gehe in den bearbeiten modus
+[01:47:28] nehme mir
+[01:47:30] diese kante
+[01:47:32] und extrudiere die einfach hoch in z richtung
+[01:47:38] dann nehme ich mir diese kante
+[01:47:47] mit steuerung b
+[01:47:49] mache ich diesen
+[01:47:51] manuellen bevel modus an
+[01:47:55] und
+[01:47:57] und teile es
+[01:47:59] ordentlich
+[01:48:01] 64
+[01:48:05] dann gehe ich da wieder raus
+[01:48:10] und
+[01:48:12] mache auch das auf
+[01:48:14] shade auto smooth
+[01:48:19] dann
+[01:48:21] kann ich da das wieder deaktivieren
+[01:48:23] und wenn ich mir jetzt das ganze nochmal anschaue
+[01:48:33] hat das auf jeden fall schon
+[01:48:35] ist schon ein bisschen interessanter als davor
+[01:48:39] weil jetzt eben hier so ein
+[01:48:41] so ein hintergrund entstanden ist
+[01:48:43] den muss ich aber noch ein bisschen skalieren
+[01:48:47] und zwar in die lokale x-richtung wahrscheinlich
+[01:49:03] das heißt ich jetzt hier gemacht habe
+[01:49:05] ist einfach nur eine hohlkehle
+[01:49:07] das ist auch so ein
+[01:49:09] so ein
+[01:49:11] so ein
+[01:49:12] Ding was es schon seit
+[01:49:13] keine ahnung
+[01:49:15] wieviel
+[01:49:16] jahrzehnten gibt
+[01:49:17] weil halt auch
+[01:49:19] die fotografen da irgendwann mal auf die idee kamen
+[01:49:21] hier immer so ein knick drin haben
+[01:49:23] ist auch nicht so hübsch
+[01:49:25] ich lass uns das einfach abrunden
+[01:49:27] ähm
+[01:49:29] dann
+[01:49:31] kann man diese ebene natürlich
+[01:49:33] auch noch ein bisschen
+[01:49:35] anderes material geben
+[01:49:37] so muss ich sie doch wieder auswählen
+[01:49:39] und
+[01:49:42] in den shading
+[01:49:44] bereich wechseln
+[01:49:49] und da mache ich jetzt
+[01:49:55] eigentlich gar nichts besonderes
+[01:49:57] ich mache
+[01:49:59] die farbe auf
+[01:50:00] mehr so ein
+[01:50:01] anthrazit
+[01:50:02] und
+[01:50:05] metallic auf eins
+[01:50:07] ähm
+[01:50:11] nehme mir ein
+[01:50:13] Fresnel
+[01:50:17] schauen wir was passiert wenn ich das in die roughness rein mache
+[01:50:28] sieht gar nicht so schlecht aus so glaube ich
+[01:50:30] jetzt war ich kurz weg glaube ich
+[01:50:52] oder zumindest hat das teams das gesagt
+[01:50:54] ähm
+[01:50:56] gut
+[01:50:58] äh
+[01:50:59] ja
+[01:51:00] nehme ich hier so ein
+[01:51:02] mix
+[01:51:03] äh node
+[01:51:04] wo ich dann
+[01:51:05] hier
+[01:51:08] zwischen den beiden werten
+[01:51:09] äh
+[01:51:10] wechseln kann
+[01:51:11] weil ich
+[01:51:12] insgesamt das schon ein bisschen
+[01:51:14] matter haben will
+[01:51:16] aber
+[01:51:17] diesen Fresnel Effekt
+[01:51:19] dann
+[01:51:20] teilweise eben
+[01:51:21] trotzdem mit drin haben will
+[01:51:25] also
+[01:51:28] das ist das was
+[01:51:29] die Spiegelungen verändert
+[01:51:31] je nachdem
+[01:51:32] aus welchem Winkel man drauf schaut
+[01:51:34] das ist von oben
+[01:51:35] spiegelt es jetzt mehr
+[01:51:38] oder weniger
+[01:51:40] eins von weidern
+[01:51:41] vielleicht glaubt mehr
+[01:51:48] egal
+[01:51:49] ähm
+[01:51:50] jedenfalls
+[01:51:51] ist
+[01:51:52] der Boden
+[01:51:53] meiner meinung nach so
+[01:51:54] eigentlich ganz cool
+[01:51:56] das
+[01:51:57] was jetzt halt noch ein bisschen schade ist
+[01:51:59] ähm
+[01:52:00] jetzt habe ich mir extra eine
+[01:52:01] hohe kehle gebaut und
+[01:52:03] jetzt sieht man die überhaupt nicht
+[01:52:05] das da hinten sieht man auch nicht
+[01:52:15] ähm
+[01:52:16] deswegen mache ich mir jetzt noch ein
+[01:52:18] zusätzliches licht und das nehme ich nur dafür dass eben der hintergrund ein bisschen beleuchtet wird
+[01:52:27] weil hier sieht man ja diesen hintergrund so ein bisschen von den lichtern aber halt nicht so arg dafür nehme ich einfach mal dieses licht und dupliziere das
+[01:52:43] das
+[01:52:45] das irgendwo hin wo ich dann einfluss auf den hintergrund sehen kann wenn ich meine kamera ungefähr so ausgerichtet habe wie ich es am ende will
+[01:53:01] kann ich auch hier wieder machen
+[01:53:09] das ist das da
+[01:53:17] natürlich nicht
+[01:53:21] äh
+[01:53:22] was ich mit dem licht mache
+[01:53:23] dafür
+[01:53:25] kann ich mir einfach noch eine zweiten
+[01:53:28] 3d view kurz machen
+[01:53:31] und
+[01:53:35] hier ist die lichtquelle
+[01:53:37] die mache ich auf jeden fall größer
+[01:53:39] dafür
+[01:53:40] kann ich an diesem weißen
+[01:53:43] Teil da ziehen
+[01:53:49] und ich glaube ich mache die auch rund
+[01:53:51] Richtung her mehr so in die richtung
+[01:54:06] vielleicht
+[01:54:07] und noch ein bisschen runter
+[01:54:08] und die darf ruhig ein bisschen mehr
+[01:54:14] haben
+[01:54:15] bisschen kleiner
+[01:54:23] dass der vordergrund nicht so viel davon abkriegt
+[01:54:28] ja
+[01:54:45] es ist jetzt wieder so da kann man halt auch wieder
+[01:54:48] ewig rum machen
+[01:54:50] bis man irgendwas hat
+[01:54:52] ähm
+[01:54:54] aber
+[01:54:56] primär geht es jetzt einfach darum dass der hintergrund nicht komplett
+[01:54:59] schwarz ist weil dafür haben wir die hohen kehle ja im grunde uns dahin gemacht
+[01:55:05] ähm
+[01:55:06] genau
+[01:55:07] und das darf dann auch gerne eine andere farbe haben als das hauptlicht
+[01:55:11] so
+[01:55:16] könnte
+[01:55:17] ja dieses lila vielleicht ganz gut passen weil ja auch das licht hier hinten so lila ist
+[01:55:29] dann hat das die wirkung als würde das gleiche sein
+[01:55:33] und ähm
+[01:55:36] wenn man dann noch
+[01:55:38] wenn man dann noch sehr motiviert ist
+[01:55:41] ähm
+[01:55:42] macht man sich einfach
+[01:55:44] noch ein zusätzliches licht hier hinten hin machen
+[01:55:52] und auch dieses ähm
+[01:55:56] größern und
+[01:56:04] ein bisschen ausrichten
+[01:56:07] und vielleicht aus der wand rausholen
+[01:56:10] und es ist jetzt einfach noch zu dunkel
+[01:56:15] als dass man da was von sieht
+[01:56:17] aber ich will einfach hier dieses dunkle Eck noch ein bisschen heller haben
+[01:56:20] äh
+[01:56:49] die farbe davon
+[01:56:50] vielleicht
+[01:56:53] ganz leichte
+[01:56:55] cyan
+[01:56:57] Richtung
+[01:56:58] dann nochmal schauen
+[01:57:00] wegen der helligkeit
+[01:57:02] da reicht es wirklich nur
+[01:57:06] das hat hier
+[01:57:07] wie gesagt
+[01:57:08] nicht komplett schwarz ist
+[01:57:09] und ähm
+[01:57:11] dann
+[01:57:12] finde ich
+[01:57:17] kann man
+[01:57:18] kann man da eigentlich
+[01:57:20] erstmal gar nicht
+[01:57:22] gar nicht meckern
+[01:57:24] ich speichere das
+[01:57:27] und was ich jetzt hier auch noch mache ist
+[01:57:29] ich ähm
+[01:57:30] füge mir hier direkt auch eine Kamera hinzu
+[01:57:34] die Kamera
+[01:57:36] ähm
+[01:57:37] wird da platziert
+[01:57:38] wo sich die Kamera jetzt hier befindet
+[01:57:40] durch die ich schaue
+[01:57:41] und ähm
+[01:57:44] das ist ganz praktisch
+[01:57:47] und ganz sinnvoll
+[01:57:48] weil dann
+[01:57:49] habe ich eben
+[01:57:50] diese Ansicht direkt
+[01:57:52] und ähm
+[01:57:55] die Kamera
+[01:57:56] die
+[01:57:58] Kamera
+[01:57:59] die packe ich hier oben
+[01:58:00] mit rein
+[01:58:01] in
+[01:58:02] diesen
+[01:58:03] Scene Presets Bereich
+[01:58:04] und mach die auch so
+[01:58:05] dass man die nicht auswählen kann
+[01:58:06] weil dann kann man es ja nicht auswählen
+[01:58:07] löschen
+[01:58:08] oder verschieben
+[01:58:09] ein bisschen
+[01:58:18] und jetzt kann ich nämlich auch hier in die Szene rein gehen
+[01:58:29] in die Szene Einstellung
+[01:58:31] und kann definieren dass nicht die Kamera
+[01:58:33] sondern die
+[01:58:34] Camera.001
+[01:58:35] die
+[01:58:36] Szenenkamera ist
+[01:58:37] und dann hier bei View
+[01:58:39] auf
+[01:58:40] äh
+[01:58:41] Cameras
+[01:58:42] Active Camera gehen
+[01:58:44] also dann Pad 0
+[01:58:45] und dann schaue ich eben
+[01:58:47] durch diese Kamera durch
+[01:58:48] die jetzt äh
+[01:58:50] leider nicht an der Stelle ist
+[01:58:52] wo ich sie eigentlich hatte
+[01:58:53] aus welchen Gründen auch immer
+[01:58:57] die ist irgendwie zu niedrig
+[01:58:59] ne
+[01:59:04] das ist die falsche
+[01:59:05] die da hier
+[01:59:06] so
+[01:59:07] kann ich die
+[01:59:08] kann ich die jetzt auswählen
+[01:59:12] und
+[01:59:13] da sieht man sie
+[01:59:15] ach so
+[01:59:17] die hat
+[01:59:18] ja ja ok
+[01:59:19] die hat sich jetzt zu dem
+[01:59:21] äh
+[01:59:23] äh
+[01:59:24] zu der Position von dem 3D Cursor bewegt
+[01:59:26] ähm
+[01:59:27] das ist schade
+[01:59:28] aber
+[01:59:29] auch dafür gibt es Lösungen
+[01:59:32] zum Beispiel kann ich jetzt hier äh
+[01:59:35] äh
+[01:59:36] n
+[01:59:37] drücken
+[01:59:38] und dann hier bei View
+[01:59:39] kann ich
+[01:59:40] dieses Camera to View
+[01:59:42] aktivieren
+[01:59:43] und dann wird
+[01:59:44] äh
+[01:59:45] diese Kamera
+[01:59:46] also die Szenenkamera
+[01:59:47] auf meine
+[01:59:49] also auf das was ich hier sehe
+[01:59:52] gelockt
+[01:59:53] und auch wenn ich jetzt
+[01:59:55] und das sieht es hier unten
+[01:59:56] die Kamera bewegt sich
+[01:59:57] wenn ich jetzt hier äh
+[01:59:59] äh
+[02:00:00] mich einfach nur in der Szene navigiere
+[02:00:02] oder bewege
+[02:00:03] ändert sich hier
+[02:00:07] dieser Ausschnitt
+[02:00:08] weil
+[02:00:09] eben
+[02:00:10] ich jetzt
+[02:00:11] diese Kamera bewegt
+[02:00:12] das ist
+[02:00:14] finde ich ganz praktisch
+[02:00:15] um hier
+[02:00:16] eben solche
+[02:00:17] äh
+[02:00:18] solche Sachen einzustellen
+[02:00:19] und darf nur nicht vergessen
+[02:00:20] das wieder zu deaktivieren
+[02:00:22] weil sonst ist die äh
+[02:00:23] Position von der Kamera dann wieder
+[02:00:24] wieder weg
+[02:00:25] so
+[02:00:30] jetzt schaue ich
+[02:00:32] doch nochmal
+[02:00:34] oder ich bin glaube ich
+[02:00:35] in der aktiven Kamera
+[02:00:36] ja
+[02:00:37] ich war da drin
+[02:00:38] ähm
+[02:00:40] was man da auch noch machen kann
+[02:00:42] ist es ist jetzt nur
+[02:00:43] der kleine Bereich hier
+[02:00:45] ähm
+[02:00:46] was die Kamera sieht
+[02:00:48] wenn ich
+[02:00:49] nicht diese ähm
+[02:00:50] diesen Lock drin habe
+[02:00:52] kann ich hier dann auch hinzoomen
+[02:00:55] sodass ich mehr davon sehe
+[02:00:56] und
+[02:00:58] kann dann
+[02:01:00] noch kurz dieses Licht hier vielleicht
+[02:01:07] irgendwie
+[02:01:08] irgendwo anders hin
+[02:01:10] äh
+[02:01:11] verschieben
+[02:01:12] dass da
+[02:01:13] auch an der Wand
+[02:01:14] ein bisschen was ankommt
+[02:01:16] und nicht so
+[02:01:34] keine Ahnung
+[02:01:35] ähm
+[02:01:37] genau
+[02:01:38] so
+[02:01:39] das wäre
+[02:01:40] dieses äh
+[02:01:41] Lichtthema
+[02:01:42] wie gesagt
+[02:01:44] ähm
+[02:01:45] wem das so aufwändig ist
+[02:01:47] was
+[02:01:48] meiner Meinung nach
+[02:01:49] jetzt nicht so arg aufwändig ist
+[02:01:50] okay
+[02:01:51] ähm
+[02:01:52] kann sich
+[02:01:54] damit
+[02:01:55] behelfen
+[02:01:56] ähm
+[02:01:57] nochmal
+[02:02:00] auf
+[02:02:02] diese
+[02:02:03] Polyhaven
+[02:02:04] Seite zu gehen
+[02:02:05] aber
+[02:02:08] bei Assets
+[02:02:09] in dem Bereich
+[02:02:10] HDRIs
+[02:02:11] und
+[02:02:12] was diese
+[02:02:13] HDRIs sind
+[02:02:14] das sind
+[02:02:15] einfach nur Bilder
+[02:02:16] ähm
+[02:02:17] ähm
+[02:02:18] die
+[02:02:19] 360
+[02:02:21] Grad Bereich
+[02:02:22] abdecken
+[02:02:23] und zusätzlich
+[02:02:24] äh
+[02:02:25] einen
+[02:02:26] hohen
+[02:02:27] ähm
+[02:02:28] Belichtungsbereich
+[02:02:29] abdecken
+[02:02:32] das heißt diese
+[02:02:33] ähm
+[02:02:34] Bilddateien
+[02:02:35] haben
+[02:02:36] viel mehr
+[02:02:38] viel mehr
+[02:02:39] Lichtinformationen
+[02:02:40] als so ein normales
+[02:02:41] Foto
+[02:02:42] was man so mit der Kamera
+[02:02:44] oder mit dem Handy macht
+[02:02:45] das heißt ähm
+[02:02:47] das sieht es hier so ein bisschen
+[02:02:50] die Sonne ist nur ein Punkt
+[02:02:52] und nicht hier ein ganz
+[02:02:53] ganz aus äh
+[02:02:56] also ein ganz weißer Bereich
+[02:02:58] auch hier nicht
+[02:03:00] obwohl man dann auch
+[02:03:02] vielleicht kann man das mal
+[02:03:03] bisschen größer anschauen
+[02:03:04] also hier
+[02:03:05] die Sonne
+[02:03:06] in der Vorschau hier
+[02:03:08] sieht man es jetzt nicht so gut
+[02:03:09] aber ist eben
+[02:03:10] kein riesiger weißer Himmel
+[02:03:12] sondern eben nur ein Punkt
+[02:03:14] und trotzdem sehe ich hier hinten
+[02:03:16] bei einem Berg
+[02:03:18] in dem
+[02:03:19] ähm
+[02:03:20] also in dem Schatten
+[02:03:21] sehe ich noch das Gras
+[02:03:22] und hier
+[02:03:23] sehe ich auch
+[02:03:24] irgendwelche Dinge
+[02:03:26] und
+[02:03:27] das liegt eben daran
+[02:03:29] dass dieses Bild
+[02:03:30] diese vielen verschiedenen
+[02:03:31] äh
+[02:03:33] Licht
+[02:03:34] Informationen
+[02:03:35] enthält
+[02:03:36] und
+[02:03:37] da kann man sich jetzt
+[02:03:39] irgendeines nehmen
+[02:03:40] und eins was einem gefällt
+[02:03:44] und weil wir jetzt schon so eine
+[02:03:48] Studio
+[02:03:49] Atmosphäre haben
+[02:03:50] nehme ich einfach mal hier
+[02:03:51] ein
+[02:03:52] HDI von einem echten Studio
+[02:03:53] das kann ich mir ja auch einfach
+[02:03:56] ähm
+[02:03:58] runter
+[02:03:59] laden
+[02:04:00] und dann
+[02:04:10] ähm
+[02:04:11] packe ich das auch wieder
+[02:04:12] in mein Projekt
+[02:04:13] Ordner rein
+[02:04:14] das hier kann ich schließen
+[02:04:28] dann
+[02:04:34] ähm
+[02:04:35] ähm
+[02:04:36] gehe ich in Blender
+[02:04:37] mach dieses Ding hier zu
+[02:04:40] speichern
+[02:04:42] nochmal kurz
+[02:04:43] und ähm
+[02:04:45] ähm
+[02:04:46] dann äh
+[02:04:47] zurück in den Shading
+[02:04:48] Bereich
+[02:04:49] und
+[02:04:54] hier
+[02:04:57] nehme ich jetzt nicht
+[02:04:58] ähm
+[02:05:00] ähm
+[02:05:01] object
+[02:05:02] sondern ich nehme hier
+[02:05:05] world
+[02:05:06] das heißt
+[02:05:07] das hat man glaube ich schon mal
+[02:05:09] da haben wir die
+[02:05:10] strength auf 0 gestellt
+[02:05:11] das ist so die
+[02:05:13] die Umgebung
+[02:05:14] also alles was
+[02:05:16] in der Szene ganz außen ist ganz weit weg
+[02:05:23] und hier kann ich nicht nur eben eine Farbe hin machen
+[02:05:29] sondern eben auch alles was ich mit den Materialien machen kann und dazu gehört eben auch eine image texture
+[02:05:37] da das hier jetzt aber ähm so ein 360 grad panorama ding ist nehmen wir keine normale image texture weil der node das nicht so ganz gut kann mit dem aufhalten und so wir nehmen eine environment texture
+[02:05:54] sieht im grunde genau gleich aus der einzige unterschied ist der ich kann hier äh die projection definieren auch hier wieder äh ein mapping node und ein äh äh
+[02:06:21] das ist auch keine ahnung
+[02:06:31] wieder sowas was ich zu wenig verwende als dass ich das dann immer gleich auf Anhieb weiß ähm mapping nummer dann gibt es eben
+[02:06:46] probieren wir es aus
+[02:07:01] so jetzt haben wir das und das
+[02:07:03] dann ähm
+[02:07:06] kann ich hier die Farbe mit der Farbe verbinden und dann sehe ich dass hier sich was ändert
+[02:07:17] ich mache jetzt mal kurz den Boden hier weg dass man das überhaupt sieht
+[02:07:22] also sieht jetzt hier überall drum herum
+[02:07:25] diese dieses Studio
+[02:07:28] und ähm wenn ich jetzt hier die Strength noch äh vielleicht nicht auf 47,8 stelle sondern auf 1
+[02:07:37] dann ähm
+[02:07:40] wirkt das auch schon mal ein bisschen besser aber noch nicht optimal weil ich habe ja noch meine ganze Lichter an
+[02:07:47] deswegen mache ich mir hier kurz eine äh collection
+[02:07:54] wo ich eben ähm
+[02:08:00] diese Lichter rein mache und dann kann ich die aus aus machen
+[02:08:09] dann sollen die Lichter da drin wirken jetzt nicht mehr auf diese Szene
+[02:08:13] äh und um sicher zu gehen
+[02:08:15] mache ich hier mal auf 0
+[02:08:17] und da sehe ich dass ich eben noch die Lichter drin habe die ich ja vorhin auch drin hatte eben in diese Kugel und das dafür dieses äh
+[02:08:24] äh
+[02:08:26] Subsurf Scattering
+[02:08:28] kann ich das wieder auf 1 machen
+[02:08:31] und
+[02:08:33] jetzt ist es so
+[02:08:37] wenn ich mir das so anschaue
+[02:08:39] ist es
+[02:08:41] dieses Licht hier
+[02:08:43] sehr wahrscheinlich das Hauptlicht
+[02:08:45] das steht jetzt aber hinten
+[02:08:47] das ist vielleicht nicht ganz so praktisch
+[02:08:49] deswegen
+[02:08:51] habe ich hier mir so eine mapping node gemacht
+[02:08:53] der jetzt hoffentlich das tut was ich will
+[02:08:55] ähm
+[02:08:57] weil er erlaubt mir jetzt hier eben diese
+[02:08:59] dieses hdi einfach zu drehen
+[02:09:02] entlang z
+[02:09:06] so dass es eben ähm
+[02:09:08] ja aufrecht bleibt sozusagen
+[02:09:12] aber halt gedreht wird
+[02:09:14] und natürlich kann man da einfach ein bisschen schauen
+[02:09:19] jetzt ist das Licht genau dahinter
+[02:09:21] und
+[02:09:26] vielleicht vielleicht ist mir das zu arg
+[02:09:28] ähm
+[02:09:30] ich hätte es gern ein bisschen an der Seite
+[02:09:32] vielleicht diesmal von rechts
+[02:09:34] dann kommt es eben von rechts
+[02:09:38] wenn ich jetzt diesen Boden wieder aktiviere
+[02:09:40] ist das Problem
+[02:09:42] dass
+[02:09:44] der
+[02:09:46] natürlich jetzt hier alle
+[02:09:48] alle Lichter
+[02:09:53] außerdem hinter der Kamera
+[02:09:55] äh verdeckt und
+[02:09:59] das ist so ein bisschen
+[02:10:01] bisschen
+[02:10:03] der Nachteil bei diesen hdi's
+[02:10:05] ähm
+[02:10:07] weil wenn ich diesen Boden
+[02:10:08] da ja nicht habe
+[02:10:09] oder diese Hohlkehle da ja nicht habe
+[02:10:11] dann äh
+[02:10:12] sehe ich halt dieses hdi im Hintergrund
+[02:10:14] und
+[02:10:16] hab keinen
+[02:10:17] keinen Boden der
+[02:10:18] so spiegeln kann
+[02:10:19] wie jetzt der hier
+[02:10:20] das ist ein bisschen
+[02:10:22] unschön
+[02:10:23] ähm
+[02:10:24] deswegen kann man aber
+[02:10:26] wenn ich es noch zusammenkriege
+[02:10:30] dem Boden sagen
+[02:10:31] dass er
+[02:10:32] ähm
+[02:10:33] dass er
+[02:10:35] ähm
+[02:10:36] dass er
+[02:10:37] nicht
+[02:10:38] also
+[02:10:39] dass er das Licht
+[02:10:40] sozusagen
+[02:10:41] durchlassen soll
+[02:10:43] bin mir jetzt aber
+[02:10:44] gerade nicht hundertprozentig
+[02:10:45] ob das in der Form geht
+[02:10:47] oder wie das geht
+[02:10:48] ähm
+[02:10:49] ähm
+[02:10:51] visibility
+[02:10:58] shading
+[02:10:59] ray visibility
+[02:11:11] genau
+[02:11:12] ähm
+[02:11:15] wenn man das alles abschaltet
+[02:11:19] dann
+[02:11:24] sieht man
+[02:11:26] sieht man
+[02:11:27] dass dieses Ding
+[02:11:28] eben
+[02:11:29] keinen Einfluss mehr hat
+[02:11:30] auf die Belichtung
+[02:11:32] weil
+[02:11:33] das so oder so
+[02:11:34] identisch ist
+[02:11:35] natürlich
+[02:11:39] ist jetzt halt auch diese
+[02:11:41] diese Hohlkehle
+[02:11:42] nicht mehr so schön
+[02:11:43] ähm
+[02:11:45] das hier auf dem Boden
+[02:11:46] haben wir trotzdem noch
+[02:11:47] immerhin
+[02:11:48] immerhin
+[02:11:54] kann man dann auch immer
+[02:11:55] schauen
+[02:11:56] ja
+[02:12:00] genau
+[02:12:01] jetzt habe ich hier in dieser
+[02:12:02] Blase
+[02:12:03] in dieser Seifenblase eben
+[02:12:04] genau dieses Licht drin
+[02:12:05] und was sich da drin
+[02:12:06] äh
+[02:12:07] bricht
+[02:12:08] und dann kann man auch sehen
+[02:12:11] welche
+[02:12:12] Kanäle eben dafür sorgen
+[02:12:16] dass das eine oder andere
+[02:12:18] durchgeht oder nicht geht
+[02:12:19] in dem Fall ist Transmission
+[02:12:21] das was eben verhindert
+[02:12:23] dass diese
+[02:12:25] ähm
+[02:12:27] dass in der Transmission
+[02:12:28] das Hintergrundbild zu sehen ist
+[02:12:30] oder halt nicht zu sehen ist
+[02:12:33] was aber
+[02:12:34] auch die Frage ist
+[02:12:36] was jetzt auch nicht
+[02:12:37] sehr realistisch aussieht
+[02:12:39] wenn ich nur das hier sehe
+[02:12:40] und dann diese Leuchte da drin
+[02:12:42] ähm
+[02:12:44] Shadow
+[02:12:45] ist auf jeden Fall eben
+[02:12:46] das was dafür sorgt
+[02:12:47] dass äh
+[02:12:48] gar kein Licht von da hinten kommt
+[02:12:50] das heißt
+[02:12:52] das kann man
+[02:12:53] deaktivieren zum Beispiel
+[02:12:55] Raycast
+[02:12:56] weiß ich gerade nicht
+[02:12:57] was das jetzt in der Form
+[02:12:58] großartig macht
+[02:12:59] Volume Scatter
+[02:13:01] macht eigentlich auch nichts
+[02:13:03] ähm
+[02:13:04] irgendwie nicht so aus
+[02:13:19] Glossy
+[02:13:21] kann man auch rauslassen
+[02:13:22] ja
+[02:13:23] also es sieht halt jetzt nicht so aus
+[02:13:24] wie das andere
+[02:13:26] weil hier eben jetzt der Hintergrund
+[02:13:28] mit der Belichtung
+[02:13:29] vom Hintergrund fehlt
+[02:13:31] aber so kann man
+[02:13:33] so einen
+[02:13:34] Studio
+[02:13:35] Shot
+[02:13:36] auf jeden Fall machen
+[02:13:37] und
+[02:13:40] wenn man jetzt hier nicht so
+[02:13:43] diese Hohlkehle braucht
+[02:13:45] ich mach da mal wieder alles an
+[02:13:46] sondern
+[02:13:50] ähm
+[02:13:51] man
+[02:13:52] einfach
+[02:13:53] irgendwie in einen anderen Boden
+[02:13:55] nehmen kann
+[02:13:57] äh
+[02:13:58] theoretisch kann man ja auch sowas machen
+[02:14:00] dass
+[02:14:01] das
+[02:14:02] hier
+[02:14:06] hier auf dem Boden liegen
+[02:14:07] könnte
+[02:14:08] so wie es jetzt hier ist
+[02:14:09] und
+[02:14:12] dann
+[02:14:13] ähm
+[02:14:14] ähm
+[02:14:15] noch so eine Plane hinzufügen
+[02:14:17] das
+[02:14:18] was
+[02:14:23] was ich wirklich schon
+[02:14:24] eine Weile nicht mehr probiert habe
+[02:14:27] so
+[02:14:31] weil es gibt nämlich
+[02:14:32] äh
+[02:14:33] hier
+[02:14:34] einen
+[02:14:35] Shadow
+[02:14:36] Catcher
+[02:14:39] das hat sogar das erste Mal funktioniert
+[02:14:40] dieses Ding macht nichts anderes als nur
+[02:14:44] die
+[02:14:45] Spiegelungen und
+[02:14:47] äh
+[02:14:48] Schatten von den Objekten zu nehmen
+[02:14:51] und darzustellen
+[02:14:52] so
+[02:14:53] wenn ich mal von hier drauf schaue
+[02:14:55] sieht man jetzt hier eben die Schatten
+[02:14:57] aber
+[02:14:59] sonst den kompletten Hintergrund
+[02:15:01] und
+[02:15:02] wenn ich sowas dann
+[02:15:06] ähm
+[02:15:07] ähm
+[02:15:08] ähm
+[02:15:09] ähm
+[02:15:10] gut
+[02:15:11] vom Hintergrund her passt das jetzt nicht so optimal
+[02:15:13] aber
+[02:15:14] so kann ich eben solche
+[02:15:15] solche
+[02:15:16] äh
+[02:15:17] objekte
+[02:15:18] in
+[02:15:19] so hdi-Szenen rein
+[02:15:20] reinstellen
+[02:15:21] sozusagen
+[02:15:22] ich nehme ja da gerade mal noch
+[02:15:25] ähm
+[02:15:26] ähm
+[02:15:27] ein
+[02:15:28] anderes
+[02:15:31] weil
+[02:15:32] da vielleicht so eine Außenszene ein bisschen besser ist
+[02:15:35] an sich ist es relativ egal aber
+[02:15:47] also
+[02:15:48] halt
+[02:15:49] irgend
+[02:15:50] irgendwas vielleicht bei Sonne
+[02:15:51] runter
+[02:15:59] und
+[02:16:00] ähm
+[02:16:02] ähm
+[02:16:03] nehmen
+[02:16:04] das
+[02:16:05] eben statt diesem
+[02:16:06] achso
+[02:16:07] eine Fertelordner
+[02:16:08] dann habe ich das
+[02:16:34] eben da drin
+[02:16:35] da sieht man jetzt auch dass die
+[02:16:38] ähm
+[02:16:39] also dass die Schatten ganz anders sind
+[02:16:41] das hat jetzt eben damit zu tun dass es hier eben Sonnenlicht ist
+[02:16:44] was ein kleines Punktlicht ist
+[02:16:47] deswegen gibt es harte Schatten
+[02:16:49] und
+[02:16:51] äh
+[02:16:55] von der
+[02:16:56] Größe her
+[02:16:57] und von der Position
+[02:16:59] keine Ahnung
+[02:17:01] vielleicht irgendwas in die Richtung
+[02:17:02] was
+[02:17:08] hier jetzt wichtig ist neben dem Shadowcatcher
+[02:17:10] ist eben auch die Ray Visibility
+[02:17:13] weil
+[02:17:14] die
+[02:17:15] Plane jetzt
+[02:17:16] äh
+[02:17:17] gerade in den Spiegelungen wie man sieht
+[02:17:18] und eben hier in diesem
+[02:17:20] transparenten
+[02:17:22] Material noch sichtbar ist
+[02:17:24] deswegen mache ich das da mal raus
+[02:17:27] und
+[02:17:28] Clossy raus
+[02:17:29] die
+[02:17:30] Fuse
+[02:17:32] macht keinen großen Unterschied aber
+[02:17:34] mache ich auch raus
+[02:17:35] Kamera lasse ich an wegen dem Schatten
+[02:17:38] der Rest ist relativ egal
+[02:17:45] genau
+[02:17:47] und äh
+[02:17:48] so kann ich
+[02:17:49] wenn ich so ein
+[02:17:51] hdi verwende
+[02:17:52] die Szene
+[02:17:53] äh
+[02:17:54] ja
+[02:17:55] sehr einfach eben
+[02:17:56] so
+[02:17:57] so darstellen
+[02:17:58] als würde das Zeug sich halt in dieser
+[02:18:00] Szene befinden
+[02:18:02] ist nicht perfekt und sieht jetzt nicht
+[02:18:04] übermäßig realistisch aus
+[02:18:06] viele von denen ähm
+[02:18:09] hdi
+[02:18:10] gibt es auch in 8k mittlerweile
+[02:18:12] das würde hier ein bisschen helfen
+[02:18:13] weil
+[02:18:14] der Teil jetzt halt ziemlich scharf ist und der Hintergrund nicht
+[02:18:17] aber
+[02:18:20] ist vielleicht
+[02:18:21] ist vielleicht schöner als äh
+[02:18:23] das Ding einfach irgendwie fliegen zu lassen
+[02:18:26] genau
+[02:18:29] das wäre
+[02:18:30] eben ähm
+[02:18:32] Shadowcatcher
+[02:18:37] das Thema Licht
+[02:18:40] eine Sache
+[02:18:41] will ich
+[02:18:43] noch kurz
+[02:18:44] machen
+[02:18:45] und zwar
+[02:18:57] ähm
+[02:18:59] wenn ich jetzt wieder das Lichtsetup aktiviere
+[02:19:02] und
+[02:19:04] hier
+[02:19:06] ähm
+[02:19:07] wieder schwarz mache
+[02:19:11] boden
+[02:19:18] hole
+[02:19:20] ähm
+[02:19:21] dann sieht es eben wieder so aus wie vorhin
+[02:19:25] und wir hatten ja beim letzten mal noch diesen
+[02:19:29] Volume
+[02:19:31] Shader
+[02:19:32] der jetzt
+[02:19:36] für das hier natürlich ein bisschen zu extrem ist
+[02:19:39] aber
+[02:19:40] gerade jetzt in Verbindung mit solchen
+[02:19:42] ähm
+[02:19:43] langweiligen in Anführungszeichen
+[02:19:46] Studio Shots
+[02:19:47] ähm
+[02:19:48] ist es teilweise ganz
+[02:19:50] ganz cool wenn man da so ein bisschen was äh
+[02:19:52] äh
+[02:19:53] mit mit rein machen kann
+[02:19:54] und zwar
+[02:20:01] Emotion haben wir aus
+[02:20:05] das ist gut
+[02:20:06] äh
+[02:20:07] Blackbody
+[02:20:08] ist hier gerade leider auch nichts
+[02:20:11] das heißt wir müssen jetzt hier erstmal
+[02:20:14] ähm
+[02:20:15] mit der Density arbeiten
+[02:20:17] und
+[02:20:19] mit der Farbe
+[02:20:20] die Farbe
+[02:20:21] nehmen wir da
+[02:20:29] ich lasse es einfach mal so äh
+[02:20:33] einfach ein weiß
+[02:20:35] und
+[02:20:36] diese Density
+[02:20:38] ist ja jetzt wieder
+[02:20:40] das was eben
+[02:20:41] dafür sorgt dass
+[02:20:43] zum einen
+[02:20:44] sich jetzt hier so ähm
+[02:20:47] ähm
+[02:20:48] sich so ein bisschen unterscheidet
+[02:20:52] also von der Dichte her
+[02:20:54] und
+[02:20:57] die Skalierung
+[02:21:00] von dem Noise
+[02:21:02] definiert
+[02:21:04] einfach nur
+[02:21:05] wie groß
+[02:21:06] jetzt hier eben diese
+[02:21:07] diese Bereiche sind
+[02:21:11] weil man da jetzt gerade einfach
+[02:21:13] echt nicht viel sieht
+[02:21:14] deswegen ähm
+[02:21:25] mache ich jetzt hier als erstes mal
+[02:21:27] so ein Mix
+[02:21:29] ähm
+[02:21:31] ähm
+[02:21:32] Note dazwischen
+[02:21:33] ähm
+[02:21:34] und der
+[02:21:35] ich zum Beispiel
+[02:21:38] 0,5 einstellen
+[02:21:39] das ist immer noch sehr
+[02:21:42] 0,9
+[02:21:43] ja
+[02:21:44] und
+[02:21:48] das reicht
+[02:21:49] fast schon
+[02:21:50] finde ich
+[02:21:51] das
+[02:21:52] wenn wir dann jetzt hier
+[02:21:55] diese
+[02:21:56] diese Brightness
+[02:21:57] und Contrast
+[02:21:58] Geschichte noch ein bisschen
+[02:21:59] verändert
+[02:22:03] irgendwas in die Richtung
+[02:22:08] ähm
+[02:22:09] genau
+[02:22:10] dann
+[02:22:11] hier sieht man es ganz gut an dem Licht
+[02:22:13] weil das Licht eben
+[02:22:14] hier in dem Volume direkt irgendeine Auswirkung hat
+[02:22:17] das heißt
+[02:22:19] ist
+[02:22:20] so
+[02:22:21] kein
+[02:22:22] kein Nebel
+[02:22:23] so ein bisschen Nebel
+[02:22:25] und
+[02:22:27] nimmt natürlich erstmal ein bisschen Kontrast aus der Szene raus
+[02:22:33] aber
+[02:22:36] ich finde es hat ein bisschen was
+[02:22:41] würde ich das jetzt hier auch einfach mal lassen
+[02:22:49] mal lassen
+[02:22:53] genau
+[02:22:54] Licht das ist eigentlich so
+[02:22:55] für uns
+[02:22:56] das was ausreicht für Licht Setup
+[02:23:00] ähm
+[02:23:01] Themen
+[02:23:02] wichtig
+[02:23:05] wäre
+[02:23:06] noch die Kamera
+[02:23:08] die haben wir uns ja jetzt hier vorhin gemacht
+[02:23:12] diese Kamera 001 bei mir
+[02:23:14] die ist hier auch ausgerichtet
+[02:23:17] und
+[02:23:19] wenn ich die anklicke
+[02:23:21] dann habe ich hier unten
+[02:23:23] äh
+[02:23:26] dieses kleine Icon
+[02:23:27] das aussieht wie eine Kamera
+[02:23:28] und da kann ich eben die
+[02:23:30] Sachen für die Kamera einstellen
+[02:23:32] der Typ
+[02:23:37] ist
+[02:23:38] entweder
+[02:23:39] ganz normal
+[02:23:40] Perspektiv
+[02:23:41] oder
+[02:23:43] Orthographisch
+[02:23:44] Orthographisch
+[02:23:45] ist eben
+[02:23:46] äh diese
+[02:23:47] diese Art
+[02:23:48] der Darstellung
+[02:23:49] ähm
+[02:23:50] wo keine Stützen der Linien entstehen
+[02:23:52] weil es nicht verzerrt wird
+[02:23:54] und
+[02:23:55] die
+[02:23:56] perspektivische
+[02:23:57] ach
+[02:23:58] naja
+[02:23:59] jetzt bin ich gerade sowieso raus aus dem
+[02:24:00] aus der Ansicht
+[02:24:03] ähm
+[02:24:04] und die
+[02:24:05] perspektivische
+[02:24:07] ist ebenso wie wir es sehen
+[02:24:09] und wie auch die ganzen
+[02:24:11] die ganzen Kameras äh funktionieren
+[02:24:13] die man so kennt
+[02:24:14] ähm
+[02:24:20] bei der würde ich auch bleiben
+[02:24:22] also
+[02:24:24] außer jemand
+[02:24:26] jemand will
+[02:24:26] Orthographisch das ganze machen
+[02:24:28] kann man natürlich auch
+[02:24:30] ähm
+[02:24:30] dann hat das
+[02:24:32] so ein bisschen
+[02:24:32] mehr so einen
+[02:24:34] technischen Flair
+[02:24:36] und so
+[02:24:39] ja
+[02:24:45] das
+[02:24:46] wirkt dann
+[02:24:47] wirkt dann
+[02:24:48] ja
+[02:24:49] wirkt dann auch technisch auch
+[02:24:51] keine Ahnung
+[02:24:52] kann man im Grunde machen wie man will
+[02:24:54] ähm
+[02:24:55] ich finde Perspektiv gar nicht schlecht
+[02:24:58] ähm
+[02:24:59] man hat dann auch die
+[02:25:00] Möglichkeit hier die
+[02:25:02] äh
+[02:25:03] Brennweite zu verändern
+[02:25:04] wie bei einer richtigen Kamera
+[02:25:06] also jetzt hier
+[02:25:07] Standard ist erstmal auf Kleinbild
+[02:25:10] gerechnet äh
+[02:25:11] 18mm also sehr weitwinklig
+[02:25:14] oder dann
+[02:25:15] langsam in den Telebereich gehend
+[02:25:18] und das hat dann halt auch die gleichen Effekte
+[02:25:20] wie es das ganze bei
+[02:25:21] bei
+[02:25:23] einer richtigen Kamera auch hat
+[02:25:24] was jetzt irgendwie die Verdichtung
+[02:25:27] äh
+[02:25:29] von den Objekten angeht
+[02:25:31] und die Verzerrung von den Objekten angeht
+[02:25:33] und so weiter
+[02:25:34] ich würde
+[02:25:38] einfach mal
+[02:25:39] vielleicht so auf 70 gehen
+[02:25:41] dann ist alles hier schön mit drin
+[02:25:44] und ähm
+[02:25:47] shift
+[02:25:48] damit kann ich eben
+[02:25:50] den Kamerasensor sozusagen hin und her bewegen
+[02:25:54] ähm
+[02:25:55] was den Vorteil hat dass
+[02:25:57] wenn jetzt hier
+[02:25:58] die Position von der Kamera eigentlich ganz gut ist
+[02:26:01] und ich die vielleicht
+[02:26:03] sogar animiert habe
+[02:26:05] den Kamerapfad
+[02:26:06] und
+[02:26:08] bei irgendeinem Bereich ist dann halt irgendwie das was ich eigentlich aufnehmen will
+[02:26:12] nicht ganz im Frame
+[02:26:14] dann kann ich hier
+[02:26:16] eben
+[02:26:17] den Sensor ein bisschen verschieben
+[02:26:20] in
+[02:26:21] x- und y-Richtung
+[02:26:23] und auch hier haben wir eben das Clipping
+[02:26:25] äh
+[02:26:26] wie bei der Editorkamera
+[02:26:27] genau
+[02:26:30] was kann ich noch einstellen
+[02:26:32] Sensor
+[02:26:33] Größe
+[02:26:34] aktuell
+[02:26:35] und Standard ist eben diese 36mm wie Kleinbild
+[02:26:37] ähm
+[02:26:39] man kann hier Presets
+[02:26:42] speichern und abrufen
+[02:26:45] da sind aber meist nicht so die neuesten
+[02:26:48] Kameras mit bei als Beispiel
+[02:26:52] ähm
+[02:26:53] die wichtigsten hat man auf jeden Fall
+[02:26:56] also
+[02:26:57] äh
+[02:26:58] Fullframe
+[02:26:59] das ist das was eingestellt ist Standard
+[02:27:01] dann gibt es APS-C
+[02:27:02] das sind
+[02:27:03] die ein bisschen kleineren Sensoren
+[02:27:05] dann gibt es hier oben Digi
+[02:27:07] ähm
+[02:27:08] Handy Sensoren
+[02:27:10] und
+[02:27:13] so weiter
+[02:27:14] ich lasse es jetzt einfach mal auf Fullframe
+[02:27:16] und
+[02:27:18] dann gibt es noch einen Bereich
+[02:27:21] der
+[02:27:22] interessant ist
+[02:27:25] Depth of Field
+[02:27:27] also
+[02:27:28] Schärfentiefe
+[02:27:29] oder Tiefenschärfe
+[02:27:30] keine Ahnung
+[02:27:31] ähm
+[02:27:33] hier wird eben
+[02:27:34] das Verhalten von der Kamera
+[02:27:35] beziehungsweise
+[02:27:36] eher vom Objektiv simuliert
+[02:27:38] ähm
+[02:27:39] wie
+[02:27:40] mit
+[02:27:41] Fokus und
+[02:27:43] äh
+[02:27:44] ja
+[02:27:45] Unfokus
+[02:27:46] also
+[02:27:47] unschärfe
+[02:27:48] Bereichen umgegangen wird
+[02:27:49] ähm
+[02:27:50] dafür kann ich wie bei einer richtigen Kamera eben auch die
+[02:27:53] Blende einstellen
+[02:27:55] größere Blendenzahl
+[02:27:57] ergibt
+[02:27:59] einen
+[02:28:00] größeren Schärfebereich
+[02:28:01] und solche Dinge
+[02:28:02] ähm
+[02:28:04] und natürlich
+[02:28:05] Fokus Distanz kann ich auch ähm
+[02:28:07] machen
+[02:28:09] was ganz praktisch ist
+[02:28:10] weil ich sonst hier eben alles unscharf habe
+[02:28:12] aber
+[02:28:13] die
+[02:28:15] hat das Problem
+[02:28:17] äh
+[02:28:19] wie vorhin
+[02:28:21] äh
+[02:28:22] dass dieses Volume die ganze Zeit ausgewählt wird
+[02:28:25] oder irgendwas anderes
+[02:28:28] deswegen mache ich es jetzt einfach mal von Hand
+[02:28:32] wie man es sieht äh
+[02:28:42] äh
+[02:28:43] muss
+[02:28:44] muss ich ziemlich
+[02:28:45] ziemlich nah ran
+[02:28:46] also irgendwie so
+[02:28:48] im Bereich von 20 bis 30 cm
+[02:28:52] sind die ganzen Objekte
+[02:28:54] und bei einer Blende von 2,8 bei so einem großen Sensor
+[02:29:02] ähm
+[02:29:04] ist hier jetzt eben
+[02:29:06] sehr viel unscharf
+[02:29:08] das ist auch so
+[02:29:12] mit ein Grundschwiss
+[02:29:13] wo man schon am Anfang darauf achten sollte
+[02:29:15] dass man seine Objekte in der richtigen Größe
+[02:29:17] macht
+[02:29:19] weil die Größe hier natürlich äh
+[02:29:22] ein wichtiger Faktor ist
+[02:29:23] und
+[02:29:25] ich jetzt hier
+[02:29:27] im Prinzip
+[02:29:29] sowas
+[02:29:33] wie ein Makroobjektiv
+[02:29:35] habe
+[02:29:36] ähm
+[02:29:37] und das Problem habe
+[02:29:38] dass hier eben
+[02:29:39] jetzt
+[02:29:56] nicht so wie bei einer echten Kamera
+[02:29:57] wo dann irgendwann mal Beugungsunschärfe
+[02:29:59] das ganze wieder unscharf macht
+[02:30:01] das passiert hier
+[02:30:02] äh
+[02:30:03] zum Glück nicht
+[02:30:04] deswegen kann ich da eine Blende von 32 reinmachen
+[02:30:06] habe dann hier die
+[02:30:08] die vorderen Objekte auf jeden Fall scharf
+[02:30:10] und da hinten so ein bisschen unscharf
+[02:30:12] was
+[02:30:14] eine ganz nette Wirkung ist
+[02:30:16] ja das ist schon wieder zu arg
+[02:30:22] irgendwas in dem Bereich
+[02:30:27] wenn man es ein bisschen unscharf schärfen mag
+[02:30:29] dann 28
+[02:30:31] genau
+[02:30:32] wenn man jetzt das eben nicht so kleinteilig hat
+[02:30:35] wie ich jetzt hier
+[02:30:36] ähm
+[02:30:37] sondern
+[02:30:38] zehnmal so groß
+[02:30:39] dann ist eben
+[02:30:41] mit einem F-Stop von 28
+[02:30:43] und einer Fokus Distanz von 20 cm
+[02:30:46] äh
+[02:30:47] nicht das scharf was man haben will
+[02:30:49] das heißt die Fokus Distanz muss man
+[02:30:51] dann entsprechend eben auch vergrößern
+[02:30:53] und je weiter das Objekt vom Objektiv entfernt ist
+[02:30:56] und je
+[02:30:58] ähm
+[02:31:01] kleiner die Blende
+[02:31:02] also je größer diese Zahl ist
+[02:31:04] umso mehr ist eben
+[02:31:05] scharf
+[02:31:06] das heißt diesen Effekt würde ich dann
+[02:31:08] nicht so einfach hinbekommen wie jetzt
+[02:31:10] beziehungsweise ich müsste halt nicht bis 28 gehen
+[02:31:12] ansonsten gibt es bei den Kameras
+[02:31:18] für uns jetzt eigentlich nichts
+[02:31:19] großartig zu
+[02:31:21] zu beachten
+[02:31:23] so man kann hier
+[02:31:25] alle möglichen Sachen noch mit rein nehmen
+[02:31:28] aber
+[02:31:29] ja
+[02:31:31] für uns eigentlich irrelevant
+[02:31:36] wichtiger
+[02:31:37] für mich
+[02:31:38] ist jetzt
+[02:31:39] äh
+[02:31:40] fast
+[02:31:41] als letztes
+[02:31:42] äh
+[02:31:43] noch der Teil mit den Render Einstellungen
+[02:31:45] weil wir haben ja zwei verschiedene
+[02:31:48] Render Engines
+[02:31:49] standardmäßig
+[02:31:50] in
+[02:31:51] Blender
+[02:31:52] dabei
+[02:31:53] Cycles
+[02:31:54] was ich die ganze Zeit verwendet habe
+[02:31:56] und Eevee
+[02:31:58] Eevee
+[02:31:59] ist ein
+[02:32:01] ähm
+[02:32:02] ja
+[02:32:03] mehr oder weniger Realtime
+[02:32:04] Renderer
+[02:32:05] den bekommt man schon auch so hin dass er nicht
+[02:32:08] Realtime
+[02:32:09] rendert
+[02:32:10] aber er ist auf jeden Fall sehr viel schneller als Cycles
+[02:32:14] ähm
+[02:32:15] was einfach
+[02:32:16] daran liegt wie der
+[02:32:18] wie der funktioniert
+[02:32:19] Cycles ist eine
+[02:32:22] eine Simulation von Licht sozusagen
+[02:32:24] bis zu einem gewissen Punkt
+[02:32:26] ähm
+[02:32:27] also Cycles macht keine spektrale äh
+[02:32:31] äh
+[02:32:32] renderings
+[02:32:33] oder Simulation
+[02:32:34] aber alles andere ist da ziemlich
+[02:32:37] äh
+[02:32:38] ziemlich äh
+[02:32:39] ja
+[02:32:40] in die
+[02:32:41] realistische Richtung getrimmt
+[02:32:42] ähm
+[02:32:43] Eevee geht einen anderen Weg
+[02:32:44] ähm
+[02:32:45] Eevee geht einen anderen Weg
+[02:32:47] mehr so den Weg wie Game Engines
+[02:32:49] auf jeden Fall vor Raytracing ging
+[02:32:52] ähm
+[02:32:54] und deswegen ist er halt einfach schneller
+[02:32:56] da wird am Anfang einmal relativ viel vorberechnet
+[02:32:59] und dann äh
+[02:33:00] kann man hier halt
+[02:33:02] wirklich
+[02:33:03] fast in Echtzeit
+[02:33:06] ähm
+[02:33:07] durch die Szene
+[02:33:09] navigieren
+[02:33:11] und muss nicht warten bis es
+[02:33:13] großartig gerendert hat
+[02:33:15] von den Einstellungen her
+[02:33:18] würde ich
+[02:33:19] persönlich äh
+[02:33:20] auf jeden Fall die Standardeinstellung ändern
+[02:33:23] selbst für
+[02:33:26] äh
+[02:33:27] fertige Rendering
+[02:33:28] finde ich 64 Samples zu wenig
+[02:33:30] Standard jetzt hier im Viewport sind 16
+[02:33:33] ich hatte
+[02:33:37] ich hatte mal eine Animation gemacht mit Eevee
+[02:33:40] ähm
+[02:33:41] und das war dann sowas wo es auf jeden Fall nicht mehr realtime war
+[02:33:44] aber trotzdem noch um einiges schneller als Cycles
+[02:33:46] ich glaube da hätte ich
+[02:33:48] 4000 Samples pro Bild
+[02:33:50] irgendwas in die Richtung
+[02:33:52] das ist jetzt
+[02:33:53] für uns wahrscheinlich overkill
+[02:33:55] aber
+[02:33:56] irgendwie so in den Bereich von
+[02:33:58] 1024 oder so würde ich wahrscheinlich schon mal
+[02:34:02] schon mal schauen wollen
+[02:34:05] zumal ja
+[02:34:07] am Ende nur ein
+[02:34:10] ähm
+[02:34:12] einziges Bild dabei rauskommt und keine
+[02:34:16] Animation
+[02:34:17] genau
+[02:34:22] also
+[02:34:23] 1024
+[02:34:24] wird hier schon
+[02:34:25] gerade in den Schatten wo es immer am meisten irgendwie noch so körnig ist
+[02:34:30] wird es schon besser
+[02:34:31] das sieht ganz gut aus so
+[02:34:33] für ein Viewport ist es egal
+[02:34:36] beim Rendering
+[02:34:37] ist äh
+[02:34:38] Shadows sowieso aktiv
+[02:34:39] was aber das genau macht weiß ich nicht
+[02:34:45] und ähm
+[02:34:50] dann kann man hier eben
+[02:34:52] die verschiedenen Einstellungen machen
+[02:34:54] was ich auch noch kurz zeigen will ist bei den Lichtern
+[02:34:58] bevor wir die Einstellungen weitermachen
+[02:35:00] die haben
+[02:35:01] die haben
+[02:35:02] in Abhängigkeit von der Render Engine auch noch Settings
+[02:35:06] zum Beispiel kann ich hier bei dem
+[02:35:09] ähm
+[02:35:10] Eevee
+[02:35:11] kann ich die Schatten deaktivieren
+[02:35:12] von Lichtern
+[02:35:13] das geht bei Cycles nicht
+[02:35:16] weil Cycles halt
+[02:35:18] sagt
+[02:35:19] in der Wirklichkeit kannst du das auch nicht machen
+[02:35:22] ähm
+[02:35:23] deswegen haben die
+[02:35:25] hier halt eben die Möglichkeit das zu machen
+[02:35:27] hier sind die Einstellungen dafür äh
+[02:35:34] im Grunde
+[02:35:36] kann man eigentlich
+[02:35:38] kann man eigentlich damit klarkommen
+[02:35:40] indem man die Samples hochstellt
+[02:35:42] beim Rendering auf jeden Fall
+[02:35:44] Shadows natürlich aktiv lässt ähm
+[02:35:48] Raytracing aktiviert
+[02:35:50] jetzt wartet
+[02:35:56] Raytracing macht jetzt in dem Fall eben äh
+[02:36:05] so ein Szenen
+[02:36:07] äh Raytracing
+[02:36:09] das heißt da wird eben alles in der Szene ähm
+[02:36:13] hergenommen
+[02:36:15] auch für solche Spiegelungen und alles
+[02:36:17] sieht man jetzt hier in den Würfel
+[02:36:19] da spiegelt sich jetzt auch der Boden
+[02:36:21] das war davor eben nicht
+[02:36:23] hier unten ist es jetzt heller weil es sich da eben ausspiegelt
+[02:36:25] was hier noch nicht funktioniert
+[02:36:27] äh so hübsch ist eben
+[02:36:29] diese Blase
+[02:36:31] aber
+[02:36:32] zu dem Thema kommen wir dann auch gleich
+[02:36:34] was man machen kann ist
+[02:36:39] hier bei den Shadows theoretisch schon
+[02:36:41] das ein bisschen hochstellen alles
+[02:36:43] dadurch dass wir wirklich dann
+[02:36:45] nur ein Bild rendern am Ende
+[02:36:47] ähm
+[02:36:49] ist es ja jetzt nicht so dass das Ding
+[02:36:51] auf jeden Fall realtime laufen muss
+[02:36:53] das heißt wir können da schon so ein bisschen
+[02:36:57] bisschen die die Einstellungen auch ähm
+[02:37:03] äh besser einstellen
+[02:37:05] Volume Shadows bringen jetzt uns hier grad nichts
+[02:37:09] das lassen wir auch
+[02:37:11] Light Paths ähm
+[02:37:15] lassen wir auch
+[02:37:16] auf Standard
+[02:37:17] bei Raytracing
+[02:37:19] kann man noch ein paar Sachen einstellen
+[02:37:21] äh zum einen
+[02:37:23] hier die Resolution
+[02:37:25] die ist
+[02:37:27] standardmäßig auf 1 zu 2
+[02:37:29] 1 zu 1 ist halt die volle Auflösung
+[02:37:31] das heißt dann
+[02:37:33] wirklich alles äh
+[02:37:35] an Informationen für
+[02:37:37] die Berechnung
+[02:37:39] die Methode
+[02:37:41] Screen Trace ist äh
+[02:37:43] für uns auf jeden Fall die richtige
+[02:37:45] weil die eben
+[02:37:47] die komplette
+[02:37:49] Szene äh
+[02:37:51] äh beachtet
+[02:37:52] und
+[02:37:54] Light Probe
+[02:37:55] müsste man
+[02:37:56] manuell solche
+[02:37:57] Light Probes
+[02:37:59] also so Lichtsensoren
+[02:38:00] setzen die dann
+[02:38:01] an diesem Punkt
+[02:38:02] die Lichtmenge
+[02:38:05] aufnimmt
+[02:38:06] und speichert
+[02:38:07] so
+[02:38:09] so
+[02:38:10] hier die
+[02:38:13] die Einstellungen
+[02:38:14] dafür
+[02:38:15] ja
+[02:38:16] kann man
+[02:38:17] kann man lassen
+[02:38:18] man kann die Precision
+[02:38:19] ein bisschen hoch stellen
+[02:38:20] wobei
+[02:38:21] das für uns meist
+[02:38:22] eigentlich keinen großen Unterschied
+[02:38:23] macht
+[02:38:25] die neue
+[02:38:26] Single ist noch ganz interessant
+[02:38:27] ist aber sowieso
+[02:38:28] an
+[02:38:29] sorgt eben dafür dass
+[02:38:31] ähm
+[02:38:32] man sich nicht
+[02:38:33] auf die ganzen Samples
+[02:38:35] verlassen muss
+[02:38:36] um hier diese
+[02:38:38] dieses neues raus zu bekommen
+[02:38:40] raus zu bekommen
+[02:38:42] und das Fast CGI
+[02:38:44] Approximation
+[02:38:46] ist ähm
+[02:38:50] da
+[02:38:51] wird hier so ein bisschen
+[02:38:53] dieses Global Illumination ähm
+[02:38:56] mit rein simuliert
+[02:38:58] wo eben
+[02:38:59] Licht
+[02:39:01] was
+[02:39:02] irgendwo hin
+[02:39:03] trifft
+[02:39:04] abge
+[02:39:06] abgebounced wird
+[02:39:07] und dann
+[02:39:08] irgendwo anders hin
+[02:39:09] trifft
+[02:39:10] und
+[02:39:12] auch da
+[02:39:13] kann man
+[02:39:14] die
+[02:39:15] Einstellung
+[02:39:16] ein bisschen
+[02:39:17] erhöhen
+[02:39:18] um den Effekt
+[02:39:19] ein bisschen besser zu haben
+[02:39:21] ein bisschen besser zu haben
+[02:39:22] oder stärker zu haben
+[02:39:24] weil es eigentlich ganz nett aussieht
+[02:39:28] ähm
+[02:39:30] da bin ich mir jetzt nicht sicher
+[02:39:37] welche Einstellung besser ist
+[02:39:38] eine höhere glaube ich
+[02:39:40] ja
+[02:39:43] eine höhere
+[02:39:44] so
+[02:39:48] was in die Richtung
+[02:39:49] auch das
+[02:39:50] kann man auf Standard lassen
+[02:39:51] also wie gesagt
+[02:39:52] wichtig
+[02:39:53] äh
+[02:39:54] Raytracing an
+[02:39:55] und
+[02:39:56] die
+[02:39:57] äh
+[02:39:58] Render Samples auf jeden Fall
+[02:39:59] höher
+[02:40:00] setzen
+[02:40:01] die
+[02:40:02] restlichen Einstellungen
+[02:40:04] kann
+[02:40:07] oder kann
+[02:40:08] wenn man es nicht
+[02:40:09] wirklich als Animation haben will
+[02:40:11] schon auch die
+[02:40:12] alle noch ein bisschen hoch stellen
+[02:40:14] Curves
+[02:40:15] Pass
+[02:40:16] Simplify
+[02:40:17] braucht man nicht
+[02:40:18] Step for Field
+[02:40:20] äh
+[02:40:21] haben wir ja in der Kamera eingestellt
+[02:40:22] hier kann man einfach noch
+[02:40:23] so ein bisschen die
+[02:40:24] äh
+[02:40:25] Wirkung davon
+[02:40:26] ändern
+[02:40:30] und äh
+[02:40:33] der Rest ist eigentlich für uns
+[02:40:34] irrelevant
+[02:40:35] und
+[02:40:36] uninteressant
+[02:40:37] hier bei Performance
+[02:40:41] ja kann man auch
+[02:40:42] Dinge
+[02:40:43] noch
+[02:40:44] verbessern
+[02:40:45] also der Shadow Pool
+[02:40:46] das sind die Shadow Maps
+[02:40:47] kann man ein bisschen mehr
+[02:40:48] Platz geben
+[02:40:49] dann kann der die Größe berechnen
+[02:40:50] und so weiter
+[02:40:51] aber
+[02:40:52] ja
+[02:40:53] brauchen wir nicht
+[02:40:54] so
+[02:40:55] ist das
+[02:40:56] ist das nicht schlecht
+[02:40:58] sieht anders aus als bei
+[02:40:59] äh
+[02:41:00] Cycles
+[02:41:01] klar
+[02:41:02] sieht jetzt aber
+[02:41:03] nicht unbedingt schlecht aus
+[02:41:04] vielleicht wäre es mir hier hinten ein bisschen zu hell
+[02:41:06] aber sonst
+[02:41:07] kann man das auf jeden Fall lassen
+[02:41:09] wenn wir jetzt mal hier vorne zu dieser
+[02:41:13] Blase kurz nochmal kommen
+[02:41:15] ähm
+[02:41:17] die hat ja
+[02:41:20] unser Material
+[02:41:26] da gibt es dieses
+[02:41:29] Thinwall
+[02:41:30] das bringt aber glaube ich nix an der Stelle
+[02:41:32] nö
+[02:41:36] thickness auch nicht
+[02:41:40] ähm
+[02:41:40] ähm
+[02:41:42] ähm
+[02:41:42] ähm
+[02:41:44] es gibt
+[02:41:44] ähm
+[02:41:46] hier die Möglichkeit
+[02:41:46] die Möglichkeit
+[02:41:48] raytraced
+[02:41:48] transmission
+[02:41:50] zu aktivieren
+[02:41:50] und dann funktioniert das auch
+[02:41:52] also so transparente äh
+[02:41:56] äh
+[02:41:56] materialien natürlich
+[02:41:58] das was wir hier hatten
+[02:41:58] war diese
+[02:42:00] Thin Thin ähm
+[02:42:00] ähm
+[02:42:02] simulation
+[02:42:02] das haben wir hier nicht
+[02:42:04] das können wir hier nicht machen
+[02:42:06] aber wir können immerhin das äh
+[02:42:08] transparent machen
+[02:42:08] wenn wir hier
+[02:42:10] diese
+[02:42:12] raytraced
+[02:42:14] transmission
+[02:42:16] aktivieren
+[02:42:16] und äh
+[02:42:20] gut
+[02:42:20] die Thickness
+[02:42:22] ist jetzt für das Ding
+[02:42:24] schon auch nicht irrelevant
+[02:42:28] aber
+[02:42:35] jetzt auch nicht so dass man es unbedingt braucht
+[02:42:37] wichtig ist hier auf jeden Fall diese
+[02:42:40] raytraced transmission für die
+[02:42:42] transparenten Materialien
+[02:42:45] was wir hier ja auch haben eigentlich
+[02:42:47] fällt mir gerade ein
+[02:42:48] ja
+[02:42:56] hat sich nicht so viel verändert
+[02:42:57] ähm
+[02:42:58] hier steht jetzt unsupported
+[02:42:59] displacement method
+[02:43:01] ähm
+[02:43:05] das
+[02:43:06] ist
+[02:43:07] irgendwie komisch weil
+[02:43:09] eigentlich kann
+[02:43:10] EW mittlerweile das auch
+[02:43:20] weiß ich jetzt gerade nicht was hier das Problem ist
+[02:43:22] zumal es ja so aussieht als wäre hier ein displacement drauf
+[02:43:24] ist er jetzt
+[02:43:26] auch nicht so wichtig
+[02:43:28] ähm
+[02:43:30] die aktuelle
+[02:43:32] EWI Version kann auf jeden Fall
+[02:43:34] displacement
+[02:43:35] vielleicht
+[02:43:37] vielleicht muss man da irgendwie was ein bisschen anderes einstellen
+[02:43:40] vielleicht geht displacement only nicht
+[02:43:43] ja
+[02:43:51] das sieht so aus als
+[02:43:52] würde displacement only nicht gehen
+[02:43:55] ähm
+[02:43:57] ok
+[02:43:58] genau
+[02:44:03] ähm
+[02:44:04] das sind so ein bisschen die
+[02:44:05] die Eigenheiten von
+[02:44:07] von EWI
+[02:44:08] da ich jetzt zu Cycles wechsle
+[02:44:15] äh
+[02:44:16] mache ich das jetzt eben wieder rückgängig
+[02:44:18] achso weil ich ja bei dem Ding hier bin
+[02:44:30] ähm
+[02:44:31] aus
+[02:44:39] genau
+[02:44:40] und dann gehe ich kurz in die Einstellung von Cycles
+[02:44:44] mittlerweile
+[02:44:46] mittlerweile sehen die sich relativ ähnlich
+[02:44:49] also
+[02:44:50] man hat auch eben hier das Sampling
+[02:44:52] aufgeteilt
+[02:44:54] in Viewport
+[02:44:55] und äh
+[02:44:56] Rendering
+[02:44:57] hier kann man sich überlegen
+[02:44:59] ob man
+[02:45:00] ein
+[02:45:01] Noise Threshold
+[02:45:02] äh
+[02:45:03] haben will
+[02:45:04] das bedeutet
+[02:45:05] die
+[02:45:06] Render Engine
+[02:45:07] rendert so lang
+[02:45:08] bis
+[02:45:09] ein bestimmtes
+[02:45:10] Noise Level erreicht ist
+[02:45:11] und dann
+[02:45:14] hört sie auf
+[02:45:15] oder
+[02:45:16] ob ich
+[02:45:17] so wie jetzt
+[02:45:18] ich hier beim Viewport
+[02:45:19] habe
+[02:45:20] eben
+[02:45:21] eine feste Anzahl von Samples
+[02:45:22] rechnen will
+[02:45:23] hier ist es so
+[02:45:24] das ist eine Kombination
+[02:45:26] äh
+[02:45:27] was
+[02:45:28] zuerst erreicht wird
+[02:45:30] beendet eben das Rendering
+[02:45:31] entweder
+[02:45:32] den Noise Threshold
+[02:45:34] für 0,01
+[02:45:35] oder
+[02:45:36] die maximale Anzahl von
+[02:45:38] 4096 Samples
+[02:45:39] kann natürlich auch sagen
+[02:45:42] Minimum
+[02:45:43] will ich trotzdem
+[02:45:44] so und so viele Samples
+[02:45:45] auch wenn
+[02:45:46] jetzt diese Threshold
+[02:45:47] schon erreicht wird
+[02:45:48] mit
+[02:45:49] weniger
+[02:45:50] und
+[02:45:51] man kann ein
+[02:45:52] Timelit setzen
+[02:45:53] das heißt wenn ich jetzt
+[02:45:54] irgendwie
+[02:45:55] eine Abgabe habe
+[02:45:56] ähm
+[02:45:58] rechne ich mir kurz aus
+[02:45:59] wie viele Bilder ich
+[02:46:00] rendern muss
+[02:46:01] und
+[02:46:02] sag dann dass halt
+[02:46:03] jedes Bild
+[02:46:04] nur 3 Sekunden
+[02:46:05] rendern darf
+[02:46:06] und dann hört
+[02:46:07] ihr dann auch auf
+[02:46:08] recherts ab
+[02:46:12] genau
+[02:46:13] hier gibt es auch
+[02:46:14] so ein Dinoser
+[02:46:15] ähm
+[02:46:17] technisch ist das
+[02:46:18] der gleiche
+[02:46:19] wie
+[02:46:20] wie auch bei
+[02:46:21] äh
+[02:46:22] EWI läuft glaube ich
+[02:46:23] das sind ein paar
+[02:46:27] verschiedene
+[02:46:28] ähm
+[02:46:31] automatisch
+[02:46:33] ist eigentlich gar nicht so doof
+[02:46:34] weil ich keine Ahnung
+[02:46:37] habe welche besser ist
+[02:46:38] sonst
+[02:46:41] die Einstellungen hierfür
+[02:46:42] sind uns egal
+[02:46:44] Lightpaths
+[02:46:45] ist noch was
+[02:46:46] das ist ganz wichtig
+[02:46:48] weil
+[02:46:49] dieses
+[02:46:50] entscheidet
+[02:46:51] eben darüber
+[02:46:52] wie
+[02:46:53] viel von
+[02:46:55] diesem
+[02:46:56] ähm
+[02:46:57] realistischen
+[02:46:59] Licht wir bekommen
+[02:47:00] und
+[02:47:01] oder halt auch nicht
+[02:47:02] weil
+[02:47:04] jede Lichtquelle
+[02:47:07] schießt ähm
+[02:47:08] virtuelle Protonen
+[02:47:11] in diese Szene rein
+[02:47:13] und
+[02:47:14] die kommen dann irgendwo an
+[02:47:15] zum Beispiel hier an
+[02:47:16] diesem
+[02:47:17] Würfel
+[02:47:18] und
+[02:47:19] hier kann ich definieren
+[02:47:20] was dann passiert
+[02:47:21] in einem Volume
+[02:47:24] machen die zum Beispiel gar nichts
+[02:47:26] in der Einstellung jetzt
+[02:47:28] weil was
+[02:47:29] was
+[02:47:30] glossy ist
+[02:47:31] also diesen Würfel
+[02:47:32] machen sie
+[02:47:33] vier Bounces
+[02:47:34] das heißt
+[02:47:35] es kommt auf den Würfel
+[02:47:36] wird von da
+[02:47:37] irgendwo anders hin
+[02:47:39] gebounced
+[02:47:40] das wäre ein Bounce
+[02:47:41] dann kommt es hier drauf
+[02:47:43] das ist auch glossy
+[02:47:44] dann
+[02:47:46] geht es auf die
+[02:47:47] äh
+[02:47:48] Blase
+[02:47:49] dann sind wir schon bei drei Bounces
+[02:47:50] und dann geht es noch
+[02:47:51] hier auf den Boden
+[02:47:52] der ja auch aus Metall ist
+[02:47:53] und
+[02:47:54] dann ist vorbei
+[02:47:55] dann war es das
+[02:47:56] dann hat
+[02:47:57] dieses virtuelle Proton
+[02:47:59] alle seine
+[02:48:00] Energie abgegeben
+[02:48:02] und das
+[02:48:03] kann ich hier eben definieren
+[02:48:05] es gibt
+[02:48:07] Presets
+[02:48:08] die ganz
+[02:48:09] ganz praktisch sind
+[02:48:10] äh
+[02:48:11] da kann man mal schauen
+[02:48:14] Default
+[02:48:15] ist wohl das
+[02:48:16] was eingestellt ist
+[02:48:17] Direct Light
+[02:48:18] äh
+[02:48:19] wird hier
+[02:48:20] ganz ganz wenig
+[02:48:21] nur
+[02:48:22] verwendet
+[02:48:27] und
+[02:48:28] auch da sieht man
+[02:48:29] wenn man
+[02:48:30] diese Werte eben
+[02:48:31] entsprechend einstellt
+[02:48:32] dann
+[02:48:33] passiert da eben
+[02:48:34] einfach nichts mehr
+[02:48:35] weil eben
+[02:48:36] kein einziges
+[02:48:37] Proton
+[02:48:39] ist hier
+[02:48:40] in dieses transparente Material
+[02:48:42] reinkommen
+[02:48:43] kann
+[02:48:47] Fast Global Illumination
+[02:48:48] ist
+[02:48:49] vom Wert her eigentlich
+[02:48:50] ganz cool
+[02:48:51] das geht recht schnell
+[02:48:52] sieht aber trotzdem
+[02:48:53] gut aus
+[02:48:54] Full
+[02:48:55] ist hier alles einmal
+[02:48:57] auf 32
+[02:48:58] also es geht schon noch höher
+[02:49:00] aber
+[02:49:01] das ist so
+[02:49:02] so eine Einstellung
+[02:49:03] ja
+[02:49:05] kann man machen
+[02:49:06] sieht dann auch gut aus
+[02:49:08] sieht man jetzt schon
+[02:49:10] dass es
+[02:49:11] dass es ganz gut wird
+[02:49:12] ist aber halt wirklich eher
+[02:49:15] gerade jetzt zum damit arbeiten
+[02:49:16] nicht so optimal
+[02:49:17] da würde ich dann eher
+[02:49:21] Limited
+[02:49:22] oder Fast
+[02:49:23] nehmen
+[02:49:24] der einzige Unterschied
+[02:49:25] ist da sowieso
+[02:49:26] dass bei Limited
+[02:49:27] das Volume
+[02:49:28] ignoriert wird
+[02:49:29] und bei Fast
+[02:49:30] eben nicht
+[02:49:34] der Rest kann bleiben
+[02:49:35] wie er ist
+[02:49:36] auch hier gibt es dieses
+[02:49:37] Fast CGI
+[02:49:38] äh
+[02:49:39] Fast GI Approximation
+[02:49:41] aber auch da
+[02:49:44] würde ich gar nichts machen
+[02:49:46] Volumes
+[02:49:47] kümmern lassen
+[02:49:48] Subdivision
+[02:49:49] ähm
+[02:49:51] da
+[02:49:53] weiß ich gar nicht was das ist
+[02:49:59] das muss ein 5.3 sein
+[02:50:00] also ein 5.3 Feature
+[02:50:02] mache ich direkt wieder zu
+[02:50:04] Curves
+[02:50:05] wenn ich mit Curves gearbeitet habe
+[02:50:07] kann ich hier einstellen
+[02:50:08] wie eben die Subdivisions
+[02:50:10] beim Rendering davon sein sollen
+[02:50:11] von allen
+[02:50:12] Kurven in der Szene
+[02:50:14] Simplify
+[02:50:16] Motion Blur
+[02:50:17] Film
+[02:50:18] Performance
+[02:50:19] braucht man alles nicht
+[02:50:20] Performance
+[02:50:21] ne
+[02:50:22] braucht man eigentlich auch nicht
+[02:50:23] da lassen wir
+[02:50:25] lassen wir das auch einfach
+[02:50:26] so wie es ist
+[02:50:27] ähm
+[02:50:28] oder man nennt sich hier
+[02:50:34] irgendein Preset
+[02:50:35] und
+[02:50:36] hofft dass das was drauf steht
+[02:50:38] auch drin ist
+[02:50:39] keine Ahnung was das
+[02:50:42] jetzt passiert
+[02:50:43] so auch viel schneller
+[02:50:50] erscheint es mir nicht
+[02:50:51] aber ist egal
+[02:50:52] genau
+[02:50:53] also das ist eigentlich auch schon alles
+[02:50:54] was wir hier einstellen müssen
+[02:50:55] das heißt
+[02:50:56] von der Art und Weise her
+[02:50:58] ist Cycles
+[02:50:59] ähm
+[02:51:00] irgendwie mittlerweile relativ ähnlich
+[02:51:02] was jetzt die Settings und so weiter
+[02:51:04] angeht
+[02:51:05] jede Render Engine
+[02:51:07] hat so ein bisschen
+[02:51:08] Eigenheiten an die man denken muss
+[02:51:10] beziehungsweise die man
+[02:51:11] auf dem Schirm haben sollte
+[02:51:13] geradezu wie zum Beispiel
+[02:51:15] hier diese Transmission
+[02:51:16] Geschichte bei
+[02:51:17] Eevee
+[02:51:18] oder die
+[02:51:20] generelle Renderzeit bei Cycles
+[02:51:22] ähm
+[02:51:25] aber sonst
+[02:51:26] gibt es da eigentlich
+[02:51:27] nicht allzu viel zu tun
+[02:51:29] was noch ein
+[02:51:33] Punkt ist
+[02:51:34] ähm
+[02:51:35] den ich noch kurz zeigen will
+[02:51:36] ist hier dieser
+[02:51:37] Output Bereich
+[02:51:38] hier kann man einstellen
+[02:51:40] wie groß
+[02:51:41] dieses äh
+[02:51:42] Bild dann
+[02:51:43] gerendert wird
+[02:51:44] wenn man
+[02:51:45] das dann halt richtig
+[02:51:46] rendert
+[02:51:47] so
+[02:51:48] nicht so wie hier
+[02:51:49] als Vorschau
+[02:51:53] sondern
+[02:51:54] dann
+[02:51:55] eben hier oben
+[02:51:58] ähm
+[02:52:00] über
+[02:52:01] diesen Renderbereich
+[02:52:03] der
+[02:52:11] sieht man jetzt
+[02:52:12] er geht hier auch
+[02:52:13] von
+[02:52:14] 4096 Samples aus
+[02:52:15] an der Stelle
+[02:52:17] oder dann halt
+[02:52:19] wie gesagt
+[02:52:20] wenn dieses
+[02:52:21] neues Threshold
+[02:52:22] vorher erreicht wird
+[02:52:23] äh
+[02:52:24] dann bricht er
+[02:52:25] vorher ab
+[02:52:26] vor diesen
+[02:52:27] 4096
+[02:52:31] werden dann
+[02:52:32] immer so
+[02:52:33] so
+[02:52:34] bestimmte Menge
+[02:52:35] und dann kommt irgendwann
+[02:52:36] das Denoising
+[02:52:37] oder manchmal
+[02:52:41] wartet auch bis zum Ende
+[02:52:43] für das Denoising
+[02:52:44] glaube ich
+[02:52:47] unterschiedliche
+[02:52:48] Einstellungen dafür
+[02:52:49] aber
+[02:52:51] hier wird jetzt eben
+[02:52:52] aus allem was wir
+[02:52:53] gemacht haben
+[02:52:54] aus den Modellen
+[02:52:55] aus den Materialien
+[02:52:56] aus
+[02:52:57] den Lichtern
+[02:52:58] aus den Texturen
+[02:53:00] aus
+[02:53:01] der Kamera
+[02:53:02] aus den Einstellungen
+[02:53:04] ihren Cycles
+[02:53:05] mit der Größe
+[02:53:08] bei diesem Output
+[02:53:09] Bereich
+[02:53:10] eben ein Bild
+[02:53:11] erzeugt
+[02:53:13] und
+[02:53:15] wenn dieses Bild
+[02:53:16] fertig ist
+[02:53:17] kann man sich
+[02:53:18] das hier oben
+[02:53:19] bei Image
+[02:53:20] speichern
+[02:53:23] und
+[02:53:24] dann
+[02:53:25] hat man ein Bild
+[02:53:29] das kann man dann bei
+[02:53:30] Ilias hochladen
+[02:53:31] wenn es schön aussieht
+[02:53:32] ähm
+[02:53:34] genau
+[02:53:35] also das ist so
+[02:53:36] so im Grunde das
+[02:53:37] ähm
+[02:53:38] was wir
+[02:53:41] tun
+[02:53:44] und wissen müssen
+[02:53:45] um
+[02:53:49] hier
+[02:53:50] am Ende
+[02:53:51] dieses
+[02:53:53] ähm
+[02:53:54] Märklin Modell
+[02:53:56] Dings
+[02:53:57] da abgeben zu können
+[02:53:58] jetzt gerade nur was
+[02:54:00] diese Kugel jetzt hier schon
+[02:54:01] wieder hat
+[02:54:02] sieht dann
+[02:54:03] komisch aus
+[02:54:04] ähm
+[02:54:07] und sonst werde ich dann eben
+[02:54:14] auf jeden Fall
+[02:54:15] vor
+[02:54:17] den
+[02:54:18] jeweiligen
+[02:54:19] Abgaben
+[02:54:20] nochmal was zu sagen
+[02:54:22] ansonsten
+[02:54:23] werden
+[02:54:24] die
+[02:54:25] restlichen Termine
+[02:54:26] jetzt eben so aussehen
+[02:54:28] dass wir
+[02:54:29] ähm
+[02:54:30] bis auf die
+[02:54:31] letzten
+[02:54:32] zweimal im Januar
+[02:54:33] wo nochmal in
+[02:54:35] Heilbronn ist
+[02:54:36] um eben
+[02:54:37] ja auch noch
+[02:54:39] äh
+[02:54:40] zusammen am Rechner
+[02:54:42] über irgendwas reden zu
+[02:54:43] können
+[02:54:44] falls das nötig ist
+[02:54:45] ähm
+[02:54:46] uns nach wie vor
+[02:54:47] dienstags hier treffen
+[02:54:48] und ähm
+[02:54:50] dann
+[02:54:51] kann
+[02:54:52] an den
+[02:54:55] Abgaben
+[02:54:56] gearbeitet werden
+[02:54:57] und ich
+[02:54:58] schaue mir einfach so ein bisschen
+[02:54:59] die Stände an
+[02:55:00] und
+[02:55:01] ähm
+[02:55:02] beantworte Fragen
+[02:55:03] wenn es Fragen gibt
+[02:55:04] genau
+[02:55:09] sonst fällt mir jetzt eigentlich
+[02:55:10] nichts mehr ein
+[02:55:11] wenn es noch Fragen gibt
+[02:55:13] gerne stellen
+[02:55:14] ähm
+[02:55:15] ansonsten
+[02:55:17] wünsche ich einen schönen Abend
+[02:55:22] und wir hören uns
+[02:55:23] nächste Woche dann wieder
+[02:55:24] weil nächste Woche ist glaube ich
+[02:55:26] noch von dir über
+[02:55:27] nächste Woche ist Projektwoche
+[02:55:28] irgendwie so war das
+[02:55:29] ne nächste Woche ist Blogwoche
+[02:55:30] also dann übernächste Woche
+[02:55:32] ja
+[02:55:33] ach ja stimmt stimmt stimmt
+[02:55:34] 24. war das
+[02:55:37] gut
+[02:55:38] danke für den Hinweis
+[02:55:39] und dann bis in zwei Wochen
+[02:55:40] tschüss
+[02:55:43] tschüss
+[02:55:44] auf kloch

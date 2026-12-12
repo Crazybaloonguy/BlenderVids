@@ -1,0 +1,107 @@
+[
+  {
+    "time": "00:11:30",
+    "filename": "01_xray_innenfaces_problem.jpg",
+    "caption": "X-Ray-Ansicht zeigt unerwünschte Innen-Faces an den Verbindungsstellen und unebene Schattierung"
+  },
+  {
+    "time": "00:16:30",
+    "filename": "02_viewer_outer_parts_face.jpg",
+    "caption": "Outer Parts Gruppe mit Viewer-Node zur Diagnose der überzähligen Innenfläche"
+  },
+  {
+    "time": "00:31:20",
+    "filename": "03_outer_parts_delete_geometry_intersecting.jpg",
+    "caption": "Delete Geometry (Face) mit Intersecting Edges entfernt das Schnitt-Face in Outer Parts"
+  },
+  {
+    "time": "00:52:20",
+    "filename": "04_normal_selection_node_test.jpg",
+    "caption": "Normal-Selection-Ansatz zum gezielten Löschen von Faces nach Normalenrichtung"
+  },
+  {
+    "time": "01:02:55",
+    "filename": "05_inner_parts_delete_normal_x.jpg",
+    "caption": "Delete Geometry mit Normal Selection in Inner Parts nach den Boolean-Operationen"
+  },
+  {
+    "time": "01:06:55",
+    "filename": "06_realize_instances_merge_distance.jpg",
+    "caption": "Realize Instances vor Merge by Distance (0.01 cm) und Join Geometry im Haupt-Tree"
+  },
+  {
+    "time": "01:09:00",
+    "filename": "07_outer_parts_beide_x_seiten_delete.jpg",
+    "caption": "Beide Richtungen (+X und -X) per Delete Geometry und Normal Selection in Outer Parts entfernt"
+  },
+  {
+    "time": "01:14:45",
+    "filename": "08_resolution_62_uebergang_sauber.jpg",
+    "caption": "Resolution von 64 auf 62 reduziert zur Vermeidung der harten Übergangskante"
+  },
+  {
+    "time": "01:19:45",
+    "filename": "09_set_shade_smooth_weighted_normal.jpg",
+    "caption": "Set Shade Smooth (Face & Edge) in Geometry Nodes kombiniert mit Weighted Normal Modifier"
+  },
+  {
+    "time": "01:50:35",
+    "filename": "10_rendered_vergleich_weighted_normal.jpg",
+    "caption": "Gerenderte Ansicht der sauberen, ebenen Oberfläche durch Weighted Normal"
+  },
+  {
+    "time": "02:01:25",
+    "filename": "11_sdf_cube_mesh_to_sdf_grid.jpg",
+    "caption": "SDF-Grundaufbau: Cube über Mesh to SDF Grid und SDF Grid to Mesh mit kleiner Voxel Size"
+  },
+  {
+    "time": "02:07:05",
+    "filename": "12_sdf_grid_boolean_sphere.jpg",
+    "caption": "SDF Grid Boolean (Difference) mit UV Sphere bei 0.01 cm Voxel Size"
+  },
+  {
+    "time": "02:10:05",
+    "filename": "13_sdf_fillet_und_smoothing.jpg",
+    "caption": "SDF-Node-Tree mit Filter/Fillet sowie Set Shade Smooth und Weighted Normal"
+  },
+  {
+    "time": "02:22:25",
+    "filename": "14_bezier_curve_edit_cyclic.jpg",
+    "caption": "Bézier-Kurve im Edit Mode mit Tangenten-Handles und geschlossener Kontur (Cyclic)"
+  },
+  {
+    "time": "02:27:30",
+    "filename": "15_curve_geometry_extrude_offset.jpg",
+    "caption": "Curve Data Properties: Extrude und Offset erzeugen ein flaches Band entlang der Kurve"
+  },
+  {
+    "time": "02:32:45",
+    "filename": "16_curve_bevel_custom_profile.jpg",
+    "caption": "Curve Bevel mit Profile-Editor und Extrude kombiniert"
+  },
+  {
+    "time": "02:42:15",
+    "filename": "17_offene_curve_bevel_fill_caps.jpg",
+    "caption": "Offene Bézier-Kurve als Kabel/Rohr mit Bevel Depth und Fill Caps"
+  },
+  {
+    "time": "02:48:55",
+    "filename": "18_sculpting_multiresolution_subdivide.jpg",
+    "caption": "Sculpting-Workspace mit Multiresolution-Modifier auf dem unterteilten Würfel"
+  },
+  {
+    "time": "02:56:45",
+    "filename": "19_sculpting_brushes_crease_sharp.jpg",
+    "caption": "Sculpting mit verschiedenen Pinseln (Crease Sharp, Inflate, Clay Strips)"
+  },
+  {
+    "time": "03:06:00",
+    "filename": "20_sculpting_remesh_modifier_wireframe.jpg",
+    "caption": "Remesh-Modifier (Voxel) im Wireframe-Vergleich nach dem Sculpting"
+  },
+  {
+    "time": "03:08:50",
+    "filename": "21_alle_fuenf_modeling_methoden.jpg",
+    "caption": "Abschlussübersicht aller fünf demonstrierten Modellierungsansätze im Viewport"
+  }
+]

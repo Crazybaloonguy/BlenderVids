@@ -1,0 +1,107 @@
+[
+  {
+    "time": "00:16:01",
+    "filename": "01_blender_version_und_plane.jpg",
+    "caption": "Blender-Version und Ausgangsszene mit neuer 10-cm-Plane"
+  },
+  {
+    "time": "00:21:20",
+    "filename": "02_pbr_diffuse_roughness_nodes.jpg",
+    "caption": "Shader-Setup mit Texture Coordinate, Mapping, Diffuse und Roughness samt Brightness/Contrast"
+  },
+  {
+    "time": "00:25:10",
+    "filename": "03_normal_map_gl_vs_dx.jpg",
+    "caption": "Normal Map Node mit OpenGL-Normal-Map (Non-Color) im Vergleich"
+  },
+  {
+    "time": "00:32:10",
+    "filename": "04_displacement_subd_ergebnis.jpg",
+    "caption": "Echtes Displacement über Displacement Node, Subdivision Surface und Material-Setting"
+  },
+  {
+    "time": "00:35:30",
+    "filename": "05_arm_map_separate_color.jpg",
+    "caption": "ARM-Map mit Separate Color Node in AO (R), Roughness (G) und Metallic (B) aufgeteilt"
+  },
+  {
+    "time": "00:48:10",
+    "filename": "06_ao_moos_fugen_mix_color.jpg",
+    "caption": "Ambient-Occlusion-Kanal invertiert und per Mix Color für Moos in den Steinfugen genutzt"
+  },
+  {
+    "time": "01:01:45",
+    "filename": "07_nasse_steine_rgb_curves_coat.jpg",
+    "caption": "Steuerung von Coat/Roughness über RGB Curves für einen feuchten Oberflächeneffekt"
+  },
+  {
+    "time": "01:12:40",
+    "filename": "08_drei_punkt_licht_area_lights.jpg",
+    "caption": "Positionierung der Area Lights für das klassische 3-Punkt-Licht-Setup"
+  },
+  {
+    "time": "01:22:50",
+    "filename": "09_drei_punkt_licht_farbig_ergebnis.jpg",
+    "caption": "Ergebnis des 3-Punkt-Lichts mit unterschiedlich temperiertem Key-, Fill- und Rim-Light"
+  },
+  {
+    "time": "01:48:35",
+    "filename": "10_hohlkehle_studio_backdrop.jpg",
+    "caption": "Modellierte Hohlkehle durch Extrude und Bevel (64 Segmente) als Studio-Hintergrund"
+  },
+  {
+    "time": "01:51:45",
+    "filename": "11_hohlkehle_fresnel_shader.jpg",
+    "caption": "Material-Setup der Hohlkehle mit Anthrazit, Metallic = 1 und Fresnel-gesteuerter Roughness"
+  },
+  {
+    "time": "01:56:55",
+    "filename": "12_hintergrund_lichter_hohlkehle.jpg",
+    "caption": "Zusätzliche Hintergrund-Area-Lights zur dezenten Ausleuchtung der Hohlkehle"
+  },
+  {
+    "time": "02:00:05",
+    "filename": "13_kamera_einrichten_camera_to_view.jpg",
+    "caption": "Kamera ausrichten über N-Panel View → Camera to View"
+  },
+  {
+    "time": "02:09:30",
+    "filename": "14_world_hdri_environment_texture.jpg",
+    "caption": "World-Shader mit Environment Texture, Texture Coordinate und Mapping zur HDRI-Rotation"
+  },
+  {
+    "time": "02:17:40",
+    "filename": "15_shadow_catcher_ray_visibility.jpg",
+    "caption": "Shadow Catcher und Ray Visibility für nahtlose Integration in eine Außen-HDRI-Szene"
+  },
+  {
+    "time": "02:22:25",
+    "filename": "16_volume_shader_nebel_setup.jpg",
+    "caption": "Subtiler Studio-Nebel über Principled Volume, Noise Texture, Mix und Brightness/Contrast"
+  },
+  {
+    "time": "02:30:10",
+    "filename": "17_kamera_brennweite_depth_of_field.jpg",
+    "caption": "Kamera-Einstellungen: Brennweite, Sensorgröße und Depth of Field (F-Stop & Focus Distance)"
+  },
+  {
+    "time": "02:38:30",
+    "filename": "18_eevee_render_settings_raytracing.jpg",
+    "caption": "Render-Einstellungen in EEVEE mit Samples, Shadows und Raytracing (Screen Trace)"
+  },
+  {
+    "time": "02:42:15",
+    "filename": "19_eevee_raytraced_transmission.jpg",
+    "caption": "Raytraced Transmission in den Material-Einstellungen für transparente Objekte in EEVEE"
+  },
+  {
+    "time": "02:49:10",
+    "filename": "20_cycles_sampling_light_paths.jpg",
+    "caption": "Render-Einstellungen in Cycles: Noise Threshold, Max Samples und Light Paths"
+  },
+  {
+    "time": "02:52:40",
+    "filename": "21_render_image_output.jpg",
+    "caption": "Finales Cycles-Rendering im Render-Fenster"
+  }
+]

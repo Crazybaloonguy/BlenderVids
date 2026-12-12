@@ -1,0 +1,52 @@
+[
+  {
+    "time": "00:00:35",
+    "filename": "01_zylinder_16_vertices.jpg",
+    "caption": "Zylinder mit 16 Vertices als Bohrungs-Vorlage im Viertel-Bauteil"
+  },
+  {
+    "time": "00:01:22",
+    "filename": "02_viertel_zylinder_freigestellt.jpg",
+    "caption": "Deckel- und Außenflächen entfernt: Viertelbogen des Lochs bleibt stehen"
+  },
+  {
+    "time": "00:03:20",
+    "filename": "03_vertex_slide_shift_v.jpg",
+    "caption": "Loop Cut und Vertex Slide (Shift + V) entlang bestehender Kanten"
+  },
+  {
+    "time": "00:05:55",
+    "filename": "04_snapping_g_y_shift_tab.jpg",
+    "caption": "Vertex Snapping (Shift + Tab) beim Verschieben mit G + Y"
+  },
+  {
+    "time": "00:08:25",
+    "filename": "05_merge_by_distance_cleanup.jpg",
+    "caption": "Mesh -> Clean Up -> Merge by Distance entfernt 2 doppelte Vertices"
+  },
+  {
+    "time": "00:10:42",
+    "filename": "06_loch_geschlossen_normals_fehler.jpg",
+    "caption": "Geschlossenes Loch mit F: dunkle Fläche durch umgekehrte Normals"
+  },
+  {
+    "time": "00:12:48",
+    "filename": "07_normals_recalculate_outside.jpg",
+    "caption": "Nach Recalculate Outside: korrigierte Flächen-Normalen"
+  },
+  {
+    "time": "00:14:05",
+    "filename": "08_faces_verbinden_f.jpg",
+    "caption": "Sauberes Schließen der oberen und unteren Flächen mit F"
+  },
+  {
+    "time": "00:15:45",
+    "filename": "09_merge_at_last_m_l.jpg",
+    "caption": "Überflüssige Punkte mit M -> At Last (M, L) verschmelzen"
+  },
+  {
+    "time": "00:17:15",
+    "filename": "10_ergebnis_object_mode_vergleich.jpg",
+    "caption": "Fertiges erstes Loch im Object Mode mit Mirror und Segment-Vergleich"
+  }
+]

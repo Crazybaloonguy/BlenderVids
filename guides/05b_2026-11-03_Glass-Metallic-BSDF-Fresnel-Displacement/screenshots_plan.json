@@ -1,0 +1,87 @@
+[
+  {
+    "time": "00:01:25",
+    "filename": "01_glass_bsdf_setup.jpg",
+    "caption": "Glass BSDF mit leichter Blaufärbung, IOR 1.5 und angepasster Roughness"
+  },
+  {
+    "time": "00:02:35",
+    "filename": "02_metallic_bsdf_f82_tint.jpg",
+    "caption": "Metallic BSDF mit Fresnel Method F82 Tint und reduzierter Roughness"
+  },
+  {
+    "time": "00:05:05",
+    "filename": "03_metallic_base_color_edge_tint.jpg",
+    "caption": "Goldene Base Color und abgeleitete Edge Tint im Metallic BSDF"
+  },
+  {
+    "time": "00:06:25",
+    "filename": "04_maske_weiche_raender_problem.jpg",
+    "caption": "Vorschau der Maske: Graustufen sorgen für durchscheinende Übergänge"
+  },
+  {
+    "time": "00:08:15",
+    "filename": "05_rgb_curves_maske_schaerfen.jpg",
+    "caption": "RGB Curves (Combined) zieht die Maske auf harte Schwarz-Weiß-Kanten"
+  },
+  {
+    "time": "00:09:15",
+    "filename": "06_rgb_to_bw_saubere_trennung.jpg",
+    "caption": "RGB to BW im Faktor-Zweig und scharf getrennte Metall- und Glasbereiche"
+  },
+  {
+    "time": "00:10:45",
+    "filename": "07_glossy_add_shader_test.jpg",
+    "caption": "Test mit Add Shader und Glossy BSDF als Klarlack-Schicht"
+  },
+  {
+    "time": "00:13:35",
+    "filename": "08_glossy_mix_shader_klarlack.jpg",
+    "caption": "Mix Shader mit Glossy BSDF (niedrige Roughness, Factor ca. 0.3) als Klarlack"
+  },
+  {
+    "time": "00:16:20",
+    "filename": "09_colorramp_glas_test.jpg",
+    "caption": "Verworfener Test mit ColorRamp für den Glas-Farbverlauf"
+  },
+  {
+    "time": "00:18:30",
+    "filename": "10_fresnel_glas_zwei_shader.jpg",
+    "caption": "Fresnel-Node als Faktor zwischen blauem und lila Glass BSDF"
+  },
+  {
+    "time": "00:19:50",
+    "filename": "11_fresnel_glas_uebergang_final.jpg",
+    "caption": "Feinjustierter Fresnel-Übergang am Glasrand und vollständiger Shader-Tree"
+  },
+  {
+    "time": "00:21:20",
+    "filename": "12_material_settings_displacement_only.jpg",
+    "caption": "Material Properties: Surface Displacement von Bump Only auf Displacement Only umstellen"
+  },
+  {
+    "time": "00:23:45",
+    "filename": "13_vector_displacement_object_space.jpg",
+    "caption": "Vector Displacement Node im Object Space mit sehr kleiner Skalierung"
+  },
+  {
+    "time": "00:25:05",
+    "filename": "14_invert_color_und_subdivision.jpg",
+    "caption": "Invert Color kehrt die Maske um, sodass das Metall erhaben aufliegt; erhöhte Subdivision"
+  },
+  {
+    "time": "00:27:10",
+    "filename": "15_displacement_node_vergleich.jpg",
+    "caption": "Gegentest mit dem regulären Displacement-Node statt Vector Displacement"
+  },
+  {
+    "time": "00:29:45",
+    "filename": "16_finales_material_node_tree.jpg",
+    "caption": "Finaler Shader-Aufbau mit Vector Displacement und Prozedural-Material auf der Kugel"
+  },
+  {
+    "time": "00:31:30",
+    "filename": "17_video_ende_check.jpg",
+    "caption": "Check des Bildschirms nach der Verabschiedung"
+  }
+]

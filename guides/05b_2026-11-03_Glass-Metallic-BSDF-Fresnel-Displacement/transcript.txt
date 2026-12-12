@@ -1,0 +1,808 @@
+[00:00:01] Ich nehme einen anderen.
+[00:00:02] Und zwar nehme ich auf jeden Fall einen Class.
+[00:00:12] Also das sind jetzt hier diese speziellen BSDF, die eben dann eine bestimmte Funktion haben, sozusagen.
+[00:00:27] In dem Fall ist es jetzt halt hier dieses Class und da sieht man dann auch schon gut durch.
+[00:00:34] Hier gibt es dann so Einstellungen, die so ein bisschen steuern, wie da dann eben dieses Licht durchgeleitet wird.
+[00:00:43] Standard ist hier okay.
+[00:00:46] Ich kann dem Class natürlich eine Farbe geben.
+[00:00:51] Und ich weiß nicht, wenn es leicht pläulich ist.
+[00:01:00] Dann ein Index of Refraction, auch hier natürlich wieder.
+[00:01:03] Da bleibe ich einfach mal bei 1,5.
+[00:01:10] Das ist ein richtiges Class.
+[00:01:15] Und die Roughness macht jetzt hier halt wieder diesen milchigen Effekt.
+[00:01:23] Und kann man erst mal lassen.
+[00:01:36] Der zweite Shader soll ein...
+[00:01:51] Ach, ich nehme doch mal Metallic.
+[00:01:52] So, das ist dann der andere Bereich.
+[00:02:05] Der ist...
+[00:02:07] Auch hier kann man die Distribution wieder verändern.
+[00:02:11] Ich lasse die Einstellungen bei diesem F82 Tint.
+[00:02:19] Ich mache die Roughness geringer.
+[00:02:26] Also ich will schon das so ein bisschen matt haben, aber eben nicht so arg.
+[00:02:32] So in die Richtung.
+[00:02:32] Das hier ist jetzt so ein Fresnel, Fresnel Method.
+[00:02:40] Also das Fresnel steuert eben die Spiegelung, je nachdem, wie die Form von dem Objekt ist.
+[00:02:55] Wenn man zum Beispiel am C steht, an so einem Steg oder sowas, und auf den C rausschaut, dann spiegelt ja die Wasseroberfläche.
+[00:03:06] Wenn ich aber vor mir genau nach unten schaue, ins Wasser rein, dann sehe ich da ja bis auf den Grund.
+[00:03:10] Und das liegt eben an diesem Fresnel-Effekt, der irgendwie in Abhängigkeit von dem Winkel, wie diese Lichtstrahlen auf die Wasseroberfläche treffen, irgendwas mit denen macht.
+[00:03:27] So, dass man das dann eben mal als Spiegelung sieht oder halt dann als Nichtspiegelung.
+[00:03:33] Vielleicht polarisiert das Licht irgendwie, keine Ahnung.
+[00:03:37] Und das kann man hier jetzt halt separat einstellen.
+[00:03:42] Die Base Color.
+[00:03:44] Da nehme ich mal eine Farbe.
+[00:03:52] Wobei, ich nehme mal sowas Goldenes vielleicht.
+[00:04:00] So.
+[00:04:01] Und die Edge Tint, also das, was man dann an der Ecke sieht, das wird ein bisschen intensiver.
+[00:04:08] Hier sieht man es auch so ein bisschen, wenn ich das jetzt auf eine ganz komische Farbe mache, ist es extremer.
+[00:04:26] Aber ich will es gar nicht so extrem.
+[00:04:27] Deswegen, was ich auch machen kann, ich kann per Drag & Drop diese Farbe hier nach da unten ziehen.
+[00:04:34] Dann habe ich jetzt hier zwei identische und dann jetzt zum Beispiel bei der einfach nur die Helligkeit verändern oder die Saturation hochdrehen oder auch beides.
+[00:04:51] Wie eben das dann gut aussieht.
+[00:04:59] Ja, so vielleicht.
+[00:05:03] Nicht so arke.
+[00:05:05] Ein bisschen halt.
+[00:05:06] Genau.
+[00:05:07] Roughness hat man schon.
+[00:05:11] So.
+[00:05:14] Anisotropie.
+[00:05:14] Wie gesagt, das ist so dieser Effekt, dass die Oberfläche eben nicht uniform ist von den Richtungen her, sondern halt so ein bisschen sich variiert.
+[00:05:36] Lasse ich jetzt hier aber auch weg.
+[00:05:37] Und damit habe ich jetzt eigentlich schon ein ganz, ganz interessantes Material erst mal, das eben aus zwei komplett unterschiedlichen Bestandteilen besteht.
+[00:05:52] Aber es wäre ja langweilig, wenn wir hier aufhören.
+[00:05:57] Weil so ist es jetzt halt einfach nur ein Glas und halt so was anderes, so ein Metall da drüber.
+[00:06:06] Wir haben aber das Problem, dass hier zum Beispiel an den Rändern das noch so durchscheint.
+[00:06:11] Also es ist keine harte Kante.
+[00:06:14] Und das liegt daran, dass wenn wir uns nochmal das hier drauf machen, dass es hier halt jetzt nicht 100% weiß wird.
+[00:06:28] Und da ich aber die Form jetzt hier beibehalten will, mache ich an diesem einen Brightness Contrast erst mal nichts mehr.
+[00:06:38] Sondern, da kann man auch mal schauen, was es alles gibt.
+[00:06:42] Hier gibt es nämlich bei Color, gibt es verschiedene Tools, die man vielleicht auch aus irgendwelchen Bildbearbeitungsprogrammen oder sowas kennt.
+[00:06:55] Und da gibt es dann auch Kurven zum Beispiel.
+[00:07:06] Oder Gamma, weiß ich jetzt nicht, ob das das Richtige ist.
+[00:07:11] Wir nehmen jetzt mal die Kurven.
+[00:07:13] Und das mache ich jetzt mal hier hin so lang, weil ich das gerade auf dem Output habe.
+[00:07:19] Weil bei den Kurven kann ich, hier Combined brauche ich, also ich muss jetzt nicht nach den Farben das verändern, sondern Combined reicht.
+[00:07:29] Dann kann ich mir hier reinklicken und dann hier dadurch eben diese Farbe verändern, dieses Schwarz-Weiß-Bild.
+[00:07:41] Und man sieht schon, dass je nachdem, wie ich diese Kurve hindrehe, dieses Transparente da mehr oder weniger weg geht.
+[00:07:51] Standard ist ungefähr so.
+[00:07:57] So wäre in die andere Richtung, aber die ist nicht gut.
+[00:08:00] Wenn ich es dann hier oben in das Eck rein bewege, dann ist es eigentlich ziemlich gut von der Separation her.
+[00:08:16] Hier sieht man auch so eine leichte Unschärfe.
+[00:08:18] Je weiter man das ins Eck, aber nicht ganz ins Eck macht, wird es noch ein bisschen schärfer.
+[00:08:33] Aber für das, was wir damit machen wollen, reicht es so auf jeden Fall.
+[00:08:37] Und wenn ich dann eben hier diesen Output in Faktor rein mache,
+[00:08:43] ich kann dann auch noch, da gibt es, das hat man gerade gesehen im Menü,
+[00:08:50] es gibt noch dieses RGB to BW,
+[00:08:54] macht er eigentlich automatisch selber.
+[00:09:00] Ich weiß nicht, ob es irgendwie was bringt, wenn man es selber macht.
+[00:09:06] Und ich lasse es jetzt einfach mal drin.
+[00:09:09] Aber von der Sache her ist es jetzt eben genau so.
+[00:09:12] Wer hat jetzt hier schöne, schön definierte Metallteile und der Rest eben Glas.
+[00:09:24] Und jetzt kann ich hier weitermachen.
+[00:09:28] Dieser Mix-Shader zum Beispiel könnte relativ weit am Ende von der ganzen Kette stehen.
+[00:09:38] Und ich könnte den anderen jetzt eben noch zusätzliche Dinge mitgeben.
+[00:09:47] Gerade wenn ich jetzt mal mir bei diesen Shadern nochmal gucke, was es gibt.
+[00:09:55] Und diese Glossy-BSDF ist ganz interessant.
+[00:10:05] Also wenn man den Principled-BSDF nicht nimmt, weil man hier irgendwelche besonderen Sachen machen will,
+[00:10:14] dann kann man diesen Glossy zum Beispiel als Klarlack verwenden.
+[00:10:17] Und zwar brauche ich dann jetzt hier einen, ich probiere es mal mit dem Edge-Shader.
+[00:10:28] Da kommt dann der hier rein und der hier rein und der hier dann hier rein.
+[00:10:41] Und die sind jetzt halt einfach irgendwie verbunden, beziehungsweise gar nicht.
+[00:10:49] Das ist das Problem bei dem Edge-Shader.
+[00:10:54] Bei dem Edge-Shader muss man sich dann über so Alpha-Kanäle das dann machen, wie man das gerne hätte.
+[00:11:04] Deswegen nehme ich mir jetzt doch wieder den Mix-Shader, weil der ist der, der mir jetzt hier mehr bringt, als hier.
+[00:11:19] Und standardmäßig habe ich hier einfach diesen Faktor, wo ich sagen kann, so viel von dem oder so viel von dem.
+[00:11:27] Und ich will aber ja eigentlich hier von dem gar nichts großartig sehen,
+[00:11:42] sondern eigentlich nur diese Spiegelung haben.
+[00:11:45] Und sobald ich hier die Roughness runterdrehe, sieht man, dass genau das passiert,
+[00:11:52] weil die Roughness dafür sorgt, dass eben das Licht mehr gestreut wird,
+[00:12:00] was dann zur Folge hat, dass eben diese Farbe von diesem Ding mehr durchkommt.
+[00:12:07] Was auch noch ganz cool ist als zusätzlichen Farbeffekt.
+[00:12:14] Und wenn ich die Roughness dann entsprechend ein bisschen runter, oder halt sehr viel runterdrehe,
+[00:12:24] dann bleibt eben von diesem Clawsey-BSDF erstmal hauptsächlich diese Spiegelung übrig.
+[00:12:31] Und diesen Faktor kann ich dann nur dafür verwenden, eben die Stärke jeweils einzustellen.
+[00:12:48] Weil hier sieht man, schwarz ist dann alles, was jetzt hier nicht spiegelt.
+[00:12:57] Und deswegen kann man da dann eben, wenn man den Wert entsprechend einstellt,
+[00:13:05] hier diesen Effekt bekommen, dass es dann eben so eine Art Klarlack über diesen Metall drüber ist.
+[00:13:15] Das Einzige, was jetzt bei der Art erstmal ein bisschen nervig ist,
+[00:13:20] ist, dass hier dann eben, dass auch ein bisschen dunkler dann wird.
+[00:13:27] Aber deswegen hier so 0,3 oder sowas, dann funktioniert das eigentlich ganz gut.
+[00:13:36] Es hat einen hübschen Effekt.
+[00:13:46] Gut.
+[00:13:46] Was man auch sieht ist, wenn man jetzt mal hier sich das obere anschaut,
+[00:13:53] da ist jetzt eben diese Spiegelung von dem Licht.
+[00:13:57] Und da ist jetzt wirklich dieses Glas komplett unabhängig von dem Clawsey-BSDF.
+[00:14:07] Das heißt, wenn ich die Roughness von dem Glas erhöhe,
+[00:14:10] sieht man dann halt hier auch weniger von dieser Spiegelung.
+[00:14:12] Genau.
+[00:14:22] Wenn ich mich jetzt mal noch um das Glas kümmern will,
+[00:14:26] kann ich hier bei
+[00:14:28] Texture,
+[00:14:31] das ist das Falsche,
+[00:14:39] also theoretisch nicht,
+[00:14:41] schon,
+[00:14:49] kann ich bei Color
+[00:14:52] oder bei Input,
+[00:14:55] Input,
+[00:15:00] gut, könnte ich eine konstante Farbe nehmen,
+[00:15:04] Ich überlege gerade,
+[00:15:25] weil ich würde jetzt ganz gerne hier
+[00:15:26] so ein Gradient noch dazu machen,
+[00:15:33] dass dieses Glas auch so ein bisschen eine andere Farbe bekommt.
+[00:15:40] Aber da bin ich jetzt gerade,
+[00:15:44] weiß ich jetzt gerade gar nicht, wie es geht.
+[00:15:48] ColorRamp warst du es?
+[00:15:51] Das kann es sein, dass es das war.
+[00:15:53] Hier unten
+[00:16:00] vielleicht
+[00:16:02] ein Rotton.
+[00:16:07] Ich weiß jetzt nur nicht, wie der das verteilt.
+[00:16:22] Ja, der mischt das nur lustig.
+[00:16:26] Das ist nicht so gut.
+[00:16:29] Egal.
+[00:16:33] Gibt andere Möglichkeiten.
+[00:16:34] Zum Beispiel gibt es hier bei Input
+[00:16:36] auch direkt die Möglichkeit,
+[00:16:40] die Fresnel-Werte zu
+[00:16:42] bekommen
+[00:16:44] und
+[00:16:48] daraus einen Faktor
+[00:16:50] zu machen.
+[00:16:54] Und
+[00:16:54] wenn ich dann
+[00:16:56] zum Beispiel
+[00:16:58] mein
+[00:17:00] Glass-Shader
+[00:17:01] habe,
+[00:17:02] den dupliziere,
+[00:17:06] aber nicht da hin tue,
+[00:17:12] den dupliziere,
+[00:17:26] der hat sich da rein gemacht.
+[00:17:28] So,
+[00:17:31] dupliziere ich den
+[00:17:33] und hole mir noch mal so einen Mix-Shader
+[00:17:36] und
+[00:17:41] der Faktor wird eben der Faktor von dem
+[00:17:43] Fresnel-Input
+[00:17:45] und ich nehme mir jetzt hier
+[00:17:48] eine andere Farbe.
+[00:17:51] Zum Beispiel würde ich da gerne
+[00:17:52] vielleicht irgendwie
+[00:17:55] mehr, was
+[00:17:56] in den richtigen
+[00:17:56] Lila haben.
+[00:18:01] Dann
+[00:18:01] sehe ich jetzt gerade gar nicht so viel,
+[00:18:07] weil
+[00:18:07] ich
+[00:18:09] mit den 1,5
+[00:18:14] Index of Refraction
+[00:18:15] eben
+[00:18:16] ja, das ist halt relativ wenig
+[00:18:18] für so einen
+[00:18:19] Fresnel-Effekt.
+[00:18:20] Deswegen
+[00:18:21] stelle ich das einfach mal ein bisschen hoch
+[00:18:23] und dann sehe ich jetzt hier eben
+[00:18:25] da wird es
+[00:18:26] Lila
+[00:18:27] und hier ist es
+[00:18:27] Blau.
+[00:18:28] Das heißt
+[00:18:29] es funktioniert,
+[00:18:32] es ist nur
+[00:18:32] nur wenig
+[00:18:35] wenig
+[00:18:36] schön
+[00:18:37] also es ist kein schöner Übergang
+[00:18:39] aber
+[00:18:40] man sieht eben,
+[00:18:42] dass der Effekt
+[00:18:43] wirklich dann auch von der
+[00:18:44] von der Kameraposition
+[00:18:47] abhängt.
+[00:18:49] Das heißt
+[00:18:49] es ist immer nur
+[00:18:51] dieser äußere Rand,
+[00:18:52] der Lila ist
+[00:18:53] und der Rest ist eben Blau.
+[00:18:57] Ich tauschen
+[00:19:02] vielleicht sieht es dann auch
+[00:19:03] ganz gut aus.
+[00:19:13] Bloß dieser Übergang,
+[00:19:14] der ist ein bisschen hässlich.
+[00:19:16] Wo liegt das?
+[00:19:42] Also leicht.
+[00:19:46] So ein bisschen halt,
+[00:19:47] dass man da so ein bisschen
+[00:19:47] das sieht,
+[00:19:49] dass sich da ein bisschen
+[00:19:50] was tut.
+[00:19:52] Und
+[00:19:52] so
+[00:19:56] kann man jetzt hier
+[00:19:57] im Grunde
+[00:19:58] alles Mögliche machen.
+[00:20:01] Und
+[00:20:01] vor allem ist halt der Vorteil,
+[00:20:07] dass die
+[00:20:07] Sachen, die ich jetzt hier mache,
+[00:20:10] komplett prozedural sind.
+[00:20:11] Das heißt,
+[00:20:12] alles basiert auf
+[00:20:13] irgendwelchen
+[00:20:13] Zahlen
+[00:20:15] und
+[00:20:17] dadurch
+[00:20:18] habe ich eben
+[00:20:20] den Vorteil,
+[00:20:21] dass ich das
+[00:20:21] im Grunde so groß
+[00:20:22] rendern kann,
+[00:20:23] wie ich will,
+[00:20:25] ohne irgendwelche
+[00:20:26] Qualitätseinbußen.
+[00:20:27] was jetzt aber
+[00:20:31] noch so ein bisschen
+[00:20:34] schade ist,
+[00:20:35] ich habe hier jetzt
+[00:20:37] eigentlich die
+[00:20:38] zwei Materialien
+[00:20:41] auf dieser Kugel
+[00:20:42] und
+[00:20:44] das eine Material
+[00:20:45] könnte so ein bisschen
+[00:20:48] könnte so ein bisschen
+[00:20:50] oder beide könnten ein bisschen
+[00:20:52] Struktur vertragen.
+[00:20:53] Wir haben
+[00:20:56] hier
+[00:20:57] noch
+[00:20:57] eine
+[00:20:58] Option,
+[00:20:59] die sich
+[00:21:00] Displacement
+[00:21:01] nennt
+[00:21:01] und
+[00:21:03] eine Option,
+[00:21:04] die sich
+[00:21:04] Volume nennt.
+[00:21:06] Wir fangen mit
+[00:21:06] Displacement an.
+[00:21:09] Dazu muss ich aber
+[00:21:10] ganz kurz die
+[00:21:10] Einstellung von
+[00:21:11] diesem Material
+[00:21:12] verändern.
+[00:21:13] Und zwar
+[00:21:13] ist es standardmäßig
+[00:21:15] immer auf
+[00:21:15] Bump Only.
+[00:21:18] Ich will aber
+[00:21:19] Displacement Only.
+[00:21:20] Was das bedeutet
+[00:21:25] ist,
+[00:21:27] das sind einfach
+[00:21:27] zwei verschiedene
+[00:21:29] Berechnungsarten
+[00:21:34] von so einer
+[00:21:35] Oberfläche,
+[00:21:37] von so einer
+[00:21:40] Oberflächenstruktur.
+[00:21:41] Das eine ist
+[00:21:43] einfach nur
+[00:21:45] so ein Effekt,
+[00:21:47] sage ich jetzt mal,
+[00:21:48] der in Abhängigkeit
+[00:21:49] von Kamerawinkel
+[00:21:50] uns dem Licht
+[00:21:51] versucht,
+[00:21:53] so eine
+[00:21:54] Oberflächenstruktur
+[00:21:56] zu simulieren.
+[00:21:59] Und beim
+[00:21:59] Displacement
+[00:22:00] wird wirklich
+[00:22:01] echte
+[00:22:02] Geometrie
+[00:22:07] gemacht.
+[00:22:09] Das heißt,
+[00:22:10] wir haben
+[00:22:12] hier sogar
+[00:22:13] noch so eine
+[00:22:14] Zusatzmöglichkeit,
+[00:22:15] was das
+[00:22:15] Modeling angeht.
+[00:22:16] Dazu
+[00:22:18] brauche ich
+[00:22:22] aber
+[00:22:22] als
+[00:22:24] allererstes
+[00:22:26] mal so
+[00:22:26] ein
+[00:22:26] Displacement
+[00:22:27] Node.
+[00:22:29] Da gibt es
+[00:22:30] verschiedene
+[00:22:31] und egal
+[00:22:32] was ich tue,
+[00:22:33] ich kann mir
+[00:22:33] nicht merken,
+[00:22:34] welcher
+[00:22:34] welcher ist.
+[00:22:41] Das hier
+[00:22:42] ist,
+[00:22:42] glaube ich,
+[00:22:42] der richtige.
+[00:22:44] Vector
+[00:22:45] Displacement,
+[00:22:46] den nehme ich mal.
+[00:22:47] Nehme mir
+[00:22:48] von den
+[00:22:49] RGB
+[00:22:49] Curves
+[00:22:50] den Output
+[00:22:52] in den
+[00:22:55] Vector
+[00:22:55] und von
+[00:22:56] Displacement
+[00:22:57] nach
+[00:22:59] Displacement
+[00:22:59] und ich sehe,
+[00:23:01] es passiert
+[00:23:02] direkt irgendwas,
+[00:23:04] weil
+[00:23:04] dieser Wert
+[00:23:05] einfach zu
+[00:23:06] groß ist
+[00:23:06] jetzt hier
+[00:23:07] aktuell.
+[00:23:09] Deswegen
+[00:23:10] mache ich
+[00:23:11] da einfach
+[00:23:12] mal noch
+[00:23:12] eine Null
+[00:23:12] dazwischen
+[00:23:13] und
+[00:23:15] selbst
+[00:23:16] dann ist
+[00:23:16] es noch
+[00:23:17] zu arg.
+[00:23:25] Ganz
+[00:23:31] wenig
+[00:23:31] ist es
+[00:23:31] jetzt
+[00:23:31] gerade.
+[00:23:35] machen
+[00:23:35] will.
+[00:23:36] Ich will
+[00:23:36] hier
+[00:23:36] auf
+[00:23:37] Object
+[00:23:37] Space
+[00:23:38] wechseln
+[00:23:40] und
+[00:23:41] jetzt
+[00:23:42] gehe ich
+[00:23:42] hier mit
+[00:23:43] der Skalierung
+[00:23:43] mal auf
+[00:23:44] 0,0002.
+[00:23:53] Es macht
+[00:23:54] noch nicht
+[00:23:54] das,
+[00:23:55] was ich
+[00:23:55] gerne
+[00:23:55] hätte,
+[00:23:58] was aber
+[00:23:58] auch
+[00:23:59] daran liegen
+[00:24:00] kann,
+[00:24:02] dass
+[00:24:02] die
+[00:24:02] Unterteilung
+[00:24:03] von
+[00:24:03] dem
+[00:24:03] Modifier
+[00:24:04] nicht
+[00:24:04] genug
+[00:24:07] sind.
+[00:24:11] Ich stelle
+[00:24:12] die jetzt
+[00:24:12] mal hier
+[00:24:12] auf
+[00:24:12] 6,
+[00:24:13] dass es
+[00:24:13] das
+[00:24:14] Maximum
+[00:24:14] was
+[00:24:14] standardmäßig
+[00:24:15] geht
+[00:24:16] und
+[00:24:18] dann
+[00:24:18] sieht
+[00:24:18] man
+[00:24:18] schon
+[00:24:19] eher,
+[00:24:19] dass
+[00:24:19] das
+[00:24:19] Ding
+[00:24:20] diese
+[00:24:20] Form
+[00:24:23] bekommt,
+[00:24:24] die
+[00:24:25] diese
+[00:24:27] Textur
+[00:24:27] erzeugt
+[00:24:28] hat,
+[00:24:31] aber
+[00:24:32] falschrum.
+[00:24:34] Also
+[00:24:34] ich würde
+[00:24:34] gerne
+[00:24:35] haben,
+[00:24:36] dass
+[00:24:36] dieses
+[00:24:37] Metall
+[00:24:37] außen
+[00:24:37] aufliegt.
+[00:24:39] Deswegen
+[00:24:40] nehme
+[00:24:41] ich mir
+[00:24:41] einen
+[00:24:42] Inward
+[00:24:43] Color
+[00:24:44] Note,
+[00:24:46] den
+[00:24:47] schwarz-weiß-Map
+[00:24:53] invertiert,
+[00:24:54] sodass
+[00:24:54] schwarz-weiß
+[00:24:55] wird und
+[00:24:56] weiß-schwarz
+[00:24:56] und
+[00:24:58] dann
+[00:24:59] macht
+[00:25:00] es
+[00:25:00] eben
+[00:25:01] genau das,
+[00:25:02] was ich
+[00:25:02] will.
+[00:25:05] Und
+[00:25:05] hier bei
+[00:25:05] diesem
+[00:25:06] Modifier,
+[00:25:08] also das
+[00:25:09] ist immer noch zu
+[00:25:09] wenig Unterteilung
+[00:25:10] dafür,
+[00:25:10] dass es gut
+[00:25:11] aussieht,
+[00:25:12] bei dem
+[00:25:12] Modifier
+[00:25:12] kann ich
+[00:25:13] zwar
+[00:25:14] maximal
+[00:25:14] 6
+[00:25:15] hier
+[00:25:16] über
+[00:25:16] dieses
+[00:25:17] Feld
+[00:25:17] direkt
+[00:25:18] eingeben,
+[00:25:19] aber
+[00:25:19] wenn
+[00:25:19] ich
+[00:25:19] eine
+[00:25:20] Zahl
+[00:25:20] eingebe,
+[00:25:21] komme
+[00:25:21] ich
+[00:25:21] auch
+[00:25:21] höher.
+[00:25:24] Und
+[00:25:24] dann
+[00:25:25] kommen wir
+[00:25:26] schon
+[00:25:26] langsam
+[00:25:27] an
+[00:25:27] so
+[00:25:27] einen
+[00:25:27] Bereich,
+[00:25:28] der
+[00:25:28] dem
+[00:25:29] entspricht,
+[00:25:30] was
+[00:25:30] eigentlich
+[00:25:31] so
+[00:25:31] mein
+[00:25:31] Plan
+[00:25:31] war.
+[00:25:33] Vielleicht
+[00:25:34] ein
+[00:25:34] bisschen
+[00:25:34] zu
+[00:25:34] viel,
+[00:25:42] vielleicht
+[00:25:42] eher
+[00:25:42] so.
+[00:25:44] Und
+[00:25:44] das
+[00:25:44] Problem
+[00:25:45] ist
+[00:26:08] so
+[00:26:10] vielleicht.
+[00:26:17] Das
+[00:26:18] ist
+[00:26:18] jetzt
+[00:26:18] wieder
+[00:26:19] woran
+[00:26:22] lag,
+[00:26:22] dass
+[00:26:22] das
+[00:26:23] sich
+[00:26:23] in
+[00:26:24] so
+[00:26:24] eine
+[00:26:24] Richtung
+[00:26:24] bewegt.
+[00:26:28] Vielleicht
+[00:26:28] ist es
+[00:26:29] doch
+[00:26:29] die
+[00:26:29] falsche
+[00:26:29] Note.
+[00:26:31] Add
+[00:26:32] Displacement
+[00:26:33] Displacement
+[00:26:35] Normal
+[00:26:54] Map
+[00:26:55] bräuchte man
+[00:26:56] sowieso
+[00:26:57] irgendwann
+[00:26:57] mal
+[00:26:57] noch.
+[00:27:00] Die
+[00:27:01] geht
+[00:27:01] hier
+[00:27:01] rein
+[00:27:02] und
+[00:27:03] dann
+[00:27:03] geht
+[00:27:03] das
+[00:27:03] hier
+[00:27:04] rein.
+[00:27:04] Hat
+[00:27:07] sehr
+[00:27:07] gut
+[00:27:07] funktioniert.
+[00:27:14] Viel
+[00:27:14] mehr.
+[00:27:27] Gehen wir
+[00:27:27] zurück
+[00:27:28] zur
+[00:27:28] Vector
+[00:27:28] Displacement.
+[00:27:30] Mir fällt
+[00:27:34] es gerade
+[00:27:35] nicht
+[00:27:35] mehr
+[00:27:35] ein,
+[00:27:35] warum
+[00:27:35] das
+[00:27:36] sich
+[00:27:36] jetzt
+[00:27:36] in
+[00:27:36] eine
+[00:27:36] Richtung
+[00:27:37] so
+[00:27:41] verschiebt,
+[00:27:42] aber
+[00:27:42] ist
+[00:27:42] egal.
+[00:27:43] Kriege
+[00:27:44] ich raus,
+[00:27:44] kann
+[00:27:44] ich
+[00:27:44] dann
+[00:27:44] beim
+[00:27:45] nächsten
+[00:27:45] Mal
+[00:27:45] was
+[00:27:45] sagen.
+[00:27:47] Für
+[00:27:48] jetzt
+[00:27:48] ist
+[00:27:48] es
+[00:27:48] erst
+[00:27:49] mal
+[00:27:50] das
+[00:27:50] Ergebnis,
+[00:27:53] was
+[00:27:53] man
+[00:27:53] haben
+[00:27:53] will.
+[00:27:53] Also
+[00:27:53] hier
+[00:27:53] wird
+[00:27:54] jetzt
+[00:27:54] wirklich
+[00:27:54] auf
+[00:27:55] Basis
+[00:27:56] von
+[00:27:56] diesem
+[00:27:56] von
+[00:27:58] dieser
+[00:27:58] Textur
+[00:27:58] neue
+[00:27:59] Geometrie
+[00:28:00] erzeugt,
+[00:28:01] die
+[00:28:03] dann
+[00:28:04] eben
+[00:28:05] auch
+[00:28:07] ja
+[00:28:07] auf
+[00:28:09] hier
+[00:28:10] alles so
+[00:28:10] reagiert,
+[00:28:11] wie sie
+[00:28:11] normalerweise
+[00:28:12] reagieren würde.
+[00:28:14] Wenn es
+[00:28:15] gemodelt wäre,
+[00:28:16] was wir
+[00:28:17] noch machen
+[00:28:17] können,
+[00:28:19] was
+[00:28:19] noch
+[00:28:19] ganz
+[00:28:20] gut
+[00:28:21] aussehen
+[00:28:21] könnte,
+[00:28:23] gab es
+[00:28:28] doch
+[00:28:28] eine
+[00:28:28] Möglichkeit
+[00:28:29] oder
+[00:28:33] auch
+[00:28:34] nicht,
+[00:28:35] weil
+[00:28:35] wenn
+[00:28:35] wir
+[00:28:36] jetzt
+[00:28:36] hier
+[00:28:36] diese
+[00:28:37] Textur
+[00:28:42] wieder
+[00:28:42] ein bisschen
+[00:28:42] weicher
+[00:28:43] bekämen,
+[00:28:47] dann
+[00:28:47] würde
+[00:28:50] das
+[00:28:51] jetzt
+[00:28:51] hier
+[00:28:51] nicht
+[00:28:51] so
+[00:28:51] fest,
+[00:28:52] so
+[00:28:52] steil
+[00:28:53] sein,
+[00:28:54] sondern
+[00:28:54] so
+[00:28:54] abgerundet.
+[00:28:55] Aber
+[00:28:56] ich
+[00:28:57] weiß
+[00:28:57] nicht,
+[00:28:58] ob
+[00:28:58] das
+[00:28:59] hiermit
+[00:29:02] so
+[00:29:02] einfach
+[00:29:03] funktioniert.
+[00:29:06] Blur
+[00:29:07] gibt es
+[00:29:07] auf jeden Fall
+[00:29:07] nicht.
+[00:29:10] Müsste
+[00:29:10] man
+[00:29:11] wahrscheinlich
+[00:29:11] irgendwie
+[00:29:12] selber
+[00:29:16] zusammen
+[00:29:16] zimmern.
+[00:29:23] Dieses
+[00:29:23] Ne,
+[00:29:28] jetzt lassen
+[00:29:28] wir es
+[00:29:29] einfach
+[00:29:29] erst mal
+[00:29:29] so,
+[00:29:30] weil
+[00:29:31] das
+[00:29:34] an sich
+[00:29:37] jetzt
+[00:29:37] erst mal
+[00:29:38] schon
+[00:29:39] die
+[00:29:40] richtige
+[00:29:40] Richtung
+[00:29:41] ist
+[00:29:41] und
+[00:29:42] ich
+[00:29:43] jetzt
+[00:29:43] gleich
+[00:29:43] noch
+[00:29:43] die
+[00:29:43] Sachen
+[00:29:44] in
+[00:29:44] Milias
+[00:29:44] mache
+[00:29:45] und
+[00:29:46] dann
+[00:29:47] bis zum nächsten
+[00:29:47] Mal
+[00:29:47] noch mal
+[00:29:48] schauen,
+[00:29:48] warum
+[00:29:48] sich das
+[00:29:48] so
+[00:29:49] verzieht
+[00:29:49] und
+[00:29:52] wie man
+[00:29:52] vielleicht
+[00:29:52] diese
+[00:29:53] Textur
+[00:29:54] noch ein
+[00:29:54] bisschen
+[00:29:54] weichzeichnen
+[00:29:55] könnte.
+[00:29:57] Dann
+[00:29:57] können
+[00:29:58] wir
+[00:29:58] dem
+[00:29:58] einfach
+[00:29:58] beim
+[00:29:59] nächsten
+[00:29:59] Mal
+[00:29:59] weitermachen.
+[00:30:01] Aber
+[00:30:02] keine Ahnung,
+[00:30:06] ich finde
+[00:30:06] nach wie vor
+[00:30:07] irgendwie
+[00:30:09] beeindruckend,
+[00:30:09] was man da
+[00:30:10] so mal
+[00:30:10] mit
+[00:30:11] so ein paar
+[00:30:12] Notes
+[00:30:12] zusammen
+[00:30:12] machen
+[00:30:13] kann.
+[00:30:16] Generell,
+[00:30:17] was man
+[00:30:17] mit den
+[00:30:18] Materialien
+[00:30:19] machen
+[00:30:19] kann.
+[00:30:23] Und
+[00:30:23] genau,
+[00:30:24] also
+[00:30:24] insofern,
+[00:30:27] wenn es
+[00:30:28] keine
+[00:30:28] Fragen gibt,
+[00:30:30] dann
+[00:30:30] würde ich
+[00:30:31] den
+[00:30:33] Elias
+[00:30:33] weitermachen
+[00:30:34] und wir
+[00:30:35] hören uns
+[00:30:36] nächste
+[00:30:36] Woche.
+[00:30:46] Tschüss!
+[00:30:46] Tschüss!
+[00:30:47] Tschüss!

@@ -1,0 +1,92 @@
+[
+  {
+    "time": "00:12:20",
+    "filename": "01_rueckblick_drei_lochmethoden.jpg",
+    "caption": "Rückblick auf das Übungsobjekt aus Teil 2 mit den drei Loch-Methoden"
+  },
+  {
+    "time": "00:17:35",
+    "filename": "02_geometry_nodes_workspace_plane.jpg",
+    "caption": "Wechsel in den Geometry-Nodes-Workspace mit neuer Plane"
+  },
+  {
+    "time": "00:21:08",
+    "filename": "03_smooth_by_angle_als_geonodes.jpg",
+    "caption": "Der bestehende Smooth-by-Angle-Modifier als Geometry-Nodes-Aufbau"
+  },
+  {
+    "time": "00:27:45",
+    "filename": "04_cube_primitive_socket_farben.jpg",
+    "caption": "Erster Cube-Node und Erklärung der Socket-Farben (Integer, Vector, Mesh)"
+  },
+  {
+    "time": "00:30:10",
+    "filename": "05_mesh_bevel_node_test.jpg",
+    "caption": "Test des in Blender 5.2 verfügbaren Mesh-Bevel-Nodes"
+  },
+  {
+    "time": "00:35:40",
+    "filename": "06_zylinder_fill_type_ngon.jpg",
+    "caption": "Cylinder-Node mit Fill Type N-Gon im Wireframe-Vergleich"
+  },
+  {
+    "time": "00:42:40",
+    "filename": "07_cutter_cube_transform_boolean_float.jpg",
+    "caption": "Halbierungs-Versuch mit Transform Geometry und Mesh Boolean (Float)"
+  },
+  {
+    "time": "00:45:45",
+    "filename": "08_group_sockets_radius_input.jpg",
+    "caption": "Group-Panel (N) mit neuem Input-Socket Radius und Unit-Problem (50 cm)"
+  },
+  {
+    "time": "00:48:36",
+    "filename": "09_math_divide_100_zentimeter.jpg",
+    "caption": "Umrechnung von Metern auf Zentimeter über Math-Node (Divide by 100)"
+  },
+  {
+    "time": "00:55:26",
+    "filename": "10_combine_xyz_und_viewer_node.jpg",
+    "caption": "Parametrischer Cutter-Cube über Combine XYZ und Kontrolle mit dem Viewer-Node"
+  },
+  {
+    "time": "01:00:25",
+    "filename": "11_mesh_boolean_manifold_halbring.jpg",
+    "caption": "Sauberer parametrischer Halbzylinder durch Mesh-Boolean-Solver Manifold"
+  },
+  {
+    "time": "01:02:45",
+    "filename": "12_resolution_integer_input.jpg",
+    "caption": "Parametrische Auflösung über Integer-Input Resolution im Modifier-Panel"
+  },
+  {
+    "time": "01:08:28",
+    "filename": "13_loch_radius_prozent_berechnung.jpg",
+    "caption": "Prozentuale Berechnung des inneren Loch-Radius über Math-Nodes"
+  },
+  {
+    "time": "01:11:30",
+    "filename": "14_zweites_boolean_hole_ratio.jpg",
+    "caption": "Zweites Mesh Boolean (Difference) und Parameter für das Lochverhältnis"
+  },
+  {
+    "time": "01:13:05",
+    "filename": "15_node_graph_uebersicht_15_nodes.jpg",
+    "caption": "Gesamtübersicht des parametrischen Halbring-Node-Trees"
+  },
+  {
+    "time": "01:19:45",
+    "filename": "16_join_geometry_spiegelung_normalen.jpg",
+    "caption": "Spiegelung über negative Skalierung invertiert die Normals"
+  },
+  {
+    "time": "01:20:45",
+    "filename": "17_join_geometry_rotation_180.jpg",
+    "caption": "Saubere zweite Ringhälfte über Join Geometry und 180°-Rotation um Z"
+  },
+  {
+    "time": "01:25:30",
+    "filename": "18_holes_parameter_verschiebung_x.jpg",
+    "caption": "Vorbereitung der dynamischen Länge mit dem Integer-Parameter Holes"
+  }
+]

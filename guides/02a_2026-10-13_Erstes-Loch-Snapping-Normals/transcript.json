@@ -1,0 +1,1544 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.38,
+    "start_hms": "00:00:00",
+    "text": "Vorhalb von 0 gelegt, das heißt, ich kann hier einfach das Minus rausnehmen."
+  },
+  {
+    "start": 5.32,
+    "end": 6.08,
+    "start_hms": "00:00:05",
+    "text": "Und dann passt das."
+  },
+  {
+    "start": 8.24,
+    "end": 16.72,
+    "start_hms": "00:00:08",
+    "text": "Und die Vertices, die Unterteilung, die nehme ich jetzt mal auf 16."
+  },
+  {
+    "start": 23.19,
+    "end": 24.75,
+    "start_hms": "00:00:23",
+    "text": "Oder? So nehme ich hier mal 16."
+  },
+  {
+    "start": 25.25,
+    "end": 28.19,
+    "start_hms": "00:00:25",
+    "text": "Ich lasse mal bei 16."
+  },
+  {
+    "start": 28.19,
+    "end": 28.61,
+    "start_hms": "00:00:28",
+    "text": "16 ist gut."
+  },
+  {
+    "start": 29.21,
+    "end": 32.15,
+    "start_hms": "00:00:29",
+    "text": "So, damit wäre jetzt hier dieser Zylinder fertig erstmal."
+  },
+  {
+    "start": 33.89,
+    "end": 34.87,
+    "start_hms": "00:00:34",
+    "text": "Das wäre jetzt hier ein Loch."
+  },
+  {
+    "start": 37.14,
+    "end": 38.82,
+    "start_hms": "00:00:37",
+    "text": "Was jetzt natürlich erstmal kein Loch ist."
+  },
+  {
+    "start": 38.94,
+    "end": 44.46,
+    "start_hms": "00:00:39",
+    "text": "Und ich mache jetzt hier auch mal wieder diese Edge-Length aus, dass das nicht so stört."
+  },
+  {
+    "start": 47.24,
+    "end": 51.9,
+    "start_hms": "00:00:47",
+    "text": "Was ich jetzt als erstes mache, ich wechsle in den Face-Modus."
+  },
+  {
+    "start": 52.08,
+    "end": 54.58,
+    "start_hms": "00:00:52",
+    "text": "Das ging mit 1, 2, 3 eigentlich."
+  },
+  {
+    "start": 54.9,
+    "end": 59.36,
+    "start_hms": "00:00:55",
+    "text": "Aber ich glaube, ich hatte dann wieder irgendwas umgestellt."
+  },
+  {
+    "start": 60.94,
+    "end": 62.52,
+    "start_hms": "00:01:01",
+    "text": "Deswegen mache ich jetzt hier mit den Buttons."
+  },
+  {
+    "start": 63.24,
+    "end": 67.06,
+    "start_hms": "00:01:03",
+    "text": "Ich mache erstmal das Face hier oben mit XF weg."
+  },
+  {
+    "start": 67.14,
+    "end": 69.36,
+    "start_hms": "00:01:07",
+    "text": "Und das Face unten mit XF weg."
+  },
+  {
+    "start": 69.96,
+    "end": 78.6,
+    "start_hms": "00:01:10",
+    "text": "Und wenn ich dann schon dabei bin, kann ich auch die, die jetzt halt außerhalb von diesem Viertel liegen, entfernen."
+  },
+  {
+    "start": 78.6,
+    "end": 80.38,
+    "start_hms": "00:01:19",
+    "text": "Weil ich den nicht brauche."
+  },
+  {
+    "start": 80.38,
+    "end": 88.86,
+    "start_hms": "00:01:20",
+    "text": "Und dann sieht das an sich schon gar nicht so schlecht aus."
+  },
+  {
+    "start": 88.86,
+    "end": 95.62,
+    "start_hms": "00:01:29",
+    "text": "Der Nachteil ist bis jetzt nur, dass die beiden Mashes nicht miteinander verbunden sind."
+  },
+  {
+    "start": 95.62,
+    "end": 101.84,
+    "start_hms": "00:01:36",
+    "text": "Also wir haben einmal dieses hier, dieses Viereck-Ding und jetzt eben diese Rundung."
+  },
+  {
+    "start": 103.64,
+    "end": 116.98,
+    "start_hms": "00:01:44",
+    "text": "Aber dann ist es eigentlich gar kein großes Problem, weil wir haben ja beim letzten Mal schon mit den Schnitt-Tools gearbeitet."
+  },
+  {
+    "start": 116.98,
+    "end": 118.6,
+    "start_hms": "00:01:57",
+    "text": "Und das kann man jetzt einfach wieder machen."
+  },
+  {
+    "start": 120.02,
+    "end": 132.54,
+    "start_hms": "00:02:00",
+    "text": "Es gibt hier einmal den Loop-Cut, der hier einmal so, wie ich eben das ausrichte, das komplette Objekt einmal schneidet."
+  },
+  {
+    "start": 132.7,
+    "end": 134.62,
+    "start_hms": "00:02:13",
+    "text": "Oder dann halt auch öfter, wenn ich das einstelle."
+  },
+  {
+    "start": 134.62,
+    "end": 137.72,
+    "start_hms": "00:02:15",
+    "text": "Einmal reicht mir jetzt."
+  },
+  {
+    "start": 139.44,
+    "end": 148.32,
+    "start_hms": "00:02:19",
+    "text": "Ich frage mich, warum die Dings kleiner wie das sind."
+  },
+  {
+    "start": 148.42,
+    "end": 149.84,
+    "start_hms": "00:02:28",
+    "text": "Ich hatte die doch größer gestellt."
+  },
+  {
+    "start": 150.08,
+    "end": 150.92,
+    "start_hms": "00:02:30",
+    "text": "Die Vertices."
+  },
+  {
+    "start": 151.78,
+    "end": 153.3,
+    "start_hms": "00:02:32",
+    "text": "Das mache ich nochmal kurz."
+  },
+  {
+    "start": 156.38,
+    "end": 161.04,
+    "start_hms": "00:02:36",
+    "text": "So, wahrscheinlich habe ich sie vorher rumgestellt, wegen den References."
+  },
+  {
+    "start": 161.04,
+    "end": 164.23,
+    "start_hms": "00:02:41",
+    "text": "Und so sieht man es besser."
+  },
+  {
+    "start": 166.6,
+    "end": 166.84,
+    "start_hms": "00:02:47",
+    "text": "Genau."
+  },
+  {
+    "start": 167.16,
+    "end": 170.48,
+    "start_hms": "00:02:47",
+    "text": "Ich habe jetzt hier diese neuen Edges hinzugefügt, oder Schnitte."
+  },
+  {
+    "start": 171.4,
+    "end": 190.81,
+    "start_hms": "00:02:51",
+    "text": "Und mit STRG-V, glaube ich, SHIFT-V, SHIFT-V, genau, SHIFT-V kann ich hier diesen Edge-Slide-Mode aktivieren."
+  },
+  {
+    "start": 190.81,
+    "end": 196.99,
+    "start_hms": "00:03:11",
+    "text": "Beziehungsweise in dem Fall ist es jetzt der Vertex-Slide-Mode, welcher im Vertex-Modus bin."
+  },
+  {
+    "start": 197.57,
+    "end": 209.55,
+    "start_hms": "00:03:18",
+    "text": "Das heißt, dieser Modus bewegt diese Vertices nur ausschließlich auf den Edges, wo die mit verbunden sind."
+  },
+  {
+    "start": 210.21,
+    "end": 211.81,
+    "start_hms": "00:03:30",
+    "text": "Nicht darüber hinaus, wie man sieht."
+  },
+  {
+    "start": 211.81,
+    "end": 223.91,
+    "start_hms": "00:03:32",
+    "text": "Und eben auch jetzt hier an der Stelle nur entlang der Y-Achse, hier nur entlang der X-Achse, weil da eben der Schnitt ist, den ich gerade gemacht habe."
+  },
+  {
+    "start": 224.87,
+    "end": 236.87,
+    "start_hms": "00:03:45",
+    "text": "Das ist ganz praktisch, weil man da dann eben die Position von Vertices verändern kann, die aber dann nicht irgendwie die Form ändern von dem Ganzen."
+  },
+  {
+    "start": 236.87,
+    "end": 244.25,
+    "start_hms": "00:03:57",
+    "text": "Hier ist es jetzt kein Problem, weil das Objekt so liegt, dass ich das einfach entlang der Y-Achse verschieben könnte."
+  },
+  {
+    "start": 244.79,
+    "end": 248.23,
+    "start_hms": "00:04:05",
+    "text": "Wenn das Objekt aber anders liegt, dann ist es manchmal ein bisschen schwieriger."
+  },
+  {
+    "start": 249.51,
+    "end": 261.55,
+    "start_hms": "00:04:10",
+    "text": "Und dann ist es ganz praktisch, wenn man hier das eben entlang der Kante verschieben kann, weil dann eben das Problem nicht entsteht, dass sich das verformt."
+  },
+  {
+    "start": 261.55,
+    "end": 272.37,
+    "start_hms": "00:04:22",
+    "text": "Und da gehe ich jetzt einfach mal hier in diese Richtung von dem Objekt, was wir hier hinzugefügt haben, also diese Viertelzylinder."
+  },
+  {
+    "start": 272.37,
+    "end": 284.69,
+    "start_hms": "00:04:32",
+    "text": "Und dann kann ich auch wieder zum Face-Modus wechseln und jetzt die beiden Faces, die jetzt hier oben und unten entstanden sind, durch diesen Schnitt entfernen."
+  },
+  {
+    "start": 284.69,
+    "end": 308.76,
+    "start_hms": "00:04:45",
+    "text": "Und als nächstes nehme ich mir wieder den Vertex-Modus, mache hier mein Snapping an, also hier auf der rechten Seite kann ich auswählen, wohin meine Elemente hin snappen sollen."
+  },
+  {
+    "start": 308.76,
+    "end": 330.33,
+    "start_hms": "00:05:09",
+    "text": "Da gehe ich jetzt mal auf Vertex und wähle die vier hier aus und dann kann ich mit G CREP-Modus, also den Verschiebemodus starten und mit Y das Ganze dann auf die Y-Achse beschränken."
+  },
+  {
+    "start": 330.33,
+    "end": 343.69,
+    "start_hms": "00:05:30",
+    "text": "Das ist jetzt das, was ich gerade gemeint habe, weil ich jetzt hier eben den Slide-Modus von den Vertices nicht verwenden kann, weil hier halt keine Kante existiert."
+  },
+  {
+    "start": 343.79,
+    "end": 345.81,
+    "start_hms": "00:05:44",
+    "text": "Das heißt, hier habe ich nur die Möglichkeit zu verschieben."
+  },
+  {
+    "start": 345.81,
+    "end": 372.63,
+    "start_hms": "00:05:46",
+    "text": "Und wenn ich dann noch Shift-Tab drücke, weil ich das vergessen habe, kann ich den Snap-Modus auch aktivieren und dann sieht man, dass ich dann hier halt an die verschiedenen Vertices hin snappen kann und dann in dem Fall jetzt diese vier ausgewählten Vertices die Y-Koordinate bekommen würden, wie halt eben der Punkt, den ich hier ansnappen würde."
+  },
+  {
+    "start": 372.63,
+    "end": 398.45,
+    "start_hms": "00:06:13",
+    "text": "In dem Fall ist es der da, den ich da haben will und jetzt haben wir so eine schöne Situation, wo wir zwei Vertices zu viel haben, weil ich habe jetzt hier oben und hier unten jeweils einen Vertex dahin verschoben, wo aber ja schon zwei Vertices waren, sonst hätte ich da nicht hin snappen können."
+  },
+  {
+    "start": 398.45,
+    "end": 420.49,
+    "start_hms": "00:06:38",
+    "text": "Das heißt, die beiden befinden sich jetzt auf so ziemlich genau der gleichen Position und das sind so Sachen, wo dann halt ja Renderfehler oder sowas auftreten können, weil hier halt hier die verschiedenen Teile des Meshes nicht miteinander verbunden sind."
+  },
+  {
+    "start": 420.49,
+    "end": 429.41,
+    "start_hms": "00:07:00",
+    "text": "Dafür gibt es zum Glück irgendwelche Lösungen und"
+  },
+  {
+    "start": 429.41,
+    "end": 446.77,
+    "start_hms": "00:07:09",
+    "text": "Und die eine Lösung ist eben, ich wähle alles aus und drücke dann Steuerung, ähm, ne nicht Steuerung, ja jetzt habe ich den Befehl vergessen."
+  },
+  {
+    "start": 446.77,
+    "end": 454.83,
+    "start_hms": "00:07:27",
+    "text": "Aber ich kann hier, ähm, mit Space habe ich das so eingestellt, dass ich hier die Suche bekomme, kann ich Merge by Distance machen."
+  },
+  {
+    "start": 456.98,
+    "end": 464.99,
+    "start_hms": "00:07:37",
+    "text": "Ist das Shift-M? Ne, keine Ahnung."
+  },
+  {
+    "start": 465.37,
+    "end": 466.89,
+    "start_hms": "00:07:45",
+    "text": "Ich weiß es gerade nicht mehr."
+  },
+  {
+    "start": 467.55,
+    "end": 471.07,
+    "start_hms": "00:07:48",
+    "text": "Ähm, genau."
+  },
+  {
+    "start": 471.65,
+    "end": 473.09,
+    "start_hms": "00:07:52",
+    "text": "Mache ich das nochmal ganz kurz."
+  },
+  {
+    "start": 473.09,
+    "end": 485.11,
+    "start_hms": "00:07:53",
+    "text": "Ich wollte jetzt nur sicher gehen, dass ich jetzt mit meinem Key-Testing da jetzt nicht irgendwas falsch oder kaputt gemacht habe, aber jetzt ist es wieder die gleiche Situation."
+  },
+  {
+    "start": 486.05,
+    "end": 495.35,
+    "start_hms": "00:08:06",
+    "text": "Ähm, und jetzt wähle ich einfach hier Merge by Distance aus in diesem Suchfenster oder alternativ hier oben bei Mesh Cleanup."
+  },
+  {
+    "start": 495.35,
+    "end": 497.07,
+    "start_hms": "00:08:15",
+    "text": "Gibt es das gleiche auch nochmal."
+  },
+  {
+    "start": 498.81,
+    "end": 504.65,
+    "start_hms": "00:08:19",
+    "text": "Und dann habe ich auch hier wieder so ein kleines, ähm, Einstellungsfensterchen."
+  },
+  {
+    "start": 504.79,
+    "end": 507.95,
+    "start_hms": "00:08:25",
+    "text": "Hier unten kam auch schon die Meldung, removed to vertices."
+  },
+  {
+    "start": 508.87,
+    "end": 512.85,
+    "start_hms": "00:08:29",
+    "text": "Ähm, hier ist eigentlich hauptsächlich wichtig die Merge Distance."
+  },
+  {
+    "start": 513.83,
+    "end": 521.43,
+    "start_hms": "00:08:34",
+    "text": "Das heißt, wie nah aneinander müssen die verschiedenen Vertices sein, dass die zu einem Vertex zusammengemerged werden."
+  },
+  {
+    "start": 521.43,
+    "end": 524.47,
+    "start_hms": "00:08:41",
+    "text": "In dem Fall ist es 0,01 Zentimeter."
+  },
+  {
+    "start": 525.09,
+    "end": 531.37,
+    "start_hms": "00:08:45",
+    "text": "Die beiden hier wurden jetzt entfernt, einfach weil die auf der gleichen Koordinate liegen oder lagen."
+  },
+  {
+    "start": 531.91,
+    "end": 536.99,
+    "start_hms": "00:08:52",
+    "text": "Ähm, deswegen sind die unterhalb von dieser Merge Distance und deswegen wurden die zusammengeführt."
+  },
+  {
+    "start": 537.99,
+    "end": 543.83,
+    "start_hms": "00:08:58",
+    "text": "Kann ich kontrollieren, indem ich dieses eine Vertex eben auswähle und verschiebe."
+  },
+  {
+    "start": 544.95,
+    "end": 549.47,
+    "start_hms": "00:09:05",
+    "text": "Ähm, wenn ich das vor dem Merge by Distance mache,"
+  },
+  {
+    "start": 549.47,
+    "end": 554.89,
+    "start_hms": "00:09:09",
+    "text": "habe ich halt hier nach wie vor zwei getrennte Teile."
+  },
+  {
+    "start": 556.31,
+    "end": 561.55,
+    "start_hms": "00:09:16",
+    "text": "Und, ähm, deswegen, ähm, sind die halt nicht verbunden."
+  },
+  {
+    "start": 562.47,
+    "end": 565.85,
+    "start_hms": "00:09:22",
+    "text": "Beim Brennen kann Licht sozusagen durchkommen."
+  },
+  {
+    "start": 566.63,
+    "end": 572.25,
+    "start_hms": "00:09:27",
+    "text": "Ähm, deswegen ist es wichtig, dass man die miteinander verbindet."
+  },
+  {
+    "start": 572.25,
+    "end": 589.99,
+    "start_hms": "00:09:32",
+    "text": "Das gibt dabei, ach, ich weiß jetzt gerade gar nicht bei was genau, aber es ist, wenn es jetzt darum geht, eben irgendwelche, ähm, druckbaren Dateien oder sowas zu machen, da ist es eben auch wichtig."
+  },
+  {
+    "start": 590.57,
+    "end": 601.73,
+    "start_hms": "00:09:51",
+    "text": "Da gibt es dann diesen, diesen Wasserdichtigkeitstest, in Anführungszeichen, wo eben genau solche Sachen geprüft werden, ob da dann eben, ähm, dieses Ding irgendwelche Öffnungen hat, die man nicht haben will."
+  },
+  {
+    "start": 601.73,
+    "end": 605.45,
+    "start_hms": "00:10:02",
+    "text": "So wie jetzt hier eben, das wäre eine Öffnung gewesen, die man nicht haben will."
+  },
+  {
+    "start": 606.55,
+    "end": 616.73,
+    "start_hms": "00:10:07",
+    "text": "Und als nächstes kann ich jetzt einfach die Vertices auswählen, die es hier gibt, auf der Oberseite und dem Ring, beziehungsweise Zylinderstück."
+  },
+  {
+    "start": 616.73,
+    "end": 620.57,
+    "start_hms": "00:10:17",
+    "text": "So, dann drücke ich F."
+  },
+  {
+    "start": 621.55,
+    "end": 624.69,
+    "start_hms": "00:10:22",
+    "text": "Damit erstelle ich ein neues Face."
+  },
+  {
+    "start": 625.81,
+    "end": 627.61,
+    "start_hms": "00:10:26",
+    "text": "Auf der Unterseite mache ich genau dasselbe."
+  },
+  {
+    "start": 635.79,
+    "end": 638.95,
+    "start_hms": "00:10:36",
+    "text": "So, wunderbar."
+  },
+  {
+    "start": 640.95,
+    "end": 644.91,
+    "start_hms": "00:10:41",
+    "text": "Damit habe ich jetzt eigentlich schon mein Objekt fertig, wie man sieht."
+  },
+  {
+    "start": 644.91,
+    "end": 654.91,
+    "start_hms": "00:10:45",
+    "text": "Also, ich habe jetzt hier in der Mitte ein schönes Loch, ein kreisrundes Loch, das jetzt nicht so schön abgerundet ist wie das hier, aber es ist immerhin rund."
+  },
+  {
+    "start": 660.97,
+    "end": 667.93,
+    "start_hms": "00:11:01",
+    "text": "Was ich jetzt hier aber, ähm, gemacht habe, hat mindestens ein Problem, eher zwei oder drei Probleme."
+  },
+  {
+    "start": 667.93,
+    "end": 679.41,
+    "start_hms": "00:11:08",
+    "text": "Das eine Problem ist, dass ich hier auf der Fläche oben, ähm, die falsche normalen Richtung habe."
+  },
+  {
+    "start": 680.67,
+    "end": 685.67,
+    "start_hms": "00:11:21",
+    "text": "Wenn man jetzt diese, diese Madcap Shading Geschichte im Viewport anhat, dann sieht man das relativ einfach."
+  },
+  {
+    "start": 685.67,
+    "end": 696.47,
+    "start_hms": "00:11:26",
+    "text": "Also, man sieht den Unterschied zwischen den beiden Faces, das heißt, irgendwas stimmt nicht, ähm, auch hier sieht man das, irgendwas stimmt nicht, muss man danach schauen."
+  },
+  {
+    "start": 699.84,
+    "end": 711.48,
+    "start_hms": "00:11:40",
+    "text": "Wenn das eben sowas hier ist, dann ist es relativ einfach, das zu, zu beheben, weil, ähm, wenn man Glück hat, weiß man, dass das jetzt hier eben die normalen Richtung ist, die da nicht stimmt."
+  },
+  {
+    "start": 711.48,
+    "end": 719.16,
+    "start_hms": "00:11:51",
+    "text": "Und, ähm, dann kann man das einfach, ja, einfach, einfach beheben."
+  },
+  {
+    "start": 723.87,
+    "end": 728.43,
+    "start_hms": "00:12:04",
+    "text": "Es ist sowieso kein Fehler, das öfter mal zu machen, gerade wenn man halt manuell im Meshroom arbeitet."
+  },
+  {
+    "start": 729.03,
+    "end": 740.39,
+    "start_hms": "00:12:09",
+    "text": "Oder auch nicht nur manuell im Meshroom arbeitet, sondern manchmal ist es auch dadurch, dass halt irgendwelche, ähm, ja, Skripte oder keine Ahnung was,"
+  },
+  {
+    "start": 740.39,
+    "end": 747.57,
+    "start_hms": "00:12:20",
+    "text": "diese, ähm, auch die Chairman Renauds, die wir uns noch anschauen, die normalen Richtung nicht richtig setzen, dann hat man eben so ein Problem."
+  },
+  {
+    "start": 749.8,
+    "end": 760.98,
+    "start_hms": "00:12:30",
+    "text": "Hier ist es einfach, ich kann einfach, ähm, entweder dieses Recalculate Outside nehmen, von den Mesh Normals oder eben das Flip."
+  },
+  {
+    "start": 761.46,
+    "end": 765.0,
+    "start_hms": "00:12:41",
+    "text": "Ich mache mal dieses Recalculate Outside, Outside."
+  },
+  {
+    "start": 765.0,
+    "end": 775.6,
+    "start_hms": "00:12:45",
+    "text": "Hier sieht man, diese dunkle Färbung geht weg, ähm, und jetzt ist die normalen Richtung von diesem Face eben wieder richtig rum angelegt."
+  },
+  {
+    "start": 776.78,
+    "end": 787.34,
+    "start_hms": "00:12:57",
+    "text": "Und, normalen Richtung nochmal zum, oder zur Erinnerung von letzter Woche, das ist dieses kleine Lichtchen,"
+  },
+  {
+    "start": 787.34,
+    "end": 793.46,
+    "start_hms": "00:13:07",
+    "text": "ne, Pfeilchen, was hier nach oben oder nach unten zeigt, ähm,"
+  },
+  {
+    "start": 795.3,
+    "end": 803.13,
+    "start_hms": "00:13:15",
+    "text": "wenn, wenn das hier aktiv ist, und"
+  },
+  {
+    "start": 803.13,
+    "end": 806.95,
+    "start_hms": "00:13:23",
+    "text": "da sieht man jetzt eben, dass man nicht besonders"
+  },
+  {
+    "start": 806.95,
+    "end": 810.65,
+    "start_hms": "00:13:27",
+    "text": "viel sieht, also die Striche, wenn die nach innen gehen,"
+  },
+  {
+    "start": 813.51,
+    "end": 814.39,
+    "start_hms": "00:13:34",
+    "text": "im 3D-Modell,"
+  },
+  {
+    "start": 815.03,
+    "end": 817.47,
+    "start_hms": "00:13:35",
+    "text": "oder eben die Optik ein bisschen komisch aussieht,"
+  },
+  {
+    "start": 818.13,
+    "end": 821.27,
+    "start_hms": "00:13:38",
+    "text": "dann, dann stimmt es oft die normalen Richtung nicht, und dann muss man eben"
+  },
+  {
+    "start": 821.27,
+    "end": 823.21,
+    "start_hms": "00:13:41",
+    "text": "schauen, dass man das, äh, beheben kann."
+  },
+  {
+    "start": 824.27,
+    "end": 824.73,
+    "start_hms": "00:13:44",
+    "text": "Und,"
+  },
+  {
+    "start": 824.73,
+    "end": 826.13,
+    "start_hms": "00:13:45",
+    "text": "ansonsten,"
+  },
+  {
+    "start": 826.93,
+    "end": 828.21,
+    "start_hms": "00:13:47",
+    "text": "wäre das jetzt mal,"
+  },
+  {
+    "start": 828.85,
+    "end": 831.33,
+    "start_hms": "00:13:49",
+    "text": "erst mal, das erste Loch."
+  },
+  {
+    "start": 833.07,
+    "end": 833.39,
+    "start_hms": "00:13:53",
+    "text": "Ähm,"
+  },
+  {
+    "start": 833.43,
+    "end": 834.81,
+    "start_hms": "00:13:53",
+    "text": "was man jetzt noch machen kann, ist,"
+  },
+  {
+    "start": 835.03,
+    "end": 836.61,
+    "start_hms": "00:13:55",
+    "text": "eben noch ein bisschen aufräumen,"
+  },
+  {
+    "start": 837.17,
+    "end": 838.39,
+    "start_hms": "00:13:57",
+    "text": "und es wäre jetzt hier,"
+  },
+  {
+    "start": 838.95,
+    "end": 841.07,
+    "start_hms": "00:13:59",
+    "text": "die beiden Faces miteinander zu"
+  },
+  {
+    "start": 841.07,
+    "end": 842.11,
+    "start_hms": "00:14:01",
+    "text": "verbinden mit F,"
+  },
+  {
+    "start": 843.11,
+    "end": 844.61,
+    "start_hms": "00:14:03",
+    "text": "und hier unten genau das gleiche,"
+  },
+  {
+    "start": 846.76,
+    "end": 848.42,
+    "start_hms": "00:14:07",
+    "text": "und dann noch die überflüssigen Punkte"
+  },
+  {
+    "start": 848.42,
+    "end": 850.4,
+    "start_hms": "00:14:08",
+    "text": "an der Stelle, dazu geht es nochmal wieder"
+  },
+  {
+    "start": 850.4,
+    "end": 851.3,
+    "start_hms": "00:14:10",
+    "text": "zum Vertex-Modus."
+  },
+  {
+    "start": 851.3,
+    "end": 858.72,
+    "start_hms": "00:14:11",
+    "text": "Und das Einfachste mit denen ist, äh,"
+  },
+  {
+    "start": 858.72,
+    "end": 860.3,
+    "start_hms": "00:14:19",
+    "text": "dass man sie mit denen hier verschmilzt,"
+  },
+  {
+    "start": 860.56,
+    "end": 862.06,
+    "start_hms": "00:14:21",
+    "text": "weil,"
+  },
+  {
+    "start": 862.76,
+    "end": 864.44,
+    "start_hms": "00:14:23",
+    "text": "wenn ich die jetzt einfach lösche,"
+  },
+  {
+    "start": 864.76,
+    "end": 866.78,
+    "start_hms": "00:14:25",
+    "text": "mit X und dann, äh,"
+  },
+  {
+    "start": 866.84,
+    "end": 867.3,
+    "start_hms": "00:14:27",
+    "text": "Vertices,"
+  },
+  {
+    "start": 868.14,
+    "end": 870.66,
+    "start_hms": "00:14:28",
+    "text": "dann ist da alles zusammenhängende auch mit weg,"
+  },
+  {
+    "start": 871.28,
+    "end": 873.1,
+    "start_hms": "00:14:31",
+    "text": "wenn ich die, ähm,"
+  },
+  {
+    "start": 873.18,
+    "end": 874.28,
+    "start_hms": "00:14:33",
+    "text": "die solve,"
+  },
+  {
+    "start": 874.58,
+    "end": 876.56,
+    "start_hms": "00:14:35",
+    "text": "dann sieht es ein bisschen besser aus,"
+  },
+  {
+    "start": 876.64,
+    "end": 877.84,
+    "start_hms": "00:14:37",
+    "text": "aber es ist trotzdem noch kaputt,"
+  },
+  {
+    "start": 878.22,
+    "end": 878.84,
+    "start_hms": "00:14:38",
+    "text": "hinterher,"
+  },
+  {
+    "start": 878.84,
+    "end": 881.96,
+    "start_hms": "00:14:39",
+    "text": "und, ähm,"
+  },
+  {
+    "start": 882.14,
+    "end": 884.46,
+    "start_hms": "00:14:42",
+    "text": "alles andere bringt mir jetzt hier in dem Fall"
+  },
+  {
+    "start": 884.46,
+    "end": 885.24,
+    "start_hms": "00:14:44",
+    "text": "nicht so viel,"
+  },
+  {
+    "start": 885.92,
+    "end": 887.2,
+    "start_hms": "00:14:46",
+    "text": "und es liegt einfach daran,"
+  },
+  {
+    "start": 887.6,
+    "end": 889.06,
+    "start_hms": "00:14:48",
+    "text": "wie, wie Blender diese,"
+  },
+  {
+    "start": 889.98,
+    "end": 891.26,
+    "start_hms": "00:14:50",
+    "text": "ja, diese Objekte,"
+  },
+  {
+    "start": 891.38,
+    "end": 891.76,
+    "start_hms": "00:14:51",
+    "text": "diese"
+  },
+  {
+    "start": 891.76,
+    "end": 894.32,
+    "start_hms": "00:14:52",
+    "text": "Hierarchie gerade jetzt auch,"
+  },
+  {
+    "start": 894.4,
+    "end": 895.04,
+    "start_hms": "00:14:54",
+    "text": "was die,"
+  },
+  {
+    "start": 895.72,
+    "end": 897.22,
+    "start_hms": "00:14:56",
+    "text": "ähm,"
+  },
+  {
+    "start": 897.22,
+    "end": 898.46,
+    "start_hms": "00:14:57",
+    "text": "Punkte und so weiter angeht,"
+  },
+  {
+    "start": 898.58,
+    "end": 899.1,
+    "start_hms": "00:14:59",
+    "text": "aufbaut."
+  },
+  {
+    "start": 899.1,
+    "end": 902.42,
+    "start_hms": "00:14:59",
+    "text": "In dem Fall ist es aber sehr einfach,"
+  },
+  {
+    "start": 902.92,
+    "end": 903.18,
+    "start_hms": "00:15:03",
+    "text": "äh,"
+  },
+  {
+    "start": 903.18,
+    "end": 904.0,
+    "start_hms": "00:15:03",
+    "text": "ich nehme mir einfach"
+  },
+  {
+    "start": 904.0,
+    "end": 905.84,
+    "start_hms": "00:15:04",
+    "text": "einen von den beiden Punkten hier,"
+  },
+  {
+    "start": 906.06,
+    "end": 907.22,
+    "start_hms": "00:15:06",
+    "text": "und, ähm,"
+  },
+  {
+    "start": 908.18,
+    "end": 908.98,
+    "start_hms": "00:15:08",
+    "text": "schreibe, äh,"
+  },
+  {
+    "start": 909.16,
+    "end": 910.78,
+    "start_hms": "00:15:09",
+    "text": "werde als nächstes 10 hier vorne aus,"
+  },
+  {
+    "start": 910.86,
+    "end": 911.76,
+    "start_hms": "00:15:11",
+    "text": "auf der gleichen Bahn,"
+  },
+  {
+    "start": 911.76,
+    "end": 914.16,
+    "start_hms": "00:15:12",
+    "text": "und wenn ich dann, ähm,"
+  },
+  {
+    "start": 916.02,
+    "end": 916.62,
+    "start_hms": "00:15:16",
+    "text": "M drücke,"
+  },
+  {
+    "start": 918.02,
+    "end": 920.52,
+    "start_hms": "00:15:18",
+    "text": "kann ich mit L,"
+  },
+  {
+    "start": 923.94,
+    "end": 926.56,
+    "start_hms": "00:15:24",
+    "text": "das mit diesem zuletzt ausgewählten, ähm,"
+  },
+  {
+    "start": 926.68,
+    "end": 927.66,
+    "start_hms": "00:15:27",
+    "text": "Vertex verbinden,"
+  },
+  {
+    "start": 927.92,
+    "end": 928.9,
+    "start_hms": "00:15:28",
+    "text": "oder verschmelzen,"
+  },
+  {
+    "start": 929.68,
+    "end": 930.14,
+    "start_hms": "00:15:30",
+    "text": "ähm,"
+  },
+  {
+    "start": 930.3,
+    "end": 931.58,
+    "start_hms": "00:15:30",
+    "text": "bedeutet eben,"
+  },
+  {
+    "start": 931.98,
+    "end": 935.54,
+    "start_hms": "00:15:32",
+    "text": "das zuletzt ausgewählte Vertex ist immer dieses Weiße,"
+  },
+  {
+    "start": 937.66,
+    "end": 938.36,
+    "start_hms": "00:15:38",
+    "text": "und"
+  },
+  {
+    "start": 938.36,
+    "end": 941.38,
+    "start_hms": "00:15:38",
+    "text": "auch hier kann ich dann M L machen,"
+  },
+  {
+    "start": 942.96,
+    "end": 944.46,
+    "start_hms": "00:15:43",
+    "text": "dann wird das Vertex,"
+  },
+  {
+    "start": 944.46,
+    "end": 945.68,
+    "start_hms": "00:15:44",
+    "text": "das sich hier befunden hat,"
+  },
+  {
+    "start": 946.02,
+    "end": 946.38,
+    "start_hms": "00:15:46",
+    "text": "auf"
+  },
+  {
+    "start": 946.38,
+    "end": 947.22,
+    "start_hms": "00:15:46",
+    "text": "diese"
+  },
+  {
+    "start": 947.22,
+    "end": 949.48,
+    "start_hms": "00:15:47",
+    "text": "Stelle, ähm,"
+  },
+  {
+    "start": 949.82,
+    "end": 950.22,
+    "start_hms": "00:15:50",
+    "text": "verlegt,"
+  },
+  {
+    "start": 950.38,
+    "end": 951.14,
+    "start_hms": "00:15:50",
+    "text": "und, äh,"
+  },
+  {
+    "start": 951.7,
+    "end": 952.44,
+    "start_hms": "00:15:52",
+    "text": "die Verbindungen"
+  },
+  {
+    "start": 952.44,
+    "end": 953.18,
+    "start_hms": "00:15:52",
+    "text": "von"
+  },
+  {
+    "start": 953.18,
+    "end": 954.02,
+    "start_hms": "00:15:53",
+    "text": "diesem"
+  },
+  {
+    "start": 954.02,
+    "end": 955.08,
+    "start_hms": "00:15:54",
+    "text": "werden,"
+  },
+  {
+    "start": 955.2,
+    "end": 956.48,
+    "start_hms": "00:15:55",
+    "text": "wenn noch nicht vorhanden,"
+  },
+  {
+    "start": 956.52,
+    "end": 957.52,
+    "start_hms": "00:15:57",
+    "text": "dann eben mit dem,"
+  },
+  {
+    "start": 958.24,
+    "end": 959.52,
+    "start_hms": "00:15:58",
+    "text": "ähm,"
+  },
+  {
+    "start": 963.34,
+    "end": 963.96,
+    "start_hms": "00:16:03",
+    "text": "mit dem"
+  },
+  {
+    "start": 963.96,
+    "end": 965.32,
+    "start_hms": "00:16:04",
+    "text": "Verschmolzen."
+  },
+  {
+    "start": 969.47,
+    "end": 969.85,
+    "start_hms": "00:16:09",
+    "text": "Genau."
+  },
+  {
+    "start": 970.31,
+    "end": 970.79,
+    "start_hms": "00:16:10",
+    "text": "Ähm,"
+  },
+  {
+    "start": 971.09,
+    "end": 972.91,
+    "start_hms": "00:16:11",
+    "text": "bevor wir jetzt weitermachen mit dem nächsten,"
+  },
+  {
+    "start": 973.95,
+    "end": 974.39,
+    "start_hms": "00:16:14",
+    "text": "ähm,"
+  },
+  {
+    "start": 974.39,
+    "end": 976.63,
+    "start_hms": "00:16:14",
+    "text": "gehe ich jetzt hier mal aus dem Editiermodus kurz raus,"
+  },
+  {
+    "start": 977.25,
+    "end": 978.41,
+    "start_hms": "00:16:17",
+    "text": "und schaue mir das an,"
+  },
+  {
+    "start": 979.01,
+    "end": 979.65,
+    "start_hms": "00:16:19",
+    "text": "weil, wie gesagt,"
+  },
+  {
+    "start": 979.75,
+    "end": 980.63,
+    "start_hms": "00:16:20",
+    "text": "es gibt jetzt hier schon,"
+  },
+  {
+    "start": 980.67,
+    "end": 983.43,
+    "start_hms": "00:16:21",
+    "text": "einen relativ eindeutigen Unterschied zu dem"
+  },
+  {
+    "start": 983.43,
+    "end": 984.57,
+    "start_hms": "00:16:23",
+    "text": "Teil,"
+  },
+  {
+    "start": 984.89,
+    "end": 986.95,
+    "start_hms": "00:16:25",
+    "text": "den wir hier mit diesem Modifier gemacht haben,"
+  },
+  {
+    "start": 992.88,
+    "end": 995.74,
+    "start_hms": "00:16:33",
+    "text": "und ich kann auch bei dem mal die,"
+  },
+  {
+    "start": 995.74,
+    "end": 997.22,
+    "start_hms": "00:16:36",
+    "text": "ähm,"
+  },
+  {
+    "start": 999.96,
+    "end": 1001.78,
+    "start_hms": "00:16:40",
+    "text": "die, die Anzahl der Segnete"
+  },
+  {
+    "start": 1001.78,
+    "end": 1004.0,
+    "start_hms": "00:16:42",
+    "text": "runternehmen,"
+  },
+  {
+    "start": 1004.0,
+    "end": 1007.37,
+    "start_hms": "00:16:44",
+    "text": "vielleicht ist es dann 16,"
+  },
+  {
+    "start": 1007.53,
+    "end": 1008.17,
+    "start_hms": "00:16:48",
+    "text": "dann sind das 8,"
+  },
+  {
+    "start": 1008.25,
+    "end": 1008.63,
+    "start_hms": "00:16:48",
+    "text": "die Hälfte,"
+  },
+  {
+    "start": 1008.73,
+    "end": 1008.83,
+    "start_hms": "00:16:49",
+    "text": "ja,"
+  },
+  {
+    "start": 1008.91,
+    "end": 1009.49,
+    "start_hms": "00:16:49",
+    "text": "müsste passen,"
+  },
+  {
+    "start": 1009.91,
+    "end": 1012.95,
+    "start_hms": "00:16:50",
+    "text": "und auch das Ganze wieder auf das Flat Shading einstellen,"
+  },
+  {
+    "start": 1013.55,
+    "end": 1014.57,
+    "start_hms": "00:16:54",
+    "text": "weil,"
+  },
+  {
+    "start": 1014.65,
+    "end": 1015.49,
+    "start_hms": "00:16:55",
+    "text": "ich,"
+  },
+  {
+    "start": 1016.49,
+    "end": 1019.53,
+    "start_hms": "00:16:56",
+    "text": "das hier bei diesem Zylinder jetzt nicht hatte,"
+  },
+  {
+    "start": 1019.73,
+    "end": 1021.53,
+    "start_hms": "00:17:00",
+    "text": "und der das dann nicht automatisch übernimmt,"
+  },
+  {
+    "start": 1021.75,
+    "end": 1023.21,
+    "start_hms": "00:17:02",
+    "text": "von dem Parent-Modell,"
+  },
+  {
+    "start": 1023.79,
+    "end": 1025.13,
+    "start_hms": "00:17:04",
+    "text": "weiß ich nicht warum,"
+  },
+  {
+    "start": 1025.31,
+    "end": 1027.27,
+    "start_hms": "00:17:05",
+    "text": "aber es ist gerade zumindest so,"
+  },
+  {
+    "start": 1029.46,
+    "end": 1029.9,
+    "start_hms": "00:17:09",
+    "text": "ähm,"
+  },
+  {
+    "start": 1029.9,
+    "end": 1032.34,
+    "start_hms": "00:17:10",
+    "text": "genau,"
+  },
+  {
+    "start": 1032.34,
+    "end": 1032.52,
+    "start_hms": "00:17:12",
+    "text": "genau,"
+  },
+  {
+    "start": 1033.06,
+    "end": 1034.34,
+    "start_hms": "00:17:13",
+    "text": "habe ich jetzt hier eben,"
+  },
+  {
+    "start": 1035.3,
+    "end": 1035.56,
+    "start_hms": "00:17:15",
+    "text": "die,"
+  },
+  {
+    "start": 1035.56,
+    "end": 1036.16,
+    "start_hms": "00:17:16",
+    "text": "die,"
+  },
+  {
+    "start": 1036.16,
+    "end": 1037.06,
+    "start_hms": "00:17:16",
+    "text": "die gleiche,"
+  },
+  {
+    "start": 1037.06,
+    "end": 1039.26,
+    "start_hms": "00:17:17",
+    "text": "gleiche Abrundung ungefähr,"
+  },
+  {
+    "start": 1040.4,
+    "end": 1041.74,
+    "start_hms": "00:17:20",
+    "text": "oder auch nicht ungefähr,"
+  },
+  {
+    "start": 1041.74,
+    "end": 1050.16,
+    "start_hms": "00:17:22",
+    "text": "und hier sind es nur 4,"
+  },
+  {
+    "start": 1054.95,
+    "end": 1059.21,
+    "start_hms": "00:17:35",
+    "text": "und den Grund sehe ich jetzt gerade nicht,"
+  },
+  {
+    "start": 1059.33,
+    "end": 1060.65,
+    "start_hms": "00:17:39",
+    "text": "beziehungsweise kenne ich gerade nicht,"
+  },
+  {
+    "start": 1062.17,
+    "end": 1063.25,
+    "start_hms": "00:17:42",
+    "text": "ist aber auch egal,"
+  },
+  {
+    "start": 1063.71,
+    "end": 1064.69,
+    "start_hms": "00:17:44",
+    "text": "was wir aber sehen ist,"
+  },
+  {
+    "start": 1064.93,
+    "end": 1067.81,
+    "start_hms": "00:17:45",
+    "text": "dass hier das natürlich jetzt schon relativ eckig ist,"
+  },
+  {
+    "start": 1068.31,
+    "end": 1069.19,
+    "start_hms": "00:17:48",
+    "text": "wenn das ein Objekt ist,"
+  },
+  {
+    "start": 1069.27,
+    "end": 1070.19,
+    "start_hms": "00:17:49",
+    "text": "was relativ weit,"
+  },
+  {
+    "start": 1071.39,
+    "end": 1073.85,
+    "start_hms": "00:17:51",
+    "text": "hinten im Raum ist,"
+  },
+  {
+    "start": 1074.05,
+    "end": 1074.95,
+    "start_hms": "00:17:54",
+    "text": "dann ist es nicht so schlimm,"
+  },
+  {
+    "start": 1074.95,
+    "end": 1076.29,
+    "start_hms": "00:17:55",
+    "text": "dann kann man sich das sparen,"
+  },
+  {
+    "start": 1076.87,
+    "end": 1078.27,
+    "start_hms": "00:17:57",
+    "text": "wenn man aber jetzt ein Objekt machen will,"
+  },
+  {
+    "start": 1078.35,
+    "end": 1078.71,
+    "start_hms": "00:17:58",
+    "text": "welches,"
+  },
+  {
+    "start": 1079.65,
+    "end": 1080.01,
+    "start_hms": "00:18:00",
+    "text": "ähm,"
+  },
+  {
+    "start": 1080.53,
+    "end": 1086.59,
+    "start_hms": "00:18:01",
+    "text": "das Hauptobjekt von der Szene ist,"
+  },
+  {
+    "start": 1087.03,
+    "end": 1087.67,
+    "start_hms": "00:18:07",
+    "text": "oder sein soll,"
+  },
+  {
+    "start": 1087.75,
+    "end": 1088.43,
+    "start_hms": "00:18:08",
+    "text": "dann ist es halt,"
+  },
+  {
+    "start": 1089.75,
+    "end": 1091.07,
+    "start_hms": "00:18:10",
+    "text": "vielleicht nicht so optimal,"
+  },
+  {
+    "start": 1091.21,
+    "end": 1092.61,
+    "start_hms": "00:18:11",
+    "text": "wenn es dann nicht so schön rund ist."
+  },
+  {
+    "start": 1096.59,
+    "end": 1096.99,
+    "start_hms": "00:18:17",
+    "text": "Deswegen,"
+  },
+  {
+    "start": 1097.43,
+    "end": 1097.99,
+    "start_hms": "00:18:17",
+    "text": "ähm,"
+  },
+  {
+    "start": 1099.01,
+    "end": 1101.87,
+    "start_hms": "00:18:19",
+    "text": "können wir als nächstes"
+  },
+  {
+    "start": 1101.87,
+    "end": 1104.13,
+    "start_hms": "00:18:22",
+    "text": "uns mal anschauen,"
+  },
+  {
+    "start": 1104.19,
+    "end": 1105.97,
+    "start_hms": "00:18:24",
+    "text": "wie man das jetzt hier abgerundet bekommen,"
+  },
+  {
+    "start": 1107.35,
+    "end": 1108.29,
+    "start_hms": "00:18:27",
+    "text": "weil wenn ich so ein Model,"
+  },
+  {
+    "start": 1108.37,
+    "end": 1109.75,
+    "start_hms": "00:18:28",
+    "text": "wie ich es jetzt hier gerade gemacht habe,"
+  },
+  {
+    "start": 1110.25,
+    "end": 1111.07,
+    "start_hms": "00:18:30",
+    "text": "werde ich natürlich so,"
+  },
+  {
+    "start": 1111.15,
+    "end": 1112.05,
+    "start_hms": "00:18:31",
+    "text": "so wenig wie möglich,"
+  },
+  {
+    "start": 1112.15,
+    "end": 1112.59,
+    "start_hms": "00:18:32",
+    "text": "machen müssen,"
+  },
+  {
+    "start": 1113.31,
+    "end": 1115.73,
+    "start_hms": "00:18:33",
+    "text": "weil es halt anstrengend ist"
+  },
+  {
+    "start": 1115.73,
+    "end": 1118.57,
+    "start_hms": "00:18:36",
+    "text": "und fehleranfällig"
+  },
+  {
+    "start": 1118.57,
+    "end": 1119.31,
+    "start_hms": "00:18:39",
+    "text": "und so weiter."
+  },
+  {
+    "start": 1121.66,
+    "end": 1123.24,
+    "start_hms": "00:18:42",
+    "text": "Den Subdivision Surface Modifier"
+  },
+  {
+    "start": 1123.24,
+    "end": 1124.76,
+    "start_hms": "00:18:43",
+    "text": "haben wir auch schon mal kurz gesehen,"
+  },
+  {
+    "start": 1125.12,
+    "end": 1125.58,
+    "start_hms": "00:18:45",
+    "text": "ähm,"
+  },
+  {
+    "start": 1126.04,
+    "end": 1127.16,
+    "start_hms": "00:18:46",
+    "text": "da geht es eben darum,"
+  },
+  {
+    "start": 1127.96,
+    "end": 1129.36,
+    "start_hms": "00:18:48",
+    "text": "die Geometrie"
+  },
+  {
+    "start": 1129.36,
+    "end": 1131.22,
+    "start_hms": "00:18:49",
+    "text": "zu glätten,"
+  },
+  {
+    "start": 1131.88,
+    "end": 1132.38,
+    "start_hms": "00:18:52",
+    "text": "ähm,"
+  },
+  {
+    "start": 1132.38,
+    "end": 1135.22,
+    "start_hms": "00:18:52",
+    "text": "auf Basis von Catmull und Clark,"
+  },
+  {
+    "start": 1136.62,
+    "end": 1137.44,
+    "start_hms": "00:18:57",
+    "text": "die das da irgendwie,"
+  }
+]

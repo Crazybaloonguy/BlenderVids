@@ -1,0 +1,1598 @@
+[00:02:33] gibt es auch noch die möglichkeit so ich hoffe jetzt mal dass es funktioniert
+[00:10:48] es zeigt hier zumindest in diesem menü an und ja dann würde ich anfangen es gab eine frage
+[00:10:58] also wir hatten das jetzt beim letzten mal mit diesem also ich habe noch nicht getötet
+[00:11:09] genau wir hatten das mit diesem test objekt hier gemacht was er beim vorletzten mal begonnen
+[00:11:25] haben und da haben wir das auf unterschiedliche weise gemacht dazu mache ich mal den mirror raus
+[00:11:39] und diesen cube weg in den edit modus genau die eine die erste art war das ganze mit so
+[00:11:54] einem zylinder zu machen den wir dann so mit diesem stück verbunden haben dass der eben
+[00:12:01] hier dann jetzt ist das war die erste art wie wir das gemacht haben die zweite art war hier
+[00:12:10] über diesen bevel genauso wie wir das hier am rand auch haben und dann war die letzte eben
+[00:12:23] die symbolieren kann man sieht sobald mir hier aus dem edit raus geht also das ist einfach nur
+[00:12:30] einer von diesen zylindern der halt von abzogen wird das sind die drei arten die wir hier gemacht
+[00:12:37] haben und die sollten dann eben in dem übungs abgaben projekt auch mit drin sein genau was wir
+[00:12:50] jetzt heute machen wollen ist so ein bisschen ja die die die nächste stufe von von dem was wir zum
+[00:12:59] beispiel hier mit diesem bevel modifier oder dem polieren modifier gemacht haben das ist ja alles
+[00:13:05] parametrisches modellen also zum einen nicht destruktiv weil ich jetzt bei dem polieren nicht
+[00:13:18] irgendwie eine feste geometrie dann habe sondern immer die möglichkeit habe dieses loch auch noch
+[00:13:25] zu verändern das heißt wenn ich jetzt einfach mal nur mir schon anschaue welcher zylinder das ist
+[00:13:30] das ist der hier und dann von dem zum beispiel das durchmesser bisschen kleiner macht dann wird das
+[00:13:49] hier eben auch direkt auf dieses objekt angewandt und dadurch habe ich halt sehr gut und sehr einfach
+[00:13:57] die möglichkeit hier noch dinge zu ändern bei dem hier in der mitte das war noch kurz anschauen was ich
+[00:14:05] von hand aus einem zylinder gemodelt habe es ist halt schon schwieriger weil da muss ich dann hier mit diesen hier arbeiten wenn ich die skalieren will
+[00:14:19] sieht man dass dann halt hier standardmäßig der mittelpunkt nicht passt das heißt ich müsste meinen mittelpunkt irgendwo anders hinsetzen zum beispiel jetzt hier diesen 3d cursor verwenden
+[00:14:32] so dann würde das gehen sobald ich aber dann halt auch wieder irgendwie eine komische lage von diesem objekt hat dann wird es auch wieder schwierig deswegen ist das alles machbar aber natürlich ein bisschen komplexer und aufwendiger als es dann eventuell sein sollte oder müsste deswegen
+[00:14:59] ja ist halt mittlerweile dieses parametrische modeling großes thema gerade auch im blender und aus dem grund ist das jetzt der nächste part den wir uns anschauen wollen
+[00:15:14] und dazu mache ich jetzt einfach mal
+[00:15:19] ein neues objekt
+[00:15:21] ich habe auch schon wieder ich weiß gar nicht mehr wofür diese cube war
+[00:15:26] wahrscheinlich nichts sinnvolles
+[00:15:32] ähm genau
+[00:15:34] ok ding danke für den hinweis habe ich schon wieder vergessen
+[00:15:45] ähm
+[00:15:47] sekunde noch
+[00:15:55] ja besser
+[00:16:14] ja das ist so ein bisschen schade dass das in blender ist halt dann immer da aber das in blender hat der nachteil dass es halt nur hier in dem 3d viewport funktioniert
+[00:16:26] ähm genau also
+[00:16:28] parametrisches modeling ist jetzt der nächste schritt
+[00:16:31] und zwar jetzt nicht so hier mit ein paar modifier sondern halt
+[00:16:35] komplett parametrisch deswegen ist es erstmal auch relativ egal was ich jetzt mir hier für ein objekt mach
+[00:16:41] es muss halt ein mesh objekt sein
+[00:16:45] glaube ich aber ich mache jetzt einfach mal ein mesh objekt
+[00:16:48] ähm weil das am wenigsten speicher braucht nämlich da eigentlich ganz ganz so eine plane
+[00:16:53] aber im grunde ist es eigentlich auch egal
+[00:16:56] als nächstes gehe ich hier in diesen arbeitsbereich
+[00:17:01] geometry notes
+[00:17:03] da habe ich dann auch hier mein 3d viewport
+[00:17:07] mit meinem
+[00:17:09] mit meiner ebene
+[00:17:11] ich habe hier so ein paar informationen
+[00:17:13] zu diesem objekt also dass ich jetzt hier vier punkte habe
+[00:17:17] vier vertices
+[00:17:19] deren position wird hier angezeigt
+[00:17:21] oder
+[00:17:23] ein face
+[00:17:25] vier edges und so weiter
+[00:17:27] das wird hier eben angezeigt
+[00:17:29] weil das teilweise hier relevant ist
+[00:17:31] und hier unten habe ich so einen großen
+[00:17:33] ähm
+[00:17:35] bereich für den
+[00:17:37] ähm
+[00:17:38] node editor für die
+[00:17:39] geometry notes
+[00:17:41] diese blöde
+[00:17:43] animationsleiste mache ich hier direkt weg
+[00:17:45] weil es mich nervt und äh
+[00:17:47] äh
+[00:17:49] platz
+[00:17:51] einnimmt
+[00:17:52] der von diesem ding überdeckt wird
+[00:17:54] ähm
+[00:17:56] so
+[00:17:57] genau
+[00:17:58] also
+[00:17:59] geometry notes
+[00:18:00] was sind geometry notes
+[00:18:01] geometry notes
+[00:18:02] sind eine entwicklung in blender
+[00:18:03] die es jetzt
+[00:18:04] war
+[00:18:05] wahrscheinlich
+[00:18:06] vertue ich mich damit jetzt auch wieder
+[00:18:08] weil
+[00:18:09] es dann doch schon wieder länger gibt als ich denke
+[00:18:12] aber es ist halt relativ neu
+[00:18:15] ähm
+[00:18:16] und
+[00:18:17] ist auch in aktiver entwicklung das heißt
+[00:18:20] es gibt ständig
+[00:18:22] und häufig
+[00:18:24] änderungen und vor allem neue möglichkeiten
+[00:18:27] und funktionen
+[00:18:28] zu beginn war das alles noch ein bisschen
+[00:18:30] ja
+[00:18:32] simpel
+[00:18:35] mittlerweile ist es alles andere als simpel
+[00:18:38] ähm
+[00:18:40] und
+[00:18:41] von der idee her ist es im
+[00:18:43] grund
+[00:18:45] diese modify engine
+[00:18:46] ähm
+[00:18:48] nur
+[00:18:49] ja
+[00:18:50] nur halt
+[00:18:52] nur halt auf
+[00:18:53] steroiden oder sowas
+[00:18:54] so dass man sich hier selber modifier zusammenbauen kann
+[00:18:58] im grunde
+[00:18:59] und
+[00:19:00] dadurch hat man natürlich schon
+[00:19:03] möglichkeiten die jetzt so im normalen
+[00:19:06] programm nicht möglich waren oder sind egal was man macht und deswegen ähm
+[00:19:12] ähm
+[00:19:13] ja
+[00:19:14] ja
+[00:19:15] ist es für manche dinge auf jeden fall sehr interessant
+[00:19:18] nicht für alles aber für viele dinge ähm kann man das sehr gut gebrauchen
+[00:19:23] und dieses objekt was wir hier haben
+[00:19:26] diesen löchern das ist halt so eins was da genau ähm genau passt für sowas
+[00:19:33] um damit zu beginnen mache ich mir einen neuen geometry notes
+[00:19:39] ähm
+[00:19:40] node
+[00:19:41] craft tree
+[00:19:42] keine ahnung
+[00:19:43] ähm
+[00:19:44] das erscheint auch bei den modifyern
+[00:19:46] das erkennt man dann hier an diesen punkten
+[00:19:49] ähm
+[00:19:50] ähm
+[00:19:51] hier kann ich das auswählen ich kann mir auch verschiedene machen die die ich auch wechseln
+[00:19:57] kann also können wir zum beispiel verschiedene versionen machen oder sowas
+[00:20:01] man sieht auch hier dass hier smooth by angle steht ähm also dieser ähm
+[00:20:05] dieses smoothing in abhängigkeit von dem winkel was wir da bei dem objekt aktiviert haben
+[00:20:13] ist ein geometry notes
+[00:20:15] node
+[00:20:16] graph
+[00:20:18] also das wird damit schon ähm gemacht
+[00:20:23] langfristig ist der plan es sei denn der hat sich geändert das weiß ich aber nicht oder habe ich nichts gehört in die richtung ähm
+[00:20:32] alles was hier an modifieren gibt eben durch eine version in den geometry notes zu ersetzen
+[00:20:39] mit der gleichen oder besseren funktionalität um dann eben das auch als vorlage nehmen zu können
+[00:20:48] um die anzupassen also zum beispiel ich kann auch hier in meinem ähm
+[00:20:55] ähm
+[00:20:56] node editor
+[00:20:57] das hier
+[00:20:58] entsprechend einfach äh die
+[00:21:00] node graphs ändern
+[00:21:02] wenn ich jetzt mal hier rein gucke
+[00:21:03] dann sehen wir dass es hier eben
+[00:21:06] wirklich es besteht einfach nur hier aus diesen paar notes
+[00:21:11] und das ist das ganze äh
+[00:21:14] smooth by angle
+[00:21:15] und
+[00:21:17] das ist natürlich
+[00:21:18] das ist halt schon ganz praktisch weil
+[00:21:21] dann sind die ganzen modifier die wir jetzt so bisher kennengelernt haben halt mehr so ein ausgangspunkt
+[00:21:28] den man aber
+[00:21:29] so verwenden oder anpassen kann wie man das gerne hätte
+[00:21:34] und
+[00:21:35] was ich jetzt noch machen muss
+[00:21:38] oder will weil das ist mir jetzt hier echt ein bisschen zu dumm
+[00:21:41] ähm
+[00:21:43] ich mach mal
+[00:21:44] dieses ding
+[00:21:47] eigentlich nicht größer
+[00:21:49] sondern
+[00:21:53] ich wollte es verschieben
+[00:21:57] ich mach das jetzt einfach mal irgendwo da hoch
+[00:22:00] weil
+[00:22:04] der platz da unten
+[00:22:06] besser ist
+[00:22:09] wenn wir da was sehen
+[00:22:11] so
+[00:22:12] wie funktioniert das ganze
+[00:22:14] ähm
+[00:22:15] relativ
+[00:22:16] simple erstmal
+[00:22:17] wir haben den input
+[00:22:19] da kommt
+[00:22:20] geometrie rein
+[00:22:21] also ein mesh
+[00:22:22] das ist verbunden mit
+[00:22:24] dem output
+[00:22:25] da kommt
+[00:22:26] mesh raus
+[00:22:27] das heißt mein objekt
+[00:22:28] hat standardmäßig
+[00:22:30] eine geometrie
+[00:22:31] und
+[00:22:32] die wird hier einmal durchgeschleift
+[00:22:34] und
+[00:22:35] kommt dann wieder raus
+[00:22:36] und das was da wieder rauskommt
+[00:22:37] wird dann hier eben
+[00:22:38] im
+[00:22:39] 3d
+[00:22:40] viewport
+[00:22:41] angezeigt und
+[00:22:42] vom renderer
+[00:22:43] verarbeitet
+[00:22:44] und so weiter
+[00:22:45] das heißt
+[00:22:46] die geometrie von dieser plane
+[00:22:47] ist eben dadurch definiert
+[00:22:48] dass es diese vier punkte
+[00:22:49] vier kanten
+[00:22:50] und ein phase gibt
+[00:22:51] das kommt hier rein
+[00:22:53] alles was dazwischen sich befindet
+[00:22:56] beeinflusst diese geometrie
+[00:22:58] und die beeinflusste geometrie
+[00:23:00] kommt dann hier wieder raus
+[00:23:01] wird mir hier angezeigt
+[00:23:03] wird gerendert
+[00:23:04] reagiert auf andere objekte
+[00:23:05] und so weiter
+[00:23:06] jetzt will ich aber
+[00:23:11] natürlich
+[00:23:12] nicht nur so eine komische
+[00:23:14] ebene hier haben
+[00:23:15] sondern ein bisschen was anderes
+[00:23:17] deswegen
+[00:23:18] kann ich
+[00:23:21] diese verbindung hier mal trennen
+[00:23:23] mit
+[00:23:24] steuerung und
+[00:23:25] rechte maustaste
+[00:23:27] dann kann ich die
+[00:23:28] durchschneiden
+[00:23:29] die verbindung
+[00:23:30] weil
+[00:23:33] was ich hier dazwischen mache
+[00:23:35] hängt nicht von dem input ab
+[00:23:37] der input ist dafür
+[00:23:39] komplett irrelevant
+[00:23:40] also ich kann natürlich
+[00:23:42] die geometrie
+[00:23:43] von dem input verwenden
+[00:23:45] was auch in manchen
+[00:23:46] anderen
+[00:23:47] situationen
+[00:23:48] schon sinn macht
+[00:23:49] aber jetzt hier
+[00:23:50] bei dem was wir
+[00:23:51] jetzt heute machen wollen
+[00:23:52] brauchen wir
+[00:23:53] diese geometrie nicht
+[00:23:54] das heißt der input
+[00:23:55] kann uns jetzt hier
+[00:23:56] erstmal so ein bisschen
+[00:23:58] ja
+[00:23:59] egal sein
+[00:24:00] output braucht man natürlich
+[00:24:03] weil sonst sieht man nichts
+[00:24:04] aber was ich machen kann
+[00:24:06] hier in diesen
+[00:24:07] geometry notes ist
+[00:24:10] dass ich mir hier eben
+[00:24:12] verschiedene notes hinzufügen
+[00:24:13] können
+[00:24:14] da sieht man schon gibt es
+[00:24:16] einige
+[00:24:17] verschiedene kategorien
+[00:24:19] verschiedene arten
+[00:24:20] auch input
+[00:24:24] also man kann auch verschiedene
+[00:24:25] inputs mit rein nehmen
+[00:24:26] nicht nur diesen group input
+[00:24:28] der eben von dem objekt die geometrie
+[00:24:31] reingibt
+[00:24:32] beziehungsweise auch noch andere
+[00:24:33] Dinge wie wir nachher sehen werden
+[00:24:35] sondern es gibt auch einen importer
+[00:24:38] für für für dateien also ich kann zum
+[00:24:40] beispiel stl dateien importieren
+[00:24:42] direkt hier rein in geometry notes
+[00:24:44] mit denen dann da weiter arbeiten und die
+[00:24:46] dann erst an den output geben
+[00:24:48] ich kann text dateien oder csv dateien rein machen
+[00:24:52] zum beispiel um irgendwelche positionen von
+[00:24:54] objekten die mir irgendwie generiert wurden
+[00:24:58] hier mit rein zu nehmen
+[00:25:00] das kann ich alles mögliche machen
+[00:25:02] ich kann aus der aktiven szene dinge
+[00:25:05] dinge importieren
+[00:25:07] da gibt es dann zum beispiel dieses object info
+[00:25:10] was wir uns also was jetzt bei diesem objekt
+[00:25:16] wahrscheinlich keine große rolle spielt aber
+[00:25:18] bei einem anderen und verschiedene andere
+[00:25:23] dinge noch output gibt es eben nicht
+[00:25:28] so viele verschiedene da ist auch eben diese
+[00:25:34] group output wichtig mit was wir jetzt
+[00:25:39] anfangen wollen ist erstmal mit
+[00:25:41] Geometrie also mit einem mesh
+[00:25:44] das heißt hier bei add
+[00:25:46] gibt es bei geometry
+[00:25:47] die
+[00:25:50] das ist hier
+[00:25:53] ne bei mesh
+[00:25:54] mesh
+[00:25:55] nicht bei geometry
+[00:25:56] bei mesh
+[00:25:57] gibt es hier diese primitives
+[00:25:59] und das sind ganz genau
+[00:26:01] oder halt nicht ganz aber
+[00:26:03] es sind diese
+[00:26:05] die man vom normalen
+[00:26:07] 3d viewport kennt
+[00:26:10] was man hinzufügen kann
+[00:26:12] wie cube
+[00:26:13] zylinder und kugel und so weiter
+[00:26:16] da nehme ich mir jetzt einfach mal hier
+[00:26:22] vielleicht
+[00:26:25] ja vielleicht zum cube
+[00:26:30] dann bekomme ich hier diesen note
+[00:26:33] und in diesem note kann ich eben alles definieren was diese cube eben für eigenschaften haben soll
+[00:26:37] standardmäßig hat er eben diese 100 auf 100 auf 100 cm warum der das hat und nicht 200 wie der andere cube ich weiß es nicht aber wenn ich dann hier den mesh ausgang also rechts dann immer die ausgänge links die eingänge und die farben zeigen die verschiedenen datentypen sozusagen an dieses dunkelgrün sind integer steht hier
+[00:26:55] dann auch bei dem haus oder bei dabei oder bei dem hava
+[00:26:57] ausgänge links die eingänge und die farben zeigen die verschiedenen datentypen sozusagen an dieses
+[00:27:05] dunkelgrün sind integer steht hier dann auch bei dem haus oder bei oder bei dem hava
+[00:27:12] das lila farben ist ein vector und das grüne das grüne sind meshes oder geometrie je nachdem wie man
+[00:27:27] es hier benennen will und auch hier dass da ist wieder ein vektor genau und ich klicke da hier
+[00:27:34] einfach drauf halt meine maustaste gedrückt und verbinde das hier mit diesem ausgang also mit dem
+[00:27:40] eingang vom ausgang und dann habe ich wie man hier oben schön sieht jetzt ebenen würfel der 100 x 100 x 100
+[00:27:50] zentimeter groß ist soweit eigentlich nichts besonderes weil das gleiche kann ich ja mit
+[00:27:59] normalen würfel auch machen und ja natürlich aber interessant wird es dann eben mit allem was dann
+[00:28:10] danach kommen kann weil man vielleicht gesehen hier gibt es so eine relativ große liste von dingen die
+[00:28:17] die es hier gibt es gibt auch kurven was auch sehr interessant ist und dadurch kann ich mir eben viele
+[00:28:32] viele schritte sparen die ich sonst von hand machen müsste und damit fange ich jetzt einfach mal an den
+[00:28:40] machen wir mal kurz weg machen wir mal hier kurz zum 3d verport ein bisschen größer und blende unser objekt vom
+[00:28:45] letzten mal ein wenn ich das jetzt hier aus diesen grund objekten zusammenbauen will dann ist jetzt die
+[00:28:57] frage wie ich das mache beim letzten mal haben wir das hier mit diesem mirror gemacht und haben dann hier mit dem
+[00:29:06] bevel diese rundung rein gemacht und so weiter aktuell ist es so dass manche dinge in der geometrie nutzen noch nicht verfügbar sind zum beispiel leider also ich kann auch hier mit space suchen ok
+[00:29:29] gut damit damit ist jetzt das was ich gerade eigentlich gesagt habe schon wieder falsch es scheint so als wäre in 5.2 eben doch ein bevel drin
+[00:29:44] mesh bevel bisher war der bevel nicht in den geometrie notes verfügbar das musste man dann immer außerhalb von denen machen
+[00:29:54] ich bin doch noch auf der 5.2
+[00:30:01] wir machen jetzt trotzdem noch mal kurz den cube einfach zu schauen ob das überhaupt funktioniert dass
+[00:30:06] was es hier gibt und es funktioniert ok gut dann sage ich nichts mehr also gut bevel gibt es jetzt das war bisher eben nicht so das heißt
+[00:30:27] theoretisch
+[00:30:30] es gibt es wahrscheinlich schon noch irgendwas was es noch nicht gibt
+[00:30:35] gehe ich mal von aus deswegen
+[00:30:38] muss man halt schauen wird es wahrscheinlich schon noch irgendwelche
+[00:30:43] dinge geben die dies hier noch nicht
+[00:30:46] gibt und die dann auch schwierig sind zusammenzubauen
+[00:30:50] was wir aber jetzt mal machen werden ist einfach mal einfach anfangen
+[00:30:57] wir hatten beim letzten mal ja auch diese
+[00:31:01] boolean geschichte und was ich da nicht mehr gesagt habe ist dass bei den booleans
+[00:31:09] das teilweise ein bisschen schwierig ist wenn die ja wenn die wenn die oberfläche von den meshes nicht optimal ist dann kann das sein dass die probleme machen
+[00:31:24] und
+[00:31:27] die
+[00:31:28] der unterschied zwischen eben sollte ich ja auch schon mal gesagt zwischen so einem programm wie blender und
+[00:31:36] im crd programm ist dass hier immer die koordinaten
+[00:31:40] von den vertices die
+[00:31:44] form von dem ganzen bestimmen und bei einem crd programm halt eben irgendwelche funktionen
+[00:31:50] dadurch ist so ein boolean hier auch ein bisschen komplexer und fehleranfälliger
+[00:31:55] wenn wir aber hier in den geometry notes arbeiten wo wir
+[00:31:59] ich sag jetzt mal
+[00:32:01] virtuelle meshes haben
+[00:32:03] funktioniert es ein bisschen besser
+[00:32:07] und wie wir dann wahrscheinlich erst beim nächsten mal sehen werden
+[00:32:11] gibt es auch noch eine andere art zu arbeiten hier die
+[00:32:15] noch viel weniger anfällig ist für solche fehler
+[00:32:19] aber wie gesagt wir fangen jetzt erstmal ein bisschen einfacher an
+[00:32:25] genau dazu mache ich mir jetzt hier
+[00:32:29] ein zylinder
+[00:32:31] und wir können uns den gern hier hin machen
+[00:32:36] das würde noch sehen da oben
+[00:32:39] auch wenn es klein ist
+[00:32:41] und auch hier sind die standardeinstellungen eben nicht so besonders sinnvoll
+[00:32:45] ich habe jetzt noch mal ganz genau im kopf was wir hier für für maße hatten
+[00:32:52] aber ich würde jetzt mal mit einem radius von 0,5 war das glaube ich und
+[00:33:00] mit einer dicke von 0,1 oder so was arbeiten
+[00:33:07] ich kann hier das noch einblenden
+[00:33:11] ja das sieht gut aus
+[00:33:13] genau
+[00:33:17] ansonsten ist das jetzt hier erstmal
+[00:33:20] standard zylinder sag ich jetzt mal
+[00:33:23] der große vorteil den wir jetzt aber hier haben ist eben dass der
+[00:33:29] nicht wie beim normalen zylinder wenn das schwarze dings hier unten weg ist wenn man irgendwas geklickt hat
+[00:33:36] dass er die ganze zeit
+[00:33:39] solange bis hier jemand bei dem modifier auf apply drückt und dann eben der zustand in ein richtiges 3d objekt fixiert wird
+[00:33:51] solange kann ich hier alles einstellen
+[00:33:54] das heißt diese vertices hier
+[00:33:56] die ich brauche dass das
+[00:33:58] schön abgerundet aussieht
+[00:34:00] kann ich wenn mein rechner nicht so stark ist
+[00:34:03] eben zum beispiel zum damit arbeiten relativ weit runter stellen
+[00:34:07] und dann zum rendern kann ich ziemlich weit hoch stellen
+[00:34:12] und
+[00:34:14] das
+[00:34:16] ist natürlich schon ziemlich praktisch weil
+[00:34:19] wie gesagt ich kann das die ganze zeit noch machen
+[00:34:21] solange ich nicht hier das ganze ding anwende
+[00:34:23] um damit eine geometrie zu erzeugen die ich zum beispiel exportieren will oder sowas
+[00:34:30] zusätzlich dazu habe ich natürlich die möglichkeit weil ich es sehe ich habe hier inputs
+[00:34:36] das nicht nur hier rein zu schreiben sondern eben auch
+[00:34:40] aus funktionen oder aus berechnungen oder sowas dann hier eben direkt rein zu bringen
+[00:34:46] bringt mir jetzt an der stelle nicht so viel aber theoretisch könnte ich das machen
+[00:34:52] ich habe dann hier noch eben die möglichkeit einzustellen wie das ganze hier oben gefüllt werden soll
+[00:34:59] das sieht man jetzt
+[00:35:01] sieht man jetzt
+[00:35:02] sieht man es gerade nicht weil die wireframes
+[00:35:06] nicht an sind
+[00:35:08] ich weiß auch nicht
+[00:35:10] sieht das eigentlich so komisch aus ich hätte das doch eigentlich anders eingestellt
+[00:35:14] dieses dieses
+[00:35:32] genau und dann mal noch kurz hier den wireframe
+[00:35:36] genau also hier sieht man jetzt das sind diese dreiecke und wenn ich es eben auf englern stellen
+[00:35:42] das ist eben ein englern oben dran statt den dreieck das lasse ich jetzt auch so das passt
+[00:35:50] der rest ist für uns erst mal irrelevant was ich hier noch habe die rosa farbenen
+[00:35:57] output oder inputs sind selections das heißt dieses objekt wird erzeugt und gibt mir direkt auch
+[00:36:05] selections für die verschiedenen seiten mit also einmal das obere englern das untere englern und
+[00:36:11] die kompletten seiten quads also faces in dem fall die kann ich dann für irgendwas verwenden wo ich es brauche also zum
+[00:36:18] beispiel wenn ich jetzt nur auf die seiten irgendeine andere farbe drauf machen will könnte ich das damit machen
+[00:36:24] ich mache jetzt hier absichtlich erstmal das smoothing nicht an
+[00:36:30] das kommt dann später
+[00:36:33] so also jetzt habe ich diesen diesen zylinder und als nächstes will ich jetzt eben den halbieren
+[00:36:45] ich kann hier jetzt nicht in den editier modus gehen die hälfte weg machen und dann
+[00:36:51] und dann wieder weiter arbeiten deswegen muss ich das hier ein bisschen anders machen hier habe ich ja meine vertices
+[00:37:04] das sind aber nur informationen das heißt auch da kann ich jetzt nicht irgendwelche punkte selektieren um
+[00:37:12] zum beispiel hier einen löschenmodifier hinzu löschen note hinzumachen
+[00:37:18] der grund ist der diese anzahl von diesen face
+[00:37:23] vertices oder auch faces ist natürlich immer abhängig davon was ich hier einstelle
+[00:37:27] das heißt die ist nicht fix die ist nicht immer gleich
+[00:37:30] sobald ich hier irgendwo einen anderen wert einstelle gilt diese zuordnung nicht mehr
+[00:37:34] deswegen kann ich mich darauf ja nicht verlassen und deswegen kann ich mit der nicht arbeiten
+[00:37:38] also muss ich es anders machen
+[00:37:41] und wir hatten ja sowas nettes wie diese bulieren geschichte beim letzten mal
+[00:37:46] und dann machen wir doch einfach hier das gleiche
+[00:37:50] wie gesagt ich will dann halbieren
+[00:37:53] das heißt eine halb eine hälfte nur haben am ende
+[00:37:57] dazu nehme ich mir jetzt doch noch einen cube
+[00:38:01] von den match primitives
+[00:38:04] nein nicht das
+[00:38:06] da muss man ein bisschen aufpassen wenn man wenn man hier mit dieser suchfunktion arbeitet
+[00:38:13] da gibt es nämlich auch so einen node swap befehl
+[00:38:16] und dann kann man einen selektierten node durch einen anderen ersetzen
+[00:38:21] und manchmal ist es dann ein bisschen nervig weil dann auf einmal sein
+[00:38:29] dass das objekt dann halt ein anderes ist als man eigentlich dachte
+[00:38:34] deswegen wir brauchen hier add mesh primitives cube
+[00:38:38] dann haben wir einen eigenen node nur für diesen cube
+[00:38:42] der muss auch nicht 100 auf 100 auf 100 groß sein
+[00:38:46] weil dieses objekt hier hat ja nur einen radius von 0,5
+[00:38:51] also ist es nur 1 cm breit
+[00:38:53] das heißt es reicht hier völlig wenn wir zum beispiel
+[00:38:56] in die x richtung und in die y richtung 2 haben
+[00:39:02] und in die z richtung hat dieses objekt 0,1
+[00:39:06] dann machen wir da 0,2
+[00:39:08] so jetzt will ich den aber mal anschauen
+[00:39:13] dann verbinde ich jetzt eben hier das mit dem output
+[00:39:20] und dann sehe ich dass ich jetzt nur noch den sehe
+[00:39:22] weil der input von dem output hat halt nur einen input
+[00:39:26] also ich kann hier immer nur eins rein machen
+[00:39:28] das ist ein bisschen schade
+[00:39:32] aber wir wollten ja sowieso mit dem boolean arbeiten
+[00:39:36] also können wir gleich direkt damit anfangen
+[00:39:39] und hier gibt es dann
+[00:39:43] hier muss man ein bisschen aufpassen
+[00:39:46] hier gibt es verschiedene arten von boolean
+[00:39:49] es gibt einmal eben ein input
+[00:39:52] also ein boolean
+[00:39:54] dann gibt es boolean math
+[00:39:57] mesh boolean
+[00:39:59] und was weiß ich was alles
+[00:40:01] ein stf grid boolean
+[00:40:03] wir wollen das mesh boolean
+[00:40:06] das ist einfach so ein node mit verschiedenen eingängen
+[00:40:10] je nachdem wie man einstellt
+[00:40:12] bei union hat er nämlich nur einen
+[00:40:14] und das ist jetzt auch mal das was ich als erstes machen will
+[00:40:17] hier kann ich dann nämlich beide meshes miteinander verbinden
+[00:40:22] um die theoretisch hier anschauen zu können
+[00:40:26] was jetzt in dem fall aber halt nicht funktioniert
+[00:40:30] wenn ich jetzt aber mal hier das auf 0,1 ändere
+[00:40:34] dann sehe ich dass der zylinder trotzdem angezeigt wird
+[00:40:37] der wurde jetzt gerade eben nur von diesem cube überdeckt
+[00:40:41] und mir fällt ein ich brauche keine 2 mir reicht eine 1
+[00:40:49] genau
+[00:40:52] jetzt als nächsten punkt brauche ich eine möglichkeit diesen cube zu verschieben
+[00:40:59] weil ich will ja dass der nur hier die hälfte von diesem zylinder abschneidet
+[00:41:08] und da gibt es die möglichkeit einen transform geometry node
+[00:41:17] hier einzufügen
+[00:41:18] wenn ich so ein node nehme und auf so eine grüne in dem fall grüne linie drauf mache
+[00:41:24] und die dann so hell wird dann kann ich loslassen meine maus oder klicken
+[00:41:30] und dann verbindet er sich automatisch daneben auf beiden seiten
+[00:41:35] und dieses transform geometry das ist das was man vielleicht schon erwarten kann
+[00:41:42] damit kann ich eben diese geometrie verschieben
+[00:41:49] und ich mache das jetzt hier einfach mal entlang der x-achse
+[00:41:56] gebe ich jetzt einfach mal eins ein
+[00:41:59] damit habe ich dieses ding diesen cube eben um 1 cm verschoben
+[00:42:06] da der nur 1 cm breit ist
+[00:42:09] war das jetzt halt genau diese zentimeter dass der direkt neben diesem zylinder sich befindet
+[00:42:16] deswegen mache ich jetzt einfach mal 0,5
+[00:42:21] und ich sehe schon dass irgendwas passiert ist
+[00:42:25] weil der zylinder ist weg
+[00:42:29] das ist jetzt hier der ist jetzt so drin
+[00:42:32] und deswegen hat er jetzt ein loch
+[00:42:34] deswegen machen wir hier jetzt mal statt union machen wir jetzt mal difference
+[00:42:41] und dann bleibt da irgendwie sowas stehen
+[00:42:47] und was das ist das müssen wir dann gleich uns mal anschauen
+[00:42:52] vorher aber noch eine andere kleinigkeit
+[00:43:00] und zwar haben wir ja diese abhängigkeit von diesen werten
+[00:43:10] das heißt also wir haben auf der einen seite haben wir den cube
+[00:43:14] der den schnitt machen soll bei der hälfte von sich selber
+[00:43:20] also der muss um sich also um einen halben zentimeter verschoben werden
+[00:43:24] diese zentimeter ergibt sich aber ja daraus wie groß der zylinder ist
+[00:43:30] und diese diese werte da die alle miteinander zusammenhängen
+[00:43:38] ist irgendwie sinnvoll wenn wir die verknüpfen
+[00:43:41] meiner meinung nach
+[00:43:43] und dafür können wir jetzt mal hier wieder unseren group input hernehmen
+[00:43:47] weil der bekommt zwar als input diese oder output diesen
+[00:43:53] geometry punkt aber der kann auch noch mehr
+[00:44:00] wenn ich jetzt hier zum beispiel den auswählen und auf end drücke
+[00:44:05] bekomme ich hier eben diesen group da kann ich namen vergeben
+[00:44:08] eine farbe wenn ich das will
+[00:44:11] was weiß ich wie das funktioniert habe ich noch nie gemacht
+[00:44:16] aber interessanter ist eigentlich hier diese group sockets geschichte
+[00:44:20] weil hier kann ich nämlich solche
+[00:44:23] solche dinge zusammen oder hinzufügen
+[00:44:27] inputs und outputs
+[00:44:29] das heißt wenn ich jetzt hier
+[00:44:31] ich glaube einen input
+[00:44:32] ja genau
+[00:44:33] einen input hinzufüge
+[00:44:34] also das ist ein input den ich ihnen die gruppe gebe
+[00:44:39] deswegen ist es ein input
+[00:44:41] obwohl das hier als output erscheint
+[00:44:43] also das ist ein bisschen
+[00:44:45] ein bisschen
+[00:44:46] keine ahnung
+[00:44:48] nicht nicht so nicht so intuitiv
+[00:44:51] aber ich nenne das ding jetzt einfach mal radius
+[00:44:54] hier kann man die typen auswählen
+[00:44:58] ich bleibe bei float
+[00:45:00] mein default wert setze ich eben auf diese 0,5 die ich hier habe
+[00:45:06] das minimum 0,1 maximum eigentlich egal aber so ist ich 2
+[00:45:15] und damit habe ich dann hier eben ein
+[00:45:23] ein wert den ich definieren kann
+[00:45:26] und das gute daran ist dass ich den wert eben
+[00:45:31] überall setzen kann
+[00:45:34] ach jetzt habe ich hier nur compositing
+[00:45:36] und hier nur rendering
+[00:45:38] egal aber man sieht es hier ja trotzdem
+[00:45:41] das heißt ich habe jetzt hier meinen modifier
+[00:45:44] mein geometry nodes modifier
+[00:45:46] und hier habe ich eben dieses feld wo ich
+[00:45:49] dinge rein machen kann
+[00:45:51] in dem fall zum beispiel diese 0,5
+[00:45:53] dann hat dieser
+[00:45:56] wie man jetzt hier bei dem
+[00:46:00] maus-overdings da sieht eben den wert 0,5
+[00:46:06] und diesen wert kann ich jetzt hier verwenden
+[00:46:09] zum beispiel ganz einfach
+[00:46:11] um das direkt damit zu verbinden
+[00:46:14] jetzt ist hier nur irgendwie der riesengroß geworden
+[00:46:19] was daran liegt dass das hier kein
+[00:46:28] keine zentimeter sind sondern das sind scene units
+[00:46:36] und ein scene unit ist der abstand zwischen so einem strich und so einem strich
+[00:46:44] wie man jetzt hier sieht der radius ist genau die hälfte von so einem quadrat
+[00:46:50] und dieses quadrat wiederum wird definiert über die größe von diesem grid hier in diesem da
+[00:46:57] deswegen gibt es hier auch die möglichkeit das zu verkleinern und zu vergrößern und natürlich sieht man jetzt hier keinen unterschied
+[00:47:06] weil es wäre auch zu einfach
+[00:47:08] jedenfalls entspricht das erstmal eine meter selbst wenn die szene selber auf zentimeter eingestellt ist als einheit
+[00:47:21] ist das hier trotzdem meter
+[00:47:25] das heißt radius ist gerade 50 cm
+[00:47:31] ich weiß nicht wenn ich das mit unit eingebe
+[00:47:34] ja dann meckert er rum weil ich das hier nicht darf
+[00:47:38] bedeutet
+[00:47:41] wir machen es uns einfach weil ich will das nicht immer das mal im kopf umrechnen von zentimeter also von
+[00:47:48] von von von
+[00:47:50] diesem komischen 100 zentimeter wert in das was ich eigentlich haben will
+[00:47:54] radius ist halt
+[00:47:57] in zentimeter zum beispiel das kann ich hier auch dann noch dazu schreiben falls ich es vergesse
+[00:48:04] und da muss ich jetzt hier eben schauen wie ich das hinbekommen und in dem fall ist es ja glücklicherweise relativ einfach
+[00:48:14] ich nehme mir einen math note und dividiere es hier eben durch 100 richtig
+[00:48:36] ja sieht richtig aus
+[00:48:38] bestimmt richtig
+[00:48:40] das heißt ich habe auch die möglichkeit hier eben sehr umfangreich wie man es hier sieht
+[00:48:47] auch
+[00:48:50] zu arbeiten
+[00:48:51] zu rechnen
+[00:48:53] zu zu zu zu mathematisieren
+[00:48:55] ich kann
+[00:48:56] vergleiche machen
+[00:48:58] ich kann
+[00:48:59] runden
+[00:49:00] ich kann auch
+[00:49:01] trigonomie sachen machen und so weiter
+[00:49:03] also das ist sehr umfangreich und damit kann man dann eben sich manche dinge relativ einfach machen
+[00:49:10] zum beispiel hier diese diese größen weitermachen dazu würde ich jetzt hier einfach eben noch einen zweiten
+[00:49:25] Input dran machen
+[00:49:27] und zwar
+[00:49:29] die die die höhe von diesem ding
+[00:49:34] ebenfalls
+[00:49:41] zentimeter
+[00:49:43] auch float
+[00:49:45] kein subtype
+[00:49:47] default nämlich
+[00:49:49] Punkt 1
+[00:49:51] Minimum
+[00:49:53] Punkt 05
+[00:49:55] Punkt 5
+[00:49:57] egal
+[00:50:00] kann man sich
+[00:50:01] kann man sich im Grunde auch wieder aussuchen
+[00:50:04] wir haben jetzt gerade aktuell 0,1
+[00:50:06] das gebe ich jetzt hier mal mit ein
+[00:50:08] das ist jetzt hier noch so ausgegraut weil ich das halt noch nicht verbunden habe hier
+[00:50:13] aber wie man sieht der Radius wurde jetzt ja normal angezeigt das liegt daran
+[00:50:19] und jetzt kann ich eben die height oder depth
+[00:50:24] direkt auch verbinden mit diesem hier und habe dann das gleiche problem
+[00:50:30] und um das zu beheben mache ich
+[00:50:36] hier die Reihenfolge anders wegen der Linie aber ich kann mit denen jetzt einfach duplizieren mit shift d und
+[00:50:49] und hier rein machen und dann habe ich hier eben wieder
+[00:50:56] wieder das
+[00:51:00] genau das heißt hier diese höhe wird jetzt definiert durch den Input den ich habe und ich glaube ich habe es noch gar nicht hier verändert
+[00:51:08] aber man sieht sobald ich hier das eben anpasse verändert sich hier auch irgendwas
+[00:51:13] warum es jetzt hier noch nicht funktioniert hat liegt einfach daran dass dieses hier ja noch nicht verdrahtet ist
+[00:51:21] und auch das können wir kurz machen
+[00:51:24] das ist schnell gemacht
+[00:51:29] hier müssen wir bloß ein bisschen darauf achten
+[00:51:31] das ist ein Vektor Input das heißt wir haben einen Input der sowohl x y und auch z gleichzeitig in sich drin hat
+[00:51:41] hier haben wir aber eben Einzelwerte
+[00:51:45] deswegen brauchen wir hier jetzt ein
+[00:51:48] combine
+[00:51:51] x y z node
+[00:51:53] der bei den Utilities in dem Vektor drin steckt
+[00:51:57] und
+[00:51:59] da kann ich dann zum Beispiel eben diesen Radius rein machen
+[00:52:03] und
+[00:52:06] raus kommt dann eben ein Vektor der jetzt in dem Fall 1 0 0 hätte
+[00:52:10] aber
+[00:52:11] der Radius direkt so ist natürlich nicht so praktisch das haben wir ja schon gesehen
+[00:52:17] deswegen nehme ich mir hier direkt ein Output von dem Divide
+[00:52:24] dann bist du zur Seite
+[00:52:31] speichern könnte ich auch mal wieder
+[00:52:33] ähm
+[00:52:34] genau
+[00:52:36] Radius
+[00:52:37] durch 100
+[00:52:39] kommt hier nach x
+[00:52:42] dann
+[00:52:43] haben wir hier jetzt eben den Wert der für x passen würde
+[00:52:51] ähm
+[00:52:57] y
+[00:52:59] für den Cube passt noch nicht weil es halt Null ist
+[00:53:01] deswegen
+[00:53:02] geht jetzt hier auch der Bullieren kaputt
+[00:53:05] ähm
+[00:53:07] aber
+[00:53:08] es stimmt ja
+[00:53:09] sowieso noch nicht weil der Radius ist ja nur 0,5
+[00:53:12] und äh
+[00:53:13] ich brauche hier einen Zentimeter
+[00:53:15] das heißt auch hier nehme ich einfach wieder
+[00:53:18] einen Math Node
+[00:53:20] der diesmal einfach ein Multiply
+[00:53:24] mal 2
+[00:53:26] sein muss
+[00:53:30] dann
+[00:53:32] geht er hier zu y
+[00:53:33] genau so rein natürlich weil
+[00:53:35] es ist ja ein quadratisches Element
+[00:53:39] und
+[00:53:42] dann sieht es schon mal anders aus
+[00:53:44] aber es hat halt in z-Richtung noch 0
+[00:53:46] deswegen funktioniert es nicht
+[00:53:50] und in z-Richtung sind wir hier beim Doppelten von dem
+[00:53:53] äh
+[00:53:54] von der Heid
+[00:53:55] das heißt auch hier können wir wieder einfach
+[00:53:57] diesen hier
+[00:53:59] ähm
+[00:54:00] duplizieren
+[00:54:03] dieses Mal von der Heid
+[00:54:05] eben
+[00:54:06] in den Input rein
+[00:54:08] Value 2 stimmt noch
+[00:54:10] und dann von
+[00:54:12] Value nach
+[00:54:13] Set
+[00:54:15] und so kann ich mir solche Vektoren aufbauen
+[00:54:18] um zum Beispiel Größen oder auch
+[00:54:21] Positionen dann eben
+[00:54:23] zu ändern
+[00:54:25] wenn ich
+[00:54:26] wenn ich irgendwelche
+[00:54:27] Zahlenwerte habe
+[00:54:32] so
+[00:54:34] jetzt
+[00:54:35] haben wir das
+[00:54:36] sieht immer noch nicht richtig aus
+[00:54:37] da können wir gleich danach schauen
+[00:54:39] ähm
+[00:54:41] und zwar
+[00:54:42] können wir dafür uns mal
+[00:54:45] hier von dem Mesh
+[00:54:46] so eine Linie rausziehen
+[00:54:48] und wenn ich die Linie jetzt einfach loslasse
+[00:54:50] wenn da nichts anderes ist
+[00:54:51] bekomme ich hier so ein
+[00:54:53] kleines
+[00:54:54] äh
+[00:54:55] Menü
+[00:54:56] wo ich direkt suchen kann
+[00:54:57] mit ähm
+[00:54:59] den
+[00:55:00] Nodes die
+[00:55:01] für diesen Output
+[00:55:02] eben passen würden
+[00:55:03] also da würde ich jetzt keinen
+[00:55:04] Node
+[00:55:05] finden der nur
+[00:55:06] einen Vektor Input hat
+[00:55:08] sondern eben nur die
+[00:55:09] die
+[00:55:10] Mesh oder
+[00:55:11] Geometry
+[00:55:12] Inputs haben
+[00:55:14] ganz oben ist immer dieser
+[00:55:15] Viewer
+[00:55:16] das ist ganz praktisch
+[00:55:18] das ist so ein
+[00:55:19] kleines
+[00:55:20] äh
+[00:55:21] Fensterchen
+[00:55:22] und da
+[00:55:23] wird mir eben
+[00:55:24] diese
+[00:55:26] Cube
+[00:55:27] äh
+[00:55:28] jetzt dargestellt wie er ist
+[00:55:29] ohne dass ich jetzt hier
+[00:55:30] alles umstellen muss
+[00:55:31] und hier hinten an diese
+[00:55:33] Geometry ran muss
+[00:55:36] der Cube
+[00:55:38] sieht jetzt gut aus
+[00:55:39] dadurch
+[00:55:40] also wenn ich das jetzt hier mal
+[00:55:41] weg mache
+[00:55:42] unterscheidet der sich nicht
+[00:55:43] also der ist auf jeden Fall
+[00:55:45] identisch
+[00:55:46] jetzt durch diese Werte die ich
+[00:55:48] dem jetzt gegeben habe
+[00:55:50] und ähm
+[00:55:52] insofern passt das schon mal
+[00:55:54] und wenn ich denn jetzt hier aber mit
+[00:55:56] x wieder weg mache und hier
+[00:55:58] hinter dem Transform Geometry
+[00:56:00] einen hinmache
+[00:56:03] dann sieht man dass das auch passt
+[00:56:08] was auch erstmal gut ist
+[00:56:09] aber wir haben hier einen festen Wert
+[00:56:11] und das wollen wir nicht
+[00:56:12] weil wir wissen ja
+[00:56:13] dass wir
+[00:56:15] ähm
+[00:56:17] die 7,5
+[00:56:19] als äh
+[00:56:21] äh
+[00:56:22] Verschiebewert in x-Richtung brauchen
+[00:56:25] und deswegen brauchen wir noch einen zweiten
+[00:56:28] Combine x, y, z
+[00:56:29] z
+[00:56:31] wieder mit Shift D
+[00:56:32] den kann ich mir mal hier hin machen
+[00:56:34] der bekommt
+[00:56:35] in x
+[00:56:36] diesen 0,5 Wert
+[00:56:38] der hier aus dem
+[00:56:39] ne
+[00:56:41] ich hab jetzt den
+[00:56:42] einen
+[00:56:43] einen Wert rein gemacht
+[00:56:44] den 1,0
+[00:56:45] weil ich schon
+[00:56:46] nach dem Multiplay war
+[00:56:50] deswegen
+[00:56:52] brauchen wir hier
+[00:56:54] ähm
+[00:56:59] eine neue Maus, weil die hier jetzt nicht mehr tut
+[00:57:02] Sekunde
+[00:57:03] ich muss mal kurz schauen
+[00:57:05] was da
+[00:57:06] was da das Problem ist
+[00:57:08] ich glaub da sind die Akkus leer
+[00:57:46] ja
+[00:57:49] sehr gut
+[00:57:50] ähm
+[00:57:51] genau
+[00:57:52] ähm
+[00:57:53] was hab ich
+[00:57:54] was hab ich
+[00:57:55] genau
+[00:57:56] das hier ist ja schon der
+[00:57:57] der Wert der mal 2 gerechnet wurde
+[00:57:58] deswegen brauch ich hier oben den Divide Wert
+[00:58:01] welcher 0,005 ist
+[00:58:02] genau
+[00:58:04] das geht hier in x
+[00:58:06] y
+[00:58:08] und z
+[00:58:09] bleiben 0, weil ich
+[00:58:10] in die Richtung
+[00:58:11] ja nicht verschieben will
+[00:58:15] und auch da
+[00:58:16] wenn sich nichts verändert
+[00:58:17] dann ist es
+[00:58:18] in dem Fall richtig
+[00:58:20] weil wir
+[00:58:21] eben die
+[00:58:22] die gleichen
+[00:58:23] Ausgangspunkt haben
+[00:58:25] wie wir davor schon hatten
+[00:58:29] und
+[00:58:30] damit haben wir jetzt
+[00:58:32] hier diesen Bereich
+[00:58:33] schon komplett
+[00:58:35] ähm
+[00:58:36] auf
+[00:58:40] Parameter aufgebaut
+[00:58:41] nur funktioniert es leider noch nicht
+[00:58:44] also ich sehe immer noch den kompletten
+[00:58:46] ähm
+[00:58:49] Zylinder
+[00:58:50] deswegen müssen wir jetzt mal schauen woran das liegt
+[00:58:52] der Zylinder selber
+[00:58:56] sieht okay aus
+[00:58:58] also ganz normal
+[00:58:59] sobald ich den
+[00:59:01] sobald ich den
+[00:59:02] wieder hier
+[00:59:03] durch das Mesh Bullieren
+[00:59:04] durchlaufen lasse
+[00:59:05] kriegt er irgendwie so
+[00:59:07] ähm
+[00:59:08] Striche
+[00:59:09] und das sieht auch hier
+[00:59:10] innen drin
+[00:59:11] dass sich irgendwas getan hat
+[00:59:12] also irgendwas macht diese Bullieren
+[00:59:13] aber halt noch nicht das Richtige
+[00:59:15] und zum einen
+[00:59:16] liegt es daran
+[00:59:18] dass
+[00:59:19] eben
+[00:59:20] hier beides in Mesh 2
+[00:59:21] reinkommt
+[00:59:23] statt
+[00:59:24] das eine
+[00:59:25] in Mesh 1
+[00:59:26] und das andere in Mesh 2
+[00:59:28] deswegen
+[00:59:31] Mesh 1
+[00:59:32] und das andere in Mesh 2
+[00:59:33] sieht trotzdem
+[00:59:34] genau gleich aus
+[00:59:36] und
+[00:59:37] als nächstes
+[00:59:38] nehme ich hier mal einen
+[00:59:39] anderen
+[00:59:40] äh
+[00:59:41] Solver
+[00:59:42] und da gibt es noch
+[00:59:43] Manifold
+[00:59:44] und
+[00:59:45] den
+[00:59:46] Exact
+[00:59:47] Float ist das schlechteste
+[00:59:48] aber das schnellste
+[00:59:50] und
+[00:59:51] wenn ich jetzt einen
+[00:59:52] anderen nehme
+[00:59:53] zum Beispiel eben
+[00:59:54] diesen Manifold
+[00:59:55] dann sieht man dass es funktioniert
+[00:59:56] der
+[00:59:57] Exact
+[00:59:58] würde wahrscheinlich
+[00:59:59] ja der geht auch
+[01:00:00] der ist aber relativ
+[01:00:01] rechenintensiv
+[01:00:02] das heißt
+[01:00:03] wenn ich das mit dem
+[01:00:04] Manifold hinbekommen
+[01:00:05] nehme ich immer den
+[01:00:07] aber der ist manchmal ein bisschen zickig
+[01:00:10] manche Sachen macht nur der
+[01:00:12] Exact
+[01:00:13] Solver gut
+[01:00:16] in dem Fall geht es aber
+[01:00:17] weil es eine einfache
+[01:00:19] Operation ist
+[01:00:21] und
+[01:00:22] genau
+[01:00:23] dadurch
+[01:00:24] bekomme ich jetzt hier eben
+[01:00:26] ähm
+[01:00:27] komplett parametrisch
+[01:00:28] hier
+[01:00:29] diesen
+[01:00:30] halben Zylinder
+[01:00:31] und
+[01:00:32] mit komplett
+[01:00:33] parametrisch
+[01:00:34] also das kann man ja austesten
+[01:00:36] ich gebe
+[01:00:37] hier jetzt einfach mal
+[01:00:38] den doppelten Radius an
+[01:00:41] und
+[01:00:42] eine zehntfache Höhe
+[01:00:44] und ich habe trotzdem
+[01:00:45] einen halben Zylinder
+[01:00:47] exakt an der
+[01:00:49] Y
+[01:00:51] Achse entlang
+[01:00:52] also an der
+[01:00:53] ZY
+[01:00:54] Ebene
+[01:00:57] und
+[01:00:59] das ist schon gar nicht so
+[01:01:00] gar nicht so schlecht
+[01:01:01] weil ich
+[01:01:02] jetzt hier
+[01:01:04] in dem Fall
+[01:01:05] ist es jetzt nicht so
+[01:01:07] wichtig sag ich jetzt mal
+[01:01:08] weil ich das da jetzt nicht unbedingt
+[01:01:10] brauche aber
+[01:01:11] ähm
+[01:01:12] bei anderen Dingen
+[01:01:13] ist das schon ganz praktisch
+[01:01:14] weil man dann hier halt eben
+[01:01:15] auf jeden Fall
+[01:01:17] ähm
+[01:01:18] das
+[01:01:19] das Objekt
+[01:01:20] so angeben kann
+[01:01:21] wie man es braucht
+[01:01:22] und wenn sich mal was ändert
+[01:01:23] dann ändert sich eben alles mit
+[01:01:25] was ich nämlich auch noch machen kann
+[01:01:27] was ganz praktisch ist
+[01:01:30] ähm
+[01:01:31] ich mache mir hier noch einen
+[01:01:32] zusätzlichen Input
+[01:01:34] und das äh
+[01:01:36] nenne ich einfach mal
+[01:01:38] Resolution
+[01:01:39] das wird ein
+[01:01:43] Integer
+[01:01:44] der
+[01:01:47] Default
+[01:01:48] 16
+[01:01:50] Minimum
+[01:01:51] 8
+[01:01:55] Maximum
+[01:01:56] 64
+[01:01:58] und
+[01:01:59] da
+[01:02:00] habe ich dann
+[01:02:02] eben
+[01:02:04] die Möglichkeit
+[01:02:05] das mit den vertices
+[01:02:06] hier zu verbinden
+[01:02:07] einfach
+[01:02:13] hier steht es auf 0
+[01:02:14] weil
+[01:02:15] das hier irgendwie komisch ist
+[01:02:17] weil der Default-Wert da nie verwendet wird
+[01:02:18] ähm
+[01:02:20] den ich trotzdem immer eintrag
+[01:02:22] weil ich die Hoffnung habe
+[01:02:23] dass er irgendwann mal funktioniert
+[01:02:25] ähm
+[01:02:26] deswegen gehe ich jetzt hier halt einfach von Hand wieder auf die 32
+[01:02:29] und dann habe ich auch diesen Wert hier so
+[01:02:32] dass ich ihn eintragen kann wie ich brauche
+[01:02:36] ähm
+[01:02:38] und auch unabhängig jetzt hier von diesem
+[01:02:40] äh
+[01:02:41] Geometry Notes Panel weil ich in jeder anderen Ansicht eben
+[01:02:44] einfach hier auf den Modifier klicken muss und hier dann die Möglichkeiten habe das alles einzutragen
+[01:02:50] 8 funktioniert
+[01:02:53] 64 funktioniert
+[01:02:55] auch das funktioniert obwohl ich gesagt habe dass 64 Maximum ist was weiß ich
+[01:03:02] das ist ein bisschen komisch
+[01:03:04] vielleicht habe ich da irgendwas noch nicht so ganz verstanden
+[01:03:06] so
+[01:03:11] damit haben wir jetzt äh
+[01:03:13] äh
+[01:03:14] diese eine Hälfte
+[01:03:15] und eigentlich wäre es jetzt ganz sinnvoll
+[01:03:18] wenn wir
+[01:03:20] weil wir ja wissen dass hier auch ein Loch sein wird
+[01:03:24] bei der Hälfte auch direkt dieses Loch abschneiden
+[01:03:29] und
+[01:03:30] das kann ich hier einfach im Anschluss machen
+[01:03:32] ich kann diesen Note Tree so lang machen wie ich will
+[01:03:35] ähm
+[01:03:37] wenn er dann manchmal zu lang wird
+[01:03:39] kann man die ganzen Dinge auch kopieren
+[01:03:41] das machen wir später
+[01:03:43] aber jetzt kümmern wir uns erstmal darum dass wir hier noch dieses Loch rein machen können
+[01:03:49] und dafür
+[01:03:51] kann ich einfach wieder
+[01:03:53] was vorhandenes
+[01:03:54] ähm
+[01:03:55] wir nehmen
+[01:03:56] und zwar meinen Zylinder Note
+[01:03:59] den
+[01:04:01] dupliziere ich
+[01:04:03] da kann ich auch direkt mal
+[01:04:06] ähm
+[01:04:08] die Resolution mit rein nehmen
+[01:04:10] weil das soll die gleiche Anzahl haben
+[01:04:13] und
+[01:04:15] bei der Depth
+[01:04:19] nehme ich mir jetzt den Output von hier
+[01:04:21] die
+[01:04:24] mit zwei multipliziert wurde
+[01:04:29] und wenn das schwierig ist
+[01:04:31] dass ich das vorzustellen
+[01:04:33] kann ich mir auch hier wieder einen Fior hin machen
+[01:04:36] das heißt er hat jetzt
+[01:04:38] die doppelte Höhe
+[01:04:40] die ich hier als die die ich eintrag
+[01:04:42] aber noch den festen Wert von den 0,5 im Radius
+[01:04:47] und bei den Vertices
+[01:04:49] eben den gleichen Wert wie ich da eintragen kann
+[01:04:53] und
+[01:04:58] als nächstes
+[01:04:59] muss ich mir jetzt überlegen
+[01:05:01] wie
+[01:05:02] wie dieses Verhältnis zwischen den beiden sein soll
+[01:05:05] das heißt
+[01:05:06] natürlich mache ich auch das Loch wieder abhängig von der Größe
+[01:05:10] von dem Radius den wir hier definieren können
+[01:05:13] dazu
+[01:05:15] nehme ich mir auch direkt mal
+[01:05:17] mal
+[01:05:19] wieder hier diesen
+[01:05:20] Ausgang von dem Divide
+[01:05:22] von dem Radius
+[01:05:24] und der das auf die 0,005 gebracht hat
+[01:05:28] gehe damit einfach mal
+[01:05:30] hier hin
+[01:05:32] und nehme mir hier einen
+[01:05:33] Math Note
+[01:05:35] da kann ich auch direkt irgendwie die Funktion
+[01:05:38] die ich haben will auswählen
+[01:05:40] oder ich nehme einfach mal Add
+[01:05:42] und kann das dann immer noch umstellen
+[01:05:47] weil was ich jetzt hier machen will
+[01:05:48] also ich will natürlich
+[01:05:50] von dem Wert der
+[01:05:52] hier definiert wird
+[01:05:54] oder der hier definiert wird
+[01:05:57] nicht einfach nur
+[01:05:59] einen festen Wert abziehen
+[01:06:01] weil wenn ich einen Radius von 0,5 cm habe
+[01:06:05] und 0,1 cm zum Beispiel dann von einem Radius abziehen will
+[01:06:08] ist es ja wenn ich den Radius auf 10 cm stelle
+[01:06:14] trotzdem 0,1 und das passt dann ja nicht
+[01:06:17] deswegen brauchen wir hier einfach einen Wert
+[01:06:20] der von dem abhängt
+[01:06:24] von dem was wir hier mit rein geben
+[01:06:27] das heißt wir bekommen 0,005
+[01:06:30] also 5 cm
+[01:06:32] dann würde ich hier einfach mal
+[01:06:35] einfach mal
+[01:06:37] was kann man da machen
+[01:06:44] 10%
+[01:06:45] vielleicht zu viel
+[01:06:46] weiß ich nicht
+[01:06:48] probieren wir es mal aus
+[01:06:50] also wir haben 0,005
+[01:06:52] machen
+[01:06:54] jetzt hier eine ganz einfache
+[01:06:56] natürlich können wir das schlauer machen
+[01:06:58] da habe ich jetzt keine Lust zu
+[01:07:00] dividieren das nochmal durch 100
+[01:07:03] dann sind wir bei
+[01:07:06] dem Prozent von diesen 0,5 cm
+[01:07:08] 2,5 cm
+[01:07:11] und dann
+[01:07:13] wird das hier
+[01:07:19] eben multipliziert
+[01:07:23] mal
+[01:07:25] 10 zum Beispiel
+[01:07:26] das wäre jetzt eben dieser
+[01:07:28] 10% Wert
+[01:07:30] und
+[01:07:32] als nächstes
+[01:07:38] was war das dann eben
+[01:07:40] ich kann dann eigentlich auch
+[01:07:42] duplizieren
+[01:07:43] genau
+[01:07:44] als nächstes
+[01:07:46] nehme ich
+[01:07:47] diese 0,005
+[01:07:49] beziehungsweise
+[01:07:51] 0,5 cm
+[01:07:54] und ziehe von denen
+[01:08:04] die ist das was ich hier
+[01:08:06] als 10% ausgerechnet habe
+[01:08:08] ab
+[01:08:10] und da steht
+[01:08:11] Not Evaluated
+[01:08:12] Leute
+[01:08:14] jetzt gehe ich damit in den Radius
+[01:08:17] und hier steht jetzt aber
+[01:08:19] 0,0045
+[01:08:22] das heißt das sind jetzt genau diese 10%
+[01:08:26] weniger
+[01:08:28] die ich jetzt hier habe
+[01:08:30] das heißt wenn ich den Radius auf 1 stelle
+[01:08:33] habe ich hier 0,009
+[01:08:36] also es funktioniert
+[01:08:37] ob das jetzt der richtige
+[01:08:39] also das richtige
+[01:08:40] Verhältnis ist das sehen wir dann gleich
+[01:08:42] als nächstes
+[01:08:44] mache ich mir den View hier weg
+[01:08:45] weil ich ihn gerade nicht mehr brauche
+[01:08:47] und nehme mir einfach hier
+[01:08:51] bei dem Zylinder den wir gerade gemacht haben
+[01:08:54] noch ein
+[01:08:55] Mesh
+[01:08:57] Polieren
+[01:09:00] dann
+[01:09:02] aber als Mesh 2
+[01:09:04] weil Mesh 1
+[01:09:06] ist das was dann hinterher stehen bleibt
+[01:09:10] das heißt ich habe jetzt hier
+[01:09:13] diesen halben
+[01:09:17] von dem ziehe ich dann diesen kleineren Zylinder ab
+[01:09:22] Difference
+[01:09:24] und dann sollte ich hier
+[01:09:26] jetzt eben genau das hier bekommen was ich hier habe
+[01:09:29] das funktioniert jetzt auf Load
+[01:09:32] ich stelle es trotzdem auf Manifold einfach
+[01:09:36] weil das zuverlässiger ist
+[01:09:39] und
+[01:09:42] genau
+[01:09:44] also damit habe ich das was ich hier jetzt erreichen wollte erreicht
+[01:09:47] aber die 10% sind zu wenig
+[01:09:49] deswegen
+[01:09:52] kann ich
+[01:09:54] also ich mache das einfach sehr gern
+[01:09:55] dass ich dann halt mir für jeden
+[01:09:58] Quatsch eigentlich so einen Input mache
+[01:10:02] und hier
+[01:10:04] das ganze dann
+[01:10:05] dann
+[01:10:07] könnte ich das nennen
+[01:10:08] ähm
+[01:10:18] wohl
+[01:10:20] Ratio
+[01:10:21] Ratio
+[01:10:23] so
+[01:10:24] keine Ahnung
+[01:10:26] Subtype nennen
+[01:10:28] bla bla bla bla
+[01:10:29] hier gehe ich jetzt mal auf 20
+[01:10:31] als
+[01:10:33] Standard
+[01:10:35] 10
+[01:10:36] als Minimum
+[01:10:37] das ist das was wir jetzt haben
+[01:10:39] und
+[01:10:40] 50 als Maximum
+[01:10:41] zu den ich verwendet
+[01:10:42] also ist es eigentlich auch egal
+[01:10:44] und diesen Wert kann ich jetzt nehmen
+[01:10:48] und statt diesen 10
+[01:10:50] die ich hier von Hand reingeschrieben habe
+[01:10:51] bei dem Multiplay Modifier
+[01:10:53] eben einfach rein machen
+[01:10:55] und dann sehen dass ich hier ja noch 0 drin habe
+[01:10:57] und wenn ich 20 rein mache dann sieht das schon ein bisschen besser aus
+[01:11:02] ich könnte auch noch
+[01:11:06] wenn ich hier eben auch
+[01:11:09] äh
+[01:11:11] so
+[01:11:13] dass ich das weiß
+[01:11:15] dann habe ich hier jetzt eben auch die Möglichkeit dieses Verhältnis zwischen den
+[01:11:22] also
+[01:11:24] zwischen dem
+[01:11:25] eigentlichen Körper
+[01:11:26] und diesem Loch
+[01:11:28] von der Größe her zu
+[01:11:29] beeinflussen
+[01:11:31] und
+[01:11:35] ich habe keine Ahnung
+[01:11:36] ich lasse es glaube ich mal bei 25
+[01:11:39] wichtig
+[01:11:40] hier ist
+[01:11:42] ich habe den gleichen Wert für die Resolution
+[01:11:44] genommen
+[01:11:45] das ist vielleicht jetzt erstmal nicht
+[01:11:46] so ungewöhnlich
+[01:11:47] beziehungsweise so
+[01:11:49] fraglich
+[01:11:51] hat aber auch einen
+[01:11:52] Grund
+[01:11:56] der
+[01:11:58] der ganz praktisch ist
+[01:11:59] weil
+[01:12:00] wenn ich jetzt dieses Objekt nehmen würde
+[01:12:03] und in ein
+[01:12:04] richtiges normales 3D Objekt
+[01:12:07] umwandle
+[01:12:08] habe ich hier eben schon
+[01:12:10] die Möglichkeit
+[01:12:12] zwischen den
+[01:12:14] verschiedenen
+[01:12:15] Faces hier in der Innenseite und an der Außenseite eben
+[01:12:18] sozusagen diese Verbindungen herzustellen
+[01:12:20] das heißt
+[01:12:21] wenn es trianguliert wird
+[01:12:22] dann
+[01:12:24] geht es auf
+[01:12:26] hätte ich jetzt hier irgendwie
+[01:12:27] bei einem inneren
+[01:12:28] einen festen Wert oder einen anderen Wert
+[01:12:30] dann würde da
+[01:12:32] eben dieses Mesh
+[01:12:33] unter Umständen
+[01:12:35] nicht so besonders hübsch werden
+[01:12:37] deswegen
+[01:12:40] der gleiche Wert ist hier nicht nur
+[01:12:45] praktisch für
+[01:12:48] dass ich hier eben nur einen Input brauche
+[01:12:51] sondern eben auch für das Ergebnis
+[01:12:53] sehr gut
+[01:12:54] so
+[01:12:55] also
+[01:12:58] jetzt
+[01:12:59] ich
+[01:13:00] mache jetzt hier
+[01:13:01] gerade mal diesen Übersichtsansicht
+[01:13:02] von dem
+[01:13:03] Node
+[01:13:05] Craft
+[01:13:06] den wir hier haben
+[01:13:11] mit
+[01:13:12] 2, 3, 4, 5, 6, 7, 8, 9, 10, 12
+[01:13:16] 15 Nodes haben wir jetzt hier dieses Ding gemacht
+[01:13:20] ob das jetzt viele sind dafür oder wenig
+[01:13:22] keine Ahnung
+[01:13:23] es ist auf jeden Fall finde ich
+[01:13:25] ähm
+[01:13:27] eine
+[01:13:28] eine ganz gute
+[01:13:31] was will ich sagen
+[01:13:35] es ist ein gutes Ergebnis
+[01:13:36] für gar nicht so arg viele Nodes
+[01:13:38] also was wir haben
+[01:13:40] ist jetzt
+[01:13:41] ein komplett parametrisches Modell
+[01:13:43] was uns so einen Halbkreis
+[01:13:45] oder einen Halbring
+[01:13:47] macht
+[01:13:48] sorry
+[01:13:50] und
+[01:13:52] das ist ja was was wir brauchen
+[01:13:55] weil
+[01:13:56] dieses Ding hier
+[01:13:57] ach das geht entlang Y
+[01:13:58] egal
+[01:13:59] dieses Ding hier
+[01:14:00] hat ja hier genau das
+[01:14:05] gut
+[01:14:07] was brauchen wir noch alles
+[01:14:15] also wir brauchen auf jeden Fall das gleiche nochmal
+[01:14:18] gespiegelt
+[01:14:20] dass
+[01:14:21] eben die andere Seite auch ein Ende bekommt
+[01:14:24] und
+[01:14:26] das
+[01:14:27] das können wir eigentlich
+[01:14:29] eigentlich direkt mal machen
+[01:14:39] zwar
+[01:14:40] nehme ich dafür
+[01:14:41] ähm
+[01:14:44] nehme ich dafür
+[01:14:51] ähm
+[01:15:04] der hier ist das glaube ich
+[01:15:07] der Duplicate Elements
+[01:15:10] aber ich bin mir grad nicht ganz sicher
+[01:15:11] es gab noch einen anderen
+[01:15:13] wenn ich den hier rein mache
+[01:15:17] und mir einen Viewer baue
+[01:15:20] dann wird das in Punkte umgewandelt
+[01:15:23] ich will
+[01:15:25] eine Instanz
+[01:15:30] das ist grad nur Test
+[01:15:32] ähm
+[01:15:36] das kann sich gleich noch ändern
+[01:15:39] okay
+[01:15:42] war nicht das was ich will
+[01:15:44] ähm
+[01:15:54] vielleicht warst das schon
+[01:15:58] vielleicht warst das jetzt schon
+[01:16:00] ähm
+[01:16:01] genau
+[01:16:02] also ich hab jetzt so ein Ding
+[01:16:04] ein Duplikat vielleicht
+[01:16:05] und
+[01:16:06] ähm
+[01:16:07] ähm
+[01:16:09] da
+[01:16:10] will ich
+[01:16:11] mal kurz
+[01:16:12] schauen
+[01:16:13] das falsche
+[01:16:36] okay
+[01:16:37] das ist
+[01:16:38] auch nicht richtig
+[01:16:39] ähm
+[01:16:43] ähm
+[01:16:45] gut dann machen wir es anders
+[01:16:46] also
+[01:16:48] es gibt die Möglichkeit solche Elemente zu duplizieren
+[01:16:51] die bekommen dann auch ein Index
+[01:16:53] wie wir grad gesehen haben
+[01:16:54] das heißt ich hab dann die Möglichkeit eben auch ähm
+[01:16:58] über einen Integer dann eben auf die drauf zuzugreifen
+[01:17:02] man kann sagen
+[01:17:04] das erste
+[01:17:06] soll
+[01:17:07] das machen
+[01:17:08] und das zweite das
+[01:17:10] ähm
+[01:17:11] was ich jetzt hier aber machen kann
+[01:17:15] was
+[01:17:16] ebenso so eine Eigenschaft von diesen Nodes ist
+[01:17:19] ähm
+[01:17:20] nur dachte ich gerade ich kann es vielleicht auch mit dem
+[01:17:23] ähm
+[01:17:24] Decade Elements Dings machen
+[01:17:26] ich kann hier natürlich auch mehrere rausziehen
+[01:17:29] also
+[01:17:30] jede
+[01:17:31] jedes von diesen Linien ist dann sozusagen eine Instanz von dem hier
+[01:17:36] und wenn ich jetzt mir dieses hier nehmen
+[01:17:39] und
+[01:17:41] ähm
+[01:17:46] hier jetzt äh
+[01:17:47] Transform Geometry macht
+[01:17:50] und
+[01:17:51] und
+[01:17:52] dann
+[01:17:54] ein
+[01:17:55] der Einfachheit halber einfach mal ein Geometry Node da dazwischen hängen
+[01:17:58] so
+[01:18:02] Giant Geometry Node kann man sich vorstellen wie ähm
+[01:18:06] also nicht wie ein Bullieren
+[01:18:07] Bullieren macht ja immer so diese Operationen
+[01:18:08] das heißt da wird das
+[01:18:10] eine vom anderen
+[01:18:12] zusammengefügt und so weiter
+[01:18:15] Giant Geometry das macht einfach nur
+[01:18:17] Geometrie plus Geometrie
+[01:18:18] Geometrie wird von zwei Geometries in ein Geometrie
+[01:18:22] sodass ich hier dann halt rauskomme
+[01:18:24] wenn die sich überlappen oder sowas
+[01:18:25] gibt es da keine
+[01:18:26] keine
+[01:18:27] Bullschen Operationen oder sowas
+[01:18:29] sondern das ist einfach nur
+[01:18:30] das sind halt alle da drin in einem
+[01:18:32] Geometrie Objekt sozusagen
+[01:18:34] sodass ich mehrere Objekte hier
+[01:18:37] ähm
+[01:18:38] geben kann
+[01:18:40] und
+[01:18:41] wenn ich jetzt alles
+[01:18:43] einigermaßen richtig gemacht habe
+[01:18:45] sollten wir sehen dass wir jetzt hier eben
+[01:18:48] zwei von diesen Dingern haben
+[01:18:50] ohne Duplizierung und alles
+[01:18:52] einfach nur dadurch dass ich hier eben
+[01:18:55] so viel ähm
+[01:18:58] Instanzen rausziehen kann wie ich will aus diesem Output
+[01:19:03] und ähm
+[01:19:05] genau
+[01:19:06] was ich dann machen will ist äh
+[01:19:08] zum einen natürlich diese Verschiebung
+[01:19:11] aber auch die Rotation
+[01:19:12] das heißt dieses Ding
+[01:19:14] muss entweder gedreht werden
+[01:19:17] oder gespiegelt werden
+[01:19:19] ähm das funktioniert hier beides mit diesem Ding
+[01:19:22] mit diesem Note
+[01:19:24] 180 Grad wäre die eine Möglichkeit
+[01:19:28] ähm was auch geht ist ähm
+[01:19:33] x
+[01:19:35] die Skalierung
+[01:19:36] negieren
+[01:19:38] dann
+[01:19:40] ist das eben
+[01:19:43] jetzt
+[01:19:44] gespiegelt sozusagen
+[01:19:45] aber eben auch die normalen Richtungen
+[01:19:48] das heißt da müsste man dann
+[01:19:51] ähm
+[01:19:52] MMM
+[01:19:56] set
+[01:19:57] MMM
+[01:20:01] set
+[01:20:02] mesh normal
+[01:20:05] auf
+[01:20:06] das hat es jetzt auch nicht verändert
+[01:20:20] so
+[01:20:21] aber es ist immer noch falsch rum
+[01:20:23] ach egal
+[01:20:25] ähm ich mach's ich mach's einfach über die Rotation
+[01:20:27] so 180 Grad in Z-Richtung
+[01:20:30] die Verbindung
+[01:20:32] die Verbindung wieder hin
+[01:20:33] dass man sieht
+[01:20:35] dann brauche ich auch die äh
+[01:20:37] Verschiebung nicht
+[01:20:39] weil der Mittelpunkt sich hier halt in der Mitte befindet und
+[01:20:42] wenn ich um den rotiere dann
+[01:20:44] dann
+[01:20:45] ist es automatisch auf der anderen Seite
+[01:20:48] damit habe ich jetzt einen Ring
+[01:20:50] der ist aber nicht miteinander verbunden
+[01:20:52] ähm
+[01:20:57] sondern es sieht halt nur so aus
+[01:21:03] gut damit habe ich
+[01:21:04] das eine Stück und das andere Stück
+[01:21:07] und
+[01:21:08] was jetzt natürlich
+[01:21:09] was jetzt natürlich
+[01:21:10] ganz nett wäre
+[01:21:12] wäre
+[01:21:13] wenn ich jetzt hier
+[01:21:16] diese
+[01:21:17] diese Zwischenstücke mit den zusätzlichen Löchern
+[01:21:20] wenn die
+[01:21:22] eben
+[01:21:24] dynamisch sein können
+[01:21:26] und ich habe hier jetzt schon die Möglichkeit verschiedene
+[01:21:29] Parameter rein zu machen
+[01:21:31] dann wäre das doch eigentlich nur
+[01:21:33] die logische Konsequenz
+[01:21:35] dass eben
+[01:21:36] die Anzahl dieser Löcher
+[01:21:39] auch parametrisiert wird
+[01:21:42] aktuell habe ich eins
+[01:21:44] ähm
+[01:21:45] sieht wunderschön aus
+[01:21:47] ich glaube die Teile gab es ab 3 Löchern
+[01:21:49] bin mir nicht ganz sicher
+[01:21:51] deswegen
+[01:21:53] um das ein bisschen realistischer zu machen
+[01:21:55] machen wir eben
+[01:21:56] auch ab 3
+[01:21:58] und
+[01:22:02] weil jetzt gleich Pause ist
+[01:22:04] das einfachste was wir
+[01:22:05] vorbereiten können
+[01:22:06] ist wiederum
+[01:22:07] einen neuen Input zu machen
+[01:22:09] Input
+[01:22:14] den nenne ich
+[01:22:16] ähm
+[01:22:20] das wird ein Integer
+[01:22:25] Default ist 5 zum Beispiel
+[01:22:28] Minimum ist 3
+[01:22:29] Maximum 20
+[01:22:30] was weiß ich
+[01:22:31] wie viel es gab
+[01:22:33] ähm
+[01:22:34] und
+[01:22:36] habe ich jetzt hier eben die Möglichkeit
+[01:22:38] irgendwas rein zu tippen
+[01:22:40] und das dann zu verwenden
+[01:22:42] aktuell
+[01:22:44] eben
+[01:22:45] noch nirgends so richtig
+[01:22:47] aber
+[01:22:49] das
+[01:22:51] wollen wir ändern
+[01:22:52] ändern
+[01:22:54] weil
+[01:22:55] wenn ich
+[01:22:56] das hier verlängern will
+[01:22:57] um da in der Mitte
+[01:22:58] noch so Zusatzteile rein zu machen
+[01:23:00] müssen diese
+[01:23:01] ähm
+[01:23:02] ähm
+[01:23:03] diese Außenstücke natürlich
+[01:23:05] sich bewegen
+[01:23:07] und das wäre dann zum Beispiel wiederum hier sowas
+[01:23:11] wo ich
+[01:23:12] diesen
+[01:23:13] Transform Geometry Nodes
+[01:23:15] äh
+[01:23:16] diesen Transform Geometry Node
+[01:23:18] ähm
+[01:23:20] verwenden können
+[01:23:21] wenn ich ihn eh schon habe
+[01:23:22] das heißt
+[01:23:24] ich brauche erstmal
+[01:23:26] nochmal
+[01:23:27] einen
+[01:23:29] ähm
+[01:23:31] Combine
+[01:23:33] x, y, z
+[01:23:35] das Ganze soll entlang der x-Achse passieren
+[01:23:40] das heißt
+[01:23:41] y und z bleibt 0
+[01:23:44] und wir kümmern uns nur um x
+[01:23:47] und da bekommen wir als erstes mal
+[01:23:51] von
+[01:23:57] äh
+[01:23:58] Radius
+[01:24:00] den
+[01:24:01] dividierten Wert
+[01:24:02] von ganz vorne
+[01:24:03] wenn ich das auch mal da rein machen
+[01:24:10] da passiert schon ein bisschen was
+[01:24:11] also
+[01:24:12] es wird jetzt eben um diese
+[01:24:13] 0,005
+[01:24:15] also 0,5 cm
+[01:24:17] verschoben
+[01:24:18] entlang der x-Achse
+[01:24:19] weil positiv
+[01:24:21] und
+[01:24:23] ähm
+[01:24:28] davor
+[01:24:29] mache ich jetzt noch
+[01:24:30] eben
+[01:24:31] einen
+[01:24:32] Math Node
+[01:24:34] und
+[01:24:35] der
+[01:24:36] macht
+[01:24:37] erst mal
+[01:24:39] ähm
+[01:24:40] multiply
+[01:24:42] und
+[01:24:45] die
+[01:24:46] Value
+[01:24:47] wird eben
+[01:24:48] hier unsere
+[01:24:49] neue
+[01:24:51] Parameter
+[01:24:52] holds
+[01:24:53] der
+[01:24:55] kommt hier hin
+[01:24:56] und
+[01:24:57] dann wird das Ganze jetzt hier eben
+[01:24:59] mal 5 multipliziert und
+[01:25:05] ähm
+[01:25:09] wahrscheinlich
+[01:25:10] brauchen wir noch einen
+[01:25:12] äh
+[01:25:17] einmal noch
+[01:25:18] davor noch einen
+[01:25:19] Dings
+[01:25:20] einen
+[01:25:21] Subtract
+[01:25:22] um
+[01:25:24] diesen Wert
+[01:25:25] hier
+[01:25:26] um
+[01:25:28] 1 zu reduzieren
+[01:25:29] glaube ich
+[01:25:30] glaube ich
+[01:25:32] aber das
+[01:25:33] sehen wir dann gleich
+[01:25:34] wenn wir damit weitermachen
+[01:25:35] ähm
+[01:25:36] genau
+[01:25:37] nach der
+[01:25:38] Pause
+[01:25:40] würde ich sagen
+[01:25:41] würde ich sagen
+[01:25:42] das
+[01:25:44] traurig
+[01:25:45] an
+[01:25:46] auf
+[01:25:47] das
+[01:25:48] sch
+[01:25:49] wenn
+[01:25:50] das
+[01:25:51] ist
+[01:25:52] ja
+[01:25:53] so
